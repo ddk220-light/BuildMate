@@ -1,0 +1,49 @@
+{
+  "imported_at": "2026-09-09T15:09:48.411Z",
+  "workspace_version": 187,
+  "jobs_version": 2,
+  "current_conversations": 14,
+  "retained_earlier_development_conversations": 25,
+  "superseded_drafts_saved": 18,
+  "unchanged_review_records": 224,
+  "accepted_catalog_preserved": 47,
+  "added_sources": 6,
+  "added_cards": 5,
+  "structural_issues": [],
+  "counts": {
+    "catalog": {
+      "total": 47,
+      "pending": 0,
+      "needs_changes": 0,
+      "accepted": 47,
+      "excluded": 0,
+      "needs_rereview": 0
+    },
+    "research": {
+      "total": 61,
+      "pending": 61,
+      "needs_changes": 0,
+      "accepted": 0,
+      "excluded": 0,
+      "needs_rereview": 0
+    },
+    "sources": {
+      "total": 102,
+      "pending": 102,
+      "needs_changes": 0,
+      "accepted": 0,
+      "excluded": 0,
+      "needs_rereview": 0
+    },
+    "conversations": {
+      "total": 39,
+      "pending": 39,
+      "needs_changes": 0,
+      "accepted": 0,
+      "excluded": 0,
+      "needs_rereview": 0
+    }
+  },
+  "backup": "D:\\AI\\BuildMate\\research\\retailer-review\\adafruit-pi-20260907\\workspace.json.before-customer-jobs-186.json",
+  "training_started": false
+}

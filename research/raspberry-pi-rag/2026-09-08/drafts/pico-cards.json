@@ -1,0 +1,539 @@
+{
+  "cards": [
+    {
+      "id": "F01",
+      "category": "board_facts",
+      "title": "Linux computer or Pico microcontroller",
+      "families": [
+        "all"
+      ],
+      "facts": "Raspberry Pi computer families run operating systems; a Pico is a microcontroller board programmed with firmware stored in onboard flash. The Pico series does not run Linux. MicroPython and C/C++ are documented programming routes. A laptop can edit and upload a Pico program, then the board can perform its dedicated task from an appropriate power supply without that laptop remaining connected. GPIO, ADC, PWM, I2C and SPI support common lessons involving buttons, lights and sensors.",
+      "guidance": "Begin with the job and existing software. A blinking LED, moisture reading, or timed pump command does not itself call for a Linux desktop. Conversely, a browser dashboard rendered by Chromium, a normal Linux Python package stack, or a Linux camera detector needs a computer platform. A Pico can be a peripheral controller alongside that computer. This division is an advisor design inference from the documented runtimes, not a claim that every project needs two boards. Account separately for the controller, load interface, sensors and power. A board-level USB connector supplies a development connection, not every interface required by the finished project.",
+      "clarifying_question": "Will the board execute a named Linux application, or read inputs and run a small control program?",
+      "limitations": "Device-class suitability does not establish accessory compatibility, software performance, timing guarantees or complete cost.",
+      "sources": [
+        {
+          "source_id": "v2-b-pico-series",
+          "section": "Introduction"
+        },
+        {
+          "source_id": "v2-b-start",
+          "section": "Device series; Hardware prerequisites"
+        },
+        {
+          "source_id": "v2-b-rp2-quickref",
+          "section": "GPIO; ADC; PWM; I2C"
+        }
+      ],
+      "checked_on": "2026-09-08",
+      "review_status": "agent_source_checked_human_review_pending"
+    },
+    {
+      "id": "F12",
+      "category": "board_facts",
+      "title": "Pico and Pico W first-generation hardware",
+      "families": [
+        "pico",
+        "picow"
+      ],
+      "facts": "Original Pico and Pico H use RP2040: two Cortex-M0+ cores up to 133 MHz, 264 KB SRAM, and 2 MB onboard flash. The board exposes 26 multifunction GPIO, including three analogue inputs; functions overlap across pins and must be assigned using the pinout. SRAM is working memory and flash stores firmware/files. Pico W and WH add single-band 2.4 GHz Wi-Fi and Bluetooth hardware. H denotes presoldered headers; W alone does not. On non-wireless Pico the onboard LED connects to GP25; on W it is connected through the radio chip.",
+      "guidance": "For an established RP2040 lesson or known-good controller, this is still a relevant hardware family; choosing a newer board is not automatically better than retaining a supported build. A first LED program does not need Wi-Fi. An online weather fetch does. Select the exact MicroPython board image and the lesson's required driver, and use an appropriate onboard-LED abstraction instead of blindly copying a GP25 example onto a wireless board. Read the external device's signal and supply requirements independently: GPIO is a control interface, not motor power.",
+      "clarifying_question": "Does the example specifically target Pico, Pico W, or an RP2040 accessory library?",
+      "limitations": "Headline SRAM is not wholly available as a Python heap; radio hardware does not establish Bluetooth support in every runtime.",
+      "sources": [
+        {
+          "source_id": "v2-b-pico-series",
+          "section": "Pico key features; Variants; Board layouts"
+        },
+        {
+          "source_id": "v2-b-micropython",
+          "section": "Board-specific firmware"
+        },
+        {
+          "source_id": "v2-b-mosfet",
+          "section": "Overview"
+        }
+      ],
+      "checked_on": "2026-09-08",
+      "review_status": "agent_source_checked_human_review_pending"
+    },
+    {
+      "id": "F13",
+      "category": "board_facts",
+      "title": "Pico 2 resources and their practical meaning",
+      "families": [
+        "pico2",
+        "pico2w"
+      ],
+      "facts": "Pico 2 uses RP2350 with a choice of dual Arm Cortex-M33 or dual Hazard3 RISC-V execution, up to 150 MHz, 520 KB SRAM, and 4 MB flash. These are alternative CPU architectures, not four simultaneously usable application cores. Pico 2 W adds 2.4 GHz wireless. Presoldered-header versions are separate offers. The original Pico and Pico 2 non-wireless layouts share a pinout; physical pin compatibility does not mean any existing binary can be copied unchanged. Pico SDK board selection sets the intended platform.",
+      "guidance": "Use the extra SRAM when a measured embedded workload needs it: display framebuffers, sampling buffers and runtime objects compete for it. More flash helps store code and assets, but it is not the same resource. For example, a user-reported 350 KB total live SRAM requirement exceeds original Pico's 264 KB and can justify evaluating Pico 2. Still check stack, heap and driver overhead in the actual build. An LED and button lesson does not establish that extra RAM is necessary; headers, firmware support and the saved offer may be the deciding factors.",
+      "clarifying_question": "Is the memory figure total runtime use, a framebuffer alone, a file size, or a guessed requirement?",
+      "limitations": "No board-specific test was performed here; do not promise a particular free heap or throughput from the headline specification.",
+      "sources": [
+        {
+          "source_id": "v2-b-pico-series",
+          "section": "Pico 2 key features; Variants; Architecture switching"
+        },
+        {
+          "source_id": "v2-b-examples",
+          "section": "Notes on different boards and platforms"
+        },
+        {
+          "source_id": "v2-b-framebuf",
+          "section": "FrameBuffer constructor; RGB565"
+        }
+      ],
+      "checked_on": "2026-09-08",
+      "review_status": "agent_source_checked_human_review_pending"
+    },
+    {
+      "id": "T01",
+      "category": "tradeoffs",
+      "title": "Choose the runtime and development path before the board price",
+      "families": [
+        "all"
+      ],
+      "facts": "MicroPython on Pico supplies embedded hardware interfaces and a REPL; a Linux Pi runs an operating system and its supported applications. The C/C++ SDK compiles firmware for a selected board. These are distinct ways of building a project, even when all examples use Python-like syntax or Raspberry Pi branding.",
+      "guidance": "Ask what the hobbyist wants to learn as well as what the finished object does. For learning circuits, start with an onboard blink, then one resistor-limited external LED, then a button or sensor. MicroPython lets the learner change timing and inspect inputs interactively. For an existing C++ motor controller, staying with its proven runtime may matter more than changing to the latest board. A weather screen can run firmware if its display and API client fit; a browser-based kiosk needs Linux. A two-board robot is an option when a Linux camera application and separate motor-control firmware have different needs. This is an inferred project architecture, not a universal requirement. Clarify whether budget is for a board or the complete device before narrowing offers.",
+      "clarifying_question": "What will run on the board, what hardware does it connect to, and are you learning electronics or reproducing a specific existing project?",
+      "limitations": "An inexpensive controller can still need an expensive display, motor driver, enclosure or power system.",
+      "sources": [
+        {
+          "source_id": "v2-b-micropython",
+          "section": "What is MicroPython?; REPL"
+        },
+        {
+          "source_id": "v2-b-c-sdk",
+          "section": "SDK setup; Board selection"
+        },
+        {
+          "source_id": "v2-b-start",
+          "section": "Hardware prerequisites"
+        }
+      ],
+      "checked_on": "2026-09-08",
+      "review_status": "agent_source_checked_human_review_pending"
+    },
+    {
+      "id": "T05",
+      "category": "tradeoffs",
+      "title": "Wireless and fitted headers solve different requirements",
+      "families": [
+        "pico",
+        "picow",
+        "pico2",
+        "pico2w"
+      ],
+      "facts": "The documented Pico variant matrix separates wireless connectivity from presoldered headers. Pico H and Pico WH have fitted pins; Pico 2 offers explicitly named with-headers versions. W indicates Wi-Fi/Bluetooth, not a solder-free assembly. A retailer bundle containing loose pin strips still needs soldering to make a reliable board-to-breadboard connection. Wireless Pico boards provide 2.4 GHz connectivity rather than 5 GHz-only network access.",
+      "guidance": "Apply these filters independently: required runtime, network, assembly, then saved price/stock. Bare Pico W can be sensible for someone who already solders; it does not satisfy a non-soldering buyer just because it is cheaper or available. Nor does a non-wireless header board satisfy an online data project merely because it fits a breadboard. Identify how the display or sensor connects at both ends: fitted Pico pins do not guarantee that an accessory has headers or a matching cable. Someone learning the onboard LED can start over USB without external headers; the need arises when moving to external components.",
+      "clarifying_question": "Do you need online access, and must every external connection work without soldering?",
+      "limitations": "No-match conclusions must be limited to the collected offers and their dated stock information; these variant facts do not establish today's inventory.",
+      "sources": [
+        {
+          "source_id": "v2-b-pico-series",
+          "section": "Pico variants; Pico 2 variants; Wireless models"
+        },
+        {
+          "source_id": "v2-b-c-sdk",
+          "section": "Your first binaries"
+        }
+      ],
+      "checked_on": "2026-09-08",
+      "review_status": "agent_source_checked_human_review_pending"
+    },
+    {
+      "id": "P05",
+      "category": "reference_projects",
+      "title": "A small online weather display built around Pico W",
+      "families": [
+        "picow",
+        "pico2w"
+      ],
+      "facts": "Raspberry Pi's project collection links Pete Cornish's Pico Weather Dashboard. Its README names Pico W, a Waveshare 2.13-inch e-Paper HAT, MicroPython and an OpenWeather API key. Setup starts by copying config.txt.example to config.txt. The configuration includes Wi-Fi credentials, latitude/longitude, API key, refresh interval, cache interval and small/large display choice. The implementation reviewed calls OpenWeather One Call 3.0; therefore an unspecified weather-service account is not evidence of access to the endpoint this code uses. The example configuration has separate refresh_mins and cache_mins values, so changing display refresh does not necessarily mean a fresh network request every time.",
+      "guidance": "Use this as a concrete baseline when the user wants a small, periodically updated forecast without a web browser. Identify the exact display revision and its driver before buying: a 2.13-inch label alone does not establish controller, pinout or library compatibility. Budget for the display, connections/header work, data-capable Micro USB cable, USB power and stand/enclosure as well as the board. A Raspberry Pi 40-pin HAT connector should not be assumed to plug straight into a Pico.\n\nSuggested build sequence: load Pico W MicroPython, verify the USB REPL, run the selected display's own test, confirm network association, then fetch and print a weather result before integrating layout and periodic refresh. Copy the current project's required driver and asset directories, not merely an old list of Python filenames. Start with USB power so battery power adds no extra unknown during display/API integration. Show a last-update time as an advisor design choice so an old e-paper image is not mistaken for fresh data. A Pico 2 W is an alternative after verifying the selected runtime and display driver; extra SRAM is useful only if the measured application needs it.",
+      "clarifying_question": "Do you want local readings or an online forecast, which exact display revision do you own, and what Wi-Fi and service access are available?",
+      "limitations": "The source demonstrates a project, not a tested current kit. API entitlement/cost, current display support, refresh behaviour and battery duration require project-specific verification. No complete bill total is available.",
+      "sources": [
+        {
+          "source_id": "v2-b-projects",
+          "section": "Information dashboard"
+        },
+        {
+          "source_id": "v2-b-weather",
+          "section": "Hardware; Setup; Deploy and run"
+        },
+        {
+          "source_id": "v2-b-weather-config",
+          "section": "Configuration"
+        },
+        {
+          "source_id": "v2-b-weather-code",
+          "section": "fetch_weather"
+        }
+      ],
+      "checked_on": "2026-09-08",
+      "review_status": "agent_source_checked_human_review_pending",
+      "bill_of_materials": [
+        "Wireless Pico with suitable header arrangement",
+        "Exact supported e-paper display and driver",
+        "Display cable/breakout and headers as needed",
+        "Data-capable Micro USB cable and power supply",
+        "Stand or enclosure"
+      ],
+      "project_questions": [
+        "Required update interval and stale-display tolerance?",
+        "Existing display revision and weather API entitlement?",
+        "USB power or a measured battery design?"
+      ]
+    },
+    {
+      "id": "P06",
+      "category": "reference_projects",
+      "title": "Learn a first blinker, then build motion-triggered stair lighting",
+      "families": [
+        "pico",
+        "picow",
+        "pico2",
+        "pico2w"
+      ],
+      "facts": "The official C/C++ getting-started flow uses the onboard LED to prove that a program can be loaded. Pico and Pico 2 put that LED on GP25; wireless models reach it through the radio chip. MicroPython adds interactive GPIO, timing and PWM controls. Raspberry Pi's stair-light showcase describes a Pico, a 30-pixel addressable strip, a PIR motion detector and an LDR that prevents triggering in daylight. That showcase is inspiration for a finished controller, not a complete solder-free parts package.",
+      "guidance": "Recommended learning sequence: first change the onboard LED's on/off timing, then build one external LED circuit with a series resistor, then read a button or motion input, and finally combine input and output. A concrete practice circuit for a conventional red LED is GPIO -> 330-ohm resistor -> LED anode, cathode -> ground; at 3.3 V and an assumed roughly 2 V LED drop this draws about 4 mA. That value is a teaching example derived from Ohm's law; confirm the actual LED rating and pinout. Remove power before rewiring. Use fitted headers, a breadboard and jumper leads if the learner cannot solder.\n\nFor the later stair project, specify strip technology, voltage, total pixel count, cable length and desired brightness before sizing power. A GPIO sends control data; it does not supply strip current. The Adafruit NeoPixel power guidance calls for compatible power distribution and level shifting when 5 V pixels are controlled with 3.3 V logic. The PIR's supply voltage and its output-high voltage are different specifications; verify both for the exact module. Add motion-trigger duration and daylight threshold only after each component works alone. Keeping an LED on for a short interval and extending the deadline on later motion is a proposed control policy, not a claim that the linked project already does it.",
+      "clarifying_question": "Are you learning your first LED circuit or installing the final lights, and what strip voltage/count, PIR, assembly skills and controller budget apply?",
+      "limitations": "Do not infer a strip's current from length alone, assume all PIR outputs are safe, or describe a bare controller as a complete lighting system. No installation certification or hardware test is supplied.",
+      "sources": [
+        {
+          "source_id": "v2-b-c-sdk",
+          "section": "Your first binaries"
+        },
+        {
+          "source_id": "v2-b-rp2-quickref",
+          "section": "Pins and GPIO; PWM"
+        },
+        {
+          "source_id": "v2-b-projects",
+          "section": "Stair lights"
+        },
+        {
+          "source_id": "v2-b-neopixel-power",
+          "section": "Power; 3.3 V controllers"
+        },
+        {
+          "source_id": "v2-b-pir",
+          "section": "Example specifications"
+        }
+      ],
+      "checked_on": "2026-09-08",
+      "review_status": "agent_source_checked_human_review_pending",
+      "bill_of_materials": [
+        "Fitted-header Pico for solder-free lessons",
+        "Micro USB data cable",
+        "Breadboard and jumper leads",
+        "One conventional LED and suitable series resistor",
+        "Button or verified compatible PIR",
+        "Later: specified LED strip, power supply, level shifter/connections and mounting"
+      ],
+      "project_questions": [
+        "Offline operation or remote control?",
+        "Number/type of LEDs and supply rating?",
+        "What should repeated motion do to the on-time?"
+      ]
+    },
+    {
+      "id": "P07",
+      "category": "reference_projects",
+      "title": "A sensor-driven robot and a later Linux vision upgrade",
+      "families": [
+        "pico",
+        "picow",
+        "pico2",
+        "pico2w"
+      ],
+      "facts": "Raspberry Pi describes PicoSMARS as a modular robot using Pico, a motor board and an ultrasonic distance sensor. The project owner's page links code and a printable Pico holder. This establishes a real microcontroller robotics pattern: read sensors, compute a decision, and command an external motor driver. Pico's PWM, GPIO, ADC and serial interfaces are relevant building blocks. A motor or solenoid cannot be powered directly from a GPIO; a suitable switching stage and load power are required.",
+      "guidance": "For a tabletop line follower, first identify sensor outputs, number of motors, motor voltage and startup/stall current, battery and driver. A practical staged plan is to read each reflectance sensor over light and dark surfaces, verify forward/reverse and stop with the wheels raised, then connect steering decisions at a slow trial speed. Use the sensor's measured contrast in the actual room; copying another robot's threshold is not proof of calibration. These steps are advisor guidance, not measured results from the showcase.\n\nA camera requirement may change the architecture. If the chosen object detector needs Linux, that application belongs on a Linux computer; the Pico can remain the existing motor/sensor controller. A serial command link is one possible division, to be matched to the program and connectors. A simple stop command and local manual stop belong in the proposed control behaviour; do not imply a USB lead supplies the motors or that all serial connections are electrically interchangeable. For a claimed 30 FPS detector, collect the exact model, input resolution, camera pipeline, accelerator and measured end-to-end rate before selecting RAM. Camera capture rate, inference throughput and robot reaction time are distinct. More RAM can solve an allocation problem but does not independently prove any of those timings.",
+      "clarifying_question": "What motors, driver, sensor outputs and battery do you have, and does camera processing require Linux or a particular frame rate?",
+      "limitations": "No source-backed universal 30 FPS board choice or complete robot price is available. Specific motors, driver sizing, communication code and inference performance remain project-dependent.",
+      "sources": [
+        {
+          "source_id": "v2-b-projects",
+          "section": "Robots and drones"
+        },
+        {
+          "source_id": "v2-b-picosmars",
+          "section": "Code and STL files"
+        },
+        {
+          "source_id": "v2-b-rp2-quickref",
+          "section": "PWM; UART; ADC"
+        },
+        {
+          "source_id": "v2-b-mosfet",
+          "section": "Overview"
+        },
+        {
+          "source_id": "v2-b-pico-series",
+          "section": "Introduction"
+        }
+      ],
+      "checked_on": "2026-09-08",
+      "review_status": "agent_source_checked_human_review_pending",
+      "bill_of_materials": [
+        "Pico controller",
+        "Chassis, motors, wheels and battery",
+        "Driver rated for motor voltage and current",
+        "Reflectance or distance sensors",
+        "Connections and local stop control",
+        "If Linux vision is required: compatible computer, camera, power and software"
+      ]
+    },
+    {
+      "id": "P09",
+      "category": "reference_projects",
+      "title": "One-zone hobby irrigation with moisture sensing and manual watering",
+      "families": [
+        "pico",
+        "picow",
+        "pico2",
+        "pico2w"
+      ],
+      "facts": "The Adafruit STEMMA capacitive soil sensor provides relative capacitance over I2C, with manufacturer examples using seesaw address 0x36. Its readings depend on soil and packing; the FAQ explicitly does not promise conversion into calibrated volumetric water content. The CircuitPython example uses adafruit_seesaw and adafruit_bus_device. Pico 2 has a maintained CircuitPython board download, providing a concrete route to this sensor library. Adafruit's MOSFET guide documents why a motor or solenoid requires a driver and flyback protection, with logic and load-power ratings checked separately. ESPHome's sprinkler component documents timed valve runs, manual single-valve starts and shutdown actions; these are useful behaviour references, not evidence that an arbitrary Pico firmware build includes ESPHome.",
+      "guidance": "First ask pump/valve voltage, operating and starting current, whether it is a pump or latching/non-latching valve, water source, exposure, power availability and consequences of a missed or excessive watering. A small reservoir-fed balcony prototype differs from household mains irrigation. A proposed single-zone design uses local sensor decisions and a timed manual-water button, with an independent off control. Select wireless only when remote status/control is actually needed. Choose a driver rated for the actual load and 3.3 V logic; do not guess an actuator SKU from the word 'pump'. Keep actuator supply voltage away from Pico GPIO and use the driver's documented grounding/power arrangement.\n\nPrototype with USB powering the Pico and a separately appropriate low-voltage pump supply. Install the sensor library, log readings in that pot at useful dry and recently watered states, then choose relative thresholds. Replace the pump with a status LED while developing IDLE, WATERING and SOAK behaviour. On a dry reading, run a measured small dose, stop, allow absorption, and re-read; duration and soak time are to be established for the pot and flow, not universal gardening constants. Manual watering should use the same bounded dose and obey off. Keep electronics and cable joins dry; a capacitive probe label is not a weatherproof rating. This is a proposed hobby design awaiting parts verification and supervised wet testing.",
+      "clarifying_question": "What are the actuator voltage/current and water source, where will it be exposed, and must it work unattended or through Wi-Fi loss?",
+      "limitations": "No approved actuator pairing, waterproof assembly, calibrated moisture percentage, flow guarantee or unattended reliability claim. Pump startup current and enclosure details can block final parts selection without blocking a sensor/LED prototype.",
+      "sources": [
+        {
+          "source_id": "v2-b-soil",
+          "section": "Overview; CircuitPython; FAQ"
+        },
+        {
+          "source_id": "v2-b-mosfet",
+          "section": "Overview; Pinouts"
+        },
+        {
+          "source_id": "v2-b-sprinkler",
+          "section": "Timed runs; Manual actions"
+        },
+        {
+          "source_id": "v2-b-circuitpython-pico2",
+          "section": "Board download"
+        },
+        {
+          "source_id": "v2-b-circuitpython-install",
+          "section": "Firmware installation"
+        },
+        {
+          "source_id": "v2-b-soil-python",
+          "section": "CircuitPython wiring, libraries and readings"
+        },
+        {
+          "source_id": "v2-b-soil-pinouts",
+          "section": "Voltage and default I2C address"
+        },
+        {
+          "source_id": "v2-b-soil-faq",
+          "section": "No guaranteed volumetric water-content calibration"
+        },
+        {
+          "source_id": "v2-b-mosfet-pinouts",
+          "section": "Separate load/logic ratings and common ground"
+        },
+        {
+          "source_id": "v2-b-mosfet-python",
+          "section": "GPIO controls the external driver"
+        }
+      ],
+      "checked_on": "2026-09-08",
+      "review_status": "agent_source_checked_human_review_pending",
+      "bill_of_materials": [
+        "Pico with appropriate headers",
+        "Capacitive soil probe with compatible cable",
+        "Correct CircuitPython firmware and sensor libraries",
+        "Low-voltage pump/valve with known electrical ratings",
+        "Matched driver and flyback protection",
+        "Appropriate pump supply and Pico power",
+        "Reservoir, tubing and physical mounting",
+        "Momentary manual button and off control",
+        "Enclosure/cable protection appropriate to exposure"
+      ],
+      "project_questions": [
+        "Reservoir pump or pressurised-line valve; latching or non-latching?",
+        "Operating and startup current?",
+        "Local power and Wi-Fi coverage?",
+        "One supervised zone or unattended garden operation?"
+      ]
+    },
+    {
+      "id": "S02",
+      "category": "software_compatibility",
+      "title": "MicroPython lessons require the exact board firmware and runtime",
+      "families": [
+        "pico",
+        "picow",
+        "pico2",
+        "pico2w"
+      ],
+      "facts": "Raspberry Pi documents board-specific MicroPython UF2 downloads, installation through BOOTSEL/USB and an interactive REPL. Pico 2 has its own download page. The USB storage volume used to flash firmware is a bootloader mechanism; a running MicroPython board is normally addressed through the interpreter and file-transfer tools. MicroPython's machine interfaces include Pin, ADC, PWM and buses for sensors. This is an embedded implementation of Python, not a full desktop operating system.",
+      "guidance": "Use a laptop with a data-capable Micro USB cable, load the selected board's firmware, choose the matching interpreter/serial port in the editor and confirm the REPL before connecting external hardware. Begin with onboard blink. For an analogue lesson, a potentiometer between 3.3 V and ground with its wiper on GP26 supplies a controllable input within the standard ADC range; read_u16 returns a scaled integer, not a physical sensor unit. Run a sensor's minimal example before combining it with a display. Python source syntax, firmware target and driver package are separate checks. CircuitPython's adafruit_seesaw driver is not proof of a MicroPython port; select the supported runtime or a verified alternative.",
+      "clarifying_question": "Which board image, lesson and sensor driver are you following, and is the example MicroPython, CircuitPython or desktop Python?",
+      "limitations": "Latest-development documentation can contain unreleased features. No arbitrary pip package or desktop program compatibility is promised.",
+      "sources": [
+        {
+          "source_id": "v2-b-micropython",
+          "section": "Drag-and-drop; REPL"
+        },
+        {
+          "source_id": "v2-b-pico2-firmware",
+          "section": "Installation"
+        },
+        {
+          "source_id": "v2-b-rp2-quickref",
+          "section": "ADC; Pins and GPIO"
+        },
+        {
+          "source_id": "v2-b-soil",
+          "section": "Python and CircuitPython"
+        },
+        {
+          "source_id": "v2-b-soil-python",
+          "section": "CircuitPython wiring, libraries and readings"
+        }
+      ],
+      "checked_on": "2026-09-08",
+      "review_status": "agent_source_checked_human_review_pending"
+    },
+    {
+      "id": "S03",
+      "category": "software_compatibility",
+      "title": "C/C++ target selection and memory-aware porting",
+      "families": [
+        "pico",
+        "picow",
+        "pico2",
+        "pico2w"
+      ],
+      "facts": "The Pico SDK uses PICO_BOARD and PICO_PLATFORM to select a target. Official examples state that most apply to RP2040 and RP2350, while chip-specific and wireless examples have narrower applicability. PICO_BOARD=pico2 selects RP2350; the examples also document a distinct RP2350 RISC-V platform. A shared project name or pinout is therefore not proof that an arbitrary existing RP2040 binary will run on Pico 2.",
+      "guidance": "For a working C++ controller, collect the SDK version, CMake target, dependency versions, any direct register access, PIO programs and available source before recommending migration. Keep its working RP2040 build as the baseline. A sensible port sequence is to build an official blink for the target, rebuild the project against a supporting SDK in a separate build directory, then check the actual sensor/driver behaviour. This is proportionate port validation, not a claim of universal compatibility. Consult the build's memory usage and runtime allocation when extra SRAM motivates the change. A 320 by 240 RGB565 framebuffer uses 153,600 bytes before other state; double buffering uses 307,200 bytes. These arithmetic examples explain why a graphics task can need more RAM even though its saved image file is small.",
+      "clarifying_question": "Do you have source and a reproducible build, and which hardware-specific libraries or memory requirement motivates changing boards?",
+      "limitations": "No project binary, source build or physical test was supplied. More SRAM does not prove faster SPI refresh, higher FPS or a successful port.",
+      "sources": [
+        {
+          "source_id": "v2-b-c-sdk",
+          "section": "Board selection; Build outputs"
+        },
+        {
+          "source_id": "v2-b-examples",
+          "section": "Notes on different boards and platforms"
+        },
+        {
+          "source_id": "v2-b-framebuf",
+          "section": "RGB565; Constructor"
+        }
+      ],
+      "checked_on": "2026-09-08",
+      "review_status": "agent_source_checked_human_review_pending"
+    },
+    {
+      "id": "E04",
+      "category": "extras_total_cost",
+      "title": "Budget the complete solder-free connection path",
+      "families": [
+        "pico",
+        "picow",
+        "pico2",
+        "pico2w",
+        "zerow",
+        "zero2w"
+      ],
+      "facts": "Pico variants are available with bare castellated pads or presoldered headers. First-generation H/WH and explicitly named Pico 2 with-headers versions provide fitted pin connections. The official beginner workflow uses USB for programming; external lessons add a breadboard and connections. A presoldered controller is only one part of a solder-free system.",
+      "guidance": "Inspect each item in the path from board pin to accessory: controller headers, breadboard spacing, jumper ends, sensor connector and any display breakout. Loose header strips in a package do not become a solder-free solution. A bare e-paper panel, terminal block, STEMMA cable and Raspberry Pi HAT are different connection arrangements. Select accessories with documented connectors and an appropriate cable rather than assuming they fit because both say Raspberry Pi. For a beginner blinker, itemise the controller, data cable, breadboard, leads, LED and resistor; for later lighting include sensor, strip, driver/level shift and power. Keep taxes, shipping and non-catalog parts separate from the saved board quote. Where a no-solder user requires a wireless fitted-header offer and none is available in the dated catalog, state that constrained no-match instead of quietly dropping assembly requirements.",
+      "clarifying_question": "Do you need only the board assembled, or must the entire project avoid soldering?",
+      "limitations": "This card expands Pico assembly guidance. Zero-family connector and offer details must still be checked in their own board references; no accessory pricing or current stock is asserted.",
+      "sources": [
+        {
+          "source_id": "v2-b-pico-series",
+          "section": "Variants; Board layouts"
+        },
+        {
+          "source_id": "v2-b-c-sdk",
+          "section": "Your first binaries"
+        },
+        {
+          "source_id": "v2-b-soil",
+          "section": "Wiring"
+        },
+        {
+          "source_id": "v2-b-weather",
+          "section": "Hardware"
+        },
+        {
+          "source_id": "v2-b-soil-python",
+          "section": "CircuitPython wiring, libraries and readings"
+        }
+      ],
+      "checked_on": "2026-09-08",
+      "review_status": "agent_source_checked_human_review_pending"
+    },
+    {
+      "id": "C01",
+      "category": "constraints",
+      "title": "A Pico peripheral cannot replace a required Linux host",
+      "families": [
+        "pico",
+        "picow",
+        "pico2",
+        "pico2w"
+      ],
+      "facts": "Official Pico documentation says these microcontrollers are flashed with firmware and do not run Linux. Having Wi-Fi, USB, more flash or 520 KB SRAM does not change that execution environment. Raspberry Pi computer setup instead includes an operating-system image and appropriate storage/power.",
+      "guidance": "When a requirement names a Linux desktop, Chromium, Home Assistant OS or a conventional Linux camera application, reject Pico for that hosting role. Explain the constraint in the user's project: a Pico can switch a motor driver or report soil readings, while a separate compatible host runs the browser or automation server. Do not buy a second device reflexively; a small offline watering controller or firmware weather display may already accomplish the job without any Linux dependency. Ask whether a named software requirement is fixed or whether an embedded implementation is acceptable. If it is fixed, carry it through later budget comparisons rather than suggesting a cheaper microcontroller that cannot execute it. If the user changes the requirement to local sensors and simple rules, reevaluate the runtime before selecting the board.",
+      "clarifying_question": "Is the Linux application essential, or is the intended behaviour what matters?",
+      "limitations": "This device-class exclusion is not a current installation guide for Home Assistant or a benchmark for a particular Linux Pi. Consult the selected host application's own requirements.",
+      "sources": [
+        {
+          "source_id": "v2-b-pico-series",
+          "section": "Introduction"
+        },
+        {
+          "source_id": "v2-b-start",
+          "section": "Device series; Hardware prerequisites"
+        },
+        {
+          "source_id": "v2-b-projects",
+          "section": "IoT sensor; Information dashboard"
+        }
+      ],
+      "checked_on": "2026-09-08",
+      "review_status": "agent_source_checked_human_review_pending"
+    },
+    {
+      "id": "C05",
+      "category": "constraints",
+      "title": "Ask project questions that change the recommendation",
+      "families": [
+        "all"
+      ],
+      "facts": "Raspberry Pi device classes differ in runtime, connectivity and setup requirements. Pico variants additionally separate radio hardware, chip generation and fitted headers. These documented distinctions support targeted questions before choosing an offer.",
+      "guidance": "For an unclear 'Which Pi?' request, ask what the completed project should do and whether the person wants to learn circuits or reproduce an existing build. Then ask only unanswered constraints that can change the design. A first LED learner needs assembly comfort, laptop/data cable and a small component budget; asking for desired Linux RAM is premature. A pump controller needs load voltage/current, water source, exposure and local/manual operation before a controller is priced. A weather display needs the display revision, service access and Wi-Fi band. A robot detector needs the actual program, model and resolution before a frame-rate promise. Preserve already supplied constraints as the conversation becomes more concrete. When missing information blocks a final part pairing, still provide the safe, useful portion of the plan, such as a sensor/LED bench prototype or a runtime shortlist. Do not force a SKU recommendation where the fixed constraints have no match.",
+      "clarifying_question": "What concrete thing do you want it to do, and what parts, tools or existing software do you already have?",
+      "limitations": "This is advisor-authored conversation guidance inferred from the technical sources, not a quoted manufacturer policy.",
+      "sources": [
+        {
+          "source_id": "v2-b-pico-series",
+          "section": "Introduction; Variants"
+        },
+        {
+          "source_id": "v2-b-start",
+          "section": "Hardware prerequisites"
+        },
+        {
+          "source_id": "v2-b-mosfet",
+          "section": "Load and logic requirements"
+        },
+        {
+          "source_id": "v2-b-weather",
+          "section": "Hardware; Dependencies"
+        }
+      ],
+      "checked_on": "2026-09-08",
+      "review_status": "agent_source_checked_human_review_pending"
+    }
+  ]
+}

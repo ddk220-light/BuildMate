@@ -15,6 +15,7 @@ import {
   BuildPage,
   CompletePage,
   SharedBuildPage,
+  ZociVociPage,
   NotFoundPage,
 } from "./pages";
 import { BuildsProvider } from "./contexts/BuildsContext";
@@ -34,6 +35,7 @@ function App() {
                   <Route path="/build" element={<BuildPage />} />
                   <Route path="/complete" element={<CompletePage />} />
                   <Route path="/s/:code" element={<SharedBuildPage />} />
+                  <Route path="/zocivoci" element={<ZociVociPage />} />
                   <Route path="*" element={<NotFoundPage />} />
                 </Routes>
               </Layout>

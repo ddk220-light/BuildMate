@@ -1,0 +1,614 @@
+{
+  "domain": "marketing",
+  "summary": "Recommendation: start with agency proposal commitment and break-even comparison (MARKETING-01). Creative-service coverage (MARKETING-09, conditional on credible duration estimates) and event sponsorship commitment (MARKETING-07) are the strongest adjacent candidates. All ten are direct business operating decisions; publisher/agency embedding is a future distribution hypothesis. Existing planners, budget tools and AI experiment assistants make generic marketing forecasting or a conversational calculator insufficient. No demand interviews, transactions, ad-account connections, implementations or outcome forecasts were conducted. Balanced scores are analyst judgments using brief weights; gates override ranks. Source access date is 2026-09-09.",
+  "sources": [
+    {
+      "id": "MKT-S01",
+      "title": "PPC management services and published plans",
+      "publisher": "WebFX",
+      "url": "https://www.webfx.com/ppc/services/",
+      "published_or_updated": "No publication/update date shown",
+      "accessed": "2026-09-09",
+      "claim_supported": "Published agency plan structure includes media paid to networks, initial management, fee floors/percentages, add-ons and a minimum contract term.",
+      "access_notes": "Official public sales page opened. Illustrative catalog evidence; not a customer quote. Rate-card and FAQ spend ranges differ. Promotional performance claims were not adopted."
+    },
+    {
+      "id": "MKT-S02",
+      "title": "About spending limits",
+      "publisher": "Google Ads Help",
+      "url": "https://support.google.com/google-ads/answer/10486637?hl=en",
+      "published_or_updated": "No publication/update date shown",
+      "accessed": "2026-09-09",
+      "claim_supported": "For most campaigns, daily billed limit is twice average daily budget and monthly limit is 30.4 times it; changes and scheduling affect pacing.",
+      "access_notes": "Official page opened. Campaign-specific exceptions apply. Rules snapshot, not an account forecast or guarantee of delivery."
+    },
+    {
+      "id": "MKT-S03",
+      "title": "Campaign and ad set budgets",
+      "publisher": "LinkedIn Help",
+      "url": "https://www.linkedin.com/help/linkedin/answer/a422101/campaign-budgets?lang=en",
+      "published_or_updated": "Page showed relative update wording; absolute date not established",
+      "accessed": "2026-09-09",
+      "claim_supported": "Daily and lifetime controls differ; actual daily spend can be 50% above daily budget in described settings.",
+      "access_notes": "Official page opened. Hierarchy and schedule matter; use customer settings rather than universalizing an example."
+    },
+    {
+      "id": "MKT-S04",
+      "title": "About Performance Planner",
+      "publisher": "Google Ads Help",
+      "url": "https://support.google.com/google-ads/answer/9230124?hl=en",
+      "published_or_updated": "Undated page; explicit product change effective 2026-03-09",
+      "accessed": "2026-09-09",
+      "claim_supported": "Existing planner offers refreshed forecasts and adjustable campaign scenarios; eligibility depends on campaign history/settings.",
+      "access_notes": "Official page opened. Account forecasts are proprietary and require account access. Display/Video planning support ended March 9, 2026 according to page."
+    },
+    {
+      "id": "MKT-S05",
+      "title": "Optmyzr Budget Tools: When to Use Them",
+      "publisher": "Optmyzr Help Center",
+      "url": "https://help.optmyzr.com/en/articles/8503739-optmyzr-budget-tools-when-to-use-them",
+      "published_or_updated": "2026-05-19",
+      "accessed": "2026-09-09",
+      "claim_supported": "Existing tools cover budget reallocation, pacing, alerts, spend projection and optional automation across supported platforms.",
+      "access_notes": "Official help page opened. Product capability evidence only; no outcome or affordability claim."
+    },
+    {
+      "id": "MKT-S06",
+      "title": "Configure the calculation of ROI for paid ad campaigns",
+      "publisher": "HubSpot Knowledge Base",
+      "url": "https://knowledge.hubspot.com/ads/configure-the-calculation-of-roi-for-paid-ad-campaigns",
+      "published_or_updated": "2026-01-10",
+      "accessed": "2026-09-09",
+      "claim_supported": "HubSpot distinguishes deal-based revenue from estimates using sale price and contact-to-customer rate.",
+      "access_notes": "Official page opened. Describes Marketing Hub Professional/Enterprise and noted legacy access. Attributed deals do not establish incrementality."
+    },
+    {
+      "id": "MKT-S07",
+      "title": "power_proportions_2indep",
+      "publisher": "statsmodels documentation",
+      "url": "https://www.statsmodels.org/stable/generated/statsmodels.stats.proportion.power_proportions_2indep.html",
+      "published_or_updated": "No page update date established",
+      "accessed": "2026-09-09",
+      "claim_supported": "Available implementation calculates power for a z-test comparing two independent proportions, with explicit baseline, difference, sample size, ratio and alpha.",
+      "access_notes": "Official API page opened. Stable page version differed between search and open; pin a verified version for any future implementation. Library not installed or executed here; redistribution license not assessed."
+    },
+    {
+      "id": "MKT-S08",
+      "title": "Sample Size Genie",
+      "publisher": "Optimizely",
+      "url": "https://www.optimizely.com/connectors/sample-size-genie",
+      "published_or_updated": "No publication/update date shown",
+      "accessed": "2026-09-09",
+      "claim_supported": "A listed connector already accepts plain-language planning requests and uses GA4 or manual inputs for sample size and duration.",
+      "access_notes": "Official product page opened. Listing supports competitive precedent; actual access, pricing and model accuracy not independently tested."
+    },
+    {
+      "id": "MKT-S09",
+      "title": "Experiments FAQs",
+      "publisher": "Google Ads Help",
+      "url": "https://support.google.com/google-ads/answer/13826584?hl=en-A",
+      "published_or_updated": "No publication/update date shown",
+      "accessed": "2026-09-09",
+      "claim_supported": "Budget splitting and traffic splitting are different; traffic split does not ensure a matching budget split.",
+      "access_notes": "Official page opened via English alternate locale after initial canonical URL fetch failed. No experiments created."
+    },
+    {
+      "id": "MKT-S10",
+      "title": "Newsletter Ad Network",
+      "publisher": "beehiiv",
+      "url": "https://www.beehiiv.com/ad-network",
+      "published_or_updated": "No publication/update date shown",
+      "accessed": "2026-09-09",
+      "claim_supported": "Network distinguishes publisher CPM based on unique opens from CPC based on verified unique clicks and describes verification.",
+      "access_notes": "Official page opened. Publisher payout definitions are not advertiser rate cards; customer insertion orders must establish buying price, denominator and guarantees."
+    },
+    {
+      "id": "MKT-S11",
+      "title": "Planning your implementation",
+      "publisher": "PartnerStack documentation",
+      "url": "https://docs.partnerstack.com/docs/plan-your-implementation",
+      "published_or_updated": "Relative update shown; absolute date not established",
+      "accessed": "2026-09-09",
+      "claim_supported": "Partner incentives may be flat or percentage commissions triggered by lifecycle milestones; partnership reporting supports exports.",
+      "access_notes": "Official documentation opened. No API access tested, program price inferred, or partner performance assumed."
+    },
+    {
+      "id": "MKT-S12",
+      "title": "NA Summit 2026 Sponsorship Packages",
+      "publisher": "Armstrong & Associates",
+      "url": "https://www.3plogistics.com/na-summit-2026-sponsorship-packages/",
+      "published_or_updated": "2026 event edition; page date not shown",
+      "accessed": "2026-09-09",
+      "claim_supported": "Actual B2B sponsorship tiers bundle different pass counts, advertising space and private meeting-room allocations.",
+      "access_notes": "Official organizer HTML opened. Package existence and entitlements are evidence; attendance quality and actual inventory remain unverified."
+    },
+    {
+      "id": "MKT-S13",
+      "title": "2026 Community Summit Exhibitor Rules and Regulations",
+      "publisher": "Dynamic Communities",
+      "url": "https://www.summitna.com/wp-content/support/2026/2026-toc.pdf",
+      "published_or_updated": "2026 event document; footer contains older form revision",
+      "accessed": "2026-09-09",
+      "claim_supported": "Event package excludes booth-building-related costs and specifies staged cancellation/refund terms and payment obligations.",
+      "access_notes": "Official 16-page PDF opened/read. Signed agreement controls; no legal interpretation beyond extracting explicit economic terms. Larger prospectus partially loaded but screenshots failed; not relied on for exact prices or deadline calculations."
+    },
+    {
+      "id": "MKT-S14",
+      "title": "Event Budget Management",
+      "publisher": "Cvent",
+      "url": "https://www.cvent.com/en/event-marketing-management/event-budget-management",
+      "published_or_updated": "No publication/update date shown",
+      "accessed": "2026-09-09",
+      "claim_supported": "Existing event software supports event budget management, expense tracking and financial visibility.",
+      "access_notes": "Official product page opened following redirect. Existing competitor, not proof of an underserved sponsor-side market."
+    },
+    {
+      "id": "MKT-S15",
+      "title": "Every Door Direct Mail (EDDM)",
+      "publisher": "USPS",
+      "url": "https://www.usps.com/business/every-door-direct-mail.htm",
+      "published_or_updated": "No publication/update date shown",
+      "accessed": "2026-09-09",
+      "claim_supported": "Official route-selection workflow provides mailing quantities/cost planning and describes Retail order limits.",
+      "access_notes": "Official public page opened. Customer can supply route totals and quoted postage; route geometry reuse/API rights not established, and postal rates must be date-stamped."
+    },
+    {
+      "id": "MKT-S16",
+      "title": "Which Plan Should I Subscribe To?",
+      "publisher": "Design Pickle Help Center",
+      "url": "https://help.designpickle.com/en/articles/3809732-which-plan-should-i-subscribe-to",
+      "published_or_updated": "2026-06-11",
+      "accessed": "2026-09-09",
+      "claim_supported": "Creative-services subscriptions reserve daily design hours, with platform subscription and service additions.",
+      "access_notes": "Official help page opened. Capacity entitlement is not a guarantee of completed assets or quality. Actual quote needed."
+    },
+    {
+      "id": "MKT-S17",
+      "title": "Pricing That Scales With Your Business",
+      "publisher": "Design Pickle",
+      "url": "https://designpickle.com/pricing",
+      "published_or_updated": "No publication/update date shown",
+      "accessed": "2026-09-09",
+      "claim_supported": "Current pricing page requires scoped consultation and describes billing/cancellation terms.",
+      "access_notes": "Official sales page opened. Historic pricing blog differs; no old dollar price reused. Obtain written current quote before comparison."
+    },
+    {
+      "id": "MKT-S18",
+      "title": "Creative Services Boost",
+      "publisher": "Design Pickle Help Center",
+      "url": "https://help.designpickle.com/en/articles/11950338-creative-services-boost",
+      "published_or_updated": "Relative date shown; absolute publication date not established",
+      "accessed": "2026-09-09",
+      "claim_supported": "Current subscribers can add daily creative hours for one month; page describes a non-renewing default.",
+      "access_notes": "Official help page opened. Eligibility and actual price are account-specific; no subscription changes made."
+    },
+    {
+      "id": "MKT-S19",
+      "title": "About Conversion Lift",
+      "publisher": "Google Ads Help",
+      "url": "https://support.google.com/google-ads/answer/12003020?hl=en",
+      "published_or_updated": "No publication/update date shown",
+      "accessed": "2026-09-09",
+      "claim_supported": "Controlled treatment/control experiments target incremental conversions; availability is restricted by account.",
+      "access_notes": "Official page opened. Measurement precedent, not a causal model recoverable from ordinary attribution exports."
+    },
+    {
+      "id": "MKT-S20",
+      "title": "Set up Conversion Lift based on users",
+      "publisher": "Google Ads Help",
+      "url": "https://support.google.com/google-ads/answer/12005564?hl=en",
+      "published_or_updated": "No publication/update date shown",
+      "accessed": "2026-09-09",
+      "claim_supported": "Study eligibility, holdout and detectable lift depend on budget/conversions; described directional-result access has thresholds.",
+      "access_notes": "Official page opened. Thresholds do not imply universal access or adequate power. No study or account connection attempted."
+    },
+    {
+      "id": "MKT-S21",
+      "title": "Annual marketing planning",
+      "publisher": "Planful",
+      "url": "https://planful.com/solution-hub/marketing-planning/",
+      "published_or_updated": "No publication/update date shown",
+      "accessed": "2026-09-09",
+      "claim_supported": "Existing product supports marketing budget what-if scenarios by channel, campaign and activity linked to financial planning.",
+      "access_notes": "Official product page opened. No SMB price or willingness-to-pay inference."
+    },
+    {
+      "id": "MKT-S22",
+      "title": "About Google third-party policies",
+      "publisher": "Google Advertising Policies Help",
+      "url": "https://support.google.com/adspolicy/answer/6086450?hl=en",
+      "published_or_updated": "No publication/update date shown",
+      "accessed": "2026-09-09",
+      "claim_supported": "Google's policies emphasize transparent associated costs and expected results, and disallow misleading claims.",
+      "access_notes": "Official policy page opened. Not treated as a guarantee that any particular proposal is compliant."
+    }
+  ],
+  "ideas": [
+    {
+      "id": "MARKETING-01",
+      "title": "Agency proposal commitment and break-even comparator",
+      "goal": "Choose a paid-media agency package whose full cash commitment and required contribution fit the business.",
+      "buyer": "Startup founder or SMB marketing lead comparing two agency proposals; trigger: first outsourced campaign, renewal, or a management-fee increase.",
+      "payer": "The operating business; founder/CFO owns the marketing budget. Fractional CMOs are a possible repeat-use distribution channel, not confirmed buyers.",
+      "inputs": [
+        "Two customer-supplied proposals and statement-of-work text",
+        "Media budget by month; setup vs first-month fee treatment; minimum term; percentage fee base and floor",
+        "Add-ons, creative quantities, invoicing dates and cancellation schedule",
+        "Contribution per incremental customer over an explicitly chosen horizon; cash ceiling"
+      ],
+      "engine": "Versioned quote rules: fee_t=max(floor_t,rate_t*eligible_media_t) where applicable; total=sum(media+fees+addons+one_time_costs), respecting first-month replacement versus additional setup. Piecewise fee breakpoints and payment timeline. Required incremental customers=ceil(total/contribution_per_customer); required media ROAS=total/(media*contribution_margin_fraction) when revenue and margin horizon match.",
+      "visual": "Drag media spend and contract length; fee curves reveal crossover points, stacked cash bars show non-media share, and a movable break-even line shows required customers. Select a term to highlight its source clause.",
+      "decision_changed": "Whether a cheaper headline retainer actually costs less across the commitment, and how much incremental contribution the larger package must deliver to justify its extra cost.",
+      "agent_role": "Turn inconsistent prose such as '15% or minimum fee' and 'first month includes setup' into reviewable controls with source excerpts; identify missing fee bases instead of silently filling them.",
+      "uncertainty": "Arithmetic is exact only for accepted terms. Contribution, additional customers and agency quality are assumptions; no forecast of conversions, ROAS, incrementality or contract enforceability. Public WebFX plan/FAQ differences demonstrate why a signed quote supersedes generic catalog text.",
+      "data_access": "Low setup burden: paste two redacted proposals and enter contribution. Public rate cards establish structure, not binding quotes. Customer documents stay local in a prototype; no vendor catalog scraping rights or API access established.",
+      "competition": "WebFX publishes fee structures; Planful already supports marketing budget scenarios. Differentiator hypothesis: rapid buyer-side normalization of competing proposals, commitment cash and contribution boundaries without implementing a full planning system. No proven willingness to pay.",
+      "mvp": "One U.S. business compares two Google Ads management offers over one proposed term; manual source confirmation and no account integration.",
+      "validation": "With recruited founders and fractional CMOs, compare the tool against their existing spreadsheet on the same two proposals: reconcile all quoted fees, measure time and material omitted costs, and ask whether the result changes or confidently closes the choice. No participants recruited yet.",
+      "source_ids": [
+        "MKT-S01",
+        "MKT-S21",
+        "MKT-S22"
+      ],
+      "scores": {
+        "decision_value": 5,
+        "fidelity": 5,
+        "data": 4,
+        "visual": 4,
+        "scope": 5,
+        "commercial": 3,
+        "trust": 5
+      },
+      "gate": "pass",
+      "gate_reason": "Auditable commitment arithmetic provides utility even without campaign history. Commercial and extraction usefulness need validation.",
+      "confidence": "medium"
+    },
+    {
+      "id": "MARKETING-02",
+      "title": "B2B lead-generation channel break-even map",
+      "goal": "Set the maximum affordable CPC/CPL for a launch and compare paid-search versus paid-social proposals under explicit funnel assumptions.",
+      "buyer": "B2B SaaS or professional-services growth lead; trigger: founder requests a first Google/LinkedIn campaign or receives competing CPL promises.",
+      "payer": "Startup/SMB marketing budget, approved by founder or finance lead; the business is the direct operator and customer.",
+      "inputs": [
+        "Proposed CPC or CPL range from quotes or customer account forecast",
+        "Historical counts and dates for clicks, leads, qualified leads, opportunities and won customers",
+        "Contribution per won customer within a chosen horizon, sales costs and payment lag",
+        "Media budget, fees, seller follow-up capacity and conversion assumptions"
+      ],
+      "engine": "For CPC buying: clicks=B/CPC; scenario wins=clicks*p_lead*p_qualified*p_opportunity*p_win, with conditional probabilities consistently defined. Contribution=scenario_wins*m-(B+fees+incremental_sales_cost). Solve required funnel-product=(B+fees+sales_cost)*CPC/(B*m); CPL boundary follows analogously. Show capacity limits separately; do not automatically extrapolate observed conversion rates to larger budgets.",
+      "visual": "An editable funnel linked to a CPC-versus-close-rate heatmap; the break-even contour moves when fees, quality filters or contribution change. A timing strip shows assumed collection lag.",
+      "decision_changed": "What must be true for a channel package to work, which assumption could reverse the choice, and whether the proposed low CPL hides an unaffordable qualified-customer cost.",
+      "agent_role": "Translate a pitch, CRM stage descriptions and 'we need five new accounts' into consistent denominators and controls. Explain difference between a form fill, qualified lead, attributed deal and incremental customer.",
+      "uncertainty": "No causal ranking of Google versus LinkedIn. Customer history is descriptive, selected and possibly sparse. Future conversion rates, marginal CPC and sales capacity effects are explicit assumptions. Positive modeled contribution is not proof of true incremental ROI.",
+      "data_access": "Moderate setup: aggregated dated CRM and ad exports, with no contact-level data required. Google forecasts need an eligible account and are source assumptions; private auction data is unavailable. Export rights depend on account authorization.",
+      "competition": "HubSpot already estimates ad revenue from customer-provided sale price/conversion rate, and Google Performance Planner offers proprietary forecasts. Hypothesis: economics-first inverse questions and proposal comparisons are more useful to small buyers than a single predicted return.",
+      "mvp": "One paid-search proposal versus one LinkedIn proposal for a single offer, using manual funnel counts and three user-selected parameter scenarios.",
+      "validation": "Reconcile past-period arithmetic to finance/CRM aggregates, then run a decision exercise testing whether buyers identify the threshold assumption that reverses a channel choice. Assess comprehension, not claimed campaign uplift.",
+      "source_ids": [
+        "MKT-S06",
+        "MKT-S04",
+        "MKT-S03",
+        "MKT-S19"
+      ],
+      "scores": {
+        "decision_value": 5,
+        "fidelity": 4,
+        "data": 3,
+        "visual": 5,
+        "scope": 4,
+        "commercial": 3,
+        "trust": 3
+      },
+      "gate": "conditional",
+      "gate_reason": "Useful only when framed as required economics; misleading if marketed as a channel-performance predictor.",
+      "confidence": "medium"
+    },
+    {
+      "id": "MARKETING-03",
+      "title": "Campaign launch cash and budget-pacing planner",
+      "goal": "Translate a monthly approval into a feasible campaign calendar and visible cash exposure across platforms and agency invoices.",
+      "buyer": "SMB marketing operations lead or founder; trigger: mid-month launch, product-launch deadline, or a fixed cash allocation split across Google and LinkedIn.",
+      "payer": "Marketing budget owner with finance approval; small multi-client agencies are a possible repeat-use buyer.",
+      "inputs": [
+        "Daily/lifetime budgets, campaign type, start/end dates and relevant platform hierarchy",
+        "Spend-to-date by campaign and snapshot timestamp",
+        "Approved remaining spend and dates of agency/creative invoices",
+        "User-selected flat, front-loaded or delayed spend scenarios"
+      ],
+      "engine": "Budget ledger and deterministic calendar allocation. Planned spend_t=remaining_budget*w_t/sum(remaining_weights). Apply documented platform-specific spend envelopes only for supported settings; reconcile actuals plus remaining commitment. Separate platform accrued cost from invoice/cash dates. MVP uses unchanged-budget standard campaigns and flags unsupported rule combinations.",
+      "visual": "Calendar strips with draggable launch dates, accrued-spend line and invoice bars; selectable expected pacing scenario plus the documented daily exposure envelope. No implication that an envelope is a probability interval.",
+      "decision_changed": "Whether the launch schedule and fee timing fit the cash cap, and whether daily-budget settings mean the amount the buyer expects.",
+      "agent_role": "Turn approval emails, invoice terms and campaign-setting screenshots transcribed by the user into dates, caps and scope-specific controls. Explain daily average versus total commitment.",
+      "uncertainty": "Platform delivery and spend rate are not known in advance; billing dates may differ from served-cost dates. Not a real-time enforcement tool and not a guarantee against overspend. Campaign exceptions require explicit scope selection.",
+      "data_access": "Low/moderate setup with manual settings and daily aggregate export. Platform rules are public; account API permission and billing information were not accessed. Snapshot freshness remains visible.",
+      "competition": "Optmyzr already provides pacing, budget scenarios, projections and automation. Hypothesis is pre-launch cash planning combining service invoices with multiple platform semantics; routine pacing alone has weak differentiation.",
+      "mvp": "One launch month, two unchanged-budget campaigns and one agency invoice schedule; scenario visualization only.",
+      "validation": "Replay a completed month using the buyer's settings and invoices, check accrual and cash totals separately, then test understanding of a daily budget versus the launch's full commitment.",
+      "source_ids": [
+        "MKT-S02",
+        "MKT-S03",
+        "MKT-S05"
+      ],
+      "scores": {
+        "decision_value": 4,
+        "fidelity": 5,
+        "data": 4,
+        "visual": 4,
+        "scope": 4,
+        "commercial": 2,
+        "trust": 4
+      },
+      "gate": "conditional",
+      "gate_reason": "Narrow arithmetic is sound, but competition is mature and automatic live budget control would materially expand scope.",
+      "confidence": "medium"
+    },
+    {
+      "id": "MARKETING-04",
+      "title": "Paid experiment package feasibility",
+      "goal": "Decide whether a proposed landing-page or ad-testing package can answer a worthwhile question within available spend and time.",
+      "buyer": "Growth lead at a startup with measurable existing traffic; trigger: agency sells a testing retainer or proposes many variants on a small budget.",
+      "payer": "Head of marketing or founder approves experiment production and traffic budget.",
+      "inputs": [
+        "Test brief and quoted production fees",
+        "Dated baseline unique-user conversion counts and eligible traffic",
+        "Minimum detectable absolute/relative effect, alpha, desired power and allocation",
+        "Traffic cost range, test window, measurement lag and number of proposed arms"
+      ],
+      "engine": "Fixed-horizon two-independent-proportion planning, using documented statsmodels power_proportions_2indep and numerical inversion for required n. Duration=required_total_eligible_users/daily_eligible_users; traffic_cost=required_paid_units*unit_cost under an explicit users-to-clicks mapping. Two-arm first scope; budget/traffic split distinction is preserved.",
+      "visual": "Move MDE and duration sliders to see a feasible-region map; each proposed variant consumes sample and production budget. A timeline separates enrollment from conversion follow-up.",
+      "decision_changed": "Reduce variants, extend the window, change the measurable question, or decline a package unlikely to resolve the decision.",
+      "agent_role": "Translate 'prove a 10% improvement in a month' into relative versus absolute MDE, a specific primary metric and a priced design; surface the mismatch between claimed test outcome and available traffic.",
+      "uncertainty": "Power is conditional on the assumed baseline, independence and sampling design; it is not a probability the variant wins. Platform assignment, repeat users, sequential monitoring and multiple comparisons require different designs. No inferential guarantee from a deterministic calculation.",
+      "data_access": "Moderate setup with aggregate unique-user counts and manually supplied rates. No GA4 connection required. statsmodels implementation is documented but unexecuted here; version/license must be checked before reuse.",
+      "competition": "Optimizely's Sample Size Genie already offers natural-language GA4/manual planning, and native Google experiments execute tests. Hypothesis is linking priced agency deliverables and required learning to budget, not novelty of AI sample-size planning.",
+      "mvp": "One binary conversion metric and one control/variant landing-page package; fixed-horizon design reviewed by an analyst before use.",
+      "validation": "Compare planned power/sample size against an independent calculation under identical assumptions, then test whether buyers correctly reject a supplied infeasible multi-variant proposal. No experiment is run in research.",
+      "source_ids": [
+        "MKT-S07",
+        "MKT-S08",
+        "MKT-S09"
+      ],
+      "scores": {
+        "decision_value": 4,
+        "fidelity": 4,
+        "data": 3,
+        "visual": 5,
+        "scope": 3,
+        "commercial": 2,
+        "trust": 3
+      },
+      "gate": "conditional",
+      "gate_reason": "Statistical assumptions and close competitors weaken first-market suitability; restrict the test design.",
+      "confidence": "medium"
+    },
+    {
+      "id": "MARKETING-05",
+      "title": "Newsletter sponsorship bundle normalization",
+      "goal": "Compare a fixed sponsorship, CPM package and verified-click package on comparable purchase terms and break-even response.",
+      "buyer": "B2B startup founder buying niche newsletter placements; trigger: first sponsorship or several publisher/media-kit offers.",
+      "payer": "Growth or content-distribution budget, owned by founder/head of marketing.",
+      "inputs": [
+        "Publisher media kits and insertion-order text",
+        "Quoted unit, price, placement dates, estimated/guaranteed opens or clicks and make-good terms",
+        "Creative fees, minimum purchase and verification definition",
+        "Buyer contribution per conversion and chosen click-to-sale assumptions"
+      ],
+      "engine": "Contract-unit rules: fixed fee or quantity*CPM/1000 or verified_clicks*CPC, plus production. Equivalent CPC at supplied clicks=all_in_cost/clicks; required conversions=ceil(cost/contribution). Required click conversion=cost/(eligible_clicks*contribution). Audience overlap and repeated exposures use user-set bounds; never sum opens into unique reach.",
+      "visual": "Drag placement cards onto a calendar; toggle billing unit to reveal denominator differences. A click-versus-conversion boundary and overlap range explain when bundle choice changes.",
+      "decision_changed": "Whether a low advertised CPM is comparable, what counts as billable delivery, and whether extra placements justify commitment under the buyer's required response.",
+      "agent_role": "Extract ambiguous labels such as subscribers, opens, impressions and verified clicks into explicit units, preserving whether values are guarantees or publisher estimates.",
+      "uncertainty": "Newsletter opens, filtered clicks and audience match do not establish buyer intent or incremental sales. Estimated quantities and overlap are assumptions. CPM defined for publisher payout may differ from advertiser billing.",
+      "data_access": "Low setup if buyer has quotes. beehiiv documentation explains network units but is not an advertiser price catalog. Marketplace bulk reuse, publisher audience data and API access have not been established.",
+      "competition": "beehiiv already facilitates placements and reporting. Hypothesis: cross-seller commitment and denominator comparison for a buyer before booking, rather than another placement marketplace.",
+      "mvp": "Three manually pasted offers for one B2B newsletter campaign and one landing page; show guaranteed versus assumed delivery separately.",
+      "validation": "Have buyers reconstruct one past sponsorship purchase from quote and report; verify cost/unit reconciliation and test whether normalization changes their preferred package.",
+      "source_ids": [
+        "MKT-S10",
+        "MKT-S01"
+      ],
+      "scores": {
+        "decision_value": 4,
+        "fidelity": 4,
+        "data": 3,
+        "visual": 4,
+        "scope": 4,
+        "commercial": 3,
+        "trust": 4
+      },
+      "gate": "conditional",
+      "gate_reason": "Good quote arithmetic, but audience quality, billing definitions and marketplace access limit automated comparison.",
+      "confidence": "medium"
+    },
+    {
+      "id": "MARKETING-06",
+      "title": "Affiliate commission versus flat sponsorship commitment",
+      "goal": "Choose a partner compensation offer with understandable contingent liability and contribution requirements.",
+      "buyer": "Small SaaS partnerships lead or founder; trigger: first affiliate pilot, renewal, or a creator asks for both a flat fee and recurring commission.",
+      "payer": "Partnerships/marketing budget owned by founder or finance lead.",
+      "inputs": [
+        "Proposed partner terms, flat fee, commission percentage, eligible revenue and term",
+        "Product price, customer contribution, collection/refund rules and payout timing",
+        "User-specified customer cohorts and retention traces",
+        "Platform/service quote and relevant approval milestones"
+      ],
+      "engine": "Deterministic cohort ledger: commission_t=flat_due_t+sum(eligible_collected_revenue_cohort,t*commission_rate), subject to user-confirmed caps/term/refund rules. Compare cash and contribution across offers. Solve commission-only versus flat-fee crossover from cumulative eligible revenue; model retained cohorts as explicit scenarios.",
+      "visual": "Cohort bands show subscription receipts and the commission tail after acquisition spending stops. Drag term/rate or a retention trace to expose the contract crossover.",
+      "decision_changed": "Whether a seemingly cheap commission arrangement creates a larger long-term commitment than a flat placement, and which cap/term matters to negotiate.",
+      "agent_role": "Convert '20% recurring for a year on qualified customers' into the revenue base, milestone, duration and exceptions requiring confirmation.",
+      "uncertainty": "Partner-sourced volume, retention, refunds and incremental value are not predicted. Attribution or deal registration is not proof the partner caused the sale. No recommendation of a market-standard commission.",
+      "data_access": "Moderate setup: terms plus aggregated billing cohorts; no partner identities needed. PartnerStack documents milestone commissions and exports, but account access/pricing is not assumed.",
+      "competition": "PartnerStack already administers commissions and reporting. Hypothesis: pre-agreement economics of two different offers with visible future payout tails; willingness to pay separately from existing platform unknown.",
+      "mvp": "One SaaS plan, one partner and two alternative compensation terms over a specified horizon.",
+      "validation": "Replay one historical commission cohort against approved payout records and have budget owners compare two offers without relying on a single assumed customer count.",
+      "source_ids": [
+        "MKT-S11"
+      ],
+      "scores": {
+        "decision_value": 4,
+        "fidelity": 5,
+        "data": 4,
+        "visual": 4,
+        "scope": 4,
+        "commercial": 3,
+        "trust": 4
+      },
+      "gate": "pass",
+      "gate_reason": "Contract arithmetic is auditable and inputs are local; demand for a standalone pre-deal planner needs validation.",
+      "confidence": "medium"
+    },
+    {
+      "id": "MARKETING-07",
+      "title": "Event sponsorship package and commitment map",
+      "goal": "Choose a B2B sponsorship tier or decline an event after seeing full cash, usable entitlements and required commercial outcomes.",
+      "buyer": "Founder or field-marketing lead at a small software/services vendor; trigger: event sponsorship proposal or an expiring deposit deadline.",
+      "payer": "Marketing budget owner, with travel and sales allocations approved by founder/CFO.",
+      "inputs": [
+        "Organizer prospectus, signed/quoted package terms and payment/cancellation schedule",
+        "Needed badges, meeting slots, booth services and promotion deliverables",
+        "Customer-supplied travel, staffing, booth and service quotes",
+        "Planned meetings, sales follow-up capacity and contribution per incremental customer"
+      ],
+      "engine": "Enumerate tiers and add-ons meeting explicit entitlement constraints; sum package, excluded costs and dated payments. Piecewise cancellation exposure follows confirmed contract terms. Meeting capacity is a calendar constraint, not demand. Required incremental customers=ceil(all_in_cost/contribution); incremental tier hurdle=extra_cost/contribution.",
+      "visual": "Tier cards populate a meeting-room/pass capacity grid and payment timeline. Drag cancellation date or team size to reveal exposure and missing entitlements; display additional wins required for each upgrade.",
+      "decision_changed": "Whether the lowest tier actually covers the team and meeting plan, whether an upgrade is useful, and what money becomes committed at each date.",
+      "agent_role": "Turn a prospectus and internal attendance plan into comparable entitlements, cost exclusions and timed commitments; link each economic clause to its source.",
+      "uncertainty": "Guaranteed room slots are not guaranteed meetings; attendee numbers do not predict qualified leads or wins. Cancellation extraction is not legal advice and must use the controlling agreement when documents differ.",
+      "data_access": "Moderate setup: one prospectus plus a small set of internal/quoted costs. Public organizer pages establish real bundled products; availability and negotiated terms require customer confirmation. No attendee lists imported or permissions inferred from package access.",
+      "competition": "Cvent already provides event budgeting. Armstrong & Associates publishes tiered meeting/pass bundles; Dynamic Communities terms show exclusions. Hypothesis: sponsor-side buy/upgrade/decline decisions for one event, with contract exposure and usable entitlement fit.",
+      "mvp": "Compare three tiers for one upcoming event, one attending team and one cancellation-date scenario.",
+      "validation": "Reconcile the selected package to a past sponsor's final expenses, then compare package choice and omitted-cost detection against its existing planning sheet. Test that users distinguish bookable slots from actual appointments.",
+      "source_ids": [
+        "MKT-S12",
+        "MKT-S13",
+        "MKT-S14"
+      ],
+      "scores": {
+        "decision_value": 4,
+        "fidelity": 5,
+        "data": 4,
+        "visual": 5,
+        "scope": 4,
+        "commercial": 3,
+        "trust": 4
+      },
+      "gate": "pass",
+      "gate_reason": "High-value commitment and entitlement arithmetic without needing lead forecasts. Setup and episodic usage remain commercial risks.",
+      "confidence": "medium"
+    },
+    {
+      "id": "MARKETING-08",
+      "title": "Local direct-mail reach-versus-repetition purchase planner",
+      "goal": "Choose how many neighborhood mailings to purchase, at what cadence, within the business's campaign budget.",
+      "buyer": "Owner or marketing manager of a local services business; trigger: seasonal promotion, new location or print/mail vendor quote.",
+      "payer": "Local business marketing budget, usually approved by owner; this is direct operational B2B even when recipients are households.",
+      "inputs": [
+        "Customer-selected USPS route identifiers and address counts",
+        "Current eligible mail format, postage snapshot and print/preparation quote",
+        "Number of drops, printing price breaks, dates and working budget",
+        "Contribution per redeemed offer, service capacity and explicit response assumptions"
+      ],
+      "engine": "Integer route/drop selection under a fixed budget. Cost=print_setup+quantity_tier_cost+postage_per_piece*sum(route_addresses*drops)+preparation. Track distinct selected delivery points separately from repeated pieces. Required incremental redemptions=ceil(cost/contribution); response thresholds are scenarios, not estimated causal effects.",
+      "visual": "Route tiles or customer-provided licensed map link to a calendar; switch budget from wider coverage to repeated drops and watch piece counts, cost tiers and break-even redemptions change.",
+      "decision_changed": "Whether to buy wider distribution or repeated drops, and whether a printer's volume discount creates unnecessary or unaffordable quantity.",
+      "agent_role": "Translate 'cover these neighborhoods twice before the sale' and print quotes into full-route quantities, drop dates and price-break controls.",
+      "uncertainty": "Delivery-point count is not readers or customers; repeated mailings may have unknown overlap in attention and response. No response-rate benchmarks or neighborhood demographic inference predicts sales.",
+      "data_access": "Moderate setup using customer-supplied route counts and dated quotes. USPS public tool is a source for selection, but unrestricted route geometry/API reuse was not verified; a tile-only prototype avoids assuming map licensing. No orders submitted.",
+      "competition": "USPS already provides route selection and cost planning. Hypothesis: print-vendor quotes, repeat-drop tradeoffs, capacity and break-even economics in one pre-purchase scenario. Must outperform simply using USPS plus a print quote.",
+      "mvp": "One eligible mail format, a few user-selected routes and one versus two drops; no address-level files or demographic targeting.",
+      "validation": "Reconcile piece counts/postage to the USPS route-selection output and printer quote; ask a business to compare a real wide-versus-repeat campaign decision. Any campaign response evaluation would be a later separately designed experiment.",
+      "source_ids": [
+        "MKT-S15"
+      ],
+      "scores": {
+        "decision_value": 4,
+        "fidelity": 5,
+        "data": 4,
+        "visual": 5,
+        "scope": 3,
+        "commercial": 3,
+        "trust": 4
+      },
+      "gate": "conditional",
+      "gate_reason": "Strong geometric/quantity reasoning but existing free route tools, rate freshness and map rights reduce first-MVP simplicity.",
+      "confidence": "medium"
+    },
+    {
+      "id": "MARKETING-09",
+      "title": "Creative-service package coverage before a launch",
+      "goal": "Buy the smallest creative-service package that plausibly covers a concrete campaign brief and deadline.",
+      "buyer": "Startup product-marketing lead or SMB marketing generalist; trigger: campaign launch, seasonal asset burst or subscription renewal.",
+      "payer": "Head of marketing/founder owns the creative-production budget.",
+      "inputs": [
+        "Campaign brief listing concepts, aspect ratios, placements, languages and required dates",
+        "Vendor scope, daily reserved hours, temporary boost options and current quote",
+        "Existing reusable assets, vendor-supplied task estimates and dependency/review rules",
+        "Customer availability for feedback, required approval dates and optional scope cuts"
+      ],
+      "engine": "Explicit deliverable matrix plus deterministic resource-constrained calendar using fixed task-duration scenarios. Required hours=sum(concept_design+adaptations+assumed_revision_hours); reserve capacity by business day, respecting dependencies and reviewer windows. Enumerate package/boost/scope alternatives and calculate committed cost; no invented universal asset-per-hour rate.",
+      "visual": "Concept-by-format coverage matrix connects to a draggable production/approval timeline. Toggle a language, revision round or deadline to show uncovered deliverables and the first capacity boundary that requires an upgrade.",
+      "decision_changed": "Whether the quoted daily capacity is enough, which brief reduction avoids another billing period, or whether a short boost is cheaper than expanding the whole commitment.",
+      "agent_role": "Normalize a messy launch brief into actual concepts versus size variants and connect vendor exclusions to missing work. Conversation edits the same matrix and timeline as direct controls.",
+      "uncertainty": "Task times, revisions and creative acceptance are scenarios; reserved hours do not guarantee throughput. The engine cannot predict creative quality, ad fatigue, CTR or conversion improvements. A future browser diagram need not generate any creative assets.",
+      "data_access": "Moderate setup: one brief, current written quote and task estimates from the vendor or buyer's prior work. Design Pickle exposes service structure and boost terms, but current price is consultative; no historical public rate assumed current.",
+      "competition": "Design Pickle already scopes work and sells capacity. Hypothesis: independent campaign-coverage and deadline comparison before a commitment, especially contrasting base capacity and temporary add-ons. No evidence yet that buyers will pay separately.",
+      "mvp": "One static-ad launch, two current package choices, explicit fixed-duration scenarios and one review round; exclude video production and personnel recommendations.",
+      "validation": "Replay one completed campaign using its actual task times and approvals to verify the calendar, then prospectively compare a buyer's package choice with vendor-scoped estimates. Measure scope omissions and decision clarity, not promised delivery acceleration.",
+      "source_ids": [
+        "MKT-S16",
+        "MKT-S17",
+        "MKT-S18"
+      ],
+      "scores": {
+        "decision_value": 5,
+        "fidelity": 4,
+        "data": 4,
+        "visual": 5,
+        "scope": 4,
+        "commercial": 3,
+        "trust": 4
+      },
+      "gate": "conditional",
+      "gate_reason": "Compelling visual purchase fit, conditional on credible customer/vendor task estimates rather than guessed throughput.",
+      "confidence": "medium"
+    },
+    {
+      "id": "MARKETING-10",
+      "title": "Incrementality measurement purchase or deferral planner",
+      "goal": "Decide whether to fund a lift study now, narrow its question, or defer measurement until it can be informative.",
+      "buyer": "Growth lead at a business with sufficient existing paid-media volume; trigger: finance challenges reported ROAS or a measurement vendor offers a study.",
+      "payer": "Marketing analytics budget jointly approved by finance and head of marketing.",
+      "inputs": [
+        "Measurement proposal, fee and customer-confirmed platform eligibility",
+        "Outcome definition, geography/user design and aggregate historical counts",
+        "Baseline variability, proposed holdout and minimum worthwhile effect",
+        "Study window, conversion lag and cash constraints"
+      ],
+      "engine": "First stage is a deterministic eligibility, cost and calendar checklist with documented platform constraints. For a narrow independent-user binary design, conditional power calculations may use the method in MARKETING-04. Geographic designs require a separately justified model and specialist review; do not simulate causal lift from ordinary campaign aggregates.",
+      "visual": "An eligibility-to-design decision map with budget/time feasibility regions; holdout and effect-size controls reveal the information/cost tradeoff. Unknown data requirements remain visibly unresolved.",
+      "decision_changed": "Whether the quoted study can answer the finance question at current scale, or whether paying for it would still leave the key uncertainty unresolved.",
+      "agent_role": "Translate 'prove ROI' and a vendor study proposal into an estimand, eligible design, billable costs and unresolved prerequisites; distinguish attributed ROAS from incremental contribution.",
+      "uncertainty": "Highest trust risk in this set. No fabricated lift, causal response curve or exact value of withheld ads. Holdout opportunity cost depends on the unknown treatment effect. Meeting platform thresholds is not sufficient proof of power.",
+      "data_access": "High setup relative to a small team: account eligibility and properly defined outcome history. Google says Conversion Lift is not available to all accounts; no universal API or study access established. Geography-level causal modeling is outside the first scope.",
+      "competition": "Google Conversion Lift already supplies controlled measurement and eligibility planning. Hypothesis: neutral procurement/deferral reasoning across a vendor quote and finance objective; specialist services may be more suitable.",
+      "mvp": "Read-only proposal review for one customer-confirmed eligible user-based study; defer full causal simulation and any experiment execution.",
+      "validation": "Have a measurement specialist compare the planner's feasibility conclusion against the platform's actual study planner under matching inputs. User comprehension of attribution versus incrementality is required before testing purchase utility.",
+      "source_ids": [
+        "MKT-S19",
+        "MKT-S20",
+        "MKT-S07"
+      ],
+      "scores": {
+        "decision_value": 4,
+        "fidelity": 2,
+        "data": 2,
+        "visual": 4,
+        "scope": 2,
+        "commercial": 2,
+        "trust": 2
+      },
+      "gate": "defer",
+      "gate_reason": "Sparse SMB data, restricted study access and design-specific causal inference make this a poor initial product despite meaningful decisions.",
+      "confidence": "low"
+    }
+  ]
+}

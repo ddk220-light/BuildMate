@@ -1,0 +1,1826 @@
+## Compute Module hardware
+A Raspberry Pi Compute Module (CM) is a compact version of a standard Raspberry Pi single-board computer (SBC) designed primarily for embedded and industrial applications. A Compute Module contains the core components of a Raspberry Pi but without the standard connectors like HDMI, USB, or Ethernet.
+
+## Compute Module hardware
+A Raspberry Pi Compute Module IO Board (CMIO) provides the physical connectors, peripheral interfaces, and expansion options necessary for accessing and expanding a Compute Module’s functionality. A Compute Module IO Board can be used as a standalone product, allowing for rapid prototyping and embedded systems development, or as a reference design for your own carrier (IO) board. In either case, you can selectively make use of only the connectors that your application requires.
+
+## Compute Module hardware
+This page:
+
+## Compute Module hardware
+Summarises the available Raspberry Pi Compute Module and IO Board models, including information about their compatibility and key features.
+
+## Compute Module hardware
+Describes the accessories available for Compute Module 5 (CM5) and its IO Board (CM5IO).
+
+## Compute Module hardware
+Explains how to flash and boot Raspberry Pi Compute Modules.
+
+## Compute Module hardware
+Explains how to configure the EEPROM bootloader of a Compute Module.
+
+## Compute Module hardware
+Explains how to wire and enable peripherals like cameras and displays using Device Tree and overlays.
+
+## Compute Module hardware
+Provides links to datasheets, schematics, and design resources.
+
+## Compute Module hardware / Compute Modules
+Raspberry Pi Compute Modules are system-on-module (SoM) variants of the flagship Raspberry Pi single-board computers (SBC). They’re designed for industrial and commercial applications, such as digital signage, thin clients, and process automation. Many developers and system designers choose Compute Modules over flagship Raspberry Pi models for their compact design, flexibility, and support for on-board eMMC storage.
+
+## Compute Module hardware / Compute Modules / Memory, storage, and wireless variants
+Raspberry Pi Compute Modules are available in several variants, differing in memory, embedded Multi-Media Card (eMMC) flash storage capacity (soldered onto the board), and wireless connectivity (Wi-Fi and Bluetooth).
+
+## Compute Module hardware / Compute Modules / Memory, storage, and wireless variants
+Memory. Compute Modules 1, 3, and 3+ offer a fixed amount of RAM. Compute Modules 4, 4S, and 5 offer different amounts of RAM; for details about the available options, see the dedicated sections for each Compute Module model on this page.
+
+## Compute Module hardware / Compute Modules / Memory, storage, and wireless variants
+Storage. Compute Modules 3, 3+, 4, 4S, and 5 offer different storage options, with later models offering more options and larger sizes than earlier models. Compute Module 1 offers a fixed 4 GB of storage. Storage is provided by eMMC flash memory, which provides persistent storage with low power consumption and built-in features that improve reliability. Variants with no on-board storage are referred to with the suffix Lite or L, for example, "CM5Lite" or "CM3L".
+
+## Compute Module hardware / Compute Modules / Memory, storage, and wireless variants
+Wireless. Compute Modules 4 and 5 offer optional Wi-Fi and Bluetooth.
+
+## Compute Module hardware / Compute Modules / Models
+The following table summarises Raspberry Pi Compute Modules in reverse chronological order, listing their SoC, GPU, CPU, and form factor for quick reference. For more information about each of these models, including memory and storage options, see the following dedicated sections on this page.
+
+## Compute Module hardware / Compute Modules / Models
+Model Based on SoC GPU CPU Form factor
+
+## Compute Module hardware / Compute Modules / Models
+CM5 (2024)
+
+## Compute Module hardware / Compute Modules / Models
+Raspberry Pi 5
+
+## Compute Module hardware / Compute Modules / Models
+Broadcom BCM2712
+
+## Compute Module hardware / Compute Modules / Models
+VideoCore VII
+
+## Compute Module hardware / Compute Modules / Models
+4 × Cortex-A76 at 2.4 GHz
+
+## Compute Module hardware / Compute Modules / Models
+Dual 100-pin connectors
+
+## Compute Module hardware / Compute Modules / Models
+CM4S (2022)
+
+## Compute Module hardware / Compute Modules / Models
+Raspberry Pi 4 Model B (in CM3 form factor)
+
+## Compute Module hardware / Compute Modules / Models
+Broadcom BCM2711
+
+## Compute Module hardware / Compute Modules / Models
+VideoCore VI
+
+## Compute Module hardware / Compute Modules / Models
+4 × Cortex-A72 at 1.5 GHz
+
+## Compute Module hardware / Compute Modules / Models
+DDR2 SODIMM
+
+## Compute Module hardware / Compute Modules / Models
+CM4 (2020)
+
+## Compute Module hardware / Compute Modules / Models
+Raspberry Pi 4 Model B
+
+## Compute Module hardware / Compute Modules / Models
+Broadcom BCM2711
+
+## Compute Module hardware / Compute Modules / Models
+VideoCore VI
+
+## Compute Module hardware / Compute Modules / Models
+4 × Cortex-A72 at 1.5 GHz
+
+## Compute Module hardware / Compute Modules / Models
+Dual 100-pin connectors
+
+## Compute Module hardware / Compute Modules / Models
+CM3+ (2019)
+
+## Compute Module hardware / Compute Modules / Models
+Raspberry Pi 3 Model B+
+
+## Compute Module hardware / Compute Modules / Models
+Broadcom BCM2837B0
+
+## Compute Module hardware / Compute Modules / Models
+VideoCore IV
+
+## Compute Module hardware / Compute Modules / Models
+4 × Cortex-A53 at 1.2 GHz
+
+## Compute Module hardware / Compute Modules / Models
+DDR2 SODIMM
+
+## Compute Module hardware / Compute Modules / Models
+CM3 (2017; discontinued October 2025)
+
+## Compute Module hardware / Compute Modules / Models
+Raspberry Pi 3 Model B
+
+## Compute Module hardware / Compute Modules / Models
+Broadcom BCM2837
+
+## Compute Module hardware / Compute Modules / Models
+VideoCore IV
+
+## Compute Module hardware / Compute Modules / Models
+4 × Cortex-A53 at 1.2 GHz
+
+## Compute Module hardware / Compute Modules / Models
+DDR2 SODIMM
+
+## Compute Module hardware / Compute Modules / Models
+CM1 (2014)
+
+## Compute Module hardware / Compute Modules / Models
+Raspberry Pi Model B
+
+## Compute Module hardware / Compute Modules / Models
+Broadcom BCM2835
+
+## Compute Module hardware / Compute Modules / Models
+VideoCore IV
+
+## Compute Module hardware / Compute Modules / Models
+1 × ARM1176JZF-S at 700 MHz
+
+## Compute Module hardware / Compute Modules / Models
+DDR2 SODIMM
+
+## Compute Module hardware / Compute Modules / Compute Module 5
+Compute Module 5
+
+## Compute Module hardware / Compute Modules / Compute Module 5
+Compute Module 5 (CM5) combines the core components of Raspberry Pi 5 with optional flash storage. Key features include:
+
+## Compute Module hardware / Compute Modules / Compute Module 5
+Processor. Broadcom BCM2712.
+
+## Compute Module hardware / Compute Modules / Compute Module 5
+Memory options. 2 GB, 4 GB, 8 GB, or 16 GB of RAM.
+
+## Compute Module hardware / Compute Modules / Compute Module 5
+Storage options. 0 GB (CM5Lite), 16 GB, 32 GB, or 64 GB of eMMC flash memory.
+
+## Compute Module hardware / Compute Modules / Compute Module 5
+Form factor. Two 100-pin high-density connectors for connecting to the companion carrier board.
+
+## Compute Module hardware / Compute Modules / Compute Module 5
+CM5 uses the same form factor as CM4 and provides input/output (I/O) interfaces beyond those available on standard Raspberry Pi boards, offering expanded options for more complex systems and designs.
+
+## Compute Module hardware / Compute Modules / Compute Module 4S
+Compute Module 4S
+
+## Compute Module hardware / Compute Modules / Compute Module 4S
+Compute Module 4S (CM4S) combines the core components of Raspberry Pi 4 with optional flash storage. Key features include:
+
+## Compute Module hardware / Compute Modules / Compute Module 4S
+Processor. Broadcom BCM2711.
+
+## Compute Module hardware / Compute Modules / Compute Module 4S
+Memory options. 1 GB, 2 GB, 4 GB, or 8 GB of RAM.
+
+## Compute Module hardware / Compute Modules / Compute Module 4S
+Storage options. 0 GB (CM4SLite), 8 GB, 16 GB, 32 GB, or 64 GB of eMMC flash memory.
+
+## Compute Module hardware / Compute Modules / Compute Module 4S
+Form factor. Standard DDR2 SODIMM module.
+
+## Compute Module hardware / Compute Modules / Compute Module 4S
+Unlike CM4, CM4S retains the DDR2 SODIMM form factor used in CM1, CM3, and CM3+.
+
+## Compute Module hardware / Compute Modules / Compute Module 4
+Compute Module 4
+
+## Compute Module hardware / Compute Modules / Compute Module 4
+Compute Module 4 (CM4) combines the core components of Raspberry Pi 4 with optional flash storage. Key features include:
+
+## Compute Module hardware / Compute Modules / Compute Module 4
+Processor. Broadcom BCM2711.
+
+## Compute Module hardware / Compute Modules / Compute Module 4
+Memory options. 1 GB, 2 GB, 4 GB, or 8 GB of RAM.
+
+## Compute Module hardware / Compute Modules / Compute Module 4
+Storage options. 0 GB (CM4Lite), 8 GB, 16 GB, 32 GB, or 64 GB of eMMC flash memory.
+
+## Compute Module hardware / Compute Modules / Compute Module 4
+Form factor. Two 100-pin high-density connectors for connecting to the companion carrier board.
+
+## Compute Module hardware / Compute Modules / Compute Module 4
+Temperature range options. Operating temperature of -20°C to +85°C for standard variants or -40°C to +85°C for wider applications.
+
+## Compute Module hardware / Compute Modules / Compute Module 4
+Unlike earlier modules (CM1, CM3, CM3+), CM4 moved away from the DDR2 SODIMM form factor to a dual 100-pin high-density connector layout, which results in a smaller physical footprint. This redesign supports the following additional features:
+
+## Compute Module hardware / Compute Modules / Compute Module 4
+Dual HDMI connectors
+
+## Compute Module hardware / Compute Modules / Compute Module 4
+PCIe support
+
+## Compute Module hardware / Compute Modules / Compute Module 4
+Ethernet connector
+
+## Compute Module hardware / Compute Modules / Compute Module 3+
+Compute Module 3+
+
+## Compute Module hardware / Compute Modules / Compute Module 3+
+Compute Module 3+ (CM3+) combines the core components of Raspberry Pi 3 Model B+ with optional flash storage. Key features include:
+
+## Compute Module hardware / Compute Modules / Compute Module 3+
+Processor. Broadcom BCM2837B0.
+
+## Compute Module hardware / Compute Modules / Compute Module 3+
+Memory. 1 GB of RAM.
+
+## Compute Module hardware / Compute Modules / Compute Module 3+
+Storage options. 0 GB (CM3+Lite) or 8 GB, 16 GB, 32 GB, or 64 GB of eMMC flash memory.
+
+## Compute Module hardware / Compute Modules / Compute Module 3+
+Form factor. Standard DDR2 SODIMM module.
+
+## Compute Module hardware / Compute Modules / Compute Module 3
+Compute Module 3
+
+## Compute Module hardware / Compute Modules / Compute Module 3
+Important Raspberry Pi Compute Module 3 (CM3) and Compute Module 3 Lite (CM3Lite) have reached End-of-Life (EoL) due to the discontinuation of the core SoC used in these products. The official EoL date was 16 October 2025. The closest equivalent to CM3 is Raspberry Pi Compute Module 3+, which offers the same mechanical footprint, improved thermal design, and a BCM2837B0 processor, and so is recommended for existing designs. For new designs requiring the SODIMM form factor, we recommend Compute Module 4S. For all other new designs, we recommend Compute Module 4 or Compute Module 5. For more information, see the official Obsolescence Notice.
+
+## Compute Module hardware / Compute Modules / Compute Module 3
+Compute Module 3 (CM3) combines the core components of Raspberry Pi 3 with an optional 4 GB of flash storage. Key features include:
+
+## Compute Module hardware / Compute Modules / Compute Module 3
+Processor. Broadcom BCM2837.
+
+## Compute Module hardware / Compute Modules / Compute Module 3
+Memory. 1 GB of RAM.
+
+## Compute Module hardware / Compute Modules / Compute Module 3
+Storage options. 0 GB (CM3Lite) or 4 GB of eMMC flash memory.
+
+## Compute Module hardware / Compute Modules / Compute Module 3
+Form factor. Standard DDR2 SODIMM module.
+
+## Compute Module hardware / Compute Modules / Compute Module 1
+Compute Module 1
+
+## Compute Module hardware / Compute Modules / Compute Module 1
+Compute Module 1 (CM1) combines the core components of Raspberry Pi Model B with 4 GB of flash storage. Key features include:
+
+## Compute Module hardware / Compute Modules / Compute Module 1
+Processor. Broadcom BCM2835.
+
+## Compute Module hardware / Compute Modules / Compute Module 1
+Memory. 512 MB of RAM.
+
+## Compute Module hardware / Compute Modules / Compute Module 1
+Storage. 4 GB of eMMC flash memory.
+
+## Compute Module hardware / Compute Modules / Compute Module 1
+Form factor. Standard DDR2 SODIMM module.
+
+## Compute Module hardware / IO Boards
+A Raspberry Pi Compute Module IO Board is the companion carrier board that provides the necessary connectors to interface with various input/output (I/O) peripherals on your Compute Module. Raspberry Pi Compute Module IO Boards provide the following functionality:
+
+## Compute Module hardware / IO Boards
+Supply power to the Compute Module.
+
+## Compute Module hardware / IO Boards
+Connect general-purpose input/output (GPIO) pins to standard pin headers so that you can attach sensors or electronics.
+
+## Compute Module hardware / IO Boards
+Make camera and display interfaces available through flat flexible cable (FFC) connectors.
+
+## Compute Module hardware / IO Boards
+Make HDMI signals available through HDMI connectors.
+
+## Compute Module hardware / IO Boards
+Make USB interfaces available through standard USB connectors for peripheral devices.
+
+## Compute Module hardware / IO Boards
+Provide LEDs that indicate power and activity status.
+
+## Compute Module hardware / IO Boards
+Enable eMMC programming over USB for flashing the module’s on-board storage.
+
+## Compute Module hardware / IO Boards
+On CM4IO and CM5IO, expose PCIe through connectors so that you can attach storage or peripheral devices like SSDs or network adapters.
+
+## Compute Module hardware / IO Boards
+Raspberry Pi IO Boards are general-purpose boards designed for development, testing, and prototyping Compute Modules. For production use, you might design a smaller, custom carrier board that includes only the connectors you need for your use case.
+
+## Compute Module hardware / IO Boards / IO Boards and compatibility
+Not all IO Boards work with all Compute Module models. The following table summarises Raspberry Pi Compute Module IO Boards in reverse chronological order, listing their compatible Compute Modules (which include Lite versions), power input, and size. For more information about each of these boards, including available interfaces, see the following dedicated sections on this page.
+
+## Compute Module hardware / IO Boards / IO Boards and compatibility
+IO Board Compatible CM Power input Size
+
+## Compute Module hardware / IO Boards / IO Boards and compatibility
+Compute Module 5 IO Board (CM5IO) (2024)
+
+## Compute Module hardware / IO Boards / IO Boards and compatibility
+CM5; CM4 with reduced functionality
+
+## Compute Module hardware / IO Boards / IO Boards and compatibility
+5 V through USB Type-C
+
+## Compute Module hardware / IO Boards / IO Boards and compatibility
+160 mm × 90 mm
+
+## Compute Module hardware / IO Boards / IO Boards and compatibility
+Compute Module 4 IO Board (CM4IO) (2020)
+
+## Compute Module hardware / IO Boards / IO Boards and compatibility
+CM4; CM5 with reduced functionality
+
+## Compute Module hardware / IO Boards / IO Boards and compatibility
+5 V through the GPIO header or 12 V through the DC barrel jack
+
+## Compute Module hardware / IO Boards / IO Boards and compatibility
+160 mm × 90 mm
+
+## Compute Module hardware / IO Boards / IO Boards and compatibility
+Compute Module IO Board version 3 (CMIO3) (2017)
+
+## Compute Module hardware / IO Boards / IO Boards and compatibility
+CM1, CM3, CM3+, and CM4S
+
+## Compute Module hardware / IO Boards / IO Boards and compatibility
+5 V through GPIO or a micro USB connector
+
+## Compute Module hardware / IO Boards / IO Boards and compatibility
+85 mm × 105 mm
+
+## Compute Module hardware / IO Boards / IO Boards and compatibility
+Compute Module IO Board version 1 (CMIO; CMIO1) (2014)
+
+## Compute Module hardware / IO Boards / IO Boards and compatibility
+CM1
+
+## Compute Module hardware / IO Boards / IO Boards and compatibility
+5 V through GPIO or a micro USB connector.
+
+## Compute Module hardware / IO Boards / IO Boards and compatibility
+85 mm × 105 mm
+
+## Compute Module hardware / IO Boards / Compute Module 5 IO Board
+Compute Module 5 IO Board
+
+## Compute Module hardware / IO Boards / Compute Module 5 IO Board
+The Compute Module 5 IO Board (CM5IO) provides the following:
+
+## Compute Module hardware / IO Boards / Compute Module 5 IO Board
+Power and control connectors.
+
+## Compute Module hardware / IO Boards / Compute Module 5 IO Board
+USB-C power using the same standard as Raspberry Pi 5: 5 V at 5 A (25 W) or 5 V at 3 A (15 W) with a 600 mA peripheral limit.
+
+## Compute Module hardware / IO Boards / Compute Module 5 IO Board
+A power button for CM5.
+
+## Compute Module hardware / IO Boards / Compute Module 5 IO Board
+Real-time clock (RTC) battery socket.
+
+## Compute Module hardware / IO Boards / Compute Module 5 IO Board
+Video and display connectors.
+
+## Compute Module hardware / IO Boards / Compute Module 5 IO Board
+Two HDMI connectors.
+
+## Compute Module hardware / IO Boards / Compute Module 5 IO Board
+Two MIPI DSI/CSI-2 combined display/camera FPC connectors (22-pin, 0.5 mm pitch cable).
+
+## Compute Module hardware / IO Boards / Compute Module 5 IO Board
+Networking and connectivity connectors.
+
+## Compute Module hardware / IO Boards / Compute Module 5 IO Board
+Two USB 3.0 (Type-A) connectors for keyboards, storage, or peripherals.
+
+## Compute Module hardware / IO Boards / Compute Module 5 IO Board
+A USB 2.0 (Type-C) connector for flashing CM5 or additional peripherals.
+
+## Compute Module hardware / IO Boards / Compute Module 5 IO Board
+A Gigabit Ethernet RJ45 with PoE support.
+
+## Compute Module hardware / IO Boards / Compute Module 5 IO Board
+Expansion and storage options.
+
+## Compute Module hardware / IO Boards / Compute Module 5 IO Board
+A M.2 M key PCIe socket compatible with the 2230, 2242, 2260, and 2280 form factors.
+
+## Compute Module hardware / IO Boards / Compute Module 5 IO Board
+A microSD card slot (only for use with CM5Lite, which has no eMMC; other variants ignore the slot).
+
+## Compute Module hardware / IO Boards / Compute Module 5 IO Board
+HAT footprint with 40-pin GPIO connector.
+
+## Compute Module hardware / IO Boards / Compute Module 5 IO Board
+PoE header.
+
+## Compute Module hardware / IO Boards / Compute Module 5 IO Board
+Configuration options.
+
+## Compute Module hardware / IO Boards / Compute Module 5 IO Board
+Jumpers to disable features such as eMMC boot, EEPROM write, and wireless connectivity.
+
+## Compute Module hardware / IO Boards / Compute Module 5 IO Board
+Selectable 1.8 V or 3.3 V GPIO voltage.
+
+## Compute Module hardware / IO Boards / Compute Module 5 IO Board
+Fan connector. A four-pin JST-SH PWM fan connector.
+
+## Compute Module hardware / IO Boards / Compute Module 4 IO Board
+Compute Module 4 IO Board
+
+## Compute Module hardware / IO Boards / Compute Module 4 IO Board
+The Compute Module 4 IO Board (CM4IO) provides the following:
+
+## Compute Module hardware / IO Boards / Compute Module 4 IO Board
+Power and control connectors.
+
+## Compute Module hardware / IO Boards / Compute Module 4 IO Board
+5 V through the GPIO header or 12 V input through barrel jack; supports up to 26 V if PCIe is unused.
+
+## Compute Module hardware / IO Boards / Compute Module 4 IO Board
+Real-time clock (RTC) battery socket.
+
+## Compute Module hardware / IO Boards / Compute Module 4 IO Board
+Video and display connectors.
+
+## Compute Module hardware / IO Boards / Compute Module 4 IO Board
+Two HDMI connectors.
+
+## Compute Module hardware / IO Boards / Compute Module 4 IO Board
+Two MIPI DSI display FPC connectors (22-pin, 0.5 mm pitch cable).
+
+## Compute Module hardware / IO Boards / Compute Module 4 IO Board
+Two MIPI CSI-2 camera FPC connectors (22-pin, 0.5 mm pitch cable).
+
+## Compute Module hardware / IO Boards / Compute Module 4 IO Board
+Networking and connectivity connectors.
+
+## Compute Module hardware / IO Boards / Compute Module 4 IO Board
+Two USB 2.0 connectors.
+
+## Compute Module hardware / IO Boards / Compute Module 4 IO Board
+A micro USB upstream port.
+
+## Compute Module hardware / IO Boards / Compute Module 4 IO Board
+A Gigabit Ethernet RJ45 with PoE support.
+
+## Compute Module hardware / IO Boards / Compute Module 4 IO Board
+Expansion and storage options.
+
+## Compute Module hardware / IO Boards / Compute Module 4 IO Board
+PCIe Gen 2 socket.
+
+## Compute Module hardware / IO Boards / Compute Module 4 IO Board
+A microSD card slot (only for use with CM4Lite, which has no eMMC; other variants ignore the slot).
+
+## Compute Module hardware / IO Boards / Compute Module 4 IO Board
+HAT footprint with 40-pin GPIO connector.
+
+## Compute Module hardware / IO Boards / Compute Module 4 IO Board
+PoE header.
+
+## Compute Module hardware / IO Boards / Compute Module 4 IO Board
+Configuration options.
+
+## Compute Module hardware / IO Boards / Compute Module 4 IO Board
+Jumpers to disable features such as eMMC boot, EEPROM write, and wireless connectivity.
+
+## Compute Module hardware / IO Boards / Compute Module 4 IO Board
+Selectable 1.8 V or 3.3 V GPIO voltage.
+
+## Compute Module hardware / IO Boards / Compute Module 4 IO Board
+Fan connector. Fan connector supporting standard 12 V fans with PWM drive.
+
+## Compute Module hardware / IO Boards / Compute Module IO Board (versions 1 and 3)
+Compute Module IO Board (version 3)
+
+## Compute Module hardware / IO Boards / Compute Module IO Board (versions 1 and 3)
+There are two variants of the Compute Module IO Board:
+
+## Compute Module hardware / IO Boards / Compute Module IO Board (versions 1 and 3)
+Version 1 (CMIO), compatible only with CM1.
+
+## Compute Module hardware / IO Boards / Compute Module IO Board (versions 1 and 3)
+Version 3 (CMIO3), compatible with CM1, CM3, CM3+, and CM4S. This version adds a microSD card slot that doesn’t exist on CMIO (version 1).
+
+## Compute Module hardware / IO Boards / Compute Module IO Board (versions 1 and 3)
+The Compute Module IO Board (CMIO and CMIO3) provides the following:
+
+## Compute Module hardware / IO Boards / Compute Module IO Board (versions 1 and 3)
+Power and control connectors. 5 V input through GPIO or a micro USB connector.
+
+## Compute Module hardware / IO Boards / Compute Module IO Board (versions 1 and 3)
+Video and display connectors.
+
+## Compute Module hardware / IO Boards / Compute Module IO Board (versions 1 and 3)
+One Full size Type A HDMI.
+
+## Compute Module hardware / IO Boards / Compute Module IO Board (versions 1 and 3)
+Two MIPI DSI display FPC connectors (22-pin, 0.5 mm pitch cable).
+
+## Compute Module hardware / IO Boards / Compute Module IO Board (versions 1 and 3)
+Two MIPI CSI-2 camera FPC connectors (22-pin, 0.5 mm pitch cable).
+
+## Compute Module hardware / IO Boards / Compute Module IO Board (versions 1 and 3)
+Networking and connectivity connectors. One USB 2.0 Type-A connector.
+
+## Compute Module hardware / IO Boards / Compute Module IO Board (versions 1 and 3)
+Expansion and storage options.
+
+## Compute Module hardware / IO Boards / Compute Module IO Board (versions 1 and 3)
+46 GPIO pins.
+
+## Compute Module hardware / IO Boards / Compute Module IO Board (versions 1 and 3)
+(CMIO3 only) A microSD card slot (only for use with CM3Lite, CM3+Lite and CM4SLite, which have no eMMC).
+
+## Compute Module hardware / CM5 and CM5IO accessories
+Raspberry Pi offers the following accessories for CM5 and CM5IO:
+
+## Compute Module hardware / CM5 and CM5IO accessories
+CM5IO Case, an enclosure for a CM5IO (and attached CM5). The case also optionally fits an antenna and cooler.
+
+## Compute Module hardware / CM5 and CM5IO accessories
+Antenna (CM4 and CM5), a 2.4 GHz and 5 GHz antenna for wireless connectivity through CM4 or CM5.
+
+## Compute Module hardware / CM5 and CM5IO accessories
+CM5 Cooler, a passive heat sink to dissipate heat from CM5.
+
+## Compute Module hardware / CM5 and CM5IO accessories / CM5IO Case
+Compute Module 5 IO Board Case (version 2)
+
+## Compute Module hardware / CM5 and CM5IO accessories / CM5IO Case
+The Compute Module 5 IO Board (CM5IO) Case is a two-piece metal enclosure that, when assembled, provides physical protection for CM5IO with an attached CM5.
+
+## Compute Module hardware / CM5 and CM5IO accessories / CM5IO Case
+The following features apply to the most recent iteration of the CM5IO Case (version 2):
+
+## Compute Module hardware / CM5 and CM5IO accessories / CM5IO Case
+Cut-outs for externally facing connectors and LEDs.
+
+## Compute Module hardware / CM5 and CM5IO accessories / CM5IO Case
+A pre-installed, controllable fan that you can remove.
+
+## Compute Module hardware / CM5 and CM5IO accessories / CM5IO Case
+An attachment point for a Raspberry Pi Antenna Kit.
+
+## Compute Module hardware / CM5 and CM5IO accessories / CM5IO Case
+Space for a CM5 Cooler alongside the pre-installed fan.
+
+## Compute Module hardware / CM5 and CM5IO accessories / CM5IO Case
+Space for accessories connected to the IO board, such as an M.2 SSD or PoE+ HAT+.
+
+## Compute Module hardware / CM5 and CM5IO accessories / CM5IO Case
+The original version of the case doesn’t provide the internal space for all the listed items simultaneously. For more information about the different versions, see Case versions.
+
+## Compute Module hardware / CM5 and CM5IO accessories / CM5IO Case / Case specifications
+Compute Module 5 IO Board Case ports
+
+## Compute Module hardware / CM5 and CM5IO accessories / CM5IO Case / Case specifications
+When assembled, the CM5IO Case measures approximately 170 mm × 94 mm × 28 mm. It’s made of sheet metal and weighs approximately 350 g.
+
+## Compute Module hardware / CM5 and CM5IO accessories / CM5IO Case / Case specifications
+For thermal management, the case includes a pre-installed fan that directs airflow over your CM5 and CM5IO components. You can remove or replace the fan depending on your cooling requirements. Depending on the case version, you can also optionally add a CM5 Cooler for improved thermal performance; the original case requires removing the fan first, while the updated version provides space for both the fan and cooler together.
+
+## Compute Module hardware / CM5 and CM5IO accessories / CM5IO Case / Case specifications
+The following image depicts the physical dimensions of the CM5IO case in millimetres (mm). The size of the case is the same for both versions; the only difference is the placement of the fan. For information about the different versions, see Case versions.
+
+## Compute Module hardware / CM5 and CM5IO accessories / CM5IO Case / Case specifications
+CM5IO Case (version 2) physical specifications
+
+## Compute Module hardware / CM5 and CM5IO accessories / CM5IO Case / Case versions
+The are two iterations of the CM5IO case, differing in the placement of the pre-installed fan: version 1 and version 2.
+
+## Compute Module hardware / CM5 and CM5IO accessories / CM5IO Case / Case versions
+Left: version 1 of the CM5IO Case; right: version 2 of the CM5IO Case
+
+## Compute Module hardware / CM5 and CM5IO accessories / CM5IO Case / Case versions
+The first version features a fan that’s closer to the long edge of the enclosure. The internal layout and available clearance in this version doesn’t allow for both the fan and the CM5 Cooler to be installed inside the case at the same time. If you want to install the CM5 Cooler into the case, you must remove the fan.
+
+## Compute Module hardware / CM5 and CM5IO accessories / CM5IO Case / Case versions
+The second version updates the internal layout such that the fan sits closer to the short edge of the enclosure. This revised layout provides sufficient space for both the fan and the CM5 Cooler without modification.
+
+## Compute Module hardware / CM5 and CM5IO accessories / CM5IO Case / Case versions
+For instructions on mounting a CM5 Cooler onto CM5, which you can then attach to an IO board and install into the CM5IO Case, see Mount a CM5 Cooler.
+
+## Compute Module hardware / CM5 and CM5IO accessories / CM5IO Case / Case assembly
+The following steps provide instructions for assembling the most recent version of the CM5IO Case (version 2). Version 1 doesn’t allow space for both the fan and a CM5 Cooler at the same time without modification. If you have version 1 of the CM5IO Case, you can either remove the fan (described in step 4) or skip step 6 in the following instructions. For information about the different versions, see Case versions.
+
+## Compute Module hardware / CM5 and CM5IO accessories / CM5IO Case / Case assembly
+To mount a CM5IO inside your case:
+
+## Compute Module hardware / CM5 and CM5IO accessories / CM5IO Case / Case assembly
+Attach your CM5 to your CM5IO. Rotate your CM5 90 degrees to the right to align the dual 100-pin connectors on your CM5 with those on your CM5IO and press gently but firmly to attach them. The mounting holes should also align.
+
+## Compute Module hardware / CM5 and CM5IO accessories / CM5IO Case / Case assembly
+Open the case. Unscrew and remove the four screws (two on the left side of the case and two on the right side of the case) using a Phillips screwdriver. Then, separate the top of the case from the base. Keep the screws in a safe place.
+
+## Compute Module hardware / CM5 and CM5IO accessories / CM5IO Case / Case assembly
+Install your CM5IO assembly into the case. Place your CM5IO (with CM5 attached) into the base of the case, aligning it with the four mounting holes near the corners of the board. Ensure all externally facing connectors align with the corresponding cut-outs at the front of the case. Then, secure your CM5IO assembly to the base by screwing four M2.5 screws into the four mounting holes.
+
+## Compute Module hardware / CM5 and CM5IO accessories / CM5IO Case / Case assembly
+Connect or remove the fan.
+
+## Compute Module hardware / CM5 and CM5IO accessories / CM5IO Case / Case assembly
+If using the pre-installed fan, plug the fan connector into the four-pin fan socket labelled FAN (J14) on your CM5IO.
+
+## Compute Module hardware / CM5 and CM5IO accessories / CM5IO Case / Case assembly
+If you want to remove the fan, unscrew the four corner screws of the fan from the underside of the top of the case.
+
+## Compute Module hardware / CM5 and CM5IO accessories / CM5IO Case / Case assembly
+Optionally, attach an external antenna. If you want to install an antenna, follow the instructions in Connect an antenna through the CM5IO Case.
+
+## Compute Module hardware / CM5 and CM5IO accessories / CM5IO Case / Case assembly
+Optionally, attach a cooler. If you want to install a cooler, follow the instructions in Mount a CM5 Cooler. If you’re also attaching an antenna, attach the antenna’s U.FL connector first for easier access.
+
+## Compute Module hardware / CM5 and CM5IO accessories / CM5IO Case / Case assembly
+Optionally, attach a camera or display. If you’re using a camera or a display, pass the flat cable through one of the slots at the back of the case and connect it to one of the CAM/DISP ports on your CM5IO.
+
+## Compute Module hardware / CM5 and CM5IO accessories / CM5IO Case / Case assembly
+Optionally, install an M.2 SSD. If you want to install an M.2 SSD, insert it into the M.2 slot in the bottom-right corner of the CM5IO and secure it on the opposite end with a mounting screw.
+
+## Compute Module hardware / CM5 and CM5IO accessories / CM5IO Case / Case assembly
+Optionally, install a HAT. If you want to install a HAT, align it with the 40-pin GPIO header and the mounting posts such that the HAT covers the battery slot, then press it firmly into place and secure it with screws.
+
+## Compute Module hardware / CM5 and CM5IO accessories / CM5IO Case / Case assembly
+Close the case. Fold the top of the case back onto the base of the case, aligning the screw holes on the left and right sides of the case, and the power button on the back of the case. Screw the four screws back into place using a Phillips screwdriver, taking care not to overtighten them.
+
+## Compute Module hardware / CM5 and CM5IO accessories / CM5IO Case / Case assembly
+Note The SD card slot is a push-push slot. To insert an SD card, push it into the SD card slot with the contacts facing downwards. To remove it, push it inwards towards the slot to release it and then pull it out.
+
+## Compute Module hardware / CM5 and CM5IO accessories / Antenna (CM4 and CM5)
+The Raspberry Pi Antenna Kit provides a certified external antenna to boost wireless reception on a CM4 or CM5.
+
+## Compute Module hardware / CM5 and CM5IO accessories / Antenna (CM4 and CM5)
+Antenna attached to a CM4
+
+## Compute Module hardware / CM5 and CM5IO accessories / Antenna (CM4 and CM5) / Antenna specifications
+The antenna supports dual-band Wi-Fi and attaches to the U.FL connector on your CM4 or CM5. The antenna is approximately 108.5 mm at full height and approximately 87.5 mm long when at a 90 degree angle; the SMA to U.FL cable is approximately 205 mm long.
+
+## Compute Module hardware / CM5 and CM5IO accessories / Antenna (CM4 and CM5) / Antenna specifications
+CM4 and CM5 antenna physical specifications
+
+## Compute Module hardware / CM5 and CM5IO accessories / Antenna (CM4 and CM5) / Connect an antenna through the CM5IO Case
+You can use the antenna with the CM5IO Case. To attach the antenna to your Compute Module through the CM5IO Case, complete the first four steps outlined in Case assembly, and then complete following steps:
+
+## Compute Module hardware / CM5 and CM5IO accessories / Antenna (CM4 and CM5) / Connect an antenna through the CM5IO Case
+Connect the U.FL connector. Connect the U.FL connector on the antenna cable to the U.FL-compatible connector on your Compute Module, next to the top-left mounting hole of your CM5. Do this before attaching a cooler (if using one) because the cooler can make it harder to attach the U.FL connector.
+
+## Compute Module hardware / CM5 and CM5IO accessories / Antenna (CM4 and CM5) / Connect an antenna through the CM5IO Case
+Insert the SMA connector. Remove the rubber plug from the antenna port on the inside of the CM5IO Case. Then, from the inside of the case, push the SMA connector with the (flat side up) into the antenna port so that it extends through and is accessible from the outside.
+
+## Compute Module hardware / CM5 and CM5IO accessories / Antenna (CM4 and CM5) / Connect an antenna through the CM5IO Case
+Fasten the SMA connector into place. Twist the retaining hexagonal nut and washer onto the SMA connector in a clockwise direction until it sits securely in place. Avoid excessive twisting when tightening to prevent damage.
+
+## Compute Module hardware / CM5 and CM5IO accessories / Antenna (CM4 and CM5) / Connect an antenna through the CM5IO Case
+Attach the antenna to the SMA connector. Insert the SMA connector into the antenna port with the antenna facing outward and twist the antenna clockwise to secure it.
+
+## Compute Module hardware / CM5 and CM5IO accessories / Antenna (CM4 and CM5) / Connect an antenna through the CM5IO Case
+Adjust the antenna. Move the antenna into its final position by turning it up to a 90 degree angle.
+
+## Compute Module hardware / CM5 and CM5IO accessories / Antenna (CM4 and CM5) / Connect an antenna through the CM5IO Case
+You can now complete the remaining steps outlined in Case assembly for mounting a CM5IO inside your case.
+
+## Compute Module hardware / CM5 and CM5IO accessories / Antenna (CM4 and CM5) / Connect an antenna through the CM5IO Case
+CM4 and CM5 antenna assembly diagram
+
+## Compute Module hardware / CM5 and CM5IO accessories / Antenna (CM4 and CM5) / Connect an antenna through the CM5IO Case
+To use the Antenna with your Compute Module, add a dtparam instruction in /boot/firmware/config.txt. Add the following line to the end of the config.txt file: dtparam=ant2
+
+## Compute Module hardware / CM5 and CM5IO accessories / CM5 Cooler
+The CM5 Cooler is a passive heat sink that helps dissipate heat from your CM5, improving CPU performance and longevity.
+
+## Compute Module hardware / CM5 and CM5IO accessories / CM5 Cooler
+CM5 cooler
+
+## Compute Module hardware / CM5 and CM5IO accessories / CM5 Cooler / Cooler specifications
+The CM5 Cooler dimensions are approximately 41 mm × 56 mm × 12.7 mm. The cooler is an aluminium heat sink with a conductive silicone pad on the bottom. Newer versions of the CM5IO Case allow both the cooler and pre-installed fan to be used inside the case at the same time. If you have an older version of the CM5IO Case, you must remove the fan from the case to allow space for the cooler.
+
+## Compute Module hardware / CM5 and CM5IO accessories / CM5 Cooler / Cooler specifications
+CM5 cooler physical specifications
+
+## Compute Module hardware / CM5 and CM5IO accessories / CM5 Cooler / Mount a CM5 Cooler
+To mount the cooler to your CM5:
+
+## Compute Module hardware / CM5 and CM5IO accessories / CM5 Cooler / Mount a CM5 Cooler
+Remove the protective paper from the silicone pad on the bottom of cooler.
+
+## Compute Module hardware / CM5 and CM5IO accessories / CM5 Cooler / Mount a CM5 Cooler
+Attach the silicone at the bottom of the cooler to the top of your CM5. Place the cooler on your CM5 such that the cutout in the cooler is above the on-board antenna (the trapezoid-shaped area on the left of a CM5) and the U.FL connector next to it (if it has one).
+
+## Compute Module hardware / CM5 and CM5IO accessories / CM5 Cooler / Mount a CM5 Cooler
+Optionally, fasten screws in the mounting points found in each corner to secure the cooler. If you omit the screws, the bond between your cooler and your CM5 improves through time and use.
+
+## Compute Module hardware / Flash an image to a Compute Module
+Tip To flash the same image to multiple Compute Modules, use the Raspberry Pi Secure Boot Provisioner. To customise an OS image to flash onto those devices, use pi-gen.
+
+## Compute Module hardware / Flash an image to a Compute Module
+The Compute Module has an on-board eMMC device connected to the primary SD card interface. This guide explains how to flash (write) an operating system image to the eMMC storage of a single Compute Module.
+
+## Compute Module hardware / Flash an image to a Compute Module
+Lite variants of Compute Modules do not have on-board eMMC. Instead, follow the procedure to flash a storage device for other Raspberry Pi devices at Install an operating system.
+
+## Compute Module hardware / Flash an image to a Compute Module / Prerequisites
+To flash the Compute Module eMMC, you need the following:
+
+## Compute Module hardware / Flash an image to a Compute Module / Prerequisites
+Another computer, referred to in this guide as the host device. You can use Linux (we recommend Raspberry Pi OS or Ubuntu), Windows 11, or macOS.
+
+## Compute Module hardware / Flash an image to a Compute Module / Prerequisites
+The Compute Module IO Board that corresponds to your Compute Module model.
+
+## Compute Module hardware / Flash an image to a Compute Module / Prerequisites
+A micro USB cable, or a USB-C cable for Compute Module models since CM5IO.
+
+## Compute Module hardware / Flash an image to a Compute Module / Prerequisites
+Tip In some cases, USB hubs can prevent the host device from recognising the Compute Module. If your host device doesn’t recognise the Compute Module, try connecting the Compute Module directly to the host device. For more diagnostic tips, see the usbboot troubleshooting guide.
+
+## Compute Module hardware / Flash an image to a Compute Module / Set up the IO Board
+To begin, physically set up your IO Board. This includes connecting the Compute Module and host device to the IO Board.
+
+## Compute Module hardware / Flash an image to a Compute Module / Set up the IO Board
+Compute Module 5 IO Board
+
+## Compute Module hardware / Flash an image to a Compute Module / Set up the IO Board
+Compute Module 4 IO Board
+
+## Compute Module hardware / Flash an image to a Compute Module / Set up the IO Board
+Compute Module IO Board
+
+## Compute Module hardware / Flash an image to a Compute Module / Set up the IO Board
+To set up the Compute Module 5 IO Board:
+
+## Compute Module hardware / Flash an image to a Compute Module / Set up the IO Board
+Connect the Compute Module to the IO board. When connected, the Compute Module should lie flat.
+
+## Compute Module hardware / Flash an image to a Compute Module / Set up the IO Board
+Fit nRPI_BOOT to J2 (disable eMMC Boot) on the IO board jumper.
+
+## Compute Module hardware / Flash an image to a Compute Module / Set up the IO Board
+Connect a cable from USB-C slave port J11 on the IO board to the host device.
+
+## Compute Module hardware / Flash an image to a Compute Module / Set up the IO Board
+To set up the Compute Module 4 IO Board:
+
+## Compute Module hardware / Flash an image to a Compute Module / Set up the IO Board
+Connect the Compute Module to the IO board. When connected, the Compute Module should lie flat.
+
+## Compute Module hardware / Flash an image to a Compute Module / Set up the IO Board
+Fit nRPI_BOOT to J2 (disable eMMC Boot) on the IO board jumper.
+
+## Compute Module hardware / Flash an image to a Compute Module / Set up the IO Board
+Connect a cable from micro USB slave port J11 on the IO board to the host device.
+
+## Compute Module hardware / Flash an image to a Compute Module / Set up the IO Board
+To set up the Compute Module IO Board:
+
+## Compute Module hardware / Flash an image to a Compute Module / Set up the IO Board
+Connect the Compute Module to the IO board. When connected, the Compute Module should lie parallel to the board, with the engagement clips firmly clicked into place.
+
+## Compute Module hardware / Flash an image to a Compute Module / Set up the IO Board
+Set J4 (USB SLAVE BOOT ENABLE) to 1-2 = (USB BOOT ENABLED)
+
+## Compute Module hardware / Flash an image to a Compute Module / Set up the IO Board
+Connect a cable from micro USB slave port J15 on the IO board to the host device.
+
+## Compute Module hardware / Flash an image to a Compute Module / Set up the host device
+Next, let’s set up software on the host device.
+
+## Compute Module hardware / Flash an image to a Compute Module / Set up the host device
+Tip For a host device, we recommend a Raspberry Pi 4 or newer running 64-bit Raspberry Pi OS.
+
+## Compute Module hardware / Flash an image to a Compute Module / Set up the host device
+Linux
+
+## Compute Module hardware / Flash an image to a Compute Module / Set up the host device
+macOS
+
+## Compute Module hardware / Flash an image to a Compute Module / Set up the host device
+Windows
+
+## Compute Module hardware / Flash an image to a Compute Module / Set up the host device
+To set up software on a Linux host device:
+
+## Compute Module hardware / Flash an image to a Compute Module / Set up the host device
+Run the following command to install rpiboot (or, alternatively, build rpiboot from source):
+
+## Compute Module hardware / Flash an image to a Compute Module / Set up the host device
+Copy to Clipboard
+
+## Compute Module hardware / Flash an image to a Compute Module / Set up the host device
+$ sudo apt install rpiboot
+
+## Compute Module hardware / Flash an image to a Compute Module / Set up the host device
+Connect the IO Board to power.
+
+## Compute Module hardware / Flash an image to a Compute Module / Set up the host device
+Then, run rpiboot:
+
+## Compute Module hardware / Flash an image to a Compute Module / Set up the host device
+Copy to Clipboard
+
+## Compute Module hardware / Flash an image to a Compute Module / Set up the host device
+$ sudo rpiboot
+
+## Compute Module hardware / Flash an image to a Compute Module / Set up the host device
+After a few seconds, the Compute Module should appear as a mass storage device. Check the /dev/ directory, likely /dev/sda or /dev/sdb, for the device. Alternatively, run lsblk and search for a device with a storage capacity that matches the capacity of your Compute Module.
+
+## Compute Module hardware / Flash an image to a Compute Module / Set up the host device
+To set up software on a macOS host device:
+
+## Compute Module hardware / Flash an image to a Compute Module / Set up the host device
+First, build rpiboot from source.
+
+## Compute Module hardware / Flash an image to a Compute Module / Set up the host device
+Connect the IO Board to power.
+
+## Compute Module hardware / Flash an image to a Compute Module / Set up the host device
+Then, run the rpiboot executable with the following command:
+
+## Compute Module hardware / Flash an image to a Compute Module / Set up the host device
+Copy to Clipboard
+
+## Compute Module hardware / Flash an image to a Compute Module / Set up the host device
+$ rpiboot -d mass-storage-gadget64
+
+## Compute Module hardware / Flash an image to a Compute Module / Set up the host device
+When the command finishes running, you should see a message stating "The disk you inserted was not readable by this computer." Click Ignore. Your Compute Module should now appear as a mass storage device.
+
+## Compute Module hardware / Flash an image to a Compute Module / Set up the host device
+To set up software on a Windows 11 host device:
+
+## Compute Module hardware / Flash an image to a Compute Module / Set up the host device
+Download the latest Windows installer from the releases page or build rpiboot from source.
+
+## Compute Module hardware / Flash an image to a Compute Module / Set up the host device
+Double-click on the installer to run it. This installs the drivers and boot tool. Do not close any driver installation windows which appear during the installation process.
+
+## Compute Module hardware / Flash an image to a Compute Module / Set up the host device
+Reboot
+
+## Compute Module hardware / Flash an image to a Compute Module / Set up the host device
+Connect the IO Board to power. Windows should discover the hardware and configure the required drivers.
+
+## Compute Module hardware / Flash an image to a Compute Module / Set up the host device
+Select rpiboot - Mass Storage Gadget from the start menu. After a few seconds, the Compute Module eMMC, NVMe or SD card appears as a USB mass storage device. This also provides a debug console as a serial port gadget.
+
+## Compute Module hardware / Flash an image to a Compute Module / Flash the eMMC
+You can use Raspberry Pi Imager to flash an operating system image to a Compute Module.
+
+## Compute Module hardware / Flash an image to a Compute Module / Flash the eMMC
+Alternatively, use dd to write a raw OS image (such as Raspberry Pi OS) to your Compute Module. Run the following command, replacing /dev/sdX with the path to the mass storage device representation of your Compute Module and raw_os_image.img with the path to your raw OS image:
+
+## Compute Module hardware / Flash an image to a Compute Module / Flash the eMMC
+Copy to Clipboard
+
+## Compute Module hardware / Flash an image to a Compute Module / Flash the eMMC
+$ sudo dd if=raw_os_image.img of=/dev/sdX bs=4MiB
+
+## Compute Module hardware / Flash an image to a Compute Module / Flash the eMMC
+After the image has been written, disconnect and reconnect the Compute Module. You now see two partitions (for Raspberry Pi OS):
+
+## Compute Module hardware / Flash an image to a Compute Module / Flash the eMMC
+Copy to Clipboard
+
+## Compute Module hardware / Flash an image to a Compute Module / Flash the eMMC
+/dev/sdX <- Device /dev/sdX1 <- First partition (FAT) /dev/sdX2 <- Second partition (Linux filesystem)
+
+## Compute Module hardware / Flash an image to a Compute Module / Flash the eMMC
+You can mount the /dev/sdX1 and /dev/sdX2 partitions normally.
+
+## Compute Module hardware / Flash an image to a Compute Module / Boot from eMMC
+Compute Module 5 IO Board
+
+## Compute Module hardware / Flash an image to a Compute Module / Boot from eMMC
+Compute Module 4 IO Board
+
+## Compute Module hardware / Flash an image to a Compute Module / Boot from eMMC
+Compute Module IO Board
+
+## Compute Module hardware / Flash an image to a Compute Module / Boot from eMMC
+Disconnect nRPI_BOOT from J2 (disable eMMC Boot) on the IO board jumper.
+
+## Compute Module hardware / Flash an image to a Compute Module / Boot from eMMC
+Disconnect nRPI_BOOT from J2 (disable eMMC Boot) on the IO board jumper.
+
+## Compute Module hardware / Flash an image to a Compute Module / Boot from eMMC
+Set J4 (USB SLAVE BOOT ENABLE) to 2-3 (USB BOOT DISABLED).
+
+## Compute Module hardware / Flash an image to a Compute Module / Boot from eMMC / Boot
+Disconnect the USB slave port. Power-cycle the IO board to boot the Compute Module from the new image you just wrote to eMMC.
+
+## Compute Module hardware / Flash an image to a Compute Module / Known issues
+A small percentage of CM3 devices might experience problems booting. We have traced these back to the method used to create the FAT32 partition; we believe the problem is due to a difference in timing between the CPU and eMMC. If you have trouble booting your CM3, create the partitions manually with the following commands:
+
+## Compute Module hardware / Flash an image to a Compute Module / Known issues
+Copy to Clipboard
+
+## Compute Module hardware / Flash an image to a Compute Module / Known issues
+$ sudo parted /dev/<device> (parted) mkpart primary fat32 4MiB 64MiB (parted) q $ sudo mkfs.vfat -F32 /dev/<device> $ sudo cp -r <files>/* <mountpoint>
+
+## Compute Module hardware / Flash an image to a Compute Module / Known issues
+The CM1 bootloader returns a slightly incorrect USB packet to the host. Most USB hosts ignore it, but some USB ports don’t work due to this bug. CM3 fixed this bug.
+
+## Compute Module hardware / Flash an image to a Compute Module / Known issues
+The rpiboot version distributed with Ubuntu 24.04 and earlier has been known to fail to communicate with the device. To resolve this issue, build rpiboot from source.
+
+## Compute Module hardware / Compute Module EEPROM bootloader
+Since Compute Module 4, Compute Modules use an EEPROM bootloader. This bootloader lives in a small segment of on-board storage instead of the boot partition. As a result, it requires different procedures to update. Before using a Compute Module with an EEPROM bootloader in production, always follow these best practices:
+
+## Compute Module hardware / Compute Module EEPROM bootloader
+Select a specific bootloader release. Verify that every Compute Module you use has that release. The version in the usbboot repo is always a recent stable release.
+
+## Compute Module hardware / Compute Module EEPROM bootloader
+Configure the boot device by setting the BOOT_ORDER .
+
+## Compute Module hardware / Compute Module EEPROM bootloader
+Enable hardware write-protection on the bootloader EEPROM to ensure that the bootloader can’t be modified on inaccessible products (such as remote or embedded devices).
+
+## Compute Module hardware / Compute Module EEPROM bootloader / Flash Compute Module bootloader EEPROM
+To flash the bootloader EEPROM:
+
+## Compute Module hardware / Compute Module EEPROM bootloader / Flash Compute Module bootloader EEPROM
+Set up the hardware as you would when flashing the eMMC, but ensure EEPROM_nWP is not pulled low.
+
+## Compute Module hardware / Compute Module EEPROM bootloader / Flash Compute Module bootloader EEPROM
+Run the following command to write recovery/pieeprom.bin to the bootloader EEPROM:
+
+## Compute Module hardware / Compute Module EEPROM bootloader / Flash Compute Module bootloader EEPROM
+Copy to Clipboard
+
+## Compute Module hardware / Compute Module EEPROM bootloader / Flash Compute Module bootloader EEPROM
+$ ./rpiboot -d recovery
+
+## Compute Module hardware / Compute Module EEPROM bootloader / Flash Compute Module bootloader EEPROM
+When complete, EEPROM_nWP can be pulled low again.
+
+## Compute Module hardware / Compute Module EEPROM bootloader / Flash storage devices other than SD cards
+The Linux-based mass-storage-gadget supports flashing of NVMe, eMMC, and USB block devices. mass-storage-gadget writes devices faster than the firmware-based rpiboot mechanism, and also provides a UART console to the device for debugging.
+
+## Compute Module hardware / Compute Module EEPROM bootloader / Flash storage devices other than SD cards
+usbboot also includes a number of extensions that enable you to provision secure-boot or launch custom Linux initramfs images.
+
+## Compute Module hardware / Compute Module EEPROM bootloader / Update the Compute Module bootloader
+On Compute Modules with an EEPROM bootloader, ROM never runs recovery.bin from SD/eMMC. These Compute Modules disable the rpi-eeprom-update service by default, because eMMC is not removable and an invalid recovery.bin file could prevent the system from booting.
+
+## Compute Module hardware / Compute Module EEPROM bootloader / Update the Compute Module bootloader
+You can override this behaviour with self-update mode. In self-update mode, you can update the bootloader from USB MSD or network boot.
+
+## Compute Module hardware / Compute Module EEPROM bootloader / Update the Compute Module bootloader
+Warning self-update mode does not update the bootloader atomically. If a power failure occurs during an EEPROM update, you could corrupt the EEPROM.
+
+## Compute Module hardware / Compute Module EEPROM bootloader / Modify the bootloader configuration
+To modify the Compute Module EEPROM bootloader configuration:
+
+## Compute Module hardware / Compute Module EEPROM bootloader / Modify the bootloader configuration
+Navigate to the usbboot/recovery directory.
+
+## Compute Module hardware / Compute Module EEPROM bootloader / Modify the bootloader configuration
+If you require a specific bootloader release, replace pieeprom.original.bin with the equivalent from your bootloader release.
+
+## Compute Module hardware / Compute Module EEPROM bootloader / Modify the bootloader configuration
+Edit the default boot.conf bootloader configuration file to define a BOOT_ORDER:
+
+## Compute Module hardware / Compute Module EEPROM bootloader / Modify the bootloader configuration
+For network boot, use BOOT_ORDER=0xf2.
+
+## Compute Module hardware / Compute Module EEPROM bootloader / Modify the bootloader configuration
+For SD/eMMC boot, use BOOT_ORDER=0xf1.
+
+## Compute Module hardware / Compute Module EEPROM bootloader / Modify the bootloader configuration
+For USB boot failing over to eMMC, use BOOT_ORDER=0xf15.
+
+## Compute Module hardware / Compute Module EEPROM bootloader / Modify the bootloader configuration
+For NVMe boot, use BOOT_ORDER=0xf6.
+
+## Compute Module hardware / Compute Module EEPROM bootloader / Modify the bootloader configuration
+Run ./update-pieeprom.sh to generate a new EEPROM image pieeprom.bin image file.
+
+## Compute Module hardware / Compute Module EEPROM bootloader / Modify the bootloader configuration
+If you require EEPROM write-protection, add eeprom_write_protect=1 to /boot/firmware/config.txt.
+
+## Compute Module hardware / Compute Module EEPROM bootloader / Modify the bootloader configuration
+When enabled in software, you can lock hardware write-protection by pulling the EEPROM_nWP pin low.
+
+## Compute Module hardware / Compute Module EEPROM bootloader / Modify the bootloader configuration
+Run the following command to write the updated pieeprom.bin image to EEPROM:
+
+## Compute Module hardware / Compute Module EEPROM bootloader / Modify the bootloader configuration
+Copy to Clipboard
+
+## Compute Module hardware / Compute Module EEPROM bootloader / Modify the bootloader configuration
+$ ../rpiboot -d .
+
+## Compute Module hardware / Wire peripherals
+This guide helps developers wire up peripherals to the Compute Module pins, and explains how to enable these peripherals in software.
+
+## Compute Module hardware / Wire peripherals
+Most of the pins of the SoC, including the GPIO, two CSI camera interfaces, two DSI display interfaces, and HDMI are available for wiring. You can can usually leave unused pins disconnected.
+
+## Compute Module hardware / Wire peripherals
+Compute Modules that come in the DDR2 SODIMM form factor are physically compatible with any DDR2 SODIMM socket. However, the pinout is not the same as SODIMM memory modules.
+
+## Compute Module hardware / Wire peripherals
+To use a Compute Module, a user must design a motherboard that:
+
+## Compute Module hardware / Wire peripherals
+provides power to the Compute Module (3.3V and 1.8V at minimum)
+
+## Compute Module hardware / Wire peripherals
+connects the pins to the required peripherals for the user’s application
+
+## Compute Module hardware / Wire peripherals
+This guide first explains the boot process and how Device Tree describes attached hardware.
+
+## Compute Module hardware / Wire peripherals
+Then, we’ll explain how to attach an I2C and an SPI peripheral to an IO Board. Finally, we’ll create the Device Tree files necessary to use both peripherals with Raspberry Pi OS.
+
+## Compute Module hardware / Wire peripherals / BCM283x GPIOs
+BCM283x has three banks of general-purpose input/output (GPIO) pins: 28 pins on Bank 0, 18 pins on Bank 1, and 8 pins on Bank 2, for a total of 54 pins. These pins can be used as true GPIO pins: software can set them as inputs or outputs, read and/or set state, and use them as interrupts. They also can run alternate functions such as I2C, SPI, I2S, UART, SD card, and others.
+
+## Compute Module hardware / Wire peripherals / BCM283x GPIOs
+You can use Bank 0 or Bank 1 on any Compute Module. Don’t use Bank 2: it controls eMMC, HDMI hot plug detect, and ACT LED/USB boot control.
+
+## Compute Module hardware / Wire peripherals / BCM283x GPIOs
+Use pinctrl to check the voltage and function of the GPIO pins to see if your Device Tree is working as expected.
+
+## Compute Module hardware / Wire peripherals / BCM283x boot process
+BCM283x devices have a VideoCore GPU and Arm CPU cores. The GPU consists of a DSP processor and hardware accelerators for imaging, video encode and decode, 3D graphics, and image compositing.
+
+## Compute Module hardware / Wire peripherals / BCM283x boot process
+In BCM283x devices, the DSP core in the GPU boots first. It handles setup before booting up the main Arm processors.
+
+## Compute Module hardware / Wire peripherals / BCM283x boot process
+Raspberry Pi BCM283x devices have a three-stage boot process:
+
+## Compute Module hardware / Wire peripherals / BCM283x boot process
+The GPU DSP comes out of reset and executes code from the small internal boot ROM. This code loads a second-stage bootloader through an external interface. This code first looks for a second-stage boot loader on the boot device called bootcode.bin on the boot partition. If no boot device is found or bootcode.bin is not found, the boot ROM waits in USB boot mode for a host to provide a second-stage boot loader (usbbootcode.bin).
+
+## Compute Module hardware / Wire peripherals / BCM283x boot process
+The second-stage boot loader is responsible for setting up the LPDDR2 SDRAM interface and other critical system functions. When set up, the second-stage boot loader loads and executes the main GPU firmware (start.elf).
+
+## Compute Module hardware / Wire peripherals / BCM283x boot process
+start.elf handles additional system setup and boots up the Arm processor subsystem. It contains the GPU firmware. The GPU firmware first reads dt-blob.bin to determine initial GPIO pin states and GPU-specific interfaces and clocks, then parses config.txt. It then loads a model-specific Arm device tree file and any Device Tree overlays specified in config.txt before starting the Arm subsystem and passing the Device Tree data to the booting Linux kernel.
+
+## Compute Module hardware / Wire peripherals / Device Tree
+Linux Device Tree for Raspberry Pi encodes information about hardware attached to a system as well as the drivers used to communicate with that hardware.
+
+## Compute Module hardware / Wire peripherals / Device Tree
+The boot partition contains several binary Device Tree (.dtb) files. The Device Tree compiler creates these binary files using human-readable Device Tree descriptions (.dts).
+
+## Compute Module hardware / Wire peripherals / Device Tree
+The boot partition contains two different types of Device Tree files. One is used by the GPU only; the rest are standard Arm Device Tree files for each of the BCM283x-based Raspberry Pi products:
+
+## Compute Module hardware / Wire peripherals / Device Tree
+dt-blob.bin (used by the GPU)
+
+## Compute Module hardware / Wire peripherals / Device Tree
+bcm2708-rpi-b.dtb (Used for Raspberry Pi 1 Models A and B)
+
+## Compute Module hardware / Wire peripherals / Device Tree
+bcm2708-rpi-b-plus.dtb (Used for Raspberry Pi 1 Models B+ and A+)
+
+## Compute Module hardware / Wire peripherals / Device Tree
+bcm2709-rpi-2-b.dtb (Used for Raspberry Pi 2 Model B)
+
+## Compute Module hardware / Wire peripherals / Device Tree
+bcm2710-rpi-3-b.dtb (Used for Raspberry Pi 3 Model B)
+
+## Compute Module hardware / Wire peripherals / Device Tree
+bcm2708-rpi-cm.dtb (Used for Raspberry Pi Compute Module 1)
+
+## Compute Module hardware / Wire peripherals / Device Tree
+bcm2710-rpi-cm3.dtb (Used for Raspberry Pi Compute Module 3)
+
+## Compute Module hardware / Wire peripherals / Device Tree
+During boot, the user can specify a specific Arm Device Tree to use by setting the device_tree parameter in config.txt. For example, the line device_tree=mydt.dtb in config.txt specifies an Arm Device Tree in a file named mydt.dtb.
+
+## Compute Module hardware / Wire peripherals / Device Tree
+You can create a full Device Tree for a Compute Module product, but we recommend using overlays instead. Overlays add descriptions of non-board-specific hardware to the base Device Tree. This includes GPIO pins used and their function, as well as the devices attached, so that the correct drivers can be loaded. The bootloader merges overlays with the base Device Tree before passing the Device Tree to the Linux kernel. Occasionally the base Device Tree changes, usually in a way that will not break overlays.
+
+## Compute Module hardware / Wire peripherals / Device Tree
+Use the dtoverlay parameter in config.txt to load Device Tree overlays. Raspberry Pi OS assumes that all overlays are located in the /overlays directory and use the suffix -overlay.dtb. For example, the line dtoverlay=myoverlay loads the overlay /overlays/myoverlay-overlay.dtb.
+
+## Compute Module hardware / Wire peripherals / Device Tree
+To wire peripherals to a Compute Module, describe all hardware attached to the Bank 0 and Bank 1 GPIOs in an overlay. This allows you to use standard Raspberry Pi OS images, since the overlay is merged into the standard base Device Tree. Alternatively, you can define a custom Device Tree for your application, but you won’t be able to use standard Raspberry Pi OS images. Instead, you must create a modified Raspberry Pi OS image that includes your custom device tree for every OS update you wish to distribute. If the base overlay changes, you might need to update your customised Device Tree.
+
+## Compute Module hardware / Wire peripherals / dt-blob.bin
+When start.elf runs, it first reads dt-blob.bin. This is a special form of Device Tree blob which tells the GPU how to set up the GPIO pin states.
+
+## Compute Module hardware / Wire peripherals / dt-blob.bin
+dt-blob.bin contains information about GPIOs and peripherals controlled by the GPU, instead of the SoC. For example, the GPU manages Camera Modules. The GPU needs exclusive access to an I2C interface and a couple of pins to talk to a Camera Module.
+
+## Compute Module hardware / Wire peripherals / dt-blob.bin
+On most Raspberry Pi models, I2C0 is reserved for exclusive GPU use. dt-blob.bin defines the GPIO pins used for I2C0.
+
+## Compute Module hardware / Wire peripherals / dt-blob.bin
+By default, dt-blob.bin does not exist. Instead, start.elf includes a built-in version of the file. Many Compute Module projects provide a custom dt-blob.bin which overrides the default built-in file.
+
+## Compute Module hardware / Wire peripherals / dt-blob.bin
+dt-blob.bin specifies:
+
+## Compute Module hardware / Wire peripherals / dt-blob.bin
+the pin used for HDMI hot plug detect
+
+## Compute Module hardware / Wire peripherals / dt-blob.bin
+GPIO pins used as a GPCLK output
+
+## Compute Module hardware / Wire peripherals / dt-blob.bin
+an ACT LED that the GPU can use while booting
+
+## Compute Module hardware / Wire peripherals / dt-blob.bin
+minimal-cm-dt-blob.dts is an example .dts device tree file. It sets up HDMI hot plug detection, an ACT LED, and sets all other GPIOs as inputs with default pulls.
+
+## Compute Module hardware / Wire peripherals / dt-blob.bin
+To compile minimal-cm-dt-blob.dts to dt-blob.bin, use the Device Tree compiler dtc. To install dtc on a Raspberry Pi, run the following command:
+
+## Compute Module hardware / Wire peripherals / dt-blob.bin
+Copy to Clipboard
+
+## Compute Module hardware / Wire peripherals / dt-blob.bin
+$ sudo apt install device-tree-compiler
+
+## Compute Module hardware / Wire peripherals / dt-blob.bin
+Then, run the follow command to compile minimal-cm-dt-blob.dts into dt-blob.bin:
+
+## Compute Module hardware / Wire peripherals / dt-blob.bin
+Copy to Clipboard
+
+## Compute Module hardware / Wire peripherals / dt-blob.bin
+$ dtc -I dts -O dtb -o dt-blob.bin minimal-cm-dt-blob.dts
+
+## Compute Module hardware / Wire peripherals / dt-blob.bin
+For more information, see our guide to creating dt-blob.bin.
+
+## Compute Module hardware / Wire peripherals / Arm Linux Device Tree
+After start.elf reads dt-blob.bin and sets up the initial pin states and clocks, it reads config.txt, which contains many other options for system setup.
+
+## Compute Module hardware / Wire peripherals / Arm Linux Device Tree
+After reading config.txt, start.elf reads a model-specific Device Tree file. For instance, Compute Module 3 uses bcm2710-rpi-cm.dtb. This file is a standard Arm Linux Device Tree file that details hardware attached to the processor. It enumerates:
+
+## Compute Module hardware / Wire peripherals / Arm Linux Device Tree
+what and where peripheral devices exist
+
+## Compute Module hardware / Wire peripherals / Arm Linux Device Tree
+which GPIOs are used
+
+## Compute Module hardware / Wire peripherals / Arm Linux Device Tree
+what functions those GPIOs have
+
+## Compute Module hardware / Wire peripherals / Arm Linux Device Tree
+what physical devices are connected
+
+## Compute Module hardware / Wire peripherals / Arm Linux Device Tree
+This file sets up the GPIOs by overwriting the pin state in dt-blob.bin if it is different. It will also try to load drivers for the specific devices.
+
+## Compute Module hardware / Wire peripherals / Arm Linux Device Tree
+The model-specific Device Tree file contains disabled entries for peripherals. It contains no GPIO pin definitions other than the eMMC/SD Card peripheral which has GPIO defs and always uses the same pins.
+
+## Compute Module hardware / Wire peripherals / Device Tree source and compilation
+The Raspberry Pi OS image provides compiled dtb files, but the source dts files live in the Raspberry Pi Linux kernel branch. Look for rpi in the file names.
+
+## Compute Module hardware / Wire peripherals / Device Tree source and compilation
+Default overlay dts files live at arch/arm/boot/dts/overlays. These overlay files are a good starting point for creating your own overlays. To compile these dts files to dtb files, use the Device Tree compiler dtc.
+
+## Compute Module hardware / Wire peripherals / Device Tree source and compilation
+When building your own kernel, the build host requires the Device Tree compiler in scripts/dtc. To build your overlays automatically, add them to the dtbs make target in arch/arm/boot/dts/overlays/Makefile.
+
+## Compute Module hardware / Wire peripherals / Device Tree debugging
+When booting the Linux kernel, the GPU provides a fully assembled Device Tree created using the base dts and any overlays. This full tree is available through the Linux proc interface in /proc/device-tree. Nodes become directories and properties become files.
+
+## Compute Module hardware / Wire peripherals / Device Tree debugging
+You can use dtc to write this out as a human readable dts file for debugging. To see the fully assembled device tree, run the following command:
+
+## Compute Module hardware / Wire peripherals / Device Tree debugging
+Copy to Clipboard
+
+## Compute Module hardware / Wire peripherals / Device Tree debugging
+$ dtc -I fs -O dts -o proc-dt.dts /proc/device-tree
+
+## Compute Module hardware / Wire peripherals / Device Tree debugging
+pinctrl provides the status of the GPIO pins. If something seems to be going awry, try dumping the GPU log messages:
+
+## Compute Module hardware / Wire peripherals / Device Tree debugging
+Copy to Clipboard
+
+## Compute Module hardware / Wire peripherals / Device Tree debugging
+$ sudo vclog --msg
+
+## Compute Module hardware / Wire peripherals / Device Tree debugging
+Tip To include even more diagnostics in the output, add dtdebug=1 to config.txt.
+
+## Compute Module hardware / Wire peripherals / Device Tree debugging
+Use the Device Tree Raspberry Pi forum to ask Device Tree-related questions or report an issue.
+
+## Compute Module hardware / Wire peripherals / Examples
+The following examples use an IO Board with peripherals attached by jumper wires. We assume a CM1+CMIO or CM3+CMIO3, running a clean install of Raspberry Pi OS Lite. The examples here require internet connectivity, so we recommend a USB hub, keyboard, and wireless LAN or Ethernet dongle plugged into the IO Board USB port.
+
+## Compute Module hardware / Wire peripherals / Examples / Attach an I2C RTC to Bank 1 pins
+In this example, we wire an NXP PCF8523 real time clock (RTC) to the IO Board Bank 1 GPIO pins: 3V3, GND, I2C1_SDA on GPIO44 and I2C1_SCL on GPIO45.
+
+## Compute Module hardware / Wire peripherals / Examples / Attach an I2C RTC to Bank 1 pins
+Download minimal-cm-dt-blob.dts and copy it to the boot partition in /boot/firmware/.
+
+## Compute Module hardware / Wire peripherals / Examples / Attach an I2C RTC to Bank 1 pins
+Edit minimal-cm-dt-blob.dts and change the pin states of GPIO44 and 45 to be I2C1 with pull-ups:
+
+## Compute Module hardware / Wire peripherals / Examples / Attach an I2C RTC to Bank 1 pins
+Copy to Clipboard
+
+## Compute Module hardware / Wire peripherals / Examples / Attach an I2C RTC to Bank 1 pins
+$ sudo nano /boot/firmware/minimal-cm-dt-blob.dts
+
+## Compute Module hardware / Wire peripherals / Examples / Attach an I2C RTC to Bank 1 pins
+Replace the following lines:
+
+## Compute Module hardware / Wire peripherals / Examples / Attach an I2C RTC to Bank 1 pins
+Copy to Clipboard
+
+## Compute Module hardware / Wire peripherals / Examples / Attach an I2C RTC to Bank 1 pins
+pin@p44 { function = "input"; termination = "pull_down"; }; // DEFAULT STATE WAS INPUT NO PULL pin@p45 { function = "input"; termination = "pull_down"; }; // DEFAULT STATE WAS INPUT NO PULL
+
+## Compute Module hardware / Wire peripherals / Examples / Attach an I2C RTC to Bank 1 pins
+With the following pull-up definitions:
+
+## Compute Module hardware / Wire peripherals / Examples / Attach an I2C RTC to Bank 1 pins
+Copy to Clipboard
+
+## Compute Module hardware / Wire peripherals / Examples / Attach an I2C RTC to Bank 1 pins
+pin@p44 { function = "i2c1"; termination = "pull_up"; }; // SDA1 pin@p45 { function = "i2c1"; termination = "pull_up"; }; // SCL1
+
+## Compute Module hardware / Wire peripherals / Examples / Attach an I2C RTC to Bank 1 pins
+We could use this dt-blob.dts with no changes, because the Linux Device Tree re-configures these pins during Linux kernel boot when the specific drivers load. However, if you configure dt-blob.dts, the GPIOs reach their final state as soon as possible during the GPU boot stage. In some cases, pins must be configured at GPU boot time so they are in a specific state when Linux drivers are loaded. For example, a reset line might need to be held in the correct orientation.
+
+## Compute Module hardware / Wire peripherals / Examples / Attach an I2C RTC to Bank 1 pins
+Run the following command to compile dt-blob.bin:
+
+## Compute Module hardware / Wire peripherals / Examples / Attach an I2C RTC to Bank 1 pins
+Copy to Clipboard
+
+## Compute Module hardware / Wire peripherals / Examples / Attach an I2C RTC to Bank 1 pins
+$ sudo dtc -I dts -O dtb -o /boot/firmware/dt-blob.bin /boot/firmware/minimal-cm-dt-blob.dts
+
+## Compute Module hardware / Wire peripherals / Examples / Attach an I2C RTC to Bank 1 pins
+Download example1-overlay.dts, copy it to the boot partition in /boot/firmware/, then compile it with the following command:
+
+## Compute Module hardware / Wire peripherals / Examples / Attach an I2C RTC to Bank 1 pins
+Copy to Clipboard
+
+## Compute Module hardware / Wire peripherals / Examples / Attach an I2C RTC to Bank 1 pins
+$ sudo dtc -@ -I dts -O dtb -o /boot/firmware/overlays/example1.dtbo /boot/firmware/example1-overlay.dts
+
+## Compute Module hardware / Wire peripherals / Examples / Attach an I2C RTC to Bank 1 pins
+The -@ flag compiles dts files with external references. It is usually necessary.
+
+## Compute Module hardware / Wire peripherals / Examples / Attach an I2C RTC to Bank 1 pins
+Add the following line to /boot/firmware/config.txt:
+
+## Compute Module hardware / Wire peripherals / Examples / Attach an I2C RTC to Bank 1 pins
+Copy to Clipboard
+
+## Compute Module hardware / Wire peripherals / Examples / Attach an I2C RTC to Bank 1 pins
+dtoverlay=example1
+
+## Compute Module hardware / Wire peripherals / Examples / Attach an I2C RTC to Bank 1 pins
+Finally, reboot with sudo reboot.
+
+## Compute Module hardware / Wire peripherals / Examples / Attach an I2C RTC to Bank 1 pins
+After reboot, you see an rtc0 entry in /dev. Run the following command to view the hardware clock time:
+
+## Compute Module hardware / Wire peripherals / Examples / Attach an I2C RTC to Bank 1 pins
+Copy to Clipboard
+
+## Compute Module hardware / Wire peripherals / Examples / Attach an I2C RTC to Bank 1 pins
+$ sudo hwclock
+
+## Compute Module hardware / Wire peripherals / Examples / Attach an ENC28J60 SPI Ethernet controller on Bank 0
+In this example, we use an overlay already defined in /boot/firmware/overlays to add an ENC28J60 SPI Ethernet controller to Bank 0. The Ethernet controller uses SPI pins CE0, MISO, MOSI and SCLK (GPIO8-11 respectively), GPIO25 for a falling edge interrupt, in addition to GND and 3.3V.
+
+## Compute Module hardware / Wire peripherals / Examples / Attach an ENC28J60 SPI Ethernet controller on Bank 0
+In this example, we won’t change dt-blob.bin. Instead, add the following line to /boot/firmware/config.txt:
+
+## Compute Module hardware / Wire peripherals / Examples / Attach an ENC28J60 SPI Ethernet controller on Bank 0
+Copy to Clipboard
+
+## Compute Module hardware / Wire peripherals / Examples / Attach an ENC28J60 SPI Ethernet controller on Bank 0
+dtoverlay=enc28j60
+
+## Compute Module hardware / Wire peripherals / Examples / Attach an ENC28J60 SPI Ethernet controller on Bank 0
+Reboot with sudo reboot.
+
+## Compute Module hardware / Wire peripherals / Examples / Attach an ENC28J60 SPI Ethernet controller on Bank 0
+If you now run ifconfig you should see an additional eth<n> entry for the ENC28J60 NIC. You should also have Ethernet connectivity. Run the following command to test your connectivity:
+
+## Compute Module hardware / Wire peripherals / Examples / Attach an ENC28J60 SPI Ethernet controller on Bank 0
+Copy to Clipboard
+
+## Compute Module hardware / Wire peripherals / Examples / Attach an ENC28J60 SPI Ethernet controller on Bank 0
+$ ping 8.8.8.8
+
+## Compute Module hardware / Wire peripherals / Examples / Attach an ENC28J60 SPI Ethernet controller on Bank 0
+Run the following command to show GPIO functions; GPIO8-11 should now provide ALT0 (SPI) functions:
+
+## Compute Module hardware / Wire peripherals / Examples / Attach an ENC28J60 SPI Ethernet controller on Bank 0
+Copy to Clipboard
+
+## Compute Module hardware / Wire peripherals / Examples / Attach an ENC28J60 SPI Ethernet controller on Bank 0
+$ pinctrl
+
+## Compute Module hardware / Attach a Camera Module
+The Compute Module has two CSI-2 camera interfaces: CAM1 and CAM0. This section explains how to connect one or two Raspberry Pi Cameras to a Compute Module using the CAM1 and CAM0 interfaces with a Compute Module I/O Board.
+
+## Compute Module hardware / Attach a Camera Module / Update your system
+Before configuring a camera, ensure that your Raspberry Pi firmware is up-to-date.:
+
+## Compute Module hardware / Attach a Camera Module / Update your system
+Copy to Clipboard
+
+## Compute Module hardware / Attach a Camera Module / Update your system
+$ sudo apt update $ sudo apt full-upgrade
+
+## Compute Module hardware / Attach a Camera Module / Connect one camera
+To connect a single camera to a Compute Module, complete the following steps:
+
+## Compute Module hardware / Attach a Camera Module / Connect one camera
+Disconnect the Compute Module from power.
+
+## Compute Module hardware / Attach a Camera Module / Connect one camera
+Connect the Camera Module to the CAM1 port using a RPI-CAMERA board or a Raspberry Pi Zero camera cable.
+
+## Compute Module hardware / Attach a Camera Module / Connect one camera
+(CM5 only): Fit two jumpers on J6 per the board’s written instructions.
+
+## Compute Module hardware / Attach a Camera Module / Connect one camera
+(CM1, CM3, CM3+, and CM4S only): Connect the following GPIO pins with jumper cables:
+
+## Compute Module hardware / Attach a Camera Module / Connect one camera
+0 to CD1_SDA
+
+## Compute Module hardware / Attach a Camera Module / Connect one camera
+1 to CD1_SCL
+
+## Compute Module hardware / Attach a Camera Module / Connect one camera
+2 to CAM1_I01
+
+## Compute Module hardware / Attach a Camera Module / Connect one camera
+3 to CAM1_I00
+
+## Compute Module hardware / Attach a Camera Module / Connect one camera
+Reconnect the Compute Module to power.
+
+## Compute Module hardware / Attach a Camera Module / Connect one camera
+Remove (or comment out with the prefix #) the following lines, if they exist, in /boot/firmware/config.txt:
+
+## Compute Module hardware / Attach a Camera Module / Connect one camera
+Copy to Clipboard
+
+## Compute Module hardware / Attach a Camera Module / Connect one camera
+camera_auto_detect=1
+
+## Compute Module hardware / Attach a Camera Module / Connect one camera
+Copy to Clipboard
+
+## Compute Module hardware / Attach a Camera Module / Connect one camera
+dtparam=i2c_arm=on
+
+## Compute Module hardware / Attach a Camera Module / Connect one camera
+(CM1, CM3, CM3+, and CM4S only): Add the following directive to /boot/firmware/config.txt to accommodate the swapped GPIO pin assignment on the I/O board:
+
+## Compute Module hardware / Attach a Camera Module / Connect one camera
+Copy to Clipboard
+
+## Compute Module hardware / Attach a Camera Module / Connect one camera
+dtoverlay=cm-swap-i2c0
+
+## Compute Module hardware / Attach a Camera Module / Connect one camera
+(CM1, CM3, CM3+, and CM4S only): Add the following directive to /boot/firmware/config.txt to assign GPIO 3 as the CAM1 regulator:
+
+## Compute Module hardware / Attach a Camera Module / Connect one camera
+Copy to Clipboard
+
+## Compute Module hardware / Attach a Camera Module / Connect one camera
+dtparam=cam1_reg
+
+## Compute Module hardware / Attach a Camera Module / Connect one camera
+Add the appropriate directive to /boot/firmware/config.txt to manually configure the driver for your camera model:
+
+## Compute Module hardware / Attach a Camera Module / Connect one camera
+camera model directive
+
+## Compute Module hardware / Attach a Camera Module / Connect one camera
+v1 camera
+
+## Compute Module hardware / Attach a Camera Module / Connect one camera
+dtoverlay=ov5647
+
+## Compute Module hardware / Attach a Camera Module / Connect one camera
+v2 camera
+
+## Compute Module hardware / Attach a Camera Module / Connect one camera
+dtoverlay=imx219
+
+## Compute Module hardware / Attach a Camera Module / Connect one camera
+v3 camera
+
+## Compute Module hardware / Attach a Camera Module / Connect one camera
+dtoverlay=imx708
+
+## Compute Module hardware / Attach a Camera Module / Connect one camera
+HQ camera
+
+## Compute Module hardware / Attach a Camera Module / Connect one camera
+dtoverlay=imx477
+
+## Compute Module hardware / Attach a Camera Module / Connect one camera
+GS camera
+
+## Compute Module hardware / Attach a Camera Module / Connect one camera
+dtoverlay=imx296
+
+## Compute Module hardware / Attach a Camera Module / Connect one camera
+Reboot your Compute Module with sudo reboot.
+
+## Compute Module hardware / Attach a Camera Module / Connect one camera
+Run the following command to check the list of detected cameras:
+
+## Compute Module hardware / Attach a Camera Module / Connect one camera
+Copy to Clipboard
+
+## Compute Module hardware / Attach a Camera Module / Connect one camera
+$ rpicam-hello --list
+
+## Compute Module hardware / Attach a Camera Module / Connect one camera
+You should see your camera model, referred to by the driver directive in the table above, in the output.
+
+## Compute Module hardware / Attach a Camera Module / Connect two cameras
+To connect two cameras to a Compute Module, complete the following steps:
+
+## Compute Module hardware / Attach a Camera Module / Connect two cameras
+Follow the single camera instructions above.
+
+## Compute Module hardware / Attach a Camera Module / Connect two cameras
+Disconnect the Compute Module from power.
+
+## Compute Module hardware / Attach a Camera Module / Connect two cameras
+Connect the Camera Module to the CAM0 port using a RPI-CAMERA board or a Raspberry Pi Zero camera cable.
+
+## Compute Module hardware / Attach a Camera Module / Connect two cameras
+(CM1, CM3, CM3+, and CM4S only): Connect the following GPIO pins with jumper cables:
+
+## Compute Module hardware / Attach a Camera Module / Connect two cameras
+28 to CD0_SDA
+
+## Compute Module hardware / Attach a Camera Module / Connect two cameras
+29 to CD0_SCL
+
+## Compute Module hardware / Attach a Camera Module / Connect two cameras
+30 to CAM0_I01
+
+## Compute Module hardware / Attach a Camera Module / Connect two cameras
+31 to CAM0_I00
+
+## Compute Module hardware / Attach a Camera Module / Connect two cameras
+(CM4): Connect the J6 GPIO pins with two vertical-orientation jumpers.
+
+## Compute Module hardware / Attach a Camera Module / Connect two cameras
+Reconnect the Compute Module to power.
+
+## Compute Module hardware / Attach a Camera Module / Connect two cameras
+(CM1, CM3, CM3+, and CM4S only): Add the following directive to /boot/firmware/config.txt to assign GPIO 31 as the CAM0 regulator:
+
+## Compute Module hardware / Attach a Camera Module / Connect two cameras
+Copy to Clipboard
+
+## Compute Module hardware / Attach a Camera Module / Connect two cameras
+dtparam=cam0_reg
+
+## Compute Module hardware / Attach a Camera Module / Connect two cameras
+Add the appropriate directive to /boot/firmware/config.txt to manually configure the driver for your camera model:
+
+## Compute Module hardware / Attach a Camera Module / Connect two cameras
+camera model directive
+
+## Compute Module hardware / Attach a Camera Module / Connect two cameras
+v1 camera
+
+## Compute Module hardware / Attach a Camera Module / Connect two cameras
+dtoverlay=ov5647,cam0
+
+## Compute Module hardware / Attach a Camera Module / Connect two cameras
+v2 camera
+
+## Compute Module hardware / Attach a Camera Module / Connect two cameras
+dtoverlay=imx219,cam0
+
+## Compute Module hardware / Attach a Camera Module / Connect two cameras
+v3 camera
+
+## Compute Module hardware / Attach a Camera Module / Connect two cameras
+dtoverlay=imx708,cam0
+
+## Compute Module hardware / Attach a Camera Module / Connect two cameras
+HQ camera
+
+## Compute Module hardware / Attach a Camera Module / Connect two cameras
+dtoverlay=imx477,cam0
+
+## Compute Module hardware / Attach a Camera Module / Connect two cameras
+GS camera
+
+## Compute Module hardware / Attach a Camera Module / Connect two cameras
+dtoverlay=imx296,cam0
+
+## Compute Module hardware / Attach a Camera Module / Connect two cameras
+Reboot your Compute Module with sudo reboot.
+
+## Compute Module hardware / Attach a Camera Module / Connect two cameras
+Run the following command to check the list of detected cameras:
+
+## Compute Module hardware / Attach a Camera Module / Connect two cameras
+Copy to Clipboard
+
+## Compute Module hardware / Attach a Camera Module / Connect two cameras
+$ rpicam-hello --list
+
+## Compute Module hardware / Attach a Camera Module / Connect two cameras
+You should see both camera models, referred to by the driver directives in the table above, in the output.
+
+## Compute Module hardware / Attach a Camera Module / Software
+Raspberry Pi OS includes the libcamera library to help you take images with your Raspberry Pi.
+
+## Compute Module hardware / Attach a Camera Module / Software / Take a picture
+Use the following command to immediately take a picture and save it to a file in PNG encoding using the MMDDhhmmss date format as a filename:
+
+## Compute Module hardware / Attach a Camera Module / Software / Take a picture
+Copy to Clipboard
+
+## Compute Module hardware / Attach a Camera Module / Software / Take a picture
+$ rpicam-still --datetime -e png
+
+## Compute Module hardware / Attach a Camera Module / Software / Take a picture
+Use the -t option to add a delay in milliseconds. Use the --width and --height options to specify a width and height for the image.
+
+## Compute Module hardware / Attach a Camera Module / Software / Take a video
+Use the following command to immediately start recording a ten-second long video and save it to a file with the h264 codec named video.h264:
+
+## Compute Module hardware / Attach a Camera Module / Software / Take a video
+Copy to Clipboard
+
+## Compute Module hardware / Attach a Camera Module / Software / Take a video
+$ rpicam-vid -t 10000 -o video.h264
+
+## Compute Module hardware / Attach a Camera Module / Software / Specify which camera to use
+By default, libcamera always uses the camera with index 0 in the --list-cameras list. To specify a camera option, get an index value for each camera from the following command:
+
+## Compute Module hardware / Attach a Camera Module / Software / Specify which camera to use
+Copy to Clipboard
+
+## Compute Module hardware / Attach a Camera Module / Software / Specify which camera to use
+$ rpicam-hello --list-cameras Available cameras ----------------- 0 : imx477 [4056x3040] (/base/soc/i2c0mux/i2c@1/imx477@1a) Modes: 'SRGGB10_CSI2P' : 1332x990 [120.05 fps - (696, 528)/2664x1980 crop] 'SRGGB12_CSI2P' : 2028x1080 [50.03 fps - (0, 440)/4056x2160 crop] 2028x1520 [40.01 fps - (0, 0)/4056x3040 crop] 4056x3040 [10.00 fps - (0, 0)/4056x3040 crop] 1 : imx708 [4608x2592] (/base/soc/i2c0mux/i2c@0/imx708@1a) Modes: 'SRGGB10_CSI2P' : 1536x864 [120.13 fps - (768, 432)/3072x1728 crop] 2304x1296 [56.03 fps - (0, 0)/4608x2592 crop] 4608x2592 [14.35 fps - (0, 0)/4608x2592 crop]
+
+## Compute Module hardware / Attach a Camera Module / Software / Specify which camera to use
+In the above output:
+
+## Compute Module hardware / Attach a Camera Module / Software / Specify which camera to use
+imx477 refers to a HQ camera with an index of 0
+
+## Compute Module hardware / Attach a Camera Module / Software / Specify which camera to use
+imx708 refers to a v3 camera with an index of 1
+
+## Compute Module hardware / Attach a Camera Module / Software / Specify which camera to use
+To use the HQ camera, pass its index (0) to the --camera libcamera option:
+
+## Compute Module hardware / Attach a Camera Module / Software / Specify which camera to use
+Copy to Clipboard
+
+## Compute Module hardware / Attach a Camera Module / Software / Specify which camera to use
+$ rpicam-hello --camera 0
+
+## Compute Module hardware / Attach a Camera Module / Software / Specify which camera to use
+To use the v3 camera, pass its index (1) to the --camera libcamera option:
+
+## Compute Module hardware / Attach a Camera Module / Software / Specify which camera to use
+Copy to Clipboard
+
+## Compute Module hardware / Attach a Camera Module / Software / Specify which camera to use
+$ rpicam-hello --camera 1
+
+## Compute Module hardware / Attach a Camera Module / I2C mapping of GPIO pins
+By default, the supplied camera drivers assume that CAM1 uses i2c-10 and CAM0 uses i2c-0. Compute module I/O boards map the following GPIO pins to i2c-10 and i2c-0:
+
+## Compute Module hardware / Attach a Camera Module / I2C mapping of GPIO pins
+I/O Board Model i2c-10 pins i2c-0 pins
+
+## Compute Module hardware / Attach a Camera Module / I2C mapping of GPIO pins
+CM4 I/O Board
+
+## Compute Module hardware / Attach a Camera Module / I2C mapping of GPIO pins
+GPIOs 44,45
+
+## Compute Module hardware / Attach a Camera Module / I2C mapping of GPIO pins
+GPIOs 0,1
+
+## Compute Module hardware / Attach a Camera Module / I2C mapping of GPIO pins
+CM1, CM3, CM3+, CM4S I/O Board
+
+## Compute Module hardware / Attach a Camera Module / I2C mapping of GPIO pins
+GPIOs 0,1
+
+## Compute Module hardware / Attach a Camera Module / I2C mapping of GPIO pins
+GPIOs 28,29
+
+## Compute Module hardware / Attach a Camera Module / I2C mapping of GPIO pins
+To connect a camera to the CM1, CM3, CM3+ and CM4S I/O Board, add the following directive to /boot/firmware/config.txt to accommodate the swapped pin assignment:
+
+## Compute Module hardware / Attach a Camera Module / I2C mapping of GPIO pins
+Copy to Clipboard
+
+## Compute Module hardware / Attach a Camera Module / I2C mapping of GPIO pins
+dtoverlay=cm-swap-i2c0
+
+## Compute Module hardware / Attach a Camera Module / I2C mapping of GPIO pins
+Alternative boards might use other pin assignments. Check the documentation for your board and use the following alternate overrides depending on your layout:
+
+## Compute Module hardware / Attach a Camera Module / I2C mapping of GPIO pins
+Swap Override
+
+## Compute Module hardware / Attach a Camera Module / I2C mapping of GPIO pins
+Use GPIOs 0,1 for i2c0
+
+## Compute Module hardware / Attach a Camera Module / I2C mapping of GPIO pins
+i2c0-gpio0
+
+## Compute Module hardware / Attach a Camera Module / I2C mapping of GPIO pins
+Use GPIOs 28,29 for i2c0 (default)
+
+## Compute Module hardware / Attach a Camera Module / I2C mapping of GPIO pins
+i2c0-gpio28
+
+## Compute Module hardware / Attach a Camera Module / I2C mapping of GPIO pins
+Use GPIOs 44&45 for i2c0
+
+## Compute Module hardware / Attach a Camera Module / I2C mapping of GPIO pins
+i2c0-gpio44
+
+## Compute Module hardware / Attach a Camera Module / I2C mapping of GPIO pins
+Use GPIOs 0&1 for i2c10 (default)
+
+## Compute Module hardware / Attach a Camera Module / I2C mapping of GPIO pins
+i2c10-gpio0
+
+## Compute Module hardware / Attach a Camera Module / I2C mapping of GPIO pins
+Use GPIOs 28&29 for i2c10
+
+## Compute Module hardware / Attach a Camera Module / I2C mapping of GPIO pins
+i2c10-gpio28
+
+## Compute Module hardware / Attach a Camera Module / I2C mapping of GPIO pins
+Use GPIOs 44&45 for i2c10
+
+## Compute Module hardware / Attach a Camera Module / I2C mapping of GPIO pins
+i2c10-gpio44
+
+## Compute Module hardware / Attach a Camera Module / I2C mapping of GPIO pins / GPIO pins for shutdown
+For camera shutdown, Device Tree uses the pins assigned by the cam1_reg and cam0_reg overlays.
+
+## Compute Module hardware / Attach a Camera Module / I2C mapping of GPIO pins / GPIO pins for shutdown
+The CM4 IO board provides a single GPIO pin for both aliases, so both cameras share the same regulator.
+
+## Compute Module hardware / Attach a Camera Module / I2C mapping of GPIO pins / GPIO pins for shutdown
+The CM1, CM3, CM3+, and CM4S I/O boards provides no GPIO pin for cam1_reg and cam0_reg, so the regulators are disabled on those boards. However, you can enable them with the following directives in /boot/firmware/config.txt:
+
+## Compute Module hardware / Attach a Camera Module / I2C mapping of GPIO pins / GPIO pins for shutdown
+dtparam=cam1_reg
+
+## Compute Module hardware / Attach a Camera Module / I2C mapping of GPIO pins / GPIO pins for shutdown
+dtparam=cam0_reg
+
+## Compute Module hardware / Attach a Camera Module / I2C mapping of GPIO pins / GPIO pins for shutdown
+To assign cam1_reg and cam0_reg to a specific pin on a custom board, use the following directives in /boot/firmware/config.txt:
+
+## Compute Module hardware / Attach a Camera Module / I2C mapping of GPIO pins / GPIO pins for shutdown
+dtparam=cam1_reg_gpio=<pin number>
+
+## Compute Module hardware / Attach a Camera Module / I2C mapping of GPIO pins / GPIO pins for shutdown
+dtparam=cam0_reg_gpio=<pin number>
+
+## Compute Module hardware / Attach a Camera Module / I2C mapping of GPIO pins / GPIO pins for shutdown
+For example, to use pin 42 as the regulator for CAM1, add the directive dtparam=cam1_reg_gpio=42 to /boot/firmware/config.txt.
+
+## Compute Module hardware / Attach a Camera Module / I2C mapping of GPIO pins / GPIO pins for shutdown
+These directives only work for GPIO pins connected directly to the SoC, not for expander GPIO pins.
+
+## Compute Module hardware / Attach a Touch Display LCD panel
+To connect to a Raspberry Pi Touch Display, see Touch Display.
+
+## Compute Module hardware / Attach a Touch Display LCD panel
+To connect to a Raspberry Pi Touch Display 2, see Touch Display 2.
+
+## Compute Module hardware / Specifications / Compute Module 5 datasheet
+To learn more about Compute Module 5 (CM5) and its corresponding IO Board, see the following documents:
+
+## Compute Module hardware / Specifications / Compute Module 5 datasheet
+CM5 datasheet
+
+## Compute Module hardware / Specifications / Compute Module 5 datasheet
+CM5 design files
+
+## Compute Module hardware / Specifications / Compute Module 5 IO Board datasheet
+Design data for the Compute Module 5 IO Board (CM5IO) can be found in its datasheet:
+
+## Compute Module hardware / Specifications / Compute Module 5 IO Board datasheet
+CM5IO datasheet
+
+## Compute Module hardware / Specifications / Compute Module 5 IO Board datasheet
+CM5IO design files
+
+## Compute Module hardware / Specifications / Compute Module 4 datasheet
+To learn more about Compute Module 4 (CM4) and its corresponding IO Board, see the following documents:
+
+## Compute Module hardware / Specifications / Compute Module 4 datasheet
+CM4 datasheet
+
+## Compute Module hardware / Specifications / Compute Module 4 datasheet / Configure the Compute Module 4
+Configure the Compute Module 4
+
+## Compute Module hardware / Specifications / Compute Module 4 datasheet / Configure the Compute Module 4
+The Compute Module 4 is available in a number of different hardware configurations. Some use cases disable certain features that aren’t required.
+
+## Compute Module hardware / Specifications / Compute Module 4 datasheet / Configure the Compute Module 4
+This document describes how to disable various hardware and software interfaces.
+
+## Compute Module hardware / Specifications / Compute Module 4 IO Board datasheet
+Design data for the Compute Module 4 IO Board (CM4IO) can be found in its datasheet:
+
+## Compute Module hardware / Specifications / Compute Module 4 IO Board datasheet
+CM4IO datasheet
+
+## Compute Module hardware / Specifications / Compute Module 4 IO Board datasheet
+We also provide a KiCad PCB design set for the CM4 IO Board:
+
+## Compute Module hardware / Specifications / Compute Module 4 IO Board datasheet
+CM4IO KiCad files
+
+## Compute Module hardware / Specifications / Compute Module 4S datasheet
+Compute Module 4S (CM4S) offers the internals of CM4 in the DDR2-SODIMM form factor of CM1, CM3, and CM3+. To learn more about CM4S, see the following documents:
+
+## Compute Module hardware / Specifications / Compute Module 4S datasheet
+CM4S datasheet
+
+## Compute Module hardware / Specifications / Compute Module 3+ datasheet
+Compute Module 3+ (CM3+) is a supported product with an end-of-life (EOL) date no earlier than January 2028. To learn more about CM3+ and its corresponding IO Board, see the following documents:
+
+## Compute Module hardware / Specifications / Compute Module 3+ datasheet
+CM3+ datasheet
+
+## Compute Module hardware / Specifications / Compute Module 1 and Compute Module 3 datasheet
+Raspberry Pi Compute Module 1 (CM1) and Compute Module 3 (CM3) are supported products with an end-of-life (EOL) date no earlier than January 2026. To learn more about CM1 and CM3, see the following documents:
+
+## Compute Module hardware / Specifications / Compute Module 1 and Compute Module 3 datasheet
+CM1 and CM3 datasheet
+
+## Compute Module hardware / Specifications / Compute Module 1 and Compute Module 3 datasheet
+Schematics for CM1
+
+## Compute Module hardware / Specifications / Compute Module 1 and Compute Module 3 datasheet
+Schematics for CM3
+
+## Compute Module hardware / Specifications / Compute Module 1 and Compute Module 3 datasheet / Transition from Compute Module 1 or Compute Module 3 to Compute Module 4
+Transition from Compute Module 1 or Compute Module 3 to Compute Module 4
+
+## Compute Module hardware / Specifications / Compute Module 1 and Compute Module 3 datasheet / Transition from Compute Module 1 or Compute Module 3 to Compute Module 4
+This white paper helps developers migrate from Compute Module 1 or Compute Module 3 to Compute Module 4.
+
+## Compute Module hardware / Specifications / Compute Module IO Board schematics
+The Compute Module IO Board (CMIO) provides a variety of interfaces for CM1, CM3, CM3+, and CM4S. The Compute Module IO Board comes in two variants: Version 1 and Version 3. Version 1 is only compatible with CM1. Version 3 is compatible with CM1, CM3, CM3+, and CM4S. Compute Module IO Board Version 3 is sometimes written as the shorthand CMIO3. To learn more about CMIO1 and CMIO3, see the following documents:
+
+## Compute Module hardware / Specifications / Compute Module IO Board schematics
+Schematics for CMIO
+
+## Compute Module hardware / Specifications / Compute Module IO Board schematics
+Design documents for CMIO Version 1.2 (CMIO/CMIO1)
+
+## Compute Module hardware / Specifications / Compute Module IO Board schematics
+Design documents for CMIO Version 3.0 (CMIO3)
+
+## Compute Module hardware / Specifications / Compute Module Camera/Display Adapter Board schematics
+The Compute Module Camera/Display Adapter Board (CMCDA) provides camera and display interfaces for Compute Modules. To learn more about the CMCDA, see the following documents:
+
+## Compute Module hardware / Specifications / Compute Module Camera/Display Adapter Board schematics
+Schematics for the CMCDA
+
+## Compute Module hardware / Specifications / Compute Module Camera/Display Adapter Board schematics
+Design documents for CMCDA Version 1.1
+
+## Compute Module hardware / Specifications / Under-voltage detection
+The following schematic describes an under-voltage detection circuit, as used in older models of Raspberry Pi:

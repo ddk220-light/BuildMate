@@ -1,0 +1,417 @@
+Web research extraction (partial page), captured 2026-09-07. This is not a complete HTML snapshot.
+Camera software - Raspberry Pi Documentation (https://www.raspberrypi.com/documentation/computers/camera_software.html)
+ [wordlim: 200] Crawled: today; Content type: text/html; Source: open({"ref_id":"https://www.raspberrypi.com/documentation/computers/camera_software.html","lineno":23}); Total lines: 2863
+L0: [Input]
+L1: 
+L2: We use some essential cookies to make our website work.
+L3: 
+L4: We use optional cookies, as detailed in our  , to remember your settings and understand how you use our website.
+L5: 
+L6: [Button: Accept optional cookies ] [Button: Reject optional cookies ]
+L7: 
+L8: [Input]
+L9: 
+L10:   *  L11:   *  L12: 
+L13:   *  L14:   *  L15:   *  L16:   *  L17:   *  L18:   *  L19:   *  L20: ##  L21: 
+L22: or Ask a question Ask
+L23: # Camera software
+L24: 
+L25: This documentation describes how to use supported camera modules with our software tools. All Raspberry Pi cameras can record high-resolution photographs and full HD 1080p video (or better) with our software tools.
+L26: 
+L27: Raspberry Pi produces several official camera modules, including:
+L28: 
+L29:   * the original 5-megapixel Camera Module 1 (discontinued)
+L30: 
+L31:   * the 8-megapixel  , with or without an infrared filter
+L32:   * the 12-megapixel  , with both standard and wide lenses, with or without an infrared filter
+L33: 
+L34:   * the 12-megapixel  with CS and M12 mount variants for use with external lenses
+L35: 
+L36:   * the 1.6-megapixel  for fast motion photography
+L37: 
+L38:   * the 12-megapixel  uses the Sony IMX500 imaging sensor to provide low-latency, high-performance AI capabilities to any camera application
+L39: For more information about camera hardware, see the  .
+L40: 
+L41: First,  . Then, follow the guides in this section to put your camera module to use.
+L42: Warning  | This guide no longer covers the legacy camera stack which was available in Bullseye and earlier Raspberry Pi OS releases. The legacy camera stack, using applications like `raspivid`, `raspistill` and the original `Picamera` (not `Picamera2`) Python library, has been deprecated for many years, and is now unsupported.
+L43: If you are using the legacy camera stack, it will only have support for the Camera Module 1, Camera Module 2 and the High Quality Camera, and will never support any newer camera modules. Nothing in this document is applicable to the legacy camera stack.
+L44: ## `rpicam-apps`
+L45: 
+L46: Edit this  L47: 
+L48: Note  | From Raspberry Pi OS Bookworm onwards, the camera capture applications are named `rpicam-*`.
+L49: 
+L50: Raspberry Pi supplies a small set of example `rpicam-apps`. These CLI applications, built on top of `libcamera`, capture images and video from a camera.
+L51: 
+L52: These applications include:
+L53: 
+L54:   * `rpicam-hello`: A "hello world"-equivalent for cameras, which starts a camera preview stream and displays it on the screen.
+L55:   * `rpicam-jpeg`: Runs a preview window, then captures high-resolution still images.
+L56: 
+L57:   * `rpicam-still`: Emulates many of the features of the original `raspistill` application.
+L58: 
+L59:   * `rpicam-vid`: Captures video.
+L60: 
+L61:   * `rpicam-raw`: Captures raw (unprocessed Bayer) frames directly from the sensor.
+L62: 
+L63:   * `rpicam-detect`: Not built by default, but users can build it if they have TensorFlow Lite installed on their Raspberry Pi. Captures JPEG images when certain objects are detected.
+L64: Raspberry Pi OS includes the five basic `rpicam-apps`, so you can record images and videos using a camera even on a fresh Raspberry Pi OS installation.
+L65: 
+L66: You can create your own `rpicam`-based applications with custom functionality to suit your own requirements. The  is freely available under a BSD-2-Clause licence.
+L67: ### `libcamera`
+L68: 
+L69: `libcamera` is an open-source software library aimed at supporting camera systems directly from the Linux operating system on Arm processors. Proprietary code running on the Broadcom GPU is minimised. For more information about `libcamera` see the  .
+L70: `libcamera` provides a C++ API that configures the camera, then allows applications to request image frames. These image buffers reside in system memory and can be passed directly to still image encoders (such as JPEG) or to video encoders (such as H.264). `libcamera` doesn’t encode or display images itself: that that functionality, use `rpicam-apps`.
+L71: You can find the source code in the  . The Raspberry Pi OS distribution uses a  to control updates.
+L72: Underneath the `libcamera` core, we provide a custom pipeline handler. `libcamera` uses this layer to drive the sensor and image signal processor (ISP) on the Raspberry Pi. `libcamera` contains a collection of image-processing algorithms (IPAs) including auto exposure/gain control (AEC/AGC), auto white balance (AWB), and auto lens-shading correction (ALSC).
+L73: 
+L74: The Raspberry Pi implementation of `libcamera` supports the following cameras:
+L75: 
+L76:   * Official cameras:
+L77: 
+L78:     * OV5647 (V1)
+L79: 
+L80:     * IMX219 (V2)
+L81:     * IMX708 (V3)
+L82: 
+L83:     * IMX477 (HQ)
+L84: 
+L85:     * IMX500 (AI)
+L86: 
+L87:     * IMX296 (GS)
+L88: 
+L89:   * Third-party sensors:
+L90: 
+L91:     * IMX290
+L92: 
+L93:     * IMX327
+L94: 
+L95:     * IMX378
+L96: 
+L97:     * IMX519
+L98: 
+L99:     * OV9281
+L100: 
+L101:     * VD55G1
+L102: 
+L103:     * VD55G4
+L104: 
+L105:     * VD56G3
+L106: 
+L107:     * VD65G4
+L108: 
+L109:     * VD66GY
+L110: 
+L111: To extend support to a new sensor,  .
+L112: ### `rpicam-hello`
+L113: 
+L114: Edit this  L115: 
+L116: `rpicam-hello` briefly displays a preview window containing the video feed from a connected camera. To use `rpicam-hello` to display a preview window for five seconds, run the following command in a terminal:
+L117: 
+L118:     `$ rpicam-hello`
+L119: 
+L120: You can pass an optional duration (in milliseconds) with the  option. A value of `0` runs the preview indefinitely:
+L121: 
+L122:     `$ rpicam-hello --timeout 0`
+L123: Use `Ctrl+C` in the terminal or the close button on the preview window to stop `rpicam-hello`.
+L124: #### Display an image sensor preview
+L125: 
+L126: Most of the `rpicam-apps` display a preview image in a window. If there is no active desktop environment, the preview draws directly to the display using the Linux Direct Rendering Manager (DRM). Otherwise, `rpicam-apps` attempt to use the desktop environment. Both paths use zero-copy GPU buffer sharing: as a result, X forwarding is not supported.
+L127: If you run the X window server and want to use X forwarding, pass the  flag to render the preview window in a  window. The Qt preview window uses more resources than the alternatives.
+L128: 
+L129: Note  | Older systems using Gtk2 might, when linked with OpenCV, produce `Glib-GObject` errors and fail to show the Qt preview window. In this case edit the file `/etc/xdg/qt5ct/qt5ct.conf` as root and replace the line containing `style=gtk2` with `style=gtk3`.
+L130: To suppress the preview window entirely, pass the  flag:
+L131: 
+L132:     `$ rpicam-hello -n`
+L133: 
+L134: The  option displays image information on the window title bar using `%` directives. For example, the following command displays the current red and blue gain values:
+L135: 
+L136:     `$ rpicam-hello --info-text "red gain %rg, blue gain %bg"`
+L137: 
+L138: For a full list of directives, see the  .
+L139: ### `rpicam-jpeg`
+L140: 
+L141: Edit this  L142: 
+L143: `rpicam-jpeg` helps you capture images on Raspberry Pi devices.
+L144: 
+L145: To capture a full resolution JPEG image and save it to a file named `test.jpg`, run the following command:
+L146: 
+L147:     `$ rpicam-jpeg --output test.jpg`
+L148: 
+L149: You should see a preview window for five seconds. Then, `rpicam-jpeg` captures a full resolution JPEG image and saves it.
+L150: Use the  option to alter display time of the preview window. The  options change the resolution of the saved image. For example, the following command displays the preview window for 2 seconds, then captures and saves an image with a resolution of 640×480 pixels:
+L151: 
+L152:     `$ rpicam-jpeg --output test.jpg --timeout 2000 --width 640 --height 480`
+L153: ### `rpicam-still`
+L154: 
+L155: Edit this  L156: 
+L157: `rpicam-still`, like `rpicam-jpeg`, helps you capture images on Raspberry Pi devices. Unlike `rpicam-jpeg`, `rpicam-still` supports many options provided in the legacy `raspistill` application.
+L158: 
+L159: To capture a full resolution JPEG image and save it to a file named `test.jpg`, run the following command:
+L160: 
+L161:     `$ rpicam-still --output test.jpg`
+L162: #### Encoders
+L163: 
+L164: `rpicam-still` can save images in multiple formats, including `png`, `bmp`, and both RGB and YUV binary pixel dumps. To read these binary dumps, any application reading the files must understand the pixel arrangement.
+L165: 
+L166: Use the  option to specify an output format. The file name passed to  has no impact on the output file type.
+L167: To capture a full resolution PNG image and save it to a file named `test.png`, run the following command:
+L168: 
+L169:     `$ rpicam-still --encoding png --output test.png`
+L170: 
+L171: For more information about specifying an image format, see the  .
+L172: #### Capture raw images
+L173: 
+L174: Raw images are the images produced directly by the image sensor, before any processing is applied to them either by the Image Signal Processor (ISP) or CPU. Colour image sensors usually use the Bayer format. Use the  option to capture raw images.
+L175: 
+L176: To capture an image, save it to a file named `test.jpg`, and also save a raw version of the image to a file named `test.dng`, run the following command:
+L177: 
+L178:     `$ rpicam-still --raw --output test.jpg`
+L179: `rpicam-still` saves raw images in the DNG (Adobe Digital Negative) format. To determine the filename of the raw images, `rpicam-still` uses the same name as the output file, with the extension changed to `.dng`. To work with DNG images, use an application like  or  .
+L180: DNG files contain metadata about the image capture, including black levels, white balance information and the colour matrix used by the ISP to produce the JPEG. Use  to view DNG metadata. The following output shows typical metadata stored in a raw image captured by a Raspberry Pi using the HQ camera:
+L181: 
+L182:     File Name                       : test.dng
+L183:     Directory                       : .
+L184:     File Size                       : 24 MB
+L185:     File Modification Date/Time     : 2021:08:17 16:36:18+01:00
+L186:     File Access Date/Time           : 2021:08:17 16:36:18+01:00
+L187:     File Inode Change Date/Time     : 2021:08:17 16:36:18+01:00
+L188:     File Permissions                : rw-r--r--
+L189:     File Type                       : DNG
+L190:     File Type Extension             : dng
+L191:     MIME Type                       : image/x-adobe-dng
+L192:     Exif Byte Order                 : Little-endian (Intel, II)
+L193:     Make                            : Raspberry Pi
+L194:     Camera Model Name               : /base/soc/i2c0mux/i2c@1/imx477@1a
+L195:     Orientation                     : Horizontal (normal)
+L196:     Software                        : rpicam-still
+L197:     Subfile Type                    : Full-resolution Image
+L198:     Image Width                     : 4056
+L199:     Image Height                    : 3040
+L200:     Bits Per Sample                 : 16
+L201:     Compression                     : Uncompressed
+L202:     Photometric Interpretation      : Color Filter Array
+L203:     Samples Per Pixel               : 1
+L204:     Planar Configuration            : Chunky
+L205:     CFA Repeat Pattern Dim          : 2 2
+L206:     CFA Pattern 2                   : 2 1 1 0
+L207:     Black Level Repeat Dim          : 2 2
+L208:     Black Level                     : 256 256 256 256
+L209:     White Level                     : 4095
+L210:     DNG Version                     : 1.1.0.0
+L211:     DNG Backward Version            : 1.0.0.0
+L212:     Unique Camera Model             : /base/soc/i2c0mux/i2c@1/imx477@1a
+L213:     Color Matrix 1                  : 0.8545269369 -0.2382823821 -0.09044229197 -0.1890484985 1.063961506 0.1062747385 -0.01334283455 0.1440163847 0.2593136724
+L214:     As Shot Neutral                 : 0.4754476844 1 0.413686484
+L215:     Calibration Illuminant 1        : D65
+L216:     Strip Offsets                   : 0
+L217:     Strip Byte Counts               : 0
+L218:     Exposure Time                   : 1/20
+L219:     ISO                             : 400
+L220:     CFA Pattern                     : [Blue,Green][Green,Red]
+L221:     Image Size                      : 4056x3040
+L222:     Megapixels                      : 12.3
+L223:     Shutter Speed                   : 1/20
+L224: To find the analogue gain, divide the ISO number by 100. The Auto White Balance (AWB) algorithm determines a single calibrated illuminant, which is always labelled `D65`.
+L225: #### Capture long exposures
+L226: 
+L227: To capture very long exposure images, disable the Automatic Exposure/Gain Control (AEC/AGC) and Auto White Balance (AWB). These algorithms will otherwise force the user to wait for a number of frames while they converge.
+L228: 
+L229: To disable these algorithms, supply explicit values for gain and AWB. Because long exposures take plenty of time already, it often makes sense to skip the preview phase entirely with the  option.
+L230: To perform a 100 second exposure capture, run the following command:
+L231: 
+L232:     `$ rpicam-still -o long_exposure.jpg --shutter 100000000 --gain 1 --awbgains 1,1 --immediate`
+L233: 
+L234: To find the maximum exposure times of official Raspberry Pi cameras, see  .
+L235: #### Create a time lapse video
+L236: 
+L237: To create a time lapse video, capture a still image at a regular interval, such as once a minute, then use an application to stitch the pictures together into a video.
+L238: 
+L239:   * `rpicam-still` time lapse mode
+L240: 
+L241:   * `cron`
+L242: 
+L243: To use the built-in time lapse mode of `rpicam-still`, use the  option. This option accepts a value representing the period of time you want your Raspberry Pi to wait between captures, in milliseconds.
+L244: First, create a directory where you can store your time lapse photos:
+L245: 
+L246:     `$ mkdir timelapse`
+L247: 
+L248: Run the following command to create a time lapse over 30 seconds, recording a photo every two seconds, saving output into `image0000.jpg` through `image0013.jpg`:
+L249: 
+L250:     `$ rpicam-still --timeout 30000 --timelapse 2000 -o timelapse/image%04d.jpg`
+L251: You can also automate time lapses with `cron`. First, create the script, named `timelapse.sh` containing the following commands. Replace the `<username>` placeholder with the name of your user account on your Raspberry Pi:
+L252: 
+L253:     `#!/bin/bash
+L254:     DATE=$(date +"%Y-%m-%d_%H%M")
+L255:     rpicam-still -o /home/<username>/timelapse/$DATE.jpg`
+L256: 
+L257: Then, make the script executable:
+L258: 
+L259:     `$ chmod +x timelapse.sh`
+L260: Create the `timelapse` directory into which you’ll save time lapse pictures:
+L261: 
+L262:     `$ mkdir timelapse`
+L263: 
+L264: Open your crontab for editing:
+L265: 
+L266:     `$ crontab -e`
+L267: 
+L268: When you have the file open in an editor, add the following line to schedule an image capture every minute, replacing the `<username>` placeholder with the username of your primary user account:
+L269: 
+L270:     * * * * * /home/<username>/timelapse.sh 2>&1
+L271: 
+L272: Save and exit, and you should see this message:
+L273: 
+L274:     crontab: installing new crontab
+L275: To stop recording images for the time lapse, run `crontab -e` again and remove the above line from your crontab.
+L276: ##### Stitch images together
+L277: 
+L278: When you have a series of time lapse photos, you probably want to combine them into a video. Use `ffmpeg` to do this on a Raspberry Pi.
+L279: 
+L280: First, install `ffmpeg`:
+L281: 
+L282:     `$ sudo apt install ffmpeg`
+L283: 
+L284: Run the following command from the directory that contains the `timelapse` directory to convert your JPEG files into an mp4 video:
+L285: 
+L286:     `$ ffmpeg -r 10 -f image2 -pattern_type glob -i 'timelapse/*.jpg' -s 1280x720 -vcodec libx264 timelapse.mp4`
+L287: The command above uses the following parameters:
+L288: 
+L289:   * `-r 10`: sets the frame rate (Hz value) to ten frames per second in the output video
+L290: 
+L291:   * `-f image2`: sets `ffmpeg` to read from a list of image files specified by a pattern
+L292: 
+L293:   * `-pattern_type glob`: use wildcard patterns (globbing) to interpret filename input with `-i`
+L294: 
+L295:   * `-i 'timelapse/*.jpg'`: specifies input files to match JPG files in the `timelapse` directory
+L296: 
+L297:   * `-s 1280x720`: scales to 720p
+L298:   * `-vcodec libx264` use the software x264 encoder.
+L299: 
+L300:   * `timelapse.mp4` The name of the output video file.
+L301: 
+L302: For more information about `ffmpeg` options, run `ffmpeg --help` in a terminal.
+L303: ### `rpicam-vid`
+L304: 
+L305: Edit this  L306: 
+L307: `rpicam-vid` helps you capture video on Raspberry Pi devices. `rpicam-vid` displays a preview window and writes an encoded bitstream to the specified output. This produces an unpackaged video bitstream that is not wrapped in any kind of container (such as an mp4 file) format.
+L308: 
+L309: Note  | When available, `rpicam-vid` uses hardware H.264 encoding.
+L310: For example, the following command writes a ten-second video to a file named `test.h264`:
+L311: 
+L312:     `$ rpicam-vid -t 10s -o test.h264`
+L313: 
+L314: You can play the resulting file with ffplay and other video players:
+L315: 
+L316:     `$ ffplay test.h264`
+L317: Warning  | Older versions of VLC were able to play H.264 files correctly, but recent versions don’t – displaying only a few, or possibly garbled, frames. Either use a different media player, or save your files in a more widely supported container format – such as MP4 (see below).
+L318: 
+L319: On Raspberry Pi 5, you can output to the MP4 container format directly by specifying the `mp4` file extension for your output file:
+L320: 
+L321:     `$ rpicam-vid  -t 10s -o test.mp4`
+L322: On Raspberry Pi 4, or earlier devices, you can save MP4 files using:
+L323: 
+L324:     `$ rpicam-vid -t 10s --codec libav -o test.mp4`
+L325: #### Encoders
+L326: 
+L327: `rpicam-vid` supports motion JPEG as well as both uncompressed and unformatted YUV420:
+L328: 
+L329:     `$ rpicam-vid -t 10000 --codec mjpeg -o test.mjpeg`
+L330: 
+L331:     `$ rpicam-vid -t 10000 --codec yuv420 -o test.data`
+L332: 
+L333: The  option determines the output format, not the extension of the output file.
+L334: The  option breaks output files up into chunks of the segment size (given in milliseconds). This is handy for breaking a motion JPEG stream up into individual JPEG files by specifying very short (1 millisecond) segments. For example, the following command combines segments of 1 millisecond with a counter in the output file name to generate a new filename for each segment:
+L335: 
+L336:     `$ rpicam-vid -t 10000 --codec mjpeg --segment 1 -o test%05d.jpeg`
+L337: #### Capture high framerate video
+L338: 
+L339: To minimise frame drops for high framerate (> 60fps) video, try the following configuration tweaks:
+L340: 
+L341:   * Set the  to 4.2 with `--level 4.2`.
+L342: 
+L343:   * Disable software colour denoise processing by setting the  option to `cdn_off`.
+L344: 
+L345:   * Disable the display window with  to free up some additional CPU cycles.
+L346:   * Set `force_turbo=1` in  to ensure that the CPU clock does not throttle during video capture. For more information, see  .
+L347: 
+L348:   * Adjust the ISP output resolution with `--width 1280 --height 720` or something even lower to achieve your framerate target.
+L349:   * On Raspberry Pi 4, you can overclock the GPU to improve performance by adding `gpu_freq=550` or higher in `/boot/firmware/config.txt`. See  for further details.
+L350: 
+L351: The following command demonstrates how you might achieve 1280×720 120fps video:
+L352: 
+L353:     `$ rpicam-vid --level 4.2 --framerate 120 --width 1280 --height 720 --save-pts timestamp.pts -o video.264 -t 10000 --denoise cdn_off -n`
+L354: #### `libav` integration with `rpicam-vid`
+L355: 
+L356: `rpicam-vid` can use the `ffmpeg`/`libav` codec backend to encode audio and video streams. You can either save these streams to a file or stream them over the network. `libav` uses hardware H.264 video encoding when present.
+L357: 
+L358: To enable the `libav` backend, pass `libav` to the  option:
+L359: 
+L360:     `$ rpicam-vid --codec libav --libav-format avi --libav-audio --output example.avi`
+L361: #### Low latency video with Raspberry Pi 5
+L362: 
+L363: Raspberry Pi 5 uses software video encoders. These generally output frames with a longer latency than the old hardware encoders, and this can sometimes be an issue for real-time streaming applications.
+L364: 
+L365: In this case, add the option `--low-latency` to the `rpicam-vid` command. This will alter certain encoder options to output the encoded frame more quickly.
+L366: The downside is that coding efficiency is (slightly) less good, and that the processor’s multiple cores might be used (slightly) less efficiently. The maximum framerate that can be encoded might be slightly reduced (though it will still easily achieve 1080p30).
+L367: ### `rpicam-raw`
+L368: 
+L369: Edit this  L370: 
+L371: `rpicam-raw` records video as raw Bayer frames directly from the sensor. It does not show a preview window. To record a two second raw clip to a file named `test.raw`, run the following command:
+L372: 
+L373:     `$ rpicam-raw -t 2000 -o test.raw`
+L374: `rpicam-raw` outputs raw frames with no formatting information at all, one directly after another. The application prints the pixel format and image dimensions to the terminal window to help the user interpret the pixel data.
+L375: By default, `rpicam-raw` outputs raw frames in a single, potentially very large, file. Use the  option to direct each raw frame to a separate file, using the `%05d`  to make each frame filename unique:
+L376: 
+L377:     `$ rpicam-raw -t 2000 --segment 1 -o test%05d.raw`
+L378: With a fast storage device, `rpicam-raw` can write 18 MB 12-megapixel HQ camera frames to disk at 10fps. `rpicam-raw` has no capability to format output frames as DNG files; for that functionality, use  . Use the  option at a level beneath 10 to avoid dropping frames:
+L379: 
+L380:     `$ rpicam-raw -t 5000 --width 4056 --height 3040 -o test.raw --framerate 8`
+L381: 
+L382: For more information on the raw formats, see the  .
+L383: ### `rpicam-detect`
+L384: 
+L385: Edit this  L386: 
+L387: Note  | Raspberry Pi OS does not include `rpicam-detect`. However, you can build `rpicam-detect` if you have  . For more information, see the  . Don’t forget to pass `-Denable_tflite=enabled` when you run `meson`.
+L388: `rpicam-detect` displays a preview window and monitors the contents using a Google MobileNet v1 SSD (Single Shot Detector) neural network trained to identify about 80 classes of objects using the Coco dataset. `rpicam-detect` recognises people, cars, cats and many other objects.
+L389: 
+L390: Whenever `rpicam-detect` detects a target object, it captures a full-resolution JPEG. Then it returns to monitoring preview mode.
+L391: See the  section for general information on model usage. For example, you might spy secretly on your cats while you are away with:
+L392: 
+L393:     `$ rpicam-detect -t 0 -o cat%04d.jpg --lores-width 400 --lores-height 300 --post-process-file object_detect_tf.json --object cat`
+L394: ### Configuration
+L395: 
+L396: Edit this  L397: 
+L398: Most use cases work automatically with no need to alter the camera configuration. However, some common use cases do require configuration tweaks, including:
+L399: 
+L400:   * Third-party cameras (For any necessary configuration changes, see the manufacturer’s instructions.)
+L401: 
+L402:   * Using a non-standard driver or overlay with an official Raspberry Pi camera
+L403: 
+L404: Raspberry Pi OS recognises the following overlays in `/boot/firmware/config.txt`.
+L405: Camera Module  | In `/boot/firmware/config.txt`
+L406: --- | ---
+L407: V1 camera (OV5647)  | `dtoverlay=ov5647`
+L408: V2 camera (IMX219)  | `dtoverlay=imx219`
+L409: HQ camera (IMX477)  | `dtoverlay=imx477`
+L410: GS camera (IMX296)  | `dtoverlay=imx296`
+L411: Camera Module 3 (IMX708)  | `dtoverlay=imx708`
+L412: IMX290 and IMX327  | `dtoverlay=imx290,clock-frequency=74250000` or `dtoverlay=imx290,clock-frequency=37125000` (both modules share the imx290 kernel driver; refer to instructions from the module vendor for the correct frequency)
+L413: IMX378  | `dtoverlay=imx378`
+L414: OV9281  | `dtoverlay=ov9281`
+L415: To use one of these overlays, you must disable automatic camera detection. To disable automatic detection, set `camera_auto_detect=0` in `/boot/firmware/config.txt`. If `config.txt` already contains a line assigning an `camera_auto_detect` value, change the value to `0`. Reboot your Raspberry Pi with `sudo reboot` to load your changes.
+L416: If your Raspberry Pi has two camera connectors (Raspberry Pi 5 or one of the Compute Modules, for example), then you can specify the use of camera connector 0 by adding `,cam0` to the `dtoverlay` that you used from the table above. If you do not add this, it will default to checking camera connector 1. Note that for official Raspberry Pi camera modules connected to SBCs (not Compute Modules), auto-detection will correctly identify all the cameras connected to your device.
+L417: #### Tweak camera behaviour with tuning files
+L418: 
+L419: The Raspberry Pi `libcamera` implementation includes a tuning file for each camera. This file controls algorithms and hardware to produce the best image quality. `libcamera` can only determine the sensor in use, not the module. As a result, some modules require a tuning file override. Use the  option to specify an override. You can also copy and alter existing tuning files to customise camera behaviour.
+L420: For example, the no-IR-filter (NoIR) versions of sensors use Auto White Balance (AWB) settings different from the standard versions. On a Raspberry Pi 5 or later, you can specify the the NoIR tuning file for the IMX219 sensor with the following command:
+L421: 
+L422:     `$ rpicam-hello --tuning-file /usr/share/libcamera/ipa/rpi/pisp/imx219_noir.json`
+L423: Note  | Raspberry Pi models prior to Raspberry Pi 5 use different tuning files. On those devices, use the files stored in `/usr/share/libcamera/ipa/rpi/vc4/` instead.
+L424: 
+L425: `libcamera` maintains tuning files for a number of cameras, including third-party models. For instance, you can find the tuning file for the Soho Enterprises SE327M12 in `se327m12.json`.
+L426: ### Use multiple cameras
+L427: 
+L428: Edit this  L429: 
+L430: `rpicam-apps` has basic support for multiple cameras. You can attach multiple cameras to a Raspberry Pi in the following ways:
+L431: 
+

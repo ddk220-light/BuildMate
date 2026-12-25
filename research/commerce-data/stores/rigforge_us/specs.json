@@ -1,0 +1,297 @@
+{
+  "rf-cpu-1": {
+    "pack_qty": 1,
+    "prep_days": 0,
+    "export_flags": [],
+    "product_type": "cpu",
+    "socket": "AM5",
+    "tdp_w": 65,
+    "role": "primary",
+    "summary": "Value AM5 6-core gaming CPU (65W TDP)"
+  },
+  "rf-cpu-2": {
+    "pack_qty": 1,
+    "prep_days": 0,
+    "export_flags": [],
+    "product_type": "cpu",
+    "socket": "AM5",
+    "tdp_w": 120,
+    "role": "primary",
+    "summary": "Top AM5 gaming CPU with 3D V-Cache (120W TDP)"
+  },
+  "rf-cpu-3": {
+    "pack_qty": 1,
+    "prep_days": 0,
+    "export_flags": [],
+    "product_type": "cpu",
+    "socket": "AM5",
+    "tdp_w": 65,
+    "role": "primary",
+    "summary": "Quiet 12-core AM5 workstation CPU (65W TDP)"
+  },
+  "rf-cpu-4": {
+    "pack_qty": 1,
+    "prep_days": 0,
+    "export_flags": [],
+    "product_type": "cpu",
+    "socket": "LGA1700",
+    "tdp_w": 65,
+    "role": "primary",
+    "summary": "Affordable LGA1700 10-core gaming CPU (65W)"
+  },
+  "rf-cpu-5": {
+    "pack_qty": 1,
+    "prep_days": 0,
+    "export_flags": [],
+    "product_type": "cpu",
+    "socket": "LGA1700",
+    "tdp_w": 125,
+    "role": "primary",
+    "summary": "20-core LGA1700 creator/gaming CPU (125W TDP)"
+  },
+  "rf-mb-1": {
+    "pack_qty": 1,
+    "prep_days": 0,
+    "export_flags": [],
+    "product_type": "motherboard",
+    "socket": "AM5",
+    "ram_type": "DDR5",
+    "form_factor": "mATX",
+    "role": "primary",
+    "summary": "Compact mATX AM5 board for DDR5 builds"
+  },
+  "rf-mb-2": {
+    "pack_qty": 1,
+    "prep_days": 0,
+    "export_flags": [],
+    "product_type": "motherboard",
+    "socket": "AM5",
+    "ram_type": "DDR5",
+    "form_factor": "ATX",
+    "role": "primary",
+    "summary": "Full ATX AM5 board with Wi-Fi 6E and DDR5"
+  },
+  "rf-mb-3": {
+    "pack_qty": 1,
+    "prep_days": 0,
+    "export_flags": [],
+    "product_type": "motherboard",
+    "socket": "LGA1700",
+    "ram_type": "DDR4",
+    "form_factor": "mATX",
+    "role": "primary",
+    "summary": "Budget mATX LGA1700 board (DDR4 only)"
+  },
+  "rf-mb-4": {
+    "pack_qty": 1,
+    "prep_days": 0,
+    "export_flags": [],
+    "product_type": "motherboard",
+    "socket": "LGA1700",
+    "ram_type": "DDR5",
+    "form_factor": "ATX",
+    "role": "primary",
+    "summary": "Full ATX LGA1700 enthusiast board (DDR5)"
+  },
+  "rf-ram-1": {
+    "pack_qty": 1,
+    "prep_days": 0,
+    "export_flags": [],
+    "product_type": "ram",
+    "ram_type": "DDR5",
+    "capacity_gb": 32,
+    "role": "addon",
+    "summary": "32GB DDR5-6000 fast dual-channel memory kit"
+  },
+  "rf-ram-2": {
+    "pack_qty": 1,
+    "prep_days": 0,
+    "export_flags": [],
+    "product_type": "ram",
+    "ram_type": "DDR5",
+    "capacity_gb": 16,
+    "role": "addon",
+    "summary": "Budget 16GB DDR5 memory kit"
+  },
+  "rf-ram-3": {
+    "pack_qty": 1,
+    "prep_days": 0,
+    "export_flags": [],
+    "product_type": "ram",
+    "ram_type": "DDR4",
+    "capacity_gb": 32,
+    "role": "addon",
+    "summary": "Value 32GB DDR4-3200 memory kit (DDR4 only)"
+  },
+  "rf-ram-4": {
+    "pack_qty": 1,
+    "prep_days": 0,
+    "export_flags": [],
+    "product_type": "ram",
+    "ram_type": "DDR5",
+    "capacity_gb": 64,
+    "role": "addon",
+    "summary": "64GB DDR5 workstation memory kit"
+  },
+  "rf-gpu-1": {
+    "pack_qty": 1,
+    "prep_days": 0,
+    "export_flags": [],
+    "product_type": "gpu",
+    "length_mm": 240,
+    "tdp_w": 165,
+    "role": "primary",
+    "summary": "Compact 240mm 1080p gaming GPU (165W)"
+  },
+  "rf-gpu-2": {
+    "pack_qty": 1,
+    "prep_days": 0,
+    "export_flags": [],
+    "product_type": "gpu",
+    "length_mm": 199,
+    "tdp_w": 115,
+    "role": "primary",
+    "summary": "Ultra-compact quiet 199mm RTX 4060 (115W)"
+  },
+  "rf-gpu-3": {
+    "pack_qty": 1,
+    "prep_days": 0,
+    "export_flags": [],
+    "product_type": "gpu",
+    "length_mm": 267,
+    "tdp_w": 220,
+    "role": "primary",
+    "summary": "267mm dual-fan 1440p GPU fitting 280mm compact cases"
+  },
+  "rf-gpu-4": {
+    "pack_qty": 1,
+    "prep_days": 0,
+    "export_flags": [],
+    "product_type": "gpu",
+    "length_mm": 320,
+    "tdp_w": 263,
+    "role": "primary",
+    "summary": "Long 320mm 16GB 1440p GPU (needs large case)"
+  },
+  "rf-gpu-5": {
+    "pack_qty": 1,
+    "prep_days": 0,
+    "export_flags": [],
+    "product_type": "gpu",
+    "length_mm": 337,
+    "tdp_w": 320,
+    "role": "primary",
+    "summary": "Flagship 337mm 4K/AI GPU (320W, needs big case)"
+  },
+  "rf-psu-1": {
+    "pack_qty": 1,
+    "prep_days": 0,
+    "export_flags": [],
+    "product_type": "psu",
+    "wattage_w": 550,
+    "role": "addon",
+    "summary": "Entry 550W Bronze PSU for budget builds"
+  },
+  "rf-psu-2": {
+    "pack_qty": 1,
+    "prep_days": 0,
+    "export_flags": [],
+    "product_type": "psu",
+    "wattage_w": 650,
+    "role": "addon",
+    "summary": "Quiet 650W 80+ Gold modular PSU"
+  },
+  "rf-psu-3": {
+    "pack_qty": 1,
+    "prep_days": 0,
+    "export_flags": [],
+    "product_type": "psu",
+    "wattage_w": 750,
+    "role": "addon",
+    "summary": "Quiet 750W 80+ Gold ATX 3.0 PSU"
+  },
+  "rf-psu-4": {
+    "pack_qty": 1,
+    "prep_days": 0,
+    "export_flags": [],
+    "product_type": "psu",
+    "wattage_w": 850,
+    "role": "addon",
+    "summary": "850W 80+ Gold PSU for high-end GPU headroom"
+  },
+  "rf-case-1": {
+    "pack_qty": 1,
+    "prep_days": 0,
+    "export_flags": [],
+    "product_type": "case",
+    "form_factor": "mATX",
+    "max_gpu_length_mm": 280,
+    "role": "primary",
+    "summary": "Compact mATX case (280mm max GPU clearance)"
+  },
+  "rf-case-2": {
+    "pack_qty": 1,
+    "prep_days": 0,
+    "export_flags": [],
+    "product_type": "case",
+    "form_factor": "ATX",
+    "max_gpu_length_mm": 360,
+    "role": "primary",
+    "summary": "Spacious ATX mid-tower (360mm max GPU)"
+  },
+  "rf-case-3": {
+    "pack_qty": 1,
+    "prep_days": 0,
+    "export_flags": [],
+    "product_type": "case",
+    "form_factor": "ATX",
+    "max_gpu_length_mm": 380,
+    "role": "primary",
+    "summary": "Sound-damped quiet ATX workstation case (380mm GPU)"
+  },
+  "rf-cool-1": {
+    "pack_qty": 1,
+    "prep_days": 0,
+    "export_flags": [],
+    "product_type": "cooler",
+    "tdp_w": 150,
+    "role": "addon",
+    "summary": "Value quiet 120mm air cooler (150W TDP)"
+  },
+  "rf-cool-2": {
+    "pack_qty": 1,
+    "prep_days": 0,
+    "export_flags": [],
+    "product_type": "cooler",
+    "tdp_w": 220,
+    "role": "addon",
+    "summary": "Whisper-quiet dual-tower air cooler (220W)"
+  },
+  "rf-cool-3": {
+    "pack_qty": 1,
+    "prep_days": 0,
+    "export_flags": [],
+    "product_type": "cooler",
+    "tdp_w": 250,
+    "role": "addon",
+    "summary": "240mm AIO liquid cooler (250W TDP)"
+  },
+  "rf-ssd-1": {
+    "pack_qty": 1,
+    "prep_days": 0,
+    "export_flags": [],
+    "product_type": "ssd",
+    "capacity_gb": 1000,
+    "role": "addon",
+    "summary": "1TB PCIe Gen4 NVMe SSD"
+  },
+  "rf-ssd-2": {
+    "pack_qty": 1,
+    "prep_days": 0,
+    "export_flags": [],
+    "product_type": "ssd",
+    "capacity_gb": 2000,
+    "role": "addon",
+    "summary": "2TB high-speed Gen4 Pro NVMe SSD"
+  }
+}

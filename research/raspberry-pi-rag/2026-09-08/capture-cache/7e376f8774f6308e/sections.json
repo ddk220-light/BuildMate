@@ -1,0 +1,337 @@
+[
+  {
+    "heading": "Page body",
+    "anchor": "",
+    "text": "outofcoffee / pico-weather Public"
+  },
+  {
+    "heading": "Page body",
+    "anchor": "",
+    "text": "Notifications You must be signed in to change notification settings"
+  },
+  {
+    "heading": "Page body",
+    "anchor": "",
+    "text": "Fork 2"
+  },
+  {
+    "heading": "Page body",
+    "anchor": "",
+    "text": "Star 18"
+  },
+  {
+    "heading": "Page body",
+    "anchor": "",
+    "text": "mainBranchesTagsGo to fileCodeOpen more actions menu"
+  },
+  {
+    "heading": "Latest commit / History",
+    "anchor": "",
+    "text": "84 Commits84 Commits"
+  },
+  {
+    "heading": "Latest commit / Folders and files",
+    "anchor": "folders-and-files",
+    "text": "Name Name Last commit message Last commit date"
+  },
+  {
+    "heading": "Latest commit / Folders and files",
+    "anchor": "folders-and-files",
+    "text": ".github/workflows .github/workflows"
+  },
+  {
+    "heading": "Latest commit / Folders and files",
+    "anchor": "folders-and-files",
+    "text": "attic attic"
+  },
+  {
+    "heading": "Latest commit / Folders and files",
+    "anchor": "folders-and-files",
+    "text": "docs docs"
+  },
+  {
+    "heading": "Latest commit / Folders and files",
+    "anchor": "folders-and-files",
+    "text": "epd epd"
+  },
+  {
+    "heading": "Latest commit / Folders and files",
+    "anchor": "folders-and-files",
+    "text": "fonts fonts"
+  },
+  {
+    "heading": "Latest commit / Folders and files",
+    "anchor": "folders-and-files",
+    "text": "resources/img resources/img"
+  },
+  {
+    "heading": "Latest commit / Folders and files",
+    "anchor": "folders-and-files",
+    "text": "scripts scripts"
+  },
+  {
+    "heading": "Latest commit / Folders and files",
+    "anchor": "folders-and-files",
+    "text": ".gitignore .gitignore"
+  },
+  {
+    "heading": "Latest commit / Folders and files",
+    "anchor": "folders-and-files",
+    "text": ".micropico .micropico"
+  },
+  {
+    "heading": "Latest commit / Folders and files",
+    "anchor": "folders-and-files",
+    "text": "CLAUDE.md CLAUDE.md"
+  },
+  {
+    "heading": "Latest commit / Folders and files",
+    "anchor": "folders-and-files",
+    "text": "README.md README.md"
+  },
+  {
+    "heading": "Latest commit / Folders and files",
+    "anchor": "folders-and-files",
+    "text": "config.py config.py"
+  },
+  {
+    "heading": "Latest commit / Folders and files",
+    "anchor": "folders-and-files",
+    "text": "config.txt.example config.txt.example"
+  },
+  {
+    "heading": "Latest commit / Folders and files",
+    "anchor": "folders-and-files",
+    "text": "display.py display.py"
+  },
+  {
+    "heading": "Latest commit / Folders and files",
+    "anchor": "folders-and-files",
+    "text": "font_renderer.py font_renderer.py"
+  },
+  {
+    "heading": "Latest commit / Folders and files",
+    "anchor": "folders-and-files",
+    "text": "images.py images.py"
+  },
+  {
+    "heading": "Latest commit / Folders and files",
+    "anchor": "folders-and-files",
+    "text": "main.py main.py"
+  },
+  {
+    "heading": "Latest commit / Folders and files",
+    "anchor": "folders-and-files",
+    "text": "net.py net.py"
+  },
+  {
+    "heading": "Latest commit / Folders and files",
+    "anchor": "folders-and-files",
+    "text": "render.py render.py"
+  },
+  {
+    "heading": "Latest commit / Folders and files",
+    "anchor": "folders-and-files",
+    "text": "screen.py screen.py"
+  },
+  {
+    "heading": "Latest commit / Folders and files",
+    "anchor": "folders-and-files",
+    "text": "screen_buffered.py screen_buffered.py"
+  },
+  {
+    "heading": "Latest commit / Folders and files",
+    "anchor": "folders-and-files",
+    "text": "screen_padded.py screen_padded.py"
+  },
+  {
+    "heading": "Latest commit / Folders and files",
+    "anchor": "folders-and-files",
+    "text": "utils.py utils.py"
+  },
+  {
+    "heading": "Latest commit / Folders and files",
+    "anchor": "folders-and-files",
+    "text": "weather.py weather.py"
+  },
+  {
+    "heading": "Latest commit / Folders and files",
+    "anchor": "folders-and-files",
+    "text": "writer.py writer.py"
+  },
+  {
+    "heading": "Latest commit / Folders and files",
+    "anchor": "folders-and-files",
+    "text": "View all files"
+  },
+  {
+    "heading": "Pico Weather Dashboard",
+    "anchor": "",
+    "text": "A simple weather dashboard for the Pi Pico."
+  },
+  {
+    "heading": "Pico Weather Dashboard",
+    "anchor": "",
+    "text": "Fetches weather data from OpenWeather and displays it on an e-paper display."
+  },
+  {
+    "heading": "Pico Weather Dashboard / Hardware",
+    "anchor": "",
+    "text": "Raspberry Pi Pico W"
+  },
+  {
+    "heading": "Pico Weather Dashboard / Hardware",
+    "anchor": "",
+    "text": "Waveshare 2.13inch e-Paper HAT"
+  },
+  {
+    "heading": "Pico Weather Dashboard / Dependencies",
+    "anchor": "",
+    "text": "MicroPython"
+  },
+  {
+    "heading": "Pico Weather Dashboard / Dependencies",
+    "anchor": "",
+    "text": "OpenWeather API key"
+  },
+  {
+    "heading": "Pico Weather Dashboard / Setup",
+    "anchor": "",
+    "text": "Ensure you have MicroPython installed on the Pico W."
+  },
+  {
+    "heading": "Pico Weather Dashboard / Setup",
+    "anchor": "",
+    "text": "Clone the repository."
+  },
+  {
+    "heading": "Pico Weather Dashboard / Setup",
+    "anchor": "",
+    "text": "Copy config.txt.example to config.txt and fill in the required values."
+  },
+  {
+    "heading": "Pico Weather Dashboard / Deploy and run",
+    "anchor": "",
+    "text": "Copy the Python files in the root directory and the config.txt file to the Pico W."
+  },
+  {
+    "heading": "Pico Weather Dashboard / Deploy and run",
+    "anchor": "",
+    "text": "Example using microupload.py script:"
+  },
+  {
+    "heading": "Pico Weather Dashboard / Deploy and run",
+    "anchor": "",
+    "text": "$ python3 ./scripts/microupload.py -v /dev/cu.usbmodem14101 config.txt display.py images.py main.py net.py render.py utils.py weather.py"
+  },
+  {
+    "heading": "Pico Weather Dashboard / Deploy and run",
+    "anchor": "",
+    "text": "Alternatively, you can use the mpremote tool to copy the files to the Pi Pico."
+  },
+  {
+    "heading": "Pico Weather Dashboard / Deploy and run",
+    "anchor": "",
+    "text": "$ mpremote connect /dev/cu.usbmodem14101 cp *.py config.txt :"
+  },
+  {
+    "heading": "Pico Weather Dashboard / Deploy and run",
+    "anchor": "",
+    "text": "Note The : at the end of the command is important. It tells mpremote to copy the files to the root directory of the Pi Pico."
+  },
+  {
+    "heading": "Pico Weather Dashboard / Running a REPL session / Prerequisites",
+    "anchor": "",
+    "text": "Activate the virtual environment:"
+  },
+  {
+    "heading": "Pico Weather Dashboard / Running a REPL session / Prerequisites",
+    "anchor": "",
+    "text": "source venv/bin/activate"
+  },
+  {
+    "heading": "Pico Weather Dashboard / Running a REPL session / Prerequisites",
+    "anchor": "",
+    "text": "Install mpremote - MicroPython Remote Control:"
+  },
+  {
+    "heading": "Pico Weather Dashboard / Running a REPL session / Prerequisites",
+    "anchor": "",
+    "text": "pip install mpremote"
+  },
+  {
+    "heading": "Pico Weather Dashboard / Running a REPL session / Running the REPL",
+    "anchor": "",
+    "text": "Then to open a REPL session:"
+  },
+  {
+    "heading": "Pico Weather Dashboard / Running a REPL session / Running the REPL",
+    "anchor": "",
+    "text": "mpremote"
+  },
+  {
+    "heading": "Pico Weather Dashboard / Running a REPL session / Running the REPL",
+    "anchor": "",
+    "text": "To exit:"
+  },
+  {
+    "heading": "Pico Weather Dashboard / Running a REPL session / Running the REPL",
+    "anchor": "",
+    "text": "Ctrl-]"
+  },
+  {
+    "heading": "Pico Weather Dashboard / Image attribution",
+    "anchor": "",
+    "text": "Weather icons by Icons8."
+  },
+  {
+    "heading": "Pico Weather Dashboard / Future improvements",
+    "anchor": "",
+    "text": "Add support for wind speed (m/s)"
+  },
+  {
+    "heading": "Pico Weather Dashboard / Future improvements",
+    "anchor": "",
+    "text": "Add support for cloudiness (%)"
+  },
+  {
+    "heading": "Pico Weather Dashboard / Future improvements",
+    "anchor": "",
+    "text": "Add support for alerts"
+  },
+  {
+    "heading": "Pico Weather Dashboard / Future improvements",
+    "anchor": "",
+    "text": "Improve text wrapping"
+  },
+  {
+    "heading": "Pico Weather Dashboard / About",
+    "anchor": "",
+    "text": "Fetches weather for location and displays on e-Ink display on Raspberry Pi Pico"
+  },
+  {
+    "heading": "Pico Weather Dashboard / About / Topics",
+    "anchor": "",
+    "text": "displaye-papermicrocontrollermicropythonpico-wrpi-picoweather"
+  },
+  {
+    "heading": "Pico Weather Dashboard / About / Resources",
+    "anchor": "",
+    "text": "ReadmeActivity"
+  },
+  {
+    "heading": "Pico Weather Dashboard / About / Stars",
+    "anchor": "",
+    "text": "18 stars"
+  },
+  {
+    "heading": "Pico Weather Dashboard / About / Watchers",
+    "anchor": "",
+    "text": "2 watching"
+  },
+  {
+    "heading": "Pico Weather Dashboard / About / Forks",
+    "anchor": "",
+    "text": "2 forksReport repository"
+  }
+]

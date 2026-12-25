@@ -1,0 +1,266 @@
+## Page body
+We use some essential cookies to make our website work.
+
+## Page body
+We use optional cookies, as detailed in our cookie policy, to remember your settings and understand how you use our website.
+
+## Page body
+Accept optional cookies Reject optional cookies
+
+## Page body
+Facebook
+
+## Page body
+LinkedIn
+
+## Page body
+Network-attached storage (NAS) allows you to save files from your computer and mobile devices to external hard drives via your home or office wireless network. Using Raspberry Pi, you can connect your existing storage devices — such as external portable hard drives and USB flash drives — to create secure backups of all your important files, accessible from anywhere in the world.
+
+## Supplies
+Raspberry Pi
+
+## Supplies
+suitable Raspberry Pi power supply (see the power supply documentation for details)
+
+## Supplies
+microSD card (see the SD card documentation for details)
+
+## Supplies
+adapter to connect your microSD card with your usual computer
+
+## Supplies
+Powered USB hub
+
+## Supplies
+Ethernet cable
+
+## Supplies
+External USB storage
+
+## Supplies
+For the initial SD card setup, you will need:
+
+## Supplies
+Another computer connected to your network. We’ll refer to this as your usual computer to distinguish it from the Raspberry Pi computer you are setting up as NAS.
+
+## Supplies / Choose the right Raspberry Pi
+The faster your Raspberry Pi, the faster your data will save to your external storage. For this tutorial, we’ll be using a Raspberry Pi 4 8GB.
+
+## Supplies / Choose the right Raspberry Pi / Choose the right storage
+Unless you’re very frugal with file sizes, an SD card probably isn’t large enough for NAS.
+
+## Supplies / Choose the right Raspberry Pi / Choose the right storage
+So in this tutorial, we’ll use a portable USB solid state drive (SSD). You could also use a USB flash drive or a USB hard disk drive (HDD). We recommend clearing your drive of data, as you may need to format it.
+
+## Supplies / Choose the right Raspberry Pi / Choose the right storage
+To maintain a consistent power supply to your external hard drives, it is best to use a powered USB hub to connect your storage to your Raspberry Pi.
+
+## Supplies / Configure your Raspberry Pi
+To begin, follow the Getting Started documentation to set up your Raspberry Pi. For your operating system, choose Raspberry Pi OS Lite (32-bit) to run headless (without a mouse and keyboard).
+
+## Supplies / Configure your Raspberry Pi
+During the OS customisation stage, edit settings as follows:
+
+## Supplies / Configure your Raspberry Pi
+Enter a hostname of your choice (we suggest pi-nas for this tutorial)
+
+## Supplies / Configure your Raspberry Pi
+Enter a username and password; you’ll need these later to authenticate
+
+## Supplies / Configure your Raspberry Pi
+Check the box next to Configure wireless LAN so your Pi can automatically connect to Wi-Fi
+
+## Supplies / Configure your Raspberry Pi
+Enter your network SSID (name) and password; you can find these in your Wi-Fi settings or on a sticker on your router
+
+## Supplies / Configure your Raspberry Pi
+Check the box next to Enable SSH so we can connect to the Pi without a mouse and keyboard
+
+## Supplies / Set up your Raspberry Pi
+For the best performance, connect your Raspberry Pi to your network via an Ethernet cable. For most people, this means connecting the device directly to your router.
+
+## Supplies / Set up your Raspberry Pi
+Power down your Raspberry Pi by disconnecting it from the power supply. Then, attach your storage to the powered USB hub, and the hub to your Raspberry Pi. Finally, power your Raspberry Pi by plugging it back into the power supply.
+
+## Supplies / Remotely connect to your Raspberry Pi
+SSH allows you to wirelessly connect to your Raspberry Pi, eliminating the need for a keyboard and mouse. It’s perfect if your Raspberry Pi is located in a hard-to-reach location like the back of your television.
+
+## Supplies / Remotely connect to your Raspberry Pi / note
+To SSH into the Raspberry Pi, you’ll use the hostname you set in Imager. If you have issues connecting using this method, you may want to use the Raspberry Pi’s IP address instead.
+
+## Supplies / Remotely connect to your Raspberry Pi / note
+For more information about finding your IP address and remote accessing your Raspberry Pi, see the remote access documentation.
+
+## Supplies / Remotely connect to your Raspberry Pi / Connect via SSH
+Open a terminal session on your usual computer. To access your Raspberry Pi via SSH, run the following command, replacing <username> with the username you chose in Imager:
+
+## Supplies / Remotely connect to your Raspberry Pi / Connect via SSH
+$ ssh <username>@pi-nas.local
+
+## Supplies / Remotely connect to your Raspberry Pi / Connect via SSH
+$ ssh <username>@pi-nas.local The authenticity of host 'pi-nas.local (fd81:b8a1:261d:1:acd4:610c:b069:ac16)' can't be established. ED25519 key fingerprint is SHA256:s6aWAEe8xrbPmJzhctei7/gEQitO9mj2ilXigelBm04. This key is not known by any other names Are you sure you want to continue connecting (yes/no/ [fingerprint])? yes Warning: Permanently added 'pi-nas.local' (ED25519) to the list of known hosts. <username>@pi-nas.local's password: Linux pi-nas 6.1.21-v8+ #1642 SMP PREEMPT Mon Apr 3 17:24:16 BST 2023 aarch64 The programs included with the Debian GNU/Linux system are free software; the exact distribution terms for each program are described in the individual files in /usr/share/doc/*/copyright. Debian GNU/Linux comes with ABSOLUTELY NO WARRANTY, to the extent permitted by applicable law. Last login: Tue Oct 24 09:41:00 2023 <username>@pi-nas:~ $
+
+## Supplies / Remotely connect to your Raspberry Pi / Connect via SSH
+When asked for your password, use the password you created in Raspberry Pi Imager.
+
+## Supplies / Configure storage
+Now that the Raspberry Pi is up and running, it’s time to transform it into network storage.
+
+## Supplies / Configure storage / Find your drive
+First, we need to find the identifiers for the drives we want to format. To see the storage devices currently connected to your system, run the following command:
+
+## Supplies / Configure storage / Find your drive
+$ lsblk
+
+## Supplies / Configure storage / Find your drive
+You should see output similar to the following:
+
+## Supplies / Configure storage / Find your drive
+NAME MAJ:MIN RM SIZE RO TYPE MOUNTPOINT sda 8:0 0 1.8T 0 disk mmcblk0 179:0 0 238.8G 0 disk ├─mmcblk0p1 179:1 0 256M 0 part /boot └─mmcblk0p2 179:2 0 238.5G 0 part /
+
+## Supplies / Configure storage / Find your drive
+This command describes storage devices connected to your Raspberry Pi. The mmcblk0 device is your microSD card. The first USB storage device you connect should show up as Storage Device A, or sda for short. If you connect additional USB storage devices, you’ll see them as Storage Device B (sdb), C (sdc), etc.
+
+## Supplies / Configure storage / Partition drive
+Next, partition your drive so Raspberry Pi OS recognizes it as a single storage device:
+
+## Supplies / Configure storage / Partition drive
+$ sudo fdisk /dev/sda
+
+## Supplies / Configure storage / Partition drive
+When prompted:
+
+## Supplies / Configure storage / Partition drive
+Enter n to create a new partition.
+
+## Supplies / Configure storage / Partition drive
+If a partition already exists, use d to delete it.
+
+## Supplies / Configure storage / Partition drive
+Enter p for primary partition.
+
+## Supplies / Configure storage / Partition drive
+Use the default option for all other prompts.
+
+## Supplies / Configure storage / Partition drive / warning
+Back up all data stored on the external drive before you partition! The partition process will erase the drive.
+
+## Supplies / Configure storage / Format drive
+Now that the drive has been partitioned, we need to format it so Raspberry Pi OS can read and write data. The following command formats your drive into the ext4 file system:
+
+## Supplies / Configure storage / Format drive
+$ sudo mkfs.ext4 /dev/sda1
+
+## Supplies / Configure storage / Mount drive
+Next, mount the drive to make it available to the file system on your Raspberry Pi:
+
+## Supplies / Configure storage / Mount drive
+$ sudo mount /dev/sda1
+
+## Supplies / Configure storage / Mount drive
+And ensure that the drive is mounted after each boot:
+
+## Supplies / Configure storage / Mount drive
+$ sudo nano /etc/fstab
+
+## Supplies / Configure storage / Mount drive
+Add the following line at the end of the file:
+
+## Supplies / Configure storage / Mount drive
+/dev/sda1 /mnt/sda1/ ext4 defaults,noatime 0 1
+
+## Supplies / Configure storage / Mount drive
+Press Ctrl+X, then Y, and finally Enter to save the edited file with nano.
+
+## Supplies / Configure storage / Create a shared folder
+Run the following command to create a shared folder on your drive:
+
+## Supplies / Configure storage / Create a shared folder
+$ sudo mkdir /mnt/sda1/shared
+
+## Supplies / Configure storage / Create a shared folder
+Run the following command to grant read, write, and execute permissions to the folder to all users on your Raspberry Pi:
+
+## Supplies / Configure storage / Create a shared folder
+$ sudo chmod -R 777 /mnt/sda1/shared
+
+## Supplies / Share drive over your network
+Run the following command to install Samba, a tool that shares directories over a network between computers:
+
+## Supplies / Share drive over your network
+$ sudo apt install samba samba-common-bin
+
+## Supplies / Share drive over your network
+Then tell Samba to share the directory over the network. We can give Samba instructions via the Samba configuration file, smb.conf. Open the configuration file in an editor:
+
+## Supplies / Share drive over your network
+$ sudo nano /etc/samba/smb.conf
+
+## Supplies / Share drive over your network
+And add the following line at the end of the file:
+
+## Supplies / Share drive over your network
+[shared] path=/mnt/sda1/shared writeable=Yes create mask=0777 directory mask=0777 public=no
+
+## Supplies / Share drive over your network
+Press Ctrl+X, then Y, and finally Enter to save the edited file with nano.
+
+## Supplies / Share drive over your network
+Restart Samba to load the configuration changes:
+
+## Supplies / Share drive over your network
+$ sudo systemctl restart smbd
+
+## Supplies / Grant drive access
+Finally, you’ll want to grant access to your Samba share so only authenticated users can access files over the network.
+
+## Supplies / Grant drive access
+Run the following command to create a user to manage Samba sharing:
+
+## Supplies / Grant drive access
+$ sudo adduser pi-nas-user
+
+## Supplies / Grant drive access
+And add a password to that user with the following command:
+
+## Supplies / Grant drive access
+$ sudo smbpasswd -a username
+
+## Supplies / Access from macOS
+From your desktop, press Command+K. Type smb://pi-nas.local and press the Enter key.
+
+## Supplies / Access from macOS
+Enter the username pi-nas-user and the password you chose in the Grant drive access step:
+
+## Supplies / Access from macOS
+Your shared folder will now show in a Finder window.
+
+## Supplies / Access from Windows
+Open Windows Explorer. In the path bar, enter pi-nas.local and press the Enter key.
+
+## Supplies / Access from Windows
+That should create a new entry under Network in the left navigation bar and show its contents. Double-click on the share and enter the username pi-nas-user and the password you chose in the Grant drive access step when prompted.
+
+## Supplies / Access from iOS
+You can connect your iPhone to your NAS system using the iOS Files app.
+
+## Supplies / Access from iOS
+Open the app, navigate to the Browse view, and select the three dots icon in the top right of the screen.
+
+## Supplies / Access from iOS
+You should see a Connect to Server option. Enter pi-nas.local.
+
+## Supplies / Access from iOS
+Under Connect as, select Registered User. Enter the username pi-nas-user and the password you chose in the Grant drive access step.
+
+## Supplies / Access from iOS
+Tap Next in the upper right to connect.
+
+## Supplies / Next Steps
+Now that you’ve got shared storage on your network, put it to good use! Use it to collaborate with friends and family quickly and easily. Donate all of your USB flash drives to a worthy cause, since you don’t need them any more to share data. Cut down on cloud storage usage by migrating large files onto your NAS.
+
+## Supplies / Next Steps
+To make your network storage configuration even nicer, consider setting up RAID (Redundant Array of Inexpensive Disks) to protect your data from corruption and disk failures.
+
+## Supplies / Next Steps
+You might get annoyed at the rat’s nest of cables, hubs, and drives around your Raspberry Pi NAS. Don’t worry: Thingiverse has you covered with a variety of 3D printed case designs that will help you clean up the physical appearance of your drives and hubs.

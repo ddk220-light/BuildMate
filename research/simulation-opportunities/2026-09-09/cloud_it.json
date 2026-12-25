@@ -1,0 +1,532 @@
+{
+  "domain": "cloud_it",
+  "summary": "Ten direct operational B2B opportunities. Recommended first market: a small SaaS/media platform team evaluating an object-storage lifecycle or migration decision; strongest alternatives are API workload budgeting and observability retention purchasing. Scores are analyst judgments, not demand evidence. All scenarios use local language-model extraction into customer-editable typed inputs followed by deterministic engines; no generated performance claims, production changes or training. Sources accessed 2026-09-09. Published/updated dates were not established from the reviewed pages.",
+  "sources": [
+    {
+      "id": "CI-S01",
+      "title": "What is AWS Pricing Calculator?",
+      "publisher": "Amazon Web Services",
+      "url": "https://docs.aws.amazon.com/pricing-calculator/latest/userguide/what-is-pricing-calculator.html",
+      "published_or_updated": "Not stated on the reviewed page",
+      "accessed": "2026-09-09",
+      "claim_supported": "Free architecture cost planning and inspectable estimates are an established incumbent workflow.",
+      "access_notes": "Opened official documentation. No calculator integration or price API was tested."
+    },
+    {
+      "id": "CI-S02",
+      "title": "Understanding how Savings Plans apply to your usage",
+      "publisher": "Amazon Web Services",
+      "url": "https://docs.aws.amazon.com/savingsplans/latest/userguide/sp-applying.html",
+      "published_or_updated": "Not stated on the reviewed page",
+      "accessed": "2026-09-09",
+      "claim_supported": "Savings Plans allocation order, uncovered On-Demand usage, and non-transferable hourly commitment.",
+      "access_notes": "Opened complete rule examples. Example prices are explicitly hypothetical, not usable production rates."
+    },
+    {
+      "id": "CI-S03",
+      "title": "Amazon S3 Pricing",
+      "publisher": "Amazon Web Services",
+      "url": "https://aws.amazon.com/s3/pricing/",
+      "published_or_updated": "Not stated on the reviewed page",
+      "accessed": "2026-09-09",
+      "claim_supported": "Storage, request, retrieval, transition and minimum-duration charges affect storage decisions.",
+      "access_notes": "Opened pricing rules. Regional rate tables can be dynamic; a prototype needs a dated customer-approved rate sheet."
+    },
+    {
+      "id": "CI-S04",
+      "title": "Pricing: Cloudflare R2",
+      "publisher": "Cloudflare",
+      "url": "https://developers.cloudflare.com/r2/pricing/",
+      "published_or_updated": "Not stated on the reviewed page",
+      "accessed": "2026-09-09",
+      "claim_supported": "R2 separates storage and operation classes, describes retrieval/minimum duration/rounding, and offers a pricing calculator.",
+      "access_notes": "Opened pricing and migration sections. Direct R2 internet egress treatment does not erase source-provider migration charges. The R2 Infrequent Access worked example appears inconsistent between read-count prose and retrieval-volume arithmetic; independently reconcile quantities with tariff rules and customer bills."
+    },
+    {
+      "id": "CI-S05",
+      "title": "Amazon VPC Pricing",
+      "publisher": "Amazon Web Services",
+      "url": "https://aws.amazon.com/vpc/pricing/",
+      "published_or_updated": "Not stated on the reviewed page",
+      "accessed": "2026-09-09",
+      "claim_supported": "NAT gateway hours and processed bytes are separate from applicable transfer charges; gateway endpoints change some paths.",
+      "access_notes": "Opened NAT examples and regional NAT rules. Examples apply to stated configurations, not every network."
+    },
+    {
+      "id": "CI-S06",
+      "title": "Pricing: Claude Platform Docs",
+      "publisher": "Anthropic",
+      "url": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "published_or_updated": "Not stated on the reviewed page",
+      "accessed": "2026-09-09",
+      "claim_supported": "API billing distinguishes token categories, caching, batch use, geography and tool charges.",
+      "access_notes": "Opened current redirected official page. No paid API call, performance benchmark, or tokenizer integration performed."
+    },
+    {
+      "id": "CI-S07",
+      "title": "AWS Lambda Pricing",
+      "publisher": "Amazon Web Services",
+      "url": "https://aws.amazon.com/lambda/pricing/",
+      "published_or_updated": "Not stated on the reviewed page",
+      "accessed": "2026-09-09",
+      "claim_supported": "Lambda pricing uses request and duration dimensions, with separate provisioned-capacity and other feature charges.",
+      "access_notes": "Opened function and capacity pricing sections. Vendor worked examples are not evidence of a customer's runtime."
+    },
+    {
+      "id": "CI-S08",
+      "title": "Datadog Pricing",
+      "publisher": "Datadog",
+      "url": "https://www.datadoghq.com/pricing/",
+      "published_or_updated": "Not stated on the reviewed page",
+      "accessed": "2026-09-09",
+      "claim_supported": "Log ingestion, indexing/retention, Flex storage, forwarding and archive search have distinct billing and feature tradeoffs.",
+      "access_notes": "Opened main pricing page after two narrower documentation URLs failed. Customer contract terms must override public prices."
+    },
+    {
+      "id": "CI-S09",
+      "title": "AWS Backup Pricing",
+      "publisher": "Amazon Web Services",
+      "url": "https://aws.amazon.com/backup/pricing/",
+      "published_or_updated": "Not stated on the reviewed page",
+      "accessed": "2026-09-09",
+      "claim_supported": "Backup pricing separates retained storage, cross-region copies, restores and restore testing; cold-tier eligibility varies.",
+      "access_notes": "Opened storage, restoration and testing rules. No backup API connection or measured recovery timing."
+    },
+    {
+      "id": "CI-S10",
+      "title": "Zero Trust & SASE Plans & Pricing",
+      "publisher": "Cloudflare",
+      "url": "https://www.cloudflare.com/plans/zero-trust-services/",
+      "published_or_updated": "Not stated on the reviewed page",
+      "accessed": "2026-09-09",
+      "claim_supported": "Cloudflare offers workspace security and SASE packaging with sales-assisted packaging options.",
+      "access_notes": "Opened current page. Extracted content does not provide a dependable complete seat-price table; obtain actual quotes."
+    },
+    {
+      "id": "CI-S11",
+      "title": "Amazon RDS for PostgreSQL Pricing",
+      "publisher": "Amazon Web Services",
+      "url": "https://aws.amazon.com/rds/postgresql/pricing/",
+      "published_or_updated": "Not stated on the reviewed page",
+      "accessed": "2026-09-09",
+      "claim_supported": "Single-AZ, one-standby and two-readable-standby topologies have distinct resource and billing implications.",
+      "access_notes": "Opened deployment, billing and storage descriptions. No claim that provisioned IOPS equals achieved database throughput."
+    },
+    {
+      "id": "CI-S12",
+      "title": "Get started: Infracost",
+      "publisher": "Infracost",
+      "url": "https://www.infracost.io/docs/",
+      "published_or_updated": "Not stated on the reviewed page",
+      "accessed": "2026-09-09",
+      "claim_supported": "Existing IaC cost tooling parses projects locally and supports cost analysis within engineering and AI-agent workflows.",
+      "access_notes": "Opened current documentation. API key workflow is documented; fully offline operation and redistribution rights were not established."
+    }
+  ],
+  "ideas": [
+    {
+      "id": "CLOUD_IT-01",
+      "title": "Object-storage lifecycle and provider decision room",
+      "goal": "Choose a storage class or provider before a data launch or migration makes access and exit costs consequential.",
+      "buyer": "Platform lead or technical founder at a media, analytics or SaaS business; trigger: storage growth, a new download-heavy feature, or a migration proposal.",
+      "payer": "CTO or engineering budget owner at the operating business; an MSP could distribute the workflow, but channel demand is unvalidated.",
+      "inputs": [
+        "Bucket invoice or usage export",
+        "Object count and size buckets",
+        "Creation/deletion age cohorts",
+        "Monthly reads, writes and downloaded GB",
+        "Retention/access requirements pasted from a ticket",
+        "Source and destination quotes; estimated migration effort"
+      ],
+      "engine": "A deterministic daily object-cohort ledger calculates billable byte-time, operation counts, retrievals, minimum-duration remainder, minimum object sizes and provider-specific rounding. Add migration reads/egress/writes and customer-entered labor. Compare cumulative spend and break-even for fixed demand traces; implement a small custom tariff engine using verified S3/R2 rules.",
+      "visual": "Drag archive age and download frequency; cohort bands move between hot and cold tiers while a cumulative-cost chart exposes migration payback and reversal charges.",
+      "decision_changed": "Whether lower storage rent survives actual retrievals, many small objects, early deletion and migration cost.",
+      "agent_role": "The local model maps 'customers may download old projects twice a year' plus invoices into editable object cohorts, access scenarios, unknowns and source-linked rates. It proposes patches rather than prices or results.",
+      "uncertainty": "Access frequency, growth and migration labor remain scenarios. The engine cannot infer equivalent latency, durability, API compatibility or application migration effort from cost data.",
+      "data_access": "S3/R2 public rule pages plus customer-owned exports are enough for manual local entry. No account connection is needed initially. Public access is not a blanket license to redistribute pricing catalogs; review reuse before provider embedding.",
+      "competition": "AWS Pricing Calculator and Cloudflare's linked R2 pricing calculator already estimate costs. Infracost serves infrastructure planning. Proposed gap: editable lifecycle and migration consequences from invoices and narrative requirements; unvalidated.",
+      "mvp": "One AWS region, S3 Standard/Standard-IA versus R2 Standard/IA, one bucket and a twelve-month scenario. Setup burden: moderate; customer supplies one bill and coarse age/access buckets. First workflow: paste a migration proposal, verify extracted quantities, then move access and migration sliders.",
+      "validation": "Independently reconstruct tariff arithmetic and reconcile a historical month with line items; do not adopt worked-example totals as ground truth. The R2 IA example appears inconsistent between read-count prose and retrieval-volume arithmetic. Then test whether the buyer can explain the access threshold that reverses the choice.",
+      "source_ids": [
+        "CI-S03",
+        "CI-S04",
+        "CI-S01",
+        "CI-S12"
+      ],
+      "scores": {
+        "decision_value": 5,
+        "fidelity": 5,
+        "data": 4,
+        "visual": 5,
+        "scope": 4,
+        "commercial": 4,
+        "trust": 5
+      },
+      "gate": "pass",
+      "gate_reason": "Strong arithmetic and visual fit when limited to a few storage classes and explicit access assumptions.",
+      "confidence": "medium"
+    },
+    {
+      "id": "CLOUD_IT-02",
+      "title": "API workload budget envelope",
+      "goal": "Choose a deployable AI API workload configuration and usage allowance before an enterprise rollout or customer contract.",
+      "buyer": "AI product lead or technical founder; trigger: new feature launch, rising token spend, a provider quote, or fixed-price customer commitment.",
+      "payer": "CTO or product general manager responsible for API cost and feature budget.",
+      "inputs": [
+        "API usage counts by model and token category",
+        "Representative workflow description",
+        "Requests per customer and planned customer counts",
+        "Observed retry/tool-use counts",
+        "Batch eligibility and waiting tolerance",
+        "Current price sheet or negotiated quote"
+      ],
+      "engine": "Sum uncached input, cache writes, cache reads, output and tool charges per workflow; apply documented eligible modifiers and explicit retry/routing counts. Multiply by customer usage scenarios and solve budget-constrained allowances. Use observed provider token counts rather than assuming equal tokenization across models.",
+      "visual": "A workflow graph exposes paid steps; sliders change conversation length, output limit, reuse and batch share. A customer-volume/usage heatmap shows where the budget is exceeded.",
+      "decision_changed": "Whether a proposed feature fits its API allowance and which user-visible constraint or processing mode changes affordability.",
+      "agent_role": "Transforms a prose feature spec and dissimilar billing exports into typed workflow stages, token categories, routing fractions and batch constraints. Customer confirms every inferred volume and rate.",
+      "uncertainty": "Output length, retries, cache hits and adoption are assumptions unless measured. This does not rank model quality, accuracy, latency or business outcomes. Cross-model choices require user-owned evaluation results.",
+      "data_access": "Official Anthropic pricing plus user-provided usage totals permits offline arithmetic. Token counting, billing APIs and API exports were not exercised. No prompts must be sent to an external model for the planning MVP; public-price reuse terms remain to be checked.",
+      "competition": "Anthropic's pricing tables/worked examples and console cost visibility are existing alternatives. Infracost documents cost-aware AI-agent workflows and advertises AI cost tooling; conversational interaction alone is not whitespace.",
+      "mvp": "One existing text workflow and one provider, comparing synchronous processing with eligible batch/caching scenarios. Setup burden: low if usage totals exist, higher for unlaunched features. First workflow: paste feature requirements and last week's usage, then set a per-customer allowance.",
+      "validation": "Reproduce a small historical usage bill from the same rate snapshot, then measure whether the buyer can identify the first budget-breaking assumption and select an acceptable usage policy.",
+      "source_ids": [
+        "CI-S06",
+        "CI-S12"
+      ],
+      "scores": {
+        "decision_value": 5,
+        "fidelity": 5,
+        "data": 5,
+        "visual": 4,
+        "scope": 5,
+        "commercial": 3,
+        "trust": 5
+      },
+      "gate": "pass",
+      "gate_reason": "Small deterministic billing engine is feasible; product-quality and latency conclusions must remain outside the result.",
+      "confidence": "medium"
+    },
+    {
+      "id": "CLOUD_IT-03",
+      "title": "Observability retention and commitment planner",
+      "goal": "Buy enough log search and retention capacity while making the operational consequences of cheaper tiers visible.",
+      "buyer": "SRE or platform lead; trigger: Datadog renewal, a logging cost spike, or a new retention requirement.",
+      "payer": "VP Engineering or CTO who owns the observability contract.",
+      "inputs": [
+        "Recent ingested GB and indexed event counts",
+        "Log counts by service or category",
+        "Current retention and quoted commitment",
+        "Incident-investigation examples",
+        "Required searchable windows and alerting needs",
+        "Expected launch or incident-spike scenario"
+      ],
+      "engine": "Route log cohorts through ingestion, standard indexing, Flex storage or archive alternatives; accumulate event-retention and scan volumes using contract-specific rate dimensions, minimums and overages. Enforce user-confirmed feature/retention requirements as boolean constraints; compute cost of each feasible configuration.",
+      "visual": "Move service lanes between hot search and retained-history bands; a timeline displays which example investigations remain supported, alongside the bill and commitment use.",
+      "decision_changed": "Whether a smaller commitment or different retention allocation saves money while preserving the investigations the team explicitly requires.",
+      "agent_role": "Turns renewal terms, log categories and 'we need to debug incidents a month later' into indexed-event quantities, separate GB quantities, retention windows and required capabilities.",
+      "uncertainty": "Future incident volume and the value of a discarded event are unknowable. The engine cannot certify investigation coverage or recommend deleting security logs; customer-approved requirements are constraints.",
+      "data_access": "Public Datadog pricing is readable; small customers can copy usage totals and contract line items. Exact export availability and APIs were not tested. Avoid raw log ingestion initially; retain aggregate counts locally. Contract terms and content reuse need review.",
+      "competition": "Datadog already offers routing, multiple retention tiers and usage controls. Proposed opportunity is a pre-renewal scenario explanation joining contract choices to specific investigation requirements, not operating another observability stack.",
+      "mvp": "One Datadog account, three log categories, two quoted retention options and one renewal decision. Setup burden: moderate; counts and operational requirements need an SRE. First workflow: paste renewal and three investigation examples, review routing, then replay an explicit spike.",
+      "validation": "Match the current month's bill using supplied contract rules; have the SRE verify each example investigation remains possible in the chosen scenario and compare decision time with their existing process.",
+      "source_ids": [
+        "CI-S08"
+      ],
+      "scores": {
+        "decision_value": 5,
+        "fidelity": 5,
+        "data": 4,
+        "visual": 4,
+        "scope": 4,
+        "commercial": 4,
+        "trust": 4
+      },
+      "gate": "pass",
+      "gate_reason": "A consequential contract decision with tractable cost math; required retention and features must be customer-verified.",
+      "confidence": "medium"
+    },
+    {
+      "id": "CLOUD_IT-04",
+      "title": "NAT and network-path cost explainer",
+      "goal": "Select a cloud network topology with an understandable bill before approving an architecture change.",
+      "buyer": "Platform engineer or MSP architect; trigger: unexpected transfer charges, a new private subnet design, or a multi-AZ expansion.",
+      "payer": "CTO or infrastructure budget owner; MSP may use it during a client quote review.",
+      "inputs": [
+        "Architecture sketch or prose",
+        "NAT gateway and Availability Zone inventory",
+        "Bill showing gateway-hours and processed bytes",
+        "Traffic estimates by source and destination",
+        "S3 traffic share",
+        "Customer-supplied regional transfer rates"
+      ],
+      "engine": "Construct a directed path graph and assign every byte-flow its chargeable hops. Cost equals rounded gateway-hours times rates plus per-hop processed/transfer GB charges. Evaluate supplied routing alternatives and gateway endpoints using published eligibility rules; no packet-level latency simulator.",
+      "visual": "Drag an S3 destination onto a gateway endpoint; flow ribbons reroute and bill segments change. An AZ boundary highlights repeated paid hops and fixed gateway costs.",
+      "decision_changed": "Which architecture component causes the bill and when extra fixed gateway capacity is outweighed by reduced paid traffic paths.",
+      "agent_role": "Extracts nodes, zones, byte volumes and path assumptions from informal diagrams and invoice terms, leaving uncertain routing visible for engineer correction.",
+      "uncertainty": "An invoice rarely determines the full traffic matrix. Routing/security feasibility needs engineer review; cost comparison does not establish availability, throughput or safety of topology changes.",
+      "data_access": "VPC rules and customer aggregate traffic/billing are usable without credentials. Broader transfer tariffs require customer rates in the first version; no automated cloud discovery or Price List API was tested.",
+      "competition": "AWS Pricing Calculator and Infracost cover cloud costs. Hypothesized gap is charge attribution on an editable path diagram for a small buyer without a full infrastructure model.",
+      "mvp": "One VPC, two AZs and S3-bound traffic, comparing NAT with an eligible gateway endpoint. Setup burden: moderate to high because flow attribution needs an engineer. First workflow: explain one NAT invoice line through a confirmed path.",
+      "validation": "Reproduce the official NAT worked example and an engineer-confirmed invoice slice, then test whether the buyer correctly identifies which traffic must move to achieve the calculated change.",
+      "source_ids": [
+        "CI-S05",
+        "CI-S01",
+        "CI-S12"
+      ],
+      "scores": {
+        "decision_value": 4,
+        "fidelity": 5,
+        "data": 3,
+        "visual": 5,
+        "scope": 4,
+        "commercial": 3,
+        "trust": 5
+      },
+      "gate": "conditional",
+      "gate_reason": "Excellent visual fit, but missing traffic matrices can dominate setup and confidence.",
+      "confidence": "medium"
+    },
+    {
+      "id": "CLOUD_IT-05",
+      "title": "Hourly cloud-commitment stress test",
+      "goal": "Select a compute commitment that remains acceptable under explicit growth, contraction and migration scenarios.",
+      "buyer": "FinOps practitioner, platform lead or technical founder; trigger: Savings Plan renewal or purchase, cost pressure, or a planned workload migration.",
+      "payer": "CFO or CTO who signs the compute commitment.",
+      "inputs": [
+        "Hourly eligible usage export rather than monthly averages",
+        "Existing reservations and commitments",
+        "Current On-Demand and plan-rate quote",
+        "Planned shutdown/migration dates",
+        "Growth and contraction scenarios",
+        "Budget and upfront-payment constraints"
+      ],
+      "engine": "Replay hourly usage after existing reservations. For a bounded single-account scenario, allocate eligible usage in the published order against a candidate dollar-per-hour commitment; add uncovered On-Demand usage and unused commitment. Enumerate candidate commitments over the selected fixed traces and report cash timing separately from amortized expense.",
+      "visual": "Drag a commitment line over hourly demand; shaded unused bands and uncovered peaks accumulate on a contract timeline when a workload is removed.",
+      "decision_changed": "Whether the quoted discount justifies paid-but-unused hours if a project shrinks or migrates.",
+      "agent_role": "Maps finance emails and infrastructure plans into dated usage changes, commitment terms and account scopes; refuses to derive an hourly demand distribution from one monthly total.",
+      "uncertainty": "Future usage and migration dates are scenarios. Cross-account sharing, multiple reservation families and complex private discounts expand billing scope; no automatic purchase recommendation or procurement execution.",
+      "data_access": "Official allocation rules are clear, but official example rates are hypothetical. Customer must supply hourly export and real rate quote. No API integration was verified; sensitive billing remains local.",
+      "competition": "AWS's own pricing and cost-management tooling and Infracost provide established alternatives. Proposed differentiation is explaining a business change's commitment downside; standalone willingness to pay is not established.",
+      "mvp": "One account, one compute workload class, one prospective plan and explicit contraction date. Setup burden: high relative to invoice-only tools. First workflow: paste a commitment offer and project shutdown plan, then replay the affected hours.",
+      "validation": "Match the published allocation examples and an existing-plan historical invoice slice, then compare a buyer's understanding of unused commitment before and after the stress test.",
+      "source_ids": [
+        "CI-S02",
+        "CI-S01",
+        "CI-S12"
+      ],
+      "scores": {
+        "decision_value": 5,
+        "fidelity": 5,
+        "data": 3,
+        "visual": 4,
+        "scope": 3,
+        "commercial": 3,
+        "trust": 4
+      },
+      "gate": "conditional",
+      "gate_reason": "High-value arithmetic, but hourly data and complex incumbent billing workflows make this a harder first wedge.",
+      "confidence": "medium"
+    },
+    {
+      "id": "CLOUD_IT-06",
+      "title": "Serverless capacity and billing crossover",
+      "goal": "Choose function memory and provisioned-capacity schedules for a measured workload before a traffic event.",
+      "buyer": "Backend or platform lead; trigger: product launch, recurring peak, or a provisioned-concurrency proposal.",
+      "payer": "Engineering manager or CTO who owns the application infrastructure budget.",
+      "inputs": [
+        "Request trace by time window",
+        "Measured duration for each tested memory setting",
+        "Function memory and architecture",
+        "Provisioned-concurrency schedule",
+        "Retry/event counts",
+        "Current region-specific rate snapshot"
+      ],
+      "engine": "Replay supplied arrivals and measured service durations against a fixed worker-capacity schedule using a deterministic event ledger. Separately compute billed requests, GB-seconds and provisioned capacity with applicable rounding and tiers. Flag capacity exceedance under the stated simplified queue model; do not infer cold starts.",
+      "visual": "Scrub a demand timeline as worker slots fill and spill; drag provisioned-capacity blocks and compare spend with the measured duration alternatives.",
+      "decision_changed": "How much idle reserved capacity a chosen schedule buys and when the supplied demand trace exceeds it.",
+      "agent_role": "Turns a launch brief, metrics screenshots or pasted values into demand segments, measured runtime alternatives and capacity schedules; exposes missing measurements.",
+      "uncertainty": "Memory does not imply a predictable speedup. Queue behavior, cold starts, downstream bottlenecks and platform scaling are not established by the simplified model.",
+      "data_access": "Lambda billing rules are public; duration and arrivals must be supplied by the customer. No performance test or cloud API call performed. Regional rates need a dated snapshot.",
+      "competition": "AWS Pricing Calculator and AWS's Lambda worked examples already support cost estimation; Infracost supports infrastructure cost review. Proposed advantage is linking measured burst shape with purchase scheduling.",
+      "mvp": "One synchronous Lambda function with two already-measured memory configurations. Setup burden: moderate if metrics exist, high otherwise. First workflow: replay one known peak with two provisioned-capacity schedules.",
+      "validation": "Reconcile request/duration arithmetic to the observed bill and compare capacity flags against the supplied peak's measured concurrency; report differences without inventing scaling corrections.",
+      "source_ids": [
+        "CI-S07",
+        "CI-S01",
+        "CI-S12"
+      ],
+      "scores": {
+        "decision_value": 4,
+        "fidelity": 4,
+        "data": 4,
+        "visual": 4,
+        "scope": 4,
+        "commercial": 3,
+        "trust": 4
+      },
+      "gate": "conditional",
+      "gate_reason": "Valid for measured alternatives and a declared capacity model; generic serverless performance prediction is outside scope.",
+      "confidence": "medium"
+    },
+    {
+      "id": "CLOUD_IT-07",
+      "title": "Backup retention and restore-exercise budget",
+      "goal": "Choose a backup retention/copy plan and fund restore exercises with visible storage and operational consequences.",
+      "buyer": "IT administrator, MSP service lead or platform owner; trigger: backup renewal, a customer recovery requirement, or a scheduled restore exercise.",
+      "payer": "IT director or business owner responsible for backup service spend.",
+      "inputs": [
+        "Current backup bill and retained sizes",
+        "Daily changed-data observations or explicit estimates",
+        "Retention/copy policy text",
+        "Resource types and region pairs",
+        "Restore-test schedule and selected data sizes",
+        "Customer recovery-time objectives"
+      ],
+      "engine": "Use a daily retained-cohort ledger with customer-supplied billable-size behavior, copy schedule and resource-specific eligibility. Sum storage, copy transfer, restore/test events and retained restored resources. Show objectives next to measured/customer-entered restore durations; do not calculate actual recovery success from storage price.",
+      "visual": "Slide retention windows on a recovery-point calendar; copies and test restores add visible cost bands. A selected restore date highlights the available customer-defined recovery points.",
+      "decision_changed": "Whether the proposed retention and test schedule fits the budget, and what a cheaper plan removes from the declared recovery-point calendar.",
+      "agent_role": "Extracts policy language and backup quotations into retention days, copy destinations, test cadence and missing size assumptions.",
+      "uncertainty": "Deduplication, changed-block behavior and actual restore timing need measurements. This is not a recovery guarantee, resilience certification or recommendation to weaken protection.",
+      "data_access": "AWS Backup publishes dimensions and resource-specific restrictions. Customer sizes, copy volumes and policy exports are necessary; integrations and legal retention obligations were not investigated.",
+      "competition": "AWS Backup pricing/calculator and its restore-testing capability already address the operating workflow. Proposed gap is pre-purchase negotiation of retention and test budgets with an understandable timeline.",
+      "mvp": "One EFS backup workload, warm storage and one optional region copy, comparing two retention/test plans. Setup burden: moderate. First workflow: paste a backup proposal and align its retained sizes and exercise schedule.",
+      "validation": "Match a known retained-storage month and one recorded restore-exercise bill; administrator verifies the recovery-point calendar against the real policy.",
+      "source_ids": [
+        "CI-S09",
+        "CI-S01"
+      ],
+      "scores": {
+        "decision_value": 4,
+        "fidelity": 4,
+        "data": 3,
+        "visual": 5,
+        "scope": 3,
+        "commercial": 3,
+        "trust": 4
+      },
+      "gate": "conditional",
+      "gate_reason": "Cohort and billing math is plausible; backup-size behavior and recovery interpretation demand a narrow resource-specific scope.",
+      "confidence": "medium"
+    },
+    {
+      "id": "CLOUD_IT-08",
+      "title": "Managed PostgreSQL topology purchasing map",
+      "goal": "Choose a managed database deployment topology with a transparent resource and storage bill.",
+      "buyer": "Database/platform lead or SaaS CTO; trigger: enterprise customer requirement, growth, or a new database quote.",
+      "payer": "CTO or infrastructure budget owner.",
+      "inputs": [
+        "RDS quote/current bill",
+        "Engine/version and region",
+        "Instance class and storage/IOPS configuration",
+        "Primary, standby and read-replica requirements",
+        "Measured read workload split",
+        "Customer availability constraints"
+      ],
+      "engine": "Expand selected deployment topology into explicit billed components, mapping the vendor's deployment SKU so replicas are not double-counted. Compute time, storage, provisioned IOPS and supplied ancillary charges; compare measured headroom only for customer-tested configurations.",
+      "visual": "Switch between single-AZ, one-standby and two-readable-standby diagrams. Role labels distinguish readable capacity from standby resources while the bill expands alongside.",
+      "decision_changed": "What additional resources a topology purchase provides and whether the quoted design meets the buyer's declared role requirements.",
+      "agent_role": "Translates 'need failover and read scaling' plus quote terminology into separate standby/readable roles, candidate SKUs and editable bill components.",
+      "uncertainty": "Cannot forecast query throughput, failover time or realized availability from the topology. Provisioned IOPS is not achieved application performance; customer load tests remain necessary.",
+      "data_access": "Official RDS PostgreSQL pricing explains topology and billing dimensions. Dynamic regional rates and discounts require supplied snapshots. No database access or migration was performed.",
+      "competition": "AWS Pricing Calculator and Infracost already estimate infrastructure. Hypothesis: topology-role explanation helps a smaller technical buyer challenge a proposal before deployment.",
+      "mvp": "One region and PostgreSQL version, comparing two existing vendor quotes for single-AZ versus one-standby Multi-AZ. Setup burden: moderate. First workflow: paste the quotes and separate availability roles from read capacity.",
+      "validation": "Reconcile both quotes with the official calculator and have the database owner identify which nodes can serve reads and which quoted components create the cost difference.",
+      "source_ids": [
+        "CI-S11",
+        "CI-S01",
+        "CI-S12"
+      ],
+      "scores": {
+        "decision_value": 4,
+        "fidelity": 4,
+        "data": 4,
+        "visual": 4,
+        "scope": 3,
+        "commercial": 3,
+        "trust": 4
+      },
+      "gate": "conditional",
+      "gate_reason": "Defensible cost/role explanation, but database suitability cannot be derived from the bill.",
+      "confidence": "medium"
+    },
+    {
+      "id": "CLOUD_IT-09",
+      "title": "VM fleet and hosting quote capacity board",
+      "goal": "Compare hosting quotes for a customer-measured workload without pretending nominal CPUs are interchangeable.",
+      "buyer": "Agency infrastructure lead, small SaaS CTO or MSP architect; trigger: hosting renewal, workload consolidation or new client capacity request.",
+      "payer": "Business owner or CTO approving the hosting contract.",
+      "inputs": [
+        "Two hosting quotes",
+        "Current VM inventory",
+        "Measured per-workload CPU/memory requirements",
+        "Operating schedules",
+        "Compatibility and isolation requirements",
+        "Customer-tested capacity per candidate configuration"
+      ],
+      "engine": "Apply multidimensional bin packing to explicit measured workload demand and compatible host capacity, respecting customer-defined placement and isolation constraints. Calculate scheduled instance-hours and quoted ancillary charges. Label algorithmic packing as a feasible allocation, not a global optimum or benchmark.",
+      "visual": "Drag workload cards onto host memory/CPU bars; scheduled occupancy and billed-idle blocks reveal when consolidation changes the number of purchased hosts.",
+      "decision_changed": "Whether a quote buys avoidable idle resources or can accommodate the customer's already-measured workloads and constraints.",
+      "agent_role": "Turns inconsistent host specifications, invoices and migration notes into comparable units and placement constraints; flags unmeasured cross-architecture equivalence rather than filling it in.",
+      "uncertainty": "CPU counts alone do not establish comparable throughput. Burst credits, I/O, noisy neighbors and application behavior are outside a simple packing model unless supplied as measured constraints.",
+      "data_access": "Quotes and existing monitoring summaries are realistic local inputs. AWS Calculator establishes cost-planning precedent, not a universal benchmark dataset. No independent performance or price API is available from this pass.",
+      "competition": "AWS Pricing Calculator and Infracost cover cost estimation. The proposed visual allocation workflow needs evidence that small buyers have usable capacity measurements and will pay beyond existing tools.",
+      "mvp": "Same CPU family and OS, two quotes, fewer than ten measured workloads. Setup burden: high if resource measurements are absent. First workflow: paste a renewal quote and manually confirmed inventory, then compare two packing layouts.",
+      "validation": "Use the customer's current feasible placement as a baseline, check each constraint and reconcile quote totals; never validate performance against an invented benchmark.",
+      "source_ids": [
+        "CI-S01",
+        "CI-S12"
+      ],
+      "scores": {
+        "decision_value": 4,
+        "fidelity": 3,
+        "data": 3,
+        "visual": 4,
+        "scope": 3,
+        "commercial": 3,
+        "trust": 3
+      },
+      "gate": "conditional",
+      "gate_reason": "Useful only with comparable customer measurements; cross-vendor performance selection is too uncertain for an invoice-only MVP.",
+      "confidence": "medium"
+    },
+    {
+      "id": "CLOUD_IT-10",
+      "title": "Security-service rollout and quote coverage planner",
+      "goal": "Compare security-service packages and migration overlap costs for a declared set of users, apps and required capabilities.",
+      "buyer": "IT manager or MSP security lead; trigger: VPN/security renewal, contractor growth or a SASE vendor proposal.",
+      "payer": "IT director, COO or owner signing the service contract.",
+      "inputs": [
+        "Actual competing quotes and renewal dates",
+        "Anonymized user/app group counts",
+        "Required capability checklist approved by IT",
+        "Rollout sequence and service overlap",
+        "Contract minimums and billing-unit definitions",
+        "Setup effort estimates from the implementer"
+      ],
+      "engine": "A deterministic coverage matrix maps customer-verified quoted capabilities to required user/app groups. An interval ledger calculates seat/device/site charges using each contract's explicit unit, minimums, term dates and overlap. Unverified capabilities remain unknown; no security-efficacy scoring.",
+      "visual": "Move rollout cohorts across a calendar; the coverage matrix and duplicate-license cost update together, showing which declared requirements lack a verified package mapping.",
+      "decision_changed": "Which package and rollout sequence avoid unnecessary overlap while satisfying the buyer's stated procurement requirements.",
+      "agent_role": "Extracts dissimilar quote units and sales-language claims into reviewable contract terms, group counts and evidence-linked capability mappings.",
+      "uncertainty": "The planner cannot certify security effectiveness, compliance, identity compatibility or threat reduction. Capability claims need vendor/IT verification; quoted bundles can change.",
+      "data_access": "Current Cloudflare page confirms SASE/workspace packaging but exposed content lacks a complete reliable seat-price table. Actual vendor quotes are essential; no procurement catalog, security integration or redistribution license verified.",
+      "competition": "Cloudflare's sales-assisted packaging and service comparisons are incumbent purchasing support. An independent quote/rollout visualization is a hypothesis; no demonstrated pricing or customer demand.",
+      "mvp": "One renewal, one current service and one Cloudflare proposal with customer-confirmed terms. Setup burden: high because capability mapping requires an IT owner. First workflow: paste both contracts and a rollout schedule, then compare overlap cost.",
+      "validation": "Reconcile contract totals and rollout dates with the IT purchaser, then have them verify every asserted capability mapping. Reject conclusions dependent on unverified protection claims.",
+      "source_ids": [
+        "CI-S10"
+      ],
+      "scores": {
+        "decision_value": 4,
+        "fidelity": 4,
+        "data": 2,
+        "visual": 3,
+        "scope": 3,
+        "commercial": 3,
+        "trust": 3
+      },
+      "gate": "defer",
+      "gate_reason": "Quote and capability verification burden is high, with a substantial risk that arithmetic is mistaken for a security recommendation.",
+      "confidence": "low"
+    }
+  ]
+}

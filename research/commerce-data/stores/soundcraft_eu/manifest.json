@@ -1,0 +1,56 @@
+{
+  "slug": "soundcraft_eu",
+  "name": "SoundCraft EU",
+  "domain": "soundcraft.example",
+  "locale": "es-ES",
+  "currency": "EUR",
+  "currency_symbol": "€",
+  "tagline": "Studio headphones, ANC travel gear, USB/XLR mics & DAC/amps shipped across Europe",
+  "brand_voice": "Helpful, crisp audio specialist; explains tradeoffs plainly without audiophile jargon.",
+  "skills": [
+    "audio_gear"
+  ],
+  "mode_weights": {
+    "taste": 0.25,
+    "tradeoff": 0.45,
+    "compatibility": 0.3
+  },
+  "fulfillment": {
+    "ship_from_country": "ES",
+    "domestic": {
+      "standard_days": 3,
+      "express_days": 1,
+      "express_fee": 9.9,
+      "shipping_fee": 6.9,
+      "free_shipping_over": 100
+    },
+    "cod": {
+      "enabled": false
+    },
+    "international": {
+      "allowed": true,
+      "countries": [
+        "DE",
+        "FR",
+        "IT",
+        "PT",
+        "NL",
+        "BE",
+        "AT"
+      ],
+      "blocked_flags": [
+        "lithium_battery"
+      ],
+      "days": 5,
+      "note": "EU ground shipping only for battery-containing wireless gear."
+    },
+    "postal_table": null,
+    "same_day": null
+  },
+  "data": {
+    "offers": "research/commerce-data/stores/soundcraft_eu/offers.json",
+    "specs": "research/commerce-data/stores/soundcraft_eu/specs.json",
+    "policies": "research/commerce-data/stores/soundcraft_eu/policy_chunks.json"
+  },
+  "adapter": null
+}

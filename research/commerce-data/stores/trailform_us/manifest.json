@@ -1,0 +1,40 @@
+{
+  "slug": "trailform_us",
+  "name": "TrailForm",
+  "domain": "trailform.example",
+  "locale": "en-US",
+  "currency": "USD",
+  "currency_symbol": "$",
+  "tagline": "Weather-tested rain shells, layering systems, boots and packs",
+  "brand_voice": "Practical, outdoors-savvy stylist who balances real weather protection with clean design.",
+  "skills": [
+    "outdoor_apparel"
+  ],
+  "mode_weights": {
+    "taste": 0.4,
+    "tradeoff": 0.35,
+    "compatibility": 0.25
+  },
+  "fulfillment": {
+    "ship_from_country": "US",
+    "domestic": {
+      "standard_days": 4,
+      "express_days": 2,
+      "express_fee": 19,
+      "shipping_fee": 7.95,
+      "free_shipping_over": 100
+    },
+    "cod": {
+      "enabled": false
+    },
+    "international": null,
+    "postal_table": null,
+    "same_day": null
+  },
+  "data": {
+    "offers": "research/commerce-data/stores/trailform_us/offers.json",
+    "specs": "research/commerce-data/stores/trailform_us/specs.json",
+    "policies": "research/commerce-data/stores/trailform_us/policy_chunks.json"
+  },
+  "adapter": null
+}

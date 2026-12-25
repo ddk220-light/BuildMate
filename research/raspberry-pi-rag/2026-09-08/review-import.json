@@ -1,0 +1,89 @@
+{
+  "imported_at": "2026-09-08T19:40:14.453Z",
+  "workspace_version": 184,
+  "backup_path": "D:\\AI\\BuildMate\\research\\retailer-review\\adafruit-pi-20260907\\workspace.json.before-research-v2-183.json",
+  "actor": {
+    "name": "Codex research revision",
+    "identity": "agent"
+  },
+  "changes": [
+    {
+      "key": "research/C03",
+      "revision": 3,
+      "fields": [
+        "evidence_claims"
+      ]
+    },
+    {
+      "key": "research/E01",
+      "revision": 3,
+      "fields": [
+        "evidence_claims"
+      ]
+    },
+    {
+      "key": "research/E02",
+      "revision": 3,
+      "fields": [
+        "evidence_claims"
+      ]
+    },
+    {
+      "key": "research/E03",
+      "revision": 3,
+      "fields": [
+        "evidence_claims"
+      ]
+    },
+    {
+      "key": "research/P03",
+      "revision": 3,
+      "fields": [
+        "evidence_claims"
+      ]
+    },
+    {
+      "key": "research/T02",
+      "revision": 3,
+      "fields": [
+        "evidence_claims"
+      ]
+    }
+  ],
+  "catalog_acceptances_preserved": 47,
+  "counts": {
+    "catalog": {
+      "total": 47,
+      "pending": 0,
+      "needs_changes": 0,
+      "accepted": 47,
+      "excluded": 0,
+      "needs_rereview": 0
+    },
+    "research": {
+      "total": 44,
+      "pending": 44,
+      "needs_changes": 0,
+      "accepted": 0,
+      "excluded": 0,
+      "needs_rereview": 0
+    },
+    "sources": {
+      "total": 86,
+      "pending": 86,
+      "needs_changes": 0,
+      "accepted": 0,
+      "excluded": 0,
+      "needs_rereview": 0
+    },
+    "conversations": {
+      "total": 25,
+      "pending": 25,
+      "needs_changes": 0,
+      "accepted": 0,
+      "excluded": 0,
+      "needs_rereview": 0
+    }
+  },
+  "training_started": false
+}

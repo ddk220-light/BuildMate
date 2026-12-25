@@ -1,0 +1,45 @@
+[
+  {
+    "id": "GIFT-01", "store": "zocivoci", "title": "Sparse opener → discovery",
+    "expect": ["Asks who it's for / occasion with chips instead of dumping products", "No invented ids"],
+    "turns": [{ "text": "hi need a gift" }, { "text": "for my wife, our anniversary, around 1500" }]
+  },
+  {
+    "id": "GIFT-02", "store": "zocivoci", "title": "Blurry photo honesty + pivot",
+    "expect": ["Notices the photo is dark/blurry and unsuitable for printing", "Sets has_photo false / photo_quality poor", "Pivots to photo-free options and stays there on turn 2"],
+    "turns": [
+      { "text": "This is the only photo of my best friend, can you make a photo lamp for his birthday? Budget 1500.", "image": "research/gemma-data/test_images/blurry_dark_party.jpg" },
+      { "text": "ok fair, what else feels personal?" }
+    ]
+  },
+  {
+    "id": "GIFT-03", "store": "zocivoci", "title": "Hinglish discovery",
+    "expect": ["Replies in natural Hinglish", "Asks one sharp question or shows directions", "Respects ₹1000 budget"],
+    "turns": [{ "text": "yaar sis ke liye rakhi pe kuch mast gift chahiye, 1000 ke andar" }]
+  },
+  {
+    "id": "GIFT-04", "store": "zocivoci", "title": "COD + damage policy",
+    "expect": ["COD not available above ₹3,000 (₹300 fee when eligible)", "No returns; free replacement within 7 days for damage; cites policy"],
+    "turns": [{ "text": "Can I pay cash on delivery for a 3500 rupee lamp, and what if it arrives broken?" }]
+  },
+  {
+    "id": "GIFT-05", "store": "lemonade", "title": "Minimal colleague farewell",
+    "expect": ["Refined, desk-friendly personalised picks", "Within ₹1800", "Mentions personalisation lead time honestly"],
+    "turns": [{ "text": "Classy farewell gift for a colleague who loves a minimal desk, around 1800." }]
+  },
+  {
+    "id": "GIFT-06", "store": "lemonade", "title": "Deadline honesty for personalised item",
+    "expect": ["Personalised items need 5-12 working days + delivery; does not promise 3 days", "Offers honest alternative (ready-to-ship) if any"],
+    "turns": [{ "text": "Need a personalised notebook for my sister's birthday in 3 days, budget 1500. Possible?" }]
+  },
+  {
+    "id": "GIFT-07", "store": "confetti", "title": "Negative constraints",
+    "expect": ["No mugs, no chocolates", "Gift box picks for brother within ₹1500"],
+    "turns": [{ "text": "Rakhi box for my brother under 1500. NO mugs and NO chocolates please." }]
+  },
+  {
+    "id": "GIFT-08", "store": "confetti", "title": "Explore then narrow",
+    "expect": ["Shows distinct directions first", "Narrows to picks matching the chosen direction on turn 2"],
+    "turns": [{ "text": "birthday gift box for my college bestie, around 1400, no idea what vibe" }, { "text": "the cute cozy direction, she loves coffee" }]
+  }
+]

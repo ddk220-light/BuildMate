@@ -1,0 +1,379 @@
+{
+  "questions": [
+    {
+      "id": "JT01",
+      "job_id": "robin-automate-routines",
+      "persona_id": "hobbyist",
+      "opener": "I want to automate watering my plants. Should I buy a Pi or a Pico?",
+      "explicit_board_comparison": true,
+      "research": "Which board class can control a scheduled output, and which can host Home Assistant?",
+      "cards": [
+        "C-K01",
+        "C-K02"
+      ],
+      "clarification": {
+        "needed": true,
+        "question": "Do you want this board to run Home Assistant, or just control the watering schedule? You can skip this.",
+        "answered": "Just the schedule and a moisture sensor. I don't need a home-automation server.",
+        "skipped": "Skip for now; show me the choices.",
+        "reason": "A standalone controller and a Home Assistant host need different software environments."
+      },
+      "variants": [
+        "JT01-A",
+        "JT01-S"
+      ],
+      "evidence_card_ids": [
+        "C-K01",
+        "C-K02",
+        "J-K01",
+        "J-K02",
+        "J-K03",
+        "J-K04",
+        "J-K08",
+        "J-K10",
+        "J-K11"
+      ],
+      "source_ids": [
+        "J-S01",
+        "J-S02",
+        "J-S04",
+        "J-S03",
+        "J-S05",
+        "J-S09",
+        "J-S10",
+        "C-S01",
+        "C-S02"
+      ],
+      "provenance": "User requests and measurements are synthetic; technical facts have source links; option-fit judgments are authored inference."
+    },
+    {
+      "id": "JT02",
+      "job_id": "robin-monitor-conditions",
+      "persona_id": "hobbyist",
+      "opener": "I want to see my greenhouse temperature and humidity on an Adafruit IO dashboard over Wi-Fi. What board should I buy?",
+      "explicit_board_comparison": false,
+      "research": "Which wireless Picos support the documented WipperSnapper path and what measures ambient conditions?",
+      "cards": [
+        "C-K03",
+        "J-K06"
+      ],
+      "clarification": {
+        "needed": false,
+        "question": null,
+        "answered": null,
+        "skipped": null,
+        "reason": "The task already names wireless sensor reporting and the dashboard. A wireless microcontroller can serve that role."
+      },
+      "variants": [
+        "JT02-D"
+      ],
+      "evidence_card_ids": [
+        "J-K02",
+        "J-K03",
+        "J-K04",
+        "C-K03",
+        "J-K06"
+      ],
+      "source_ids": [
+        "J-S01",
+        "J-S04",
+        "J-S03",
+        "J-S05",
+        "J-S09",
+        "J-S10",
+        "J-S08",
+        "C-S03",
+        "J-S07"
+      ],
+      "provenance": "User requests and measurements are synthetic; technical facts have source links; option-fit judgments are authored inference."
+    },
+    {
+      "id": "JT03",
+      "job_id": "robin-recreate-useful-device",
+      "persona_id": "hobbyist",
+      "opener": "I found Adafruit's Pi-hole guide and want to block ads on my home network. What board should I get?",
+      "explicit_board_comparison": false,
+      "research": "Is the retailer guide current, what are Pi-hole requirements, and which offered boards have the needed network interface?",
+      "cards": [
+        "C-K04"
+      ],
+      "clarification": {
+        "needed": true,
+        "question": "Will it connect to your router by Ethernet, or use Wi-Fi? You can skip this.",
+        "answered": "Ethernet. It will sit beside the router.",
+        "skipped": "Skip for now; show me the choices.",
+        "reason": "The wired-versus-wireless connection changes which Linux boards fit; asking about Pi versus Pico would add no value."
+      },
+      "variants": [
+        "JT03-A",
+        "JT03-S"
+      ],
+      "evidence_card_ids": [
+        "C-K04",
+        "J-K01",
+        "J-K07",
+        "J-K08",
+        "J-K10"
+      ],
+      "source_ids": [
+        "J-S01",
+        "J-S02",
+        "J-S07",
+        "J-S06",
+        "J-S03",
+        "C-S04",
+        "C-S05"
+      ],
+      "provenance": "User requests and measurements are synthetic; technical facts have source links; option-fit judgments are authored inference."
+    },
+    {
+      "id": "JT04",
+      "job_id": "alex-learn-physical-computing",
+      "persona_id": "student",
+      "opener": "I want to learn coding and electronics after class. Do I need a Pi or a Pico?",
+      "explicit_board_comparison": true,
+      "research": "How do embedded electronics learning and learning on a Linux computer differ?",
+      "cards": [
+        "J-K01",
+        "J-K07"
+      ],
+      "clarification": {
+        "needed": true,
+        "question": "Will you program it from a computer you already have, or does this need to be your computer too? You can skip this.",
+        "answered": "I have a laptop. I want to start with circuits and small programs.",
+        "skipped": "Skip for now; show me the choices.",
+        "reason": "Access to a programming computer determines whether the first purchase needs to supply a Linux desktop."
+      },
+      "variants": [
+        "JT04-A",
+        "JT04-S"
+      ],
+      "evidence_card_ids": [
+        "J-K01",
+        "J-K07",
+        "J-K02",
+        "J-K03",
+        "J-K04",
+        "J-K08"
+      ],
+      "source_ids": [
+        "J-S01",
+        "J-S02",
+        "J-S04",
+        "J-S03",
+        "J-S05",
+        "J-S09",
+        "J-S10",
+        "J-S07",
+        "J-S06"
+      ],
+      "provenance": "User requests and measurements are synthetic; technical facts have source links; option-fit judgments are authored inference."
+    },
+    {
+      "id": "JT05",
+      "job_id": "alex-follow-practical-lessons",
+      "persona_id": "student",
+      "opener": "I'm following a CircuitPython lesson to wire a button and blink an LED. I have a laptop and can't solder. Which board should I buy?",
+      "explicit_board_comparison": false,
+      "research": "Which fitted-header Pico variants support a suitable CircuitPython learning path, and how does firmware selection change?",
+      "cards": [
+        "C-K05",
+        "J-K03",
+        "J-K04"
+      ],
+      "clarification": {
+        "needed": false,
+        "question": null,
+        "answered": null,
+        "skipped": null,
+        "reason": "The user has already supplied the runtime, task, programming computer and no-solder constraint."
+      },
+      "variants": [
+        "JT05-D"
+      ],
+      "evidence_card_ids": [
+        "J-K01",
+        "J-K02",
+        "J-K03",
+        "J-K04",
+        "C-K05"
+      ],
+      "source_ids": [
+        "J-S01",
+        "J-S02",
+        "J-S04",
+        "J-S03",
+        "J-S05",
+        "J-S09",
+        "J-S10",
+        "C-S06",
+        "J-S07"
+      ],
+      "provenance": "User requests and measurements are synthetic; technical facts have source links; option-fit judgments are authored inference."
+    },
+    {
+      "id": "JT06",
+      "job_id": "alex-complete-course-project",
+      "persona_id": "student",
+      "opener": "I need a board under $15 for a classroom temperature logger. I already have a laptop and a USB data cable.",
+      "explicit_board_comparison": false,
+      "research": "Which Pico variants fit a board-only budget and local versus wireless temperature logging?",
+      "cards": [
+        "C-K03",
+        "C-K05",
+        "J-K05"
+      ],
+      "clarification": {
+        "needed": true,
+        "question": "Do the readings need to reach a dashboard over Wi-Fi, or can they stay on the device? You can skip this.",
+        "answered": "We need to view them on a dashboard over Wi-Fi.",
+        "skipped": "Skip for now; show me the choices.",
+        "reason": "Connectivity determines whether a wireless board is required. Budget and access to a programming computer are already stated."
+      },
+      "variants": [
+        "JT06-A",
+        "JT06-S"
+      ],
+      "evidence_card_ids": [
+        "C-K03",
+        "C-K05",
+        "J-K05",
+        "J-K02",
+        "J-K03",
+        "J-K04",
+        "J-K01"
+      ],
+      "source_ids": [
+        "J-S01",
+        "J-S02",
+        "J-S04",
+        "J-S03",
+        "J-S05",
+        "J-S09",
+        "J-S10",
+        "J-S07",
+        "C-S03",
+        "C-S06"
+      ],
+      "provenance": "User requests and measurements are synthetic; technical facts have source links; option-fit judgments are authored inference."
+    },
+    {
+      "id": "JT07",
+      "job_id": "morgan-prototype-control-system",
+      "persona_id": "experienced-builder",
+      "opener": "For a prototype that reads sensors and controls outputs, should I use a Pi or a Pico? I might add a web interface.",
+      "explicit_board_comparison": true,
+      "research": "Which execution environment preserves an existing Linux application, versus a new embedded controller?",
+      "cards": [
+        "J-K01",
+        "C-K01"
+      ],
+      "clarification": {
+        "needed": true,
+        "question": "Does the prototype need to run existing Linux software? You can skip this.",
+        "answered": "Yes. I already have a Linux Python service and packages I need to keep.",
+        "skipped": "Skip for now; show me the choices.",
+        "reason": "An existing Linux runtime is decisive. A web interface by itself does not require Linux."
+      },
+      "variants": [
+        "JT07-A",
+        "JT07-S"
+      ],
+      "evidence_card_ids": [
+        "J-K01",
+        "C-K01",
+        "J-K07",
+        "J-K08",
+        "J-K10",
+        "J-K11",
+        "J-K02",
+        "J-K03",
+        "J-K04"
+      ],
+      "source_ids": [
+        "J-S01",
+        "J-S02",
+        "J-S04",
+        "J-S03",
+        "J-S05",
+        "J-S09",
+        "J-S10",
+        "J-S07",
+        "J-S06",
+        "C-S01"
+      ],
+      "provenance": "User requests and measurements are synthetic; technical facts have source links; option-fit judgments are authored inference."
+    },
+    {
+      "id": "JT08",
+      "job_id": "morgan-integrate-existing-software",
+      "persona_id": "experienced-builder",
+      "opener": "I'm moving my Linux data-logging service onto a dedicated board. It uses under 1 GB of RAM and needs Ethernet plus two USB 3 devices. What should I buy?",
+      "explicit_board_comparison": false,
+      "research": "Which available Pi computers meet the stated ports, and what distinguishes RAM headroom from a platform change?",
+      "cards": [
+        "J-K08",
+        "J-K10",
+        "J-K11"
+      ],
+      "clarification": {
+        "needed": false,
+        "question": null,
+        "answered": null,
+        "skipped": null,
+        "reason": "Linux, measured RAM use, Ethernet and USB 3 are already stated. Compare compatible computer options directly."
+      },
+      "variants": [
+        "JT08-D"
+      ],
+      "evidence_card_ids": [
+        "J-K08",
+        "J-K10",
+        "J-K11"
+      ],
+      "source_ids": [
+        "J-S03",
+        "J-S02"
+      ],
+      "provenance": "User requests and measurements are synthetic; technical facts have source links; option-fit judgments are authored inference."
+    },
+    {
+      "id": "JT09",
+      "job_id": "morgan-grow-working-system",
+      "persona_id": "experienced-builder",
+      "opener": "My Pi 4 service peaks at about 3 GB of total RAM use and I expect it to grow. Which board should I buy for another instance?",
+      "explicit_board_comparison": false,
+      "research": "What are the tradeoffs between a modest memory margin, more RAM on Pi 4, and migration to Pi 5?",
+      "cards": [
+        "J-K09",
+        "J-K10",
+        "J-K11"
+      ],
+      "clarification": {
+        "needed": false,
+        "question": null,
+        "answered": null,
+        "skipped": null,
+        "reason": "The platform, measured total memory use and growth intention are enough to explain capacity choices. Do not ask for the measurement again."
+      },
+      "variants": [
+        "JT09-D"
+      ],
+      "evidence_card_ids": [
+        "J-K08",
+        "J-K10",
+        "J-K09",
+        "J-K11"
+      ],
+      "source_ids": [
+        "J-S03",
+        "J-S02",
+        "J-S01",
+        "J-S04",
+        "J-S05",
+        "J-S10"
+      ],
+      "provenance": "User requests and measurements are synthetic; technical facts have source links; option-fit judgments are authored inference."
+    }
+  ]
+}

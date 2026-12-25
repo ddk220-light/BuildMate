@@ -1,0 +1,697 @@
+{
+  "domain": "logistics",
+  "summary": "Research dated 2026-09-09. Recommended first workflow: local, private replay of two customer-supplied 3PL quotes against a recent order mix. Next candidates are carton assortment purchasing and carrier renewal/allocation replay. All ten are direct operational B2B proposals, not consumer shopping widgets. No label purchase, shipment creation, carrier-account connection, public negotiated-rate catalog, or live operational mutation is needed in the initial prototype. Scores are analyst judgments, not measured market demand; weighted score uses decision_value 20, fidelity 20, data 15, visual 15, scope 10, commercial 10, trust 10, divided by 5. Key risks are incomplete private quotes, stale fee rules, and treating deterministic scenarios as delivery/demand predictions.",
+  "sources": [
+    {
+      "id": "L-S01",
+      "title": "DMM 283: USPS Ground Advantage—Commercial",
+      "publisher": "USPS",
+      "url": "https://pe.usps.com/text/dmm300/283.htm",
+      "published_or_updated": "DIM sections marked 2026-07-12",
+      "accessed": "2026-09-09",
+      "claim_supported": "Sections 1.4.1–1.4.3: zones 1–9, volume over 1,728 in³; round dimensions up, divisor 139, round DIM pounds up, greater actual/DIM, 70-pound pricing cap; nonrectangular adjustment 0.785.",
+      "access_notes": "Opened and inspected current DMM. Authoritative rule scope; cubic pricing is a separate eligibility/pricing method."
+    },
+    {
+      "id": "L-S02",
+      "title": "Postal Bulletin: competitive product changes effective July 12, 2026",
+      "publisher": "USPS",
+      "url": "https://about.usps.com/postal-bulletin/2026/pb22705/html/updt_001.htm",
+      "published_or_updated": "Effective 2026-07-12",
+      "accessed": "2026-09-09",
+      "claim_supported": "Corroborates DIM change and increases maximum side for Priority Mail Cubic and Ground Advantage Cubic from 18 to 22 inches.",
+      "access_notes": "Opened. Date-specific amendment takes precedence over older explanatory copy for changed provisions."
+    },
+    {
+      "id": "L-S03",
+      "title": "Parcel Size, Weight, and Fee Standards",
+      "publisher": "USPS",
+      "url": "https://faq.usps.com/articles/Knowledge/Parcel-Size-Weight-Fee-Standards",
+      "published_or_updated": "Not displayed",
+      "accessed": "2026-09-09",
+      "claim_supported": "General parcel limits and a nearest-whole-inch volume explanation that conflicts with updated DMM rounding.",
+      "access_notes": "Opened; retained to document source conflict, not used to override DMM 283."
+    },
+    {
+      "id": "L-S04",
+      "title": "Package Dimensions, Size Limits and Weight Guide",
+      "publisher": "UPS",
+      "url": "https://www.ups.com/us/en/support/shipping-support/shipping-dimensions-weight",
+      "published_or_updated": "Not displayed",
+      "accessed": "2026-09-09",
+      "claim_supported": "Round package dimensions up; public DIM divisors differ between Daily Rates (139) and Retail Rates (166).",
+      "access_notes": "Opened. Public rules do not establish a customer's negotiated divisor or price."
+    },
+    {
+      "id": "L-S05",
+      "title": "How to Avoid Shipping Charge Corrections",
+      "publisher": "UPS",
+      "url": "https://www.ups.com/us/en/support/shipping-support/shipping-dimensions-weight/avoid-additional-shipping-fees",
+      "published_or_updated": "Not displayed",
+      "accessed": "2026-09-09",
+      "claim_supported": "Additional handling can depend on dimensions, weight, packaging, and domestic cubic size; geometric fit alone does not determine charges.",
+      "access_notes": "Opened. Tariff/contract and effective date must govern actual fee computation."
+    },
+    {
+      "id": "L-S06",
+      "title": "2026 FedEx Service Guide",
+      "publisher": "FedEx",
+      "url": "https://www.fedex.com/content/dam/fedex/us-united-states/services/Service_Guide_2026.pdf",
+      "published_or_updated": "2026 guide; effective date must be pinned per section",
+      "accessed": "2026-09-09",
+      "claim_supported": "Printed pages 136–137 describe DIM calculation using 139 and rounding fractional inches up; scope and contractual variations matter.",
+      "access_notes": "Opened current PDF via FedEx service-guide page and inspected DIM section. A future September 11 update was advertised but was not applied to September 9 scenarios."
+    },
+    {
+      "id": "L-S07",
+      "title": "Rates and Transit Times API Documentation",
+      "publisher": "FedEx",
+      "url": "https://developer.fedex.com/api/en-us/catalog/rate/docs.html",
+      "published_or_updated": "Not displayed",
+      "accessed": "2026-09-09",
+      "claim_supported": "Account number and shipment details are required; list/account rates differ; returned quotes are estimates and may differ from invoices; a rated service is not itself proof of availability for a ship date.",
+      "access_notes": "Opened and inspected request, response, and limitations. Developer/account access required; redistribution rights not established."
+    },
+    {
+      "id": "L-S08",
+      "title": "Fuel Surcharges",
+      "publisher": "FedEx",
+      "url": "https://www.fedex.com/en-us/shipping/fuel-surcharge.html",
+      "published_or_updated": "Live schedule; accessed 2026-09-09",
+      "accessed": "2026-09-09",
+      "claim_supported": "Fuel applies to net transportation plus specified applicable surcharges, with service-specific bases.",
+      "access_notes": "Opened and inspected applicable surcharge lists. Snapshot dates and contract exceptions needed; do not apply one percentage indiscriminately."
+    },
+    {
+      "id": "L-S09",
+      "title": "UPS API Getting Started and official Rating schema",
+      "publisher": "UPS",
+      "url": "https://developer.ups.com/get-started",
+      "published_or_updated": "Not displayed",
+      "accessed": "2026-09-09",
+      "claim_supported": "UPS direct APIs require an application/OAuth credentials; account association is relevant to negotiated rates.",
+      "access_notes": "Portal text partly script-rendered; search-index content corroborated with opened official schema https://github.com/UPS-API/api-documentation/blob/main/Rating.yaml . Schema documentation is not a license to share account rates."
+    },
+    {
+      "id": "L-S10",
+      "title": "Getting Started with USPS APIs",
+      "publisher": "USPS",
+      "url": "https://devs.usps.com/getting-started",
+      "published_or_updated": "Not displayed",
+      "accessed": "2026-09-09",
+      "claim_supported": "USPS business account and developer app onboarding; default product has specified API quotas and OAuth; extra access/quota requests exist.",
+      "access_notes": "Opened. Do not design an unrestricted anonymous rates or tracking feed."
+    },
+    {
+      "id": "L-S11",
+      "title": "USPS API Terms and Conditions",
+      "publisher": "USPS",
+      "url": "https://developers.usps.com/terms-and-conditions",
+      "published_or_updated": "Updated 2026-01-22",
+      "accessed": "2026-09-09",
+      "claim_supported": "Non-published rates and Business Rate Card prices are confidential; public/third-party disclosure and rate/service resale are restricted.",
+      "access_notes": "Opened exact confidentiality section. Local customer-controlled processing is a proposed access pattern, not a legal determination of permission."
+    },
+    {
+      "id": "L-S12",
+      "title": "Outsourced Fulfillment Pricing",
+      "publisher": "ShipBob",
+      "url": "https://www.shipbob.com/pricing/?locale=en-US",
+      "published_or_updated": "Not displayed",
+      "accessed": "2026-09-09",
+      "claim_supported": "Customized quotes; implementation, receiving, storage and order fulfillment categories; optional return label purchase and separate return processing; special work can cost extra.",
+      "access_notes": "Opened. No universal customer price; public marketing assertions about savings are not independent evidence."
+    },
+    {
+      "id": "L-S13",
+      "title": "3PL Fulfillment Pricing",
+      "publisher": "ShipMonk",
+      "url": "https://www.shipmonk.com/pricing",
+      "published_or_updated": "Not displayed",
+      "accessed": "2026-09-09",
+      "claim_supported": "Quote-specific minimums, pick fees, platform/onboarding/add-ons; returns per carton and extra items; batch setup thresholds.",
+      "access_notes": "Opened detailed FAQ. Examples explain semantics, not a reusable tariff or a complete contract."
+    },
+    {
+      "id": "L-S14",
+      "title": "Carrier Contract Negotiation and Parcel Optimization",
+      "publisher": "Shipware",
+      "url": "https://shipware.com/",
+      "published_or_updated": "Not displayed",
+      "accessed": "2026-09-09",
+      "claim_supported": "Existing paid/service offerings cover carrier and 3PL contract optimization, modal optimization, invoice audit and spend reporting.",
+      "access_notes": "Opened. Evidence of direct competition and operational buyer precedent, not verified savings or whitespace."
+    },
+    {
+      "id": "L-S15",
+      "title": "3D Bin Packing API Reference",
+      "publisher": "3DBinPacking",
+      "url": "https://www.3dbinpacking.com/en/api-doc",
+      "published_or_updated": "Not displayed",
+      "accessed": "2026-09-09",
+      "claim_supported": "Existing commercial packing API returns box assignments, coordinates and packing visualizations.",
+      "access_notes": "Opened; also inspected https://www.3dbinpacking.com/en/faq . Paid plans/terms and reseller permission matter; no open-source implementation/license asserted."
+    },
+    {
+      "id": "L-S16",
+      "title": "Order Fulfillment Dashboard",
+      "publisher": "ShipBob",
+      "url": "https://www.shipbob.com/fulfillment-dashboards/",
+      "published_or_updated": "Not displayed",
+      "accessed": "2026-09-09",
+      "claim_supported": "Existing dashboard compares current/ideal inventory distribution and exposes fulfillment costs and transit metrics.",
+      "access_notes": "Opened. Vendor network analytics are strong incumbent competition; marketing outcome percentages not adopted."
+    },
+    {
+      "id": "L-S17",
+      "title": "UPS Service Guarantee",
+      "publisher": "UPS",
+      "url": "https://www.ups.com/us/en/support/shipping-support/legal-terms-conditions/ups-service-guarantee",
+      "published_or_updated": "Live policy; accessed 2026-09-09",
+      "accessed": "2026-09-09",
+      "claim_supported": "Guarantee applies to listed eligible services; otherwise remains suspended, subject to conditions and changing status.",
+      "access_notes": "Opened. Estimated delivery time and reimbursement eligibility must be separate controls."
+    },
+    {
+      "id": "L-S18",
+      "title": "Understanding Order Routing",
+      "publisher": "Shopify",
+      "url": "https://help.shopify.com/en/manual/fulfillment/setup/order-routing/understanding-order-routing",
+      "published_or_updated": "Not displayed",
+      "accessed": "2026-09-09",
+      "claim_supported": "Routing rules minimize splits and prioritize locations; closest is measured in straight-line distance, not carrier cost.",
+      "access_notes": "Opened. Confirms implementation competition; documentation is not proof that a new visual simulator will sell."
+    },
+    {
+      "id": "L-S19",
+      "title": "Destinations",
+      "publisher": "Loop Returns",
+      "url": "https://help.loopreturns.com/en/articles/1911233",
+      "published_or_updated": "Edited 2026-05-22",
+      "accessed": "2026-09-09",
+      "claim_supported": "Return destinations can use rate shopping, product rules and workflow conditions; multiple destinations can split returns.",
+      "access_notes": "Opened. Current feature availability and API rights remain plan/contract dependent."
+    },
+    {
+      "id": "L-S20",
+      "title": "Rate and Ship LTL Freight",
+      "publisher": "FedEx Freight",
+      "url": "https://www.fedexfreight.com/en-us/rate-ship",
+      "published_or_updated": "Not displayed",
+      "accessed": "2026-09-09",
+      "claim_supported": "Traditional freight classification and quote tools coexist with Space and Pace pricing based on dimensions, speed and origin/destination; account manager onboarding described.",
+      "access_notes": "Opened. Do not infer freight class from density alone or assume every customer has Space and Pace."
+    },
+    {
+      "id": "L-S21",
+      "title": "Freight Packing and Packaging Guidelines",
+      "publisher": "FedEx",
+      "url": "https://www.fedex.com/en-us/shipping/freight/resources/packing-guide.html",
+      "published_or_updated": "Not displayed",
+      "accessed": "2026-09-09",
+      "claim_supported": "Freight handling depends on packaging and destination facilities; liftgate size and weight limits can constrain service.",
+      "access_notes": "Opened. Cost comparison cannot certify pallet stability, load securement, or carrier acceptance."
+    },
+    {
+      "id": "L-S22",
+      "title": "ShipStation Pricing",
+      "publisher": "ShipStation",
+      "url": "https://www.shipstation.com/pricing/",
+      "published_or_updated": "Live pricing; accessed 2026-09-09",
+      "accessed": "2026-09-09",
+      "claim_supported": "Volume/feature plan tiers, rate shopping, parcel/LTL comparison and BYO carrier availability; older registrations may incur extra connection fees.",
+      "access_notes": "Opened detailed current page. Account-specific plan vintage controls; marketing copy is not a signed customer quote."
+    },
+    {
+      "id": "L-S23",
+      "title": "Shippo Shipping API Pricing",
+      "publisher": "Shippo",
+      "url": "https://goshippo.com/pricing/api",
+      "published_or_updated": "Live pricing; accessed 2026-09-09",
+      "accessed": "2026-09-09",
+      "claim_supported": "API pricing differentiates labels, rating, tracking, estimates and address validation; web-app and API plans should not be conflated.",
+      "access_notes": "Opened. Paid API and rate-provider terms require review before commercial integration; do not assume bulk what-if quotes are free."
+    },
+    {
+      "id": "L-S24",
+      "title": "Declared Value and Limits of Liability",
+      "publisher": "FedEx",
+      "url": "https://www.fedex.com/en-us/shipping/declared-value.html",
+      "published_or_updated": "Not displayed",
+      "accessed": "2026-09-09",
+      "claim_supported": "Declared value raises maximum carrier liability and is not shipping insurance; proof, category limits and other conditions apply.",
+      "access_notes": "Opened. Insurance policy wording, exclusions and claim eligibility require separate verification; no outcome prediction."
+    },
+    {
+      "id": "L-S25",
+      "title": "What Is Dimensional Weight?",
+      "publisher": "FedEx",
+      "url": "https://www.fedex.com/en-us/shipping/packaging/what-is-dimensional-weight.html",
+      "published_or_updated": "Not displayed",
+      "accessed": "2026-09-09",
+      "claim_supported": "Explainer says nearest-whole-inch rounding, conflicting with current service-guide round-up language.",
+      "access_notes": "Inspected search-rendered page text; used only to flag stale explanatory wording, not as governing calculation source."
+    },
+    {
+      "id": "L-S26",
+      "title": "Can I Use My Own Carrier Rates?",
+      "publisher": "ShipStation",
+      "url": "https://help.shipstation.com/hc/en-us/articles/360045863991-Can-I-use-my-own-carrier-rates",
+      "published_or_updated": "Updated 2026-03-11",
+      "accessed": "2026-09-09",
+      "claim_supported": "Help article describes account/plan-dependent add-on or per-shipment charges for customer carrier accounts.",
+      "access_notes": "Read retrieved full article. Reconcile with current pricing page's older-registration caveat; use actual customer billing plan."
+    },
+    {
+      "id": "L-S27",
+      "title": "Modal Optimization for Parcel, LTL and Freight",
+      "publisher": "Shipware",
+      "url": "https://shipware.com/solutions/modal-optimization/",
+      "published_or_updated": "Not displayed",
+      "accessed": "2026-09-09",
+      "claim_supported": "Existing service compares modes and contracts; shifting volume can change earned discount/portfolio incentives.",
+      "access_notes": "Read retrieved full page. Proprietary benchmark data inaccessible; no benchmark rate or savings claim reused."
+    }
+  ],
+  "ideas": [
+    {
+      "id": "LOGISTICS-01",
+      "title": "Compare 3PL quotes against the actual order mix",
+      "goal": "Choose between two fulfillment providers or a provider and current in-house fulfillment before committing.",
+      "buyer": "Ecommerce operations manager or founder preparing a fulfillment move.",
+      "payer": "Merchant COO, owner, or finance lead from the fulfillment budget; direct operational B2B.",
+      "buying_trigger": "A new 3PL quote, renewal, capacity limit, or first outsourcing decision.",
+      "inputs": [
+        "Two customer-supplied quotes and their effective dates",
+        "Recent order export: units, lines, destinations and order dates",
+        "Measured storage footprint, receipts, return counts and packaging requirements",
+        "Current avoidable in-house costs and quoted move/onboarding costs"
+      ],
+      "setup_burden": "Moderate: order CSV is realistic; storage basis, bundled charges and minimum eligibility usually need a short confirmation pass.",
+      "engine": "A typed fee ledger maps each clause to per-order, first/additional item, per-line, per-carton, receiving, storage-period, project or fixed charges. For an explicitly scoped minimum: total = noneligible charges + max(minimum, eligible charges); never assume postage is eligible. Replay order cohorts; vary units/order, storage, return volume and horizon. Compare cash outlay separately from allocated overhead.",
+      "visual": "An order basket expands into receiving, storage, picks, packing and postage cost blocks. Drag order mix and months to reveal where one quote becomes cheaper, with each block linked to its source clause.",
+      "decision_changed": "Whether the lower advertised fulfillment rate remains lower for multi-item orders, slow months, storage-heavy SKUs and the transition period.",
+      "agent_role": "Turns quote emails and fee tables into inspectable charge bases and identifies whether 'item' means unit or SKU line. Explains the concrete order archetypes driving the choice.",
+      "uncertainty": "Does not predict provider quality, future demand, damage, labor savings or service reliability. Unspecified charges remain unresolved, not zero; only truly avoidable in-house expenses count as savings.",
+      "data_access": "Private customer-controlled quote/history processing needs no carrier API or label purchase. Quote confidentiality and any cloud processing permissions remain customer-specific; no shared negotiated-rate catalog.",
+      "competition": "ShipBob and ShipMonk provide quotes; Shipware offers 3PL contract optimization. Hypothesis: a bounded, independent, self-serve comparison may serve smaller buyers better; willingness to pay is unproven.",
+      "mvp": "Two domestic DTC quotes, one fulfillment node each, one recent month, ordinary nonregulated products; user confirms every fee mapping.",
+      "validation": "Have the buyer and provider reconstruct one sample invoice from the same order set; compare every charge and ask whether the interaction changed the shortlisted provider or negotiation question.",
+      "source_ids": [
+        "L-S12",
+        "L-S13",
+        "L-S14"
+      ],
+      "scores": {
+        "decision_value": 5,
+        "fidelity": 5,
+        "data": 4,
+        "visual": 4,
+        "scope": 5,
+        "commercial": 4,
+        "trust": 4
+      },
+      "gate": "pass",
+      "gate_reason": "High-value commitment with defensible arithmetic and supplied quotes; local simulation avoids rate-feed dependence. Quality assessment stays outside the result.",
+      "confidence": "high"
+    },
+    {
+      "id": "LOGISTICS-02",
+      "title": "Buy the right carton assortment before replenishing packaging",
+      "goal": "Choose a small portfolio of stock or custom boxes that reduces total packing and parcel cost for common orders.",
+      "buyer": "Warehouse lead or small ecommerce founder who buys cartons.",
+      "payer": "Merchant operations or packaging budget owner; direct operational B2B.",
+      "buying_trigger": "Carton reorder, new product dimensions, new kit, or repeated dimensional-weight adjustments.",
+      "inputs": [
+        "Measured product envelopes and permitted rotations",
+        "Current and candidate box inner/outer dimensions, prices, minimum order quantities and storage footprint",
+        "User-specified padding clearances and actual packed weights",
+        "Common order baskets with counts and dated customer rate quotes for feasible boxes"
+      ],
+      "setup_burden": "Moderate; SKU catalogs often lack shipping-ready dimensions. Start with measured top-order archetypes and physically verified packing patterns.",
+      "engine": "Enumerate a small candidate carton portfolio. For rigid rectangular goods, test orientation and axis-aligned placement with explicit clearances; a valid placement proves fit within the simplified geometry, but a failed heuristic does not prove impossibility. Separately compute policy-specific rounded outer dimensions, DIM/billable weights and fee eligibility. Minimize carton purchases plus quoted postage, supplied labor and storage costs over the fixed trace.",
+      "visual": "A browser 3D cutaway shows items and clearance inside the carton; a linked outer-dimension ruler crosses DIM and handling thresholds. Toggle a carton SKU to see which orders lose a feasible inexpensive option.",
+      "decision_changed": "Whether buying an extra carton size or a custom box pays back once minimum quantities, warehouse space and parcel fee cliffs are included.",
+      "agent_role": "Extracts supplier box specs and packaging instructions into inner size, outer size, material and clearance controls, avoiding the common conflation of product fit with billable dimensions.",
+      "uncertainty": "Geometry cannot establish cushioning adequacy, compression, crush resistance or transit damage. Flexible items, fragile goods, fluids and nesting require measured/approved patterns outside the first scope.",
+      "data_access": "Manual measurements and supplier quotes are accessible. A commercial 3DBinPacking API exists but has paid terms; no external engine or catalog redistribution rights assumed. Carrier policies require versioning and customer rate basis.",
+      "competition": "3DBinPacking already supplies cartonization and visual packing. Differentiation hypothesis is purchase-level carton portfolio and contract consequences with local data, rather than packing one order.",
+      "mvp": "Five rigid product envelopes, six candidate cartons, ten recurring order baskets; one carrier rate basis and a physical packing check.",
+      "validation": "Pack the proposed baskets in physical samples, then compare modeled billable weights and customer-rated charges; measure whether the buyer changes carton quantities or sizes.",
+      "source_ids": [
+        "L-S01",
+        "L-S02",
+        "L-S04",
+        "L-S05",
+        "L-S06",
+        "L-S15"
+      ],
+      "scores": {
+        "decision_value": 4,
+        "fidelity": 5,
+        "data": 4,
+        "visual": 5,
+        "scope": 4,
+        "commercial": 3,
+        "trust": 4
+      },
+      "gate": "pass",
+      "gate_reason": "Excellent visual cause-and-effect for measured rigid items; purchase economics distinguish it from a simple DIM calculator.",
+      "confidence": "high"
+    },
+    {
+      "id": "LOGISTICS-03",
+      "title": "Replay a carrier renewal and test a two-carrier allocation",
+      "goal": "Choose a carrier offer and a defensible shipment allocation without mistaking headline discounts for net savings.",
+      "buyer": "Shipping manager or owner with a UPS/FedEx renewal or alternative carrier quote.",
+      "payer": "Merchant finance or transportation budget owner; direct operational B2B.",
+      "buying_trigger": "Contract renewal, surcharge change, or an offer to move part of the parcel volume.",
+      "inputs": [
+        "Dated shipment/invoice export with packed dimensions, services, destinations and fee lines",
+        "Customer-supplied rate cards or representative quoted rate matrix",
+        "Minimum charges, negotiated surcharges, DIM rules and earned-discount clauses if supplied",
+        "Service/coverage constraints and explicit volume scenarios"
+      ],
+      "setup_burden": "Moderate to high: invoice exports are available, but complete alternative pricing and incentive definitions may require the carrier representative.",
+      "engine": "Replay each package under verified quote rules: transportation after applicable discount/minimum plus applicable fees plus fuel on the specified fee base. Evaluate a small set of allocation rules and recompute carrier-level incentive bands across all affected shipments. Keep quoted and invoiced amounts separate; freeze rate-date snapshots.",
+      "visual": "A destination/weight matrix highlights orders that switch carrier, while a total-spend curve reveals incentive cliffs. Clicking a cell shows the original invoice, proposed quote and fee waterfall.",
+      "decision_changed": "Whether moving seemingly cheap parcels away from the incumbent actually raises costs on the retained volume, or whether an apparently larger discount loses after fees.",
+      "agent_role": "Normalizes renewal PDFs and surcharge concessions into editable rules, identifies missing bases, and explains why a particular cohort changes the preferred offer.",
+      "uncertainty": "Historical replay is not a forecast. Missing incentive language blocks that comparison; rate estimates may differ from billing. No guarantee of carrier capacity, delivery performance or negotiation outcome.",
+      "data_access": "MVP uses private supplied data and no label buying. UPS/FedEx direct rating requires account access; USPS API rates can carry confidentiality restrictions. Redistribution, storage and hosted processing rights must be checked before connectors.",
+      "competition": "Shipware performs contract/modal optimization; ShipStation offers operational rate shopping. The proposed precommitment explanation tool has substantial competition and needs evidence of SMB demand.",
+      "mvp": "One month's domestic parcels and two customer-verified fixed quote offers; add only incentive clauses that the buyer can document.",
+      "validation": "Reconstruct an existing month's invoice to the stated cent-level fee/rounding rules, document residuals, and compare proposed allocation with a carrier-reviewed quote.",
+      "source_ids": [
+        "L-S07",
+        "L-S08",
+        "L-S09",
+        "L-S10",
+        "L-S11",
+        "L-S14",
+        "L-S27"
+      ],
+      "scores": {
+        "decision_value": 5,
+        "fidelity": 5,
+        "data": 3,
+        "visual": 4,
+        "scope": 4,
+        "commercial": 4,
+        "trust": 4
+      },
+      "gate": "conditional",
+      "gate_reason": "Strong value, but complete private rate terms are the gating input; do not fill gaps with public list-rate discounts.",
+      "confidence": "high"
+    },
+    {
+      "id": "LOGISTICS-04",
+      "title": "Test opening a second fulfillment node",
+      "goal": "Determine whether an additional quoted fulfillment location reduces total cost for a specified shipment trace.",
+      "buyer": "Growing merchant operations head considering east/west distribution.",
+      "payer": "COO or finance lead owning fulfillment and transfer spend; direct operational B2B.",
+      "buying_trigger": "Second-node proposal or concentration of distant-zone orders.",
+      "inputs": [
+        "Recent orders by destination and basket",
+        "Current and candidate node quotes and origin-specific parcel quote matrix",
+        "Initial SKU availability and fixed replenishment/transfer plan",
+        "Per-node minimums, storage, inbound transfer, onboarding and split-shipment costs"
+      ],
+      "setup_burden": "High relative to other ideas: origin-specific alternative rates and node inventory are often missing. Aggregate ZIP/region cohorts suffice for first screening.",
+      "engine": "Enumerate assignments over two nodes for a fixed chronological order trace, constrained by explicitly supplied available inventory. Sum parcel/fulfillment, per-node fixed charges, storage and transfers; show unfulfilled or split orders. Vary destination mix and allocation manually without predicting demand or optimizing replenishment.",
+      "visual": "Drag destination cohorts between two nodes on a map and scrub an inventory-availability timeline; see postage savings alongside added storage, transfers and split orders.",
+      "decision_changed": "Whether geographic postage benefits survive duplicated operational costs and actual basket availability.",
+      "agent_role": "Turns a 3PL's expansion proposal into explicit node fees and routing choices; explains why nearest geography can fail to be cheapest or feasible.",
+      "uncertainty": "A replay cannot establish future stock availability, demand geography, service performance or optimal safety stock. No causal conversion uplift included.",
+      "data_access": "Customer exports and quotes only for MVP; network catalogs, proprietary transit data and provider placement algorithms are not generally open. No API license assumed.",
+      "competition": "ShipBob already offers inventory-distribution analytics and Shopify provides routing rules. Independent comparison across providers is an unvalidated advantage.",
+      "mvp": "One versus two U.S. nodes, top ten SKU baskets, frozen inventory and four-week order trace.",
+      "validation": "Compare current-node replay with actual shipping and storage bills, then ask a provider to quote the same explicit two-node allocation.",
+      "source_ids": [
+        "L-S16",
+        "L-S18",
+        "L-S12"
+      ],
+      "scores": {
+        "decision_value": 5,
+        "fidelity": 4,
+        "data": 3,
+        "visual": 5,
+        "scope": 3,
+        "commercial": 4,
+        "trust": 3
+      },
+      "gate": "conditional",
+      "gate_reason": "Useful strategic choice, but input requirements and incumbent coverage make it a follow-on module rather than the first workflow.",
+      "confidence": "medium"
+    },
+    {
+      "id": "LOGISTICS-05",
+      "title": "Allocate premium shipping only where a stated deadline needs it",
+      "goal": "Choose a ground-versus-expedited service policy for a fixed set of orders and customer deadlines.",
+      "buyer": "Customer operations or shipping lead setting service rules.",
+      "payer": "Merchant transportation budget owner; direct operational B2B.",
+      "buying_trigger": "Premium shipping overspend, a new delivery promise, or a holiday cutoff plan.",
+      "inputs": [
+        "Order-ready timestamps, origin/destination and customer deadlines",
+        "Dated customer quotes with estimated service dates",
+        "Pickup cutoffs and operating calendars",
+        "Optional historical transit trace and explicitly chosen delay scenarios"
+      ],
+      "setup_burden": "Low to moderate for a limited order set; counterfactual delivery performance is not observable from invoices alone.",
+      "engine": "For each supplied service option, calculate scenario arrival = ready time advanced through cutoff/calendar rules plus supplied transit duration. Choose lowest quoted cost meeting the stated scenario deadline; enumerate baseline and user-specified delays. Preserve quote availability and guarantee status as separate fields.",
+      "visual": "An order timeline shows ready time, missed cutoff, transit and deadline. Move the cutoff or delay control and watch only affected orders consume the premium-shipping budget.",
+      "decision_changed": "Which orders require a service upgrade under explicit assumptions, and whether an earlier dispatch cutoff is more consequential than a faster service.",
+      "agent_role": "Converts 'arrive by Friday' and quote emails into business-day/calendar controls and highlights which assumption changes the service choice.",
+      "uncertainty": "Estimated dates are not promises or probabilities. Historical arrivals under one service cannot validate unobserved alternate-service performance; carrier guarantees have eligibility and suspension conditions.",
+      "data_access": "Customer-provided quotes suffice. Live APIs require account access; freely reusable lane-level performance data and counterfactual reliability are not established.",
+      "competition": "Carrier transit tools, ShipStation rate shopping and Shipware modal optimization already address service choice; transparent deadline scenario replay is the hypothesis.",
+      "mvp": "Twenty ordinary domestic orders, two services each, one dispatch location and explicit weekday calendars.",
+      "validation": "Check calendar arithmetic against provided dates and review whether the policy changes premium purchases; separately report any real post-pilot delivery outcomes without claiming causality.",
+      "source_ids": [
+        "L-S07",
+        "L-S17",
+        "L-S22",
+        "L-S27"
+      ],
+      "scores": {
+        "decision_value": 4,
+        "fidelity": 4,
+        "data": 4,
+        "visual": 5,
+        "scope": 4,
+        "commercial": 3,
+        "trust": 3
+      },
+      "gate": "conditional",
+      "gate_reason": "Strong visualization but easy to misread as an arrival guarantee; must name the modeled scenario outcome precisely.",
+      "confidence": "medium"
+    },
+    {
+      "id": "LOGISTICS-06",
+      "title": "Choose ship-together versus split-order rules",
+      "goal": "Decide when a mixed-availability order should wait or incur multiple parcels.",
+      "buyer": "Ecommerce operations lead managing preorders, backorders or multi-location fulfillment.",
+      "payer": "Merchant operations owner; direct operational B2B.",
+      "buying_trigger": "Launching a preorder SKU or changing fulfillment rules after split-shipment costs rise.",
+      "inputs": [
+        "Order baskets and item-ready dates",
+        "Approved carton patterns and package quote matrix",
+        "Per-shipment fulfillment/packing charges",
+        "Customer deadlines, allowed wait and user-supplied cancellation-cost scenarios"
+      ],
+      "setup_burden": "Moderate: a small exception-order sample is realistic; future availability remains an explicit assumption.",
+      "engine": "Enumerate allowed partitions of small order baskets. Ship date for a partition is max(item-ready dates); cost sums package-specific fulfillment and shipping. Compare full hold, immediate available items and a bounded-wait rule. Report days until first item and complete order separately; any cancellation cost is an explicit scenario, not a fitted probability.",
+      "visual": "Items become movable blocks on a timeline; grouping two blocks merges parcels, changes carton size and shifts complete-order arrival. A cost-versus-wait frontier explains the tradeoff.",
+      "decision_changed": "Whether saving one label/fulfillment fee justifies holding available merchandise, or whether combining changes the box enough to lose the savings.",
+      "agent_role": "Translates preorder notes, supplier dates and fulfillment policies into item-ready timestamps, grouping constraints and allowable waiting windows.",
+      "uncertainty": "Cannot predict cancellation, customer satisfaction or supplier lateness. Carrier prices must match actual grouped packaging; basket volume alone is not proof of fit.",
+      "data_access": "Local order exports, supplied dates and quotes suffice. No storefront changes or label purchases needed; Shopify API permissions are deferred.",
+      "competition": "Shopify already minimizes split fulfillments and supports routing; ShipStation advertises combining/auto-splitting orders. A prelaunch policy sandbox must prove additional value.",
+      "mvp": "One launch with two-SKU mixed-ready-date orders and three user-selected wait rules.",
+      "validation": "Have warehouse staff verify each proposed package and compare modeled label counts, costs and dispatch dates against a manual plan for the same orders.",
+      "source_ids": [
+        "L-S18",
+        "L-S22",
+        "L-S15"
+      ],
+      "scores": {
+        "decision_value": 4,
+        "fidelity": 5,
+        "data": 4,
+        "visual": 5,
+        "scope": 4,
+        "commercial": 3,
+        "trust": 4
+      },
+      "gate": "pass",
+      "gate_reason": "Concrete policy choice and deterministic timeline; lower commercial distinctiveness than top candidates.",
+      "confidence": "medium"
+    },
+    {
+      "id": "LOGISTICS-07",
+      "title": "Compare return destinations and recovery routes",
+      "goal": "Choose among return-to-warehouse, local consolidation, refurbisher or an already-approved no-return policy for a defined product cohort.",
+      "buyer": "Returns or ecommerce operations manager.",
+      "payer": "Merchant operations/finance owner of reverse logistics; direct operational B2B.",
+      "buying_trigger": "A new returns-provider quote, high handling costs, or adding a resale/refurbishment partner.",
+      "inputs": [
+        "Return export by SKU, package and customer region",
+        "Quoted reverse labels, destination processing and consolidation charges",
+        "User-supplied inspection outcomes, recovery values and processing delays",
+        "Approved routing options and restrictions"
+      ],
+      "setup_burden": "Moderate; labels and processing fees are available, but realized recovery values and restock yields may require accounting/warehouse input.",
+      "engine": "For each trace return and route, net recovery = supplied recoverable value minus transport, inspection, processing, holding and onward-shipping costs. Evaluate discrete user-chosen restock-yield and value scenarios and explicit consolidation schedules. Separate customer refund from operational recovery to avoid counting the same amount twice.",
+      "visual": "A flow diagram routes a cohort through warehouse, refurbisher or approved disposition; show remaining recoverable dollars and days at each step. Drag product/region groups to reveal when cheap reverse postage causes extra handling.",
+      "decision_changed": "Whether the cheapest label leads to the best recovery after destination capabilities and subsequent moves.",
+      "agent_role": "Extracts inconsistent return-provider quotes into per-label, per-carton, per-item and disposition rules; maps product notes to allowed destinations.",
+      "uncertainty": "No automatic fraud judgment, predicted customer behavior, resale guarantee or determination that a product is safe to resell. Recovery yields are assumptions; sensitive/regulated categories excluded.",
+      "data_access": "Private return and quote data only. Loop's destination features/API are commercial and plan-dependent; donor/refurbisher acceptance and data-sharing permissions need confirmation.",
+      "competition": "Loop already supports destination routing and rate shopping; ShipBob/ShipMonk process returns. Opportunity hypothesis is comparing destination economics before buying/configuring a provider.",
+      "mvp": "One nonregulated category, two approved destinations, one month of returns, fixed processing fees and manual recovery scenarios.",
+      "validation": "Reconcile a completed return cohort to shipping, processing and recovery records; ask the buyer whether a specific route/provider decision changes.",
+      "source_ids": [
+        "L-S19",
+        "L-S12",
+        "L-S13"
+      ],
+      "scores": {
+        "decision_value": 4,
+        "fidelity": 4,
+        "data": 3,
+        "visual": 5,
+        "scope": 4,
+        "commercial": 4,
+        "trust": 3
+      },
+      "gate": "conditional",
+      "gate_reason": "Valuable reverse-logistics allocation, but recovery-value uncertainty and existing routing products limit a first MVP.",
+      "confidence": "medium"
+    },
+    {
+      "id": "LOGISTICS-08",
+      "title": "Compare multiple parcels with a quoted LTL shipment",
+      "goal": "Choose parcel or palletized freight for a repeated domestic wholesale order.",
+      "buyer": "Small wholesaler or merchant shipping B2B replenishment orders.",
+      "payer": "Business owner or shipping budget lead; direct operational B2B.",
+      "buying_trigger": "First pallet-sized order, wholesale channel launch, or oversize parcel quote.",
+      "inputs": [
+        "Verified carton/pallet counts, dimensions, weights and packing configuration",
+        "Contemporaneous customer parcel and LTL quotes",
+        "Quoted accessorials, pickup/delivery requirements and receiving facilities",
+        "User-supplied pallet preparation labor/materials and receiving time"
+      ],
+      "setup_burden": "Moderate if quotes already exist; high without a carrier-approved freight description and known receiving facilities.",
+      "engine": "Compare sum of independently eligible parcel quotes plus packing costs with all-in quoted LTL plus preparation and required accessorials. Enumerate supplied order-quantity configurations; require a new matching quote when dimensions or rating basis change. Treat traditional NMFC and alternative space-based pricing as separate quote types.",
+      "visual": "Switch between a set of cartons and the verified pallet footprint while a two-sided ledger adds liftgate, appointment and preparation charges. Quantity controls use only quoted configurations.",
+      "decision_changed": "Whether freight remains cheaper once destination services and pallet work are included, rather than switching at an arbitrary total-weight threshold.",
+      "agent_role": "Parses freight quote terminology and recipient instructions into included/excluded accessorials and highlights noncomparable quote assumptions.",
+      "uncertainty": "No pallet stability, load securement, freight classification, carrier acceptance or damage prediction. One parcel's limit is not a universal shipment-level mode cutoff.",
+      "data_access": "Use private quotes; carrier tools exist but account eligibility and price programs vary. Do not reproduce proprietary NMFC classifications or infer class solely from density.",
+      "competition": "ShipStation directly compares parcel/LTL; Shipware provides modal optimization and FedEx Freight has quote tools. Narrow visual quote normalization needs measured superiority.",
+      "mvp": "One recurring wholesale lane and three already-packed order sizes, each with two comparable complete quotes.",
+      "validation": "Review quote inclusions with shipper/recipient and reconcile one actual shipment invoice; test whether the preferred mode changes after omitted services are made visible.",
+      "source_ids": [
+        "L-S20",
+        "L-S21",
+        "L-S22",
+        "L-S27"
+      ],
+      "scores": {
+        "decision_value": 4,
+        "fidelity": 4,
+        "data": 4,
+        "visual": 4,
+        "scope": 4,
+        "commercial": 3,
+        "trust": 3
+      },
+      "gate": "conditional",
+      "gate_reason": "Bounded quote comparison is feasible; classification/handling cannot be turned into automatic advice without expansion.",
+      "confidence": "medium"
+    },
+    {
+      "id": "LOGISTICS-09",
+      "title": "Choose a shipping-software plan and rate-account arrangement",
+      "goal": "Buy a shipping platform/tier based on actual required workflows and total modeled monthly cost.",
+      "buyer": "Small merchant founder or shipping lead choosing a label platform.",
+      "payer": "Merchant owner or operations software budget lead; direct operational B2B.",
+      "buying_trigger": "Plan price increase, monthly volume tier crossing, or need for BYO carrier accounts/API access.",
+      "inputs": [
+        "Current platform invoice including registration date/plan vintage",
+        "Two current plan quotes or official plan descriptions",
+        "Shipment counts and necessary users/integrations/automation features",
+        "Actual quoted platform-versus-own-account parcel rates and user-supplied migration effort"
+      ],
+      "setup_burden": "Low for feature/plan comparison; moderate if postage differences must be tested across account arrangements.",
+      "engine": "Filter plans by required capabilities; calculate subscription plus tier/usage/add-on fees plus quoted postage and a separately displayed one-time migration cost. Piecewise volume scenarios expose plan thresholds. Keep web-app, API, rating-call and label charges distinct.",
+      "visual": "A workflow board shows which required tasks fit each plan. Change monthly shipment mix and account arrangement to animate total cost steps and highlight capabilities that force a higher tier.",
+      "decision_changed": "Whether the nominally cheaper software plan becomes expensive after missing workflows, account fees, usage charges or different postage.",
+      "agent_role": "Converts pricing-page prose, old invoices and 'we need these three workflows' into explicit plan eligibility and metered events; resolves plan-vintage ambiguity with user confirmation.",
+      "uncertainty": "No inferred productivity or conversion gains. Rate discounts in marketing are not customer costs, and software fit still needs a short hands-on trial.",
+      "data_access": "Public plan pages support research, not guaranteed price persistence. Shippo API is paid by multiple event types; customer rate data stays private and is not pooled.",
+      "competition": "ShipStation and Shippo publish calculators/plan tables and shipping products. A quote-aware workflow comparison is a plausible add-on, with weak standalone defensibility.",
+      "mvp": "Compare two current plans using one recent invoice, three must-have workflows and a fixed parcel quote sample.",
+      "validation": "Reproduce the current subscription/usage bill and verify the required workflows during vendor trials; measure whether the choice changes after all charges are normalized.",
+      "source_ids": [
+        "L-S22",
+        "L-S23",
+        "L-S26"
+      ],
+      "scores": {
+        "decision_value": 3,
+        "fidelity": 5,
+        "data": 4,
+        "visual": 3,
+        "scope": 5,
+        "commercial": 3,
+        "trust": 4
+      },
+      "gate": "pass",
+      "gate_reason": "Accessible inputs and accurate cost arithmetic; less distinctive and lower-value than a fulfillment-provider commitment.",
+      "confidence": "medium"
+    },
+    {
+      "id": "LOGISTICS-10",
+      "title": "Compare shipping protection costs under explicit loss scenarios",
+      "goal": "Understand the budget and retained-loss consequences of self-funding, declared value or a supplied insurance quote.",
+      "buyer": "Merchant operations lead shipping higher-value ordinary merchandise.",
+      "payer": "Merchant finance owner, with broker involvement for insurance decisions; direct operational B2B.",
+      "buying_trigger": "Insurance renewal, higher-value product launch or change to a shipping protection provider.",
+      "inputs": [
+        "Shipment replacement-cost bands",
+        "Actual declared-value fee schedule and any insurance quote",
+        "User-confirmed caps, deductibles and exclusions",
+        "Explicit hypothetical loss/claim-payment cases or a historical claims trace"
+      ],
+      "setup_burden": "High relative to the simple arithmetic: policy applicability and claim conditions require confirmation and cannot safely be inferred from marketing.",
+      "engine": "For each explicit event set, total outlay = premiums/declared-value charges plus loss costs minus stipulated scenario reimbursements. Apply confirmed limits and deductibles only to cases explicitly marked eligible. Display denied/partial/full-payment cases separately; do not infer loss frequency or claim approval.",
+      "visual": "Value-band bars show paid fees versus retained loss for a selected event scenario; toggling one denied claim reveals exposure without implying a probability.",
+      "decision_changed": "Whether a proposed protection purchase addresses the merchant's specified exposure and budget, rather than assuming declared value guarantees insurance coverage.",
+      "agent_role": "Separates carrier liability language from insurance terms and turns buyer-supplied policy summaries into reviewable caps, deductibles and unresolved questions.",
+      "uncertainty": "Cannot determine legal coverage, claim validity or expected loss rates. Declared value is not insurance; exclusions and category limits can dominate the arithmetic.",
+      "data_access": "Private merchant/broker documents required; carrier summary pages provide terminology only. No sharing of customer policies or automatic insurance purchase.",
+      "competition": "FedEx offers declared value and shipping platforms such as ShipStation sell insurance. Their existence does not prove demand for a separate planning product.",
+      "mvp": "Educational comparison of one supplied policy quote and one carrier declared-value schedule using three explicitly hypothetical events; no policy recommendation or purchase.",
+      "validation": "Broker/shipper reviews modeled eligibility and confirms arithmetic for the same stipulated cases; usefulness test asks whether the buyer discovers an unresolved coverage question.",
+      "source_ids": [
+        "L-S24",
+        "L-S22"
+      ],
+      "scores": {
+        "decision_value": 3,
+        "fidelity": 3,
+        "data": 3,
+        "visual": 3,
+        "scope": 3,
+        "commercial": 3,
+        "trust": 2
+      },
+      "gate": "defer",
+      "gate_reason": "Interpretation risk and sparse loss/claims evidence outweigh the limited visual advantage for the first product.",
+      "confidence": "medium"
+    }
+  ]
+}
+

@@ -1,0 +1,493 @@
+{
+  "domain": "business",
+  "summary": "Twelve opened primary sources support ten direct small-business operating decisions. Preferred first workflow: shared-kitchen membership and storage fit, followed by cleaning-equipment rent versus buy and POS/payment package replay. These are proposals, not evidence of willingness to pay. Every MVP converts customer documents into a reviewed typed scenario, replays historical or committed activity deterministically, and shows cost/constraint consequences without predicting demand, productivity, customer retention, or payment adoption. Research snapshot: 2026-09-09. Scores use the shared balanced weights and are analyst judgments.",
+  "sources": [
+    {
+      "id": "BUS-S01",
+      "title": "Square Processing Fees, Plans, and Software Pricing",
+      "publisher": "Square",
+      "url": "https://squareup.com/us/en/pricing",
+      "published_or_updated": "Undated; current pricing page",
+      "accessed": "2026-09-09",
+      "claim_supported": "Different rates for in-person, online, API, invoice ACH, and manually entered payments; location and device fees; vendor plan comparison.",
+      "access_notes": "Opened full page and relevant fee lines. Customer contracts override public list rates; no catalog redistribution license established."
+    },
+    {
+      "id": "BUS-S02",
+      "title": "DoorDash Merchant Fees & Pricing",
+      "publisher": "DoorDash",
+      "url": "https://merchants.doordash.com/en-us/pricing",
+      "published_or_updated": "Undated; current pricing page",
+      "accessed": "2026-09-09",
+      "claim_supported": "Marketplace commission plans, pickup pricing condition, and separate commission-free online ordering; merchant portal exists.",
+      "access_notes": "Opened pricing and footnotes. Marketing claims about incremental demand were not treated as model inputs."
+    },
+    {
+      "id": "BUS-S03",
+      "title": "Pricing | Simple Plans for Shared-Use Kitchens",
+      "publisher": "The Food Corridor",
+      "url": "https://www.thefoodcorridor.com/pricing/",
+      "published_or_updated": "Undated; current pricing page",
+      "accessed": "2026-09-09",
+      "claim_supported": "Existing operator software supports bookings, custom rates, recurring fees, equipment reservations, and storage billing.",
+      "access_notes": "Opened pricing and feature sections. API and commercial data-reuse permissions were not established."
+    },
+    {
+      "id": "BUS-S04",
+      "title": "Rates",
+      "publisher": "Kitchen Place",
+      "url": "https://kitchenplace.us/rates/",
+      "published_or_updated": "Undated; current public rate page",
+      "accessed": "2026-09-09",
+      "claim_supported": "A Canoga Park kitchen publishes monthly and per-shift minima, peak/off-peak rates, deposit, and separate storage charges.",
+      "access_notes": "Opened full short page. Rates demonstrate contract structure, not guaranteed current inventory or a binding quote."
+    },
+    {
+      "id": "BUS-S05",
+      "title": "Terms & Conditions - United States",
+      "publisher": "Sunbelt Rentals",
+      "url": "https://www.sunbeltrentals.com/legal/terms-and-conditions/us/",
+      "published_or_updated": "Undated on opened page",
+      "accessed": "2026-09-09",
+      "claim_supported": "Rental charges accrue through weekends/holidays; weekly/four-week rates are not prorated; shifts and ancillary charges matter.",
+      "access_notes": "Opened definitions and rental-rate/payment sections. Regional negotiated prices require customer quotes."
+    },
+    {
+      "id": "BUS-S06",
+      "title": "Hobart LXnR Advansys Undercounter Commercial Dishwasher",
+      "publisher": "Hobart",
+      "url": "https://www.hobartcorp.com/products/commercial-dishwashers/undercounters/hobart-advansys-lxnr-undercounter-dishwasher",
+      "published_or_updated": "Undated; current product page",
+      "accessed": "2026-09-09",
+      "claim_supported": "Cycle-dependent rack ratings, water per cycle, optional second-level rack, sanitization differences, and vendor cost-of-operations audit.",
+      "access_notes": "Opened comparison table. Rated output is not measured restaurant throughput; no numerical energy-saving claim imported."
+    },
+    {
+      "id": "BUS-S07",
+      "title": "Salon Suites for Rent",
+      "publisher": "Sola Salons",
+      "url": "https://www.solasalonstudios.com/about/rent-a-salon-suite",
+      "published_or_updated": "Undated; current product page",
+      "accessed": "2026-09-09",
+      "claim_supported": "Weekly suite charge bundles specified amenities; move-in fixtures vary; vendor already offers an independence economics guide.",
+      "access_notes": "Opened FAQ. Actual suite rent, dimensions, lease, and permitted specialty require local quote."
+    },
+    {
+      "id": "BUS-S08",
+      "title": "HP All-In Terms of Service",
+      "publisher": "HP",
+      "url": "https://www.hp.com/us-en/all-in-plan/terms.html",
+      "published_or_updated": "Undated on opened page",
+      "accessed": "2026-09-09",
+      "claim_supported": "Plan page accounting, capped rollover, duplex billing, cancellation and no-ownership provisions; service-use restrictions.",
+      "access_notes": "Opened terms. Store page returned only its shell; support page was blocked. No store price asserted. Terms require review for shared office eligibility."
+    },
+    {
+      "id": "BUS-S09",
+      "title": "WeWork All Access",
+      "publisher": "WeWork",
+      "url": "https://www.wework.com/solutions/wework-all-access",
+      "published_or_updated": "Current page includes offer dated September 8-21, 2026",
+      "accessed": "2026-09-09",
+      "claim_supported": "Membership access, expiring credits, guest limitations, commitment options, and distinct day/meeting products.",
+      "access_notes": "Opened US page and FAQs. Quote-specific room credit prices and actual availability require user input; promotional prices not extrapolated."
+    },
+    {
+      "id": "BUS-S10",
+      "title": "WM 2026 Commercial Rates — Oceanside",
+      "publisher": "WM",
+      "url": "https://www.wm.com/content/dam/wm/local-pages/california/oceanside/documents/commercial/2026_WM_CMRateSheet_v1.pdf",
+      "published_or_updated": "2026 rate sheet; precise publication date not stated",
+      "accessed": "2026-09-09",
+      "claim_supported": "Local commercial rates vary by waste stream, container capacity, and pickup frequency; extra-service charges are separate.",
+      "access_notes": "Opened and read two-page PDF text. One municipality only; public accessibility does not establish unrestricted redistribution rights."
+    },
+    {
+      "id": "BUS-S11",
+      "title": "Accept ACH Direct Debit and Instant Bank Payments",
+      "publisher": "Stripe",
+      "url": "https://stripe.com/payments/us-bank-debits",
+      "published_or_updated": "Undated; current US product page",
+      "accessed": "2026-09-09",
+      "claim_supported": "ACH and Instant Bank Payments have different fees, confirmation, and processor-balance settlement timing.",
+      "access_notes": "Opened US comparison. Bank payout timing and account-specific eligibility are additional inputs. General pricing URL redirected to Spain and was not used for US rates."
+    },
+    {
+      "id": "BUS-S12",
+      "title": "Brother Refresh EZ Print Subscription Frequently Asked Questions",
+      "publisher": "Brother",
+      "url": "https://www.brother-usa.com/ink-toner/learn-more/refresh-ez-print-subscription/subscription-faqs",
+      "published_or_updated": "Undated; current FAQ",
+      "accessed": "2026-09-09",
+      "claim_supported": "Plan-specific rollover/overage rules, historical print volume dashboard, and different effective dates for upgrades and downgrades.",
+      "access_notes": "Opened FAQ. No public usage-export API or reusable price feed established."
+    }
+  ],
+  "ideas": [
+    {
+      "id": "BUSINESS-01",
+      "title": "POS and payment package replay",
+      "goal": "Choose the least-cost acceptable payment/POS package for an existing small retailer's actual transaction mix.",
+      "buyer": "Retail owner or operations manager; trigger: renewal, fee increase, second location, or new sales channel.",
+      "payer": "Retail company; owner controls software and processing budget. A merchant-services adviser is a possible distribution partner, not a validated payer.",
+      "inputs": [
+        "One to three months of transaction counts/amounts by channel and location, without card numbers",
+        "Current merchant statement and competing plan/terminal quotes",
+        "Required checkout functions, terminal quantities, contract term, refund treatment, and gift-card loads"
+      ],
+      "engine": "Sum monthly location/device subscriptions plus transaction-level percentage and fixed fees, caps/minima, known extras, hardware cash outlays, and cancellation commitments. Evaluate fee schedules per channel; never substitute an invoice rate for an API rate. Enumerate admissible packages after binary feature checks.",
+      "visual": "Interactive cost-versus-ticket-size and channel-mix frontier; click a region to see which fee clauses switch the winning package; location/device toggles update a fee waterfall.",
+      "decision_changed": "Whether lower processing rates actually outweigh per-location subscriptions and paid devices for this business.",
+      "agent_role": "Turn statements, sales-rep emails, and 'we need two tills and online orders' into typed channel, location, device, and must-have feature controls, with source excerpts and missing clauses highlighted.",
+      "uncertainty": "Fixed activity replay; no conversion lift, fraud rate, loyalty benefit, or staff time saving predicted. Public rates may differ from legacy or negotiated agreements.",
+      "data_access": "Use customer-owned exports and quote excerpts locally. Square publishes relevant rules but no cross-vendor reusable pricing feed was established; include rate snapshot dates.",
+      "competition": "Square already supplies pricing comparisons and reconciliation reports. Proposed wedge is independent statement-to-scenario normalization; direct willingness to pay remains untested.",
+      "mvp": "One existing single-location retailer, three Square plans plus one pasted alternative; exclude ERP migration. Setup target: review one statement and a short required-feature checklist.",
+      "validation": "Reconstruct one historical statement to its rounding convention; compare merchant comprehension of the plan-switch threshold against the vendor table.",
+      "source_ids": [
+        "BUS-S01"
+      ],
+      "scores": {
+        "decision_value": 5,
+        "fidelity": 5,
+        "data": 4,
+        "visual": 3,
+        "scope": 5,
+        "commercial": 4,
+        "trust": 4
+      },
+      "gate": "pass",
+      "gate_reason": "Strong fee fidelity and low setup; the visual contribution is narrower than in spatial/calendar opportunities.",
+      "confidence": "medium"
+    },
+    {
+      "id": "BUSINESS-02",
+      "title": "Restaurant ordering-package contribution replay",
+      "goal": "Understand fee and contribution consequences before buying direct ordering or changing a marketplace package.",
+      "buyer": "Independent restaurant owner or general manager; trigger: ordering-platform renewal or unexpectedly low delivery contribution.",
+      "payer": "Restaurant owner controls commerce-platform expenditure.",
+      "inputs": [
+        "Completed basket-level orders with food/packaging costs and taxes separated",
+        "Marketplace settlement statements and direct-ordering quote",
+        "Explicit hypothetical channel allocation and order-retention bounds, never default adoption predictions"
+      ],
+      "engine": "Contribution per basket = merchant revenue minus supplied variable costs, commission, processing, fulfillment, discounts, and refunds. Replay the same baskets across eligible package/channel combinations. Solve the retained-order or incremental-order count needed to cover the cost difference, labeling it a threshold.",
+      "visual": "Drag known basket groups between pickup/direct/marketplace lanes and watch fee waterfalls; a threshold line shows how many orders could be lost before the apparent saving disappears.",
+      "decision_changed": "Whether a cheaper fee structure remains attractive under a user-chosen demand-loss scenario.",
+      "agent_role": "Extract commission bases, bundled services, pickup eligibility, and promotion exclusions from offer PDFs and settlement descriptions; bind them to inspectable order groups.",
+      "uncertainty": "Equal order counts across channels are a controlled counterfactual, not evidence that customers will migrate. No ad, reach, conversion, or delivery-time forecasts.",
+      "data_access": "Customer exports and signed offers; DoorDash public plans give precedent. Marketplace or POS API permission is unnecessary for the first manual upload.",
+      "competition": "DoorDash Merchant Portal, its direct-ordering product, and Square reporting are existing alternatives. A neutral counterfactual comparison is a hypothesis rather than established whitespace.",
+      "mvp": "One restaurant and two packages over one closed month; compare commerce contracts, without carrier selection or ad allocation. Setup: one order export plus explicit cost categories.",
+      "validation": "Match historical settlement fees, then ask whether the owner can correctly identify the retention threshold; do not claim improved sales.",
+      "source_ids": [
+        "BUS-S02",
+        "BUS-S01"
+      ],
+      "scores": {
+        "decision_value": 4,
+        "fidelity": 4,
+        "data": 4,
+        "visual": 3,
+        "scope": 4,
+        "commercial": 3,
+        "trust": 3
+      },
+      "gate": "conditional",
+      "gate_reason": "Useful accounting, but ranking entire channels becomes misleading if demand assumptions are hidden.",
+      "confidence": "medium"
+    },
+    {
+      "id": "BUSINESS-03",
+      "title": "Shared-kitchen membership and storage fit",
+      "goal": "Choose a kitchen membership that fits an existing catering schedule and storage needs before committing.",
+      "buyer": "Caterer, market vendor, or small food-business owner; trigger: first commissary lease, expansion, or membership renewal.",
+      "payer": "Food business pays occupancy costs; kitchen operator embedding is a possible secondary distribution channel.",
+      "inputs": [
+        "Two kitchen quotes, including booking minimums, included hours, peak windows, deposits, and cancellation rules",
+        "Four weeks of intended sessions with equipment requirements and owner-approved available slots",
+        "Dry/cold/freezer shelf needs and any separate preparation/cleaning time"
+      ],
+      "engine": "Interval feasibility checks against supplied available slots and required equipment; billed duration per session follows contract minimum and rounding; monthly total applies plan allowance/minimum and time-specific rates, then adds storage and recurring charges. Track deposit cash separately from consumed expense.",
+      "visual": "Calendar with needed, feasible, and billed time visibly distinct; storage lanes expose incompatible capacity. Drag a permitted session to see the total and unmet requirements change.",
+      "decision_changed": "Whether a low hourly headline becomes more expensive or unusable once minimums, peak hours, and storage are included.",
+      "agent_role": "Convert tour notes and 'twice weekly with three freezer shelves' into typed sessions, minimum blocks, storage units, and equipment dependencies, asking only unresolved high-impact questions.",
+      "uncertainty": "No food output, shelf life, demand, or operator availability is inferred. Site permissions and food-business approvals remain externally confirmed facts, not simulated compliance.",
+      "data_access": "Public provider rates support schema design; actual availability and terms come from supplied quotes/screenshots. No right to scrape operator schedules or reuse a catalog established.",
+      "competition": "The Food Corridor already manages kitchen booking, rates, equipment, and storage. Proposed gap is renter-side precommitment comparison across quotes; incumbents could add it.",
+      "mvp": "Compare two shared-kitchen plans for one caterer's next four weeks. Setup target: one reviewed calendar plus storage checklist; exclude recipe/MRP and staffing.",
+      "validation": "Reproduce the kitchen's invoice for a known month and have its manager verify one proposed booking pattern and required storage.",
+      "source_ids": [
+        "BUS-S03",
+        "BUS-S04"
+      ],
+      "scores": {
+        "decision_value": 5,
+        "fidelity": 5,
+        "data": 4,
+        "visual": 5,
+        "scope": 4,
+        "commercial": 4,
+        "trust": 4
+      },
+      "gate": "pass",
+      "gate_reason": "Best combination of deterministic rules, meaningful calendar interaction, consequential commitment, and reachable operating buyer.",
+      "confidence": "medium"
+    },
+    {
+      "id": "BUSINESS-04",
+      "title": "Cleaning-equipment rent versus buy by contracted job dates",
+      "goal": "Choose repeated rental, continuous rental, or ownership for a specific floor-care machine.",
+      "buyer": "Janitorial contractor owner or equipment coordinator; trigger: winning a recurring floor-care contract or rental renewal.",
+      "payer": "Contractor owner controls equipment capital and rental budget.",
+      "inputs": [
+        "Confirmed job dates and measured machine hours, not advertised productivity",
+        "Current day/week/four-week rental quote with pickup/delivery and surcharges",
+        "Purchase quote, storage/maintenance cash allowances, horizon, and user-entered resale scenarios"
+      ],
+      "engine": "Apply contract billing blocks and hour allowances to calendar rental intervals. Enumerate return-and-rerent versus hold-through-gap options. Ownership cash cost equals acquisition plus supplied operating/storage costs minus explicit resale assumption; show cash outlays separately from horizon net cost.",
+      "visual": "Timeline colors productive, idle-but-billed, and returned days; dragging a job within an already allowed window reveals billing-block changes and the ownership crossover.",
+      "decision_changed": "Whether clustered or separated jobs make an apparently cheaper weekly rate or purchase preferable.",
+      "agent_role": "Parse rental quotes, off-hire instructions, and job emails into dated need intervals and typed fee clauses; explain which idle interval or accessory changes the decision.",
+      "uncertainty": "Only contracted/explicit jobs; no new sales, cleaning-speed improvement, machine failure probability, or resale forecast. Availability requires supplier confirmation.",
+      "data_access": "Customer quotes and contract calendar suffice; Sunbelt publicly documents billing mechanics. Local inventory and negotiated prices remain quote-specific; no API integration needed.",
+      "competition": "Sunbelt's rental app, quotes, invoices, and used-equipment channel already support transactions. Proposed value is a cross-option contract-calendar comparison before spending.",
+      "mvp": "One walk-behind floor scrubber for a 90-day signed cleaning contract, two rental offers and one purchase offer. Setup: review job dates and three quotes.",
+      "validation": "Have a rental desk check the calculated charge for the actual dates; ask the contractor to explain the return-versus-hold threshold using the timeline.",
+      "source_ids": [
+        "BUS-S05"
+      ],
+      "scores": {
+        "decision_value": 5,
+        "fidelity": 5,
+        "data": 4,
+        "visual": 4,
+        "scope": 4,
+        "commercial": 4,
+        "trust": 4
+      },
+      "gate": "pass",
+      "gate_reason": "High consequence and reproducible billing; ownership costs remain explicit assumptions, which lowers data certainty relative to pure fee replay.",
+      "confidence": "medium"
+    },
+    {
+      "id": "BUSINESS-05",
+      "title": "Cafe dishwasher and rack-package sizing",
+      "goal": "Choose a commercial dishwasher and rack accessory that can process a measured busy-period dish trace.",
+      "buyer": "Cafe or small restaurant owner with kitchen manager; trigger: dishwasher replacement or equipment quote.",
+      "payer": "Owner pays capital, installation, and utility budget.",
+      "inputs": [
+        "Time-stamped observed rack arrivals and ware types from one busy service",
+        "Verified cycle durations, usable rack combinations, and machine/site dimensions",
+        "Installer-approved utility requirements and installed-price quotes",
+        "Measured or supplied water/energy/chemical use and tariffs when operating-cost comparison is requested"
+      ],
+      "engine": "Deterministic batch queue: start each compatible cycle when a batch and the machine are available; finish at start plus selected cycle duration. Track accumulated backlog and completion time. Water equals cycles times specified per-cycle use plus entered fill/cleaning usage; energy requires measured/certified inputs, not generic savings claims.",
+      "visual": "Rack queue animation and cycle timeline linked to a compact opening/rack-fit diagram; toggle the accessory and see which items still require single-level cycles.",
+      "decision_changed": "Whether extra rack capacity resolves the observed bottleneck and whether the installation/operating premium is justified under the trace.",
+      "agent_role": "Translate 'our trays stack up at lunch' and dealer PDFs into rack classes, arrival events, accessory compatibility, and installation prerequisites shared with controls.",
+      "uncertainty": "Rated racks per hour are an upper-bound machine rating, not labor productivity. Handling, soil, refill pauses, sanitation suitability, and site installation need real measurements or confirmation.",
+      "data_access": "Public Hobart comparison supplies starting specifications; dealer quote and measured local trace required. No manufacturer image/model reuse license established; use own schematic.",
+      "competition": "Hobart offers cost-of-operations audits and dealer installation programs, creating strong direct competition; independent trace replay could clarify their assumptions.",
+      "mvp": "One cafe comparing two specified undercounter configurations during one observed lunch period. Setup burden is moderate: rack timing and installer data are required.",
+      "validation": "Replay a recorded service on the current machine and compare completed cycles/backlog; validate proposed fit with dealer, without asserting food-safety certification.",
+      "source_ids": [
+        "BUS-S06"
+      ],
+      "scores": {
+        "decision_value": 4,
+        "fidelity": 3,
+        "data": 3,
+        "visual": 5,
+        "scope": 3,
+        "commercial": 4,
+        "trust": 3
+      },
+      "gate": "conditional",
+      "gate_reason": "Visually strong, but a credible queue needs measured handling and cycle data; product-page throughput alone is inadequate.",
+      "confidence": "medium"
+    },
+    {
+      "id": "BUSINESS-06",
+      "title": "Salon suite versus booth occupancy commitment",
+      "goal": "Understand the cost and cash commitment of moving an existing solo beauty practice into a suite.",
+      "buyer": "Self-employed stylist or beauty-business owner; trigger: lease renewal or moving from booth rental.",
+      "payer": "Independent practitioner's business pays rent and setup costs.",
+      "inputs": [
+        "Actual booth agreement and suite lease/amenity quote",
+        "Service receipts and consumable costs from an existing period, with identities removed",
+        "Deposit, moving/fitout expense, owner-entered opening delay, and required fixtures"
+      ],
+      "engine": "Calendar-based occupancy cash ledger with weekly rent, incentives, deposits/refunds, utilities, and one-time setup costs. Replay existing gross contribution and display contribution minus occupancy. Compute a revenue threshold only with supplied service mix; do not model taxes or employment classification.",
+      "visual": "Move-date and rent-free-period timeline linked to an included/excluded equipment checklist; drag the move date to see overlapping rents and lowest modeled cash balance.",
+      "decision_changed": "Whether the suite's bundled amenities and commitment create an affordable transition under known business receipts.",
+      "agent_role": "Extract exclusions from tours, promotional texts, and leases into typed rent intervals, assets, and cash events; distinguish refundable deposit from expense.",
+      "uncertainty": "No client-following, retention, price premium, growth, or legal/tax conclusion. Replay of old receipts is only a comparison scenario.",
+      "data_access": "Customer lease and revenue data; Sola FAQ identifies common inclusions but exact franchise terms remain local. No listing-data reuse permission established.",
+      "competition": "Sola supplies its own independence economics guide and suite sales advice. Independent transition/contract comparison is the untested wedge.",
+      "mvp": "One existing solo practice, one booth and one suite, first six months of occupancy. Setup: two quotes and monthly receipts; no hiring or shared shifts.",
+      "validation": "Reconcile current occupancy cost and have owner identify all transition cash events before judging whether the visualization changes their lease choice.",
+      "source_ids": [
+        "BUS-S07"
+      ],
+      "scores": {
+        "decision_value": 4,
+        "fidelity": 5,
+        "data": 3,
+        "visual": 4,
+        "scope": 4,
+        "commercial": 3,
+        "trust": 3
+      },
+      "gate": "conditional",
+      "gate_reason": "Exact contract arithmetic is feasible, but client retention and business-use suitability must remain outside the recommendation.",
+      "confidence": "medium"
+    },
+    {
+      "id": "BUSINESS-07",
+      "title": "Small-office print plan and ownership comparison",
+      "goal": "Choose a printing subscription or owned-printer consumable plan using actual monthly print variation.",
+      "buyer": "Small private office administrator or solo business owner; trigger: replacement, overage charges, or subscription renewal.",
+      "payer": "Business owner pays office-equipment and consumables budget.",
+      "inputs": [
+        "Six to twelve monthly meter/page reports and printer model",
+        "Plan price, allowance, rollover cap, overage block, effective-date rules, and cancellation terms",
+        "Owned-printer quote and actual cartridge spending/yield assumptions"
+      ],
+      "engine": "Replay monthly page allowance and rollover as a state machine; overage blocks = ceiling(uncovered pages/block size); apply allowed plan-change dates and return/cancellation cash events. Ownership comparison uses observed consumable yields or explicit ranges.",
+      "visual": "Page-bank reservoir fills and drains month by month; a cancellation-date control exposes the cash and asset consequences of leaving the plan.",
+      "decision_changed": "Whether seasonal page spikes, overage blocks, and the lack of ownership outweigh an attractive monthly headline.",
+      "agent_role": "Turn meter screenshots and terms into typed page events and plan rules; surface whether 'pages' means printed sides and whether use is eligible.",
+      "uncertainty": "No guaranteed ink yield or delivery uptime. HP individual-use restrictions mean shared office eligibility needs confirmation; Brother plans also require model/term checks.",
+      "data_access": "Customer dashboard screenshots suffice. HP terms and Brother FAQ are public; no automated usage export or reusable subscription price feed was established.",
+      "competition": "HP All-In and Brother Refresh already provide plan selection and usage dashboards. Cross-contract replay is plausible but likely a weak standalone payer.",
+      "mvp": "One eligible printer and three supplied plans over a historical year; first validate office eligibility. Setup: monthly counts and current plan page.",
+      "validation": "Match actual allowance, rollover, and overage charges across three invoices including a spike month; compare against a plain annual-average calculation.",
+      "source_ids": [
+        "BUS-S08",
+        "BUS-S12"
+      ],
+      "scores": {
+        "decision_value": 3,
+        "fidelity": 5,
+        "data": 4,
+        "visual": 3,
+        "scope": 5,
+        "commercial": 2,
+        "trust": 4
+      },
+      "gate": "conditional",
+      "gate_reason": "Excellent billing fidelity but low purchase value; business-use eligibility and weak standalone willingness to pay reduce priority.",
+      "confidence": "medium"
+    },
+    {
+      "id": "BUSINESS-08",
+      "title": "Coworking membership and meeting-credit fit",
+      "goal": "Choose passes, memberships, and meeting-room bookings for a fixed small-team workspace need.",
+      "buyer": "Founder or office manager; trigger: ending a lease, temporary project, or hybrid workspace renewal.",
+      "payer": "Company owner or operations budget owner.",
+      "inputs": [
+        "Fixed required attendance dates and client-meeting durations/capacities, without employee performance data",
+        "Location-specific day-pass/membership quotes and room credit rates",
+        "Guest access, commitment term, opening hours, and confirmed booking availability"
+      ],
+      "engine": "Enumerate package assignments for fixed attendance, never optimize staffing. Compute per-person membership/pass cost plus room credit consumption with monthly reset, guest rules, excess fees, and term commitments. Reject options that cannot meet supplied hours/capacity.",
+      "visual": "Calendar overlaid with per-person access entitlement and expiring monthly credit pools; click a meeting to expose extra guest/pass charges.",
+      "decision_changed": "Whether a membership that seems cheaper per day actually covers required meetings, guests, and locations.",
+      "agent_role": "Convert 'we meet clients twice a week' and broker proposals into typed person-days, rooms, credits, access hours, and commitment dates.",
+      "uncertainty": "No productivity, attendance, or future availability forecast. Credits are provider/room specific and must not be assumed interchangeable.",
+      "data_access": "Use customer calendar summaries and quotes; WeWork public rules are accessible, but booking inventory and negotiated fees are not open catalog data.",
+      "competition": "WeWork's own comparison, membership app, and room booking already exist. Proposed gap is cross-offer entitlement accounting against a real calendar.",
+      "mvp": "Three-person consultancy, one city, fixed six-week needs, two membership offers plus passes. Setup: meeting list and offers.",
+      "validation": "Match one booked month's invoice and test whether the buyer can spot credit expiry and guest-access gaps before purchase.",
+      "source_ids": [
+        "BUS-S09"
+      ],
+      "scores": {
+        "decision_value": 4,
+        "fidelity": 5,
+        "data": 4,
+        "visual": 4,
+        "scope": 5,
+        "commercial": 3,
+        "trust": 4
+      },
+      "gate": "pass",
+      "gate_reason": "Clear deterministic entitlements and good calendar value; differentiated distribution beyond the provider's own app is unproven.",
+      "confidence": "medium"
+    },
+    {
+      "id": "BUSINESS-09",
+      "title": "Commercial waste container and pickup plan",
+      "goal": "Choose container sizes and service days that fit observed waste streams at one small business.",
+      "buyer": "Restaurant or shop owner/facilities lead; trigger: recurring overages or service renewal.",
+      "payer": "Business owner pays waste-service budget.",
+      "inputs": [
+        "One to two weeks of measured fill-volume increments by trash/recycling/organics stream",
+        "Actual container capacities, enclosure dimensions, permissible service-day options",
+        "Local rate sheet/quote and existing bill, with extra-service and access charges"
+      ],
+      "engine": "Deterministic volume balance between collection events: fill after each event equals prior fill plus measured waste minus collected volume. Keep overflow explicitly, rather than silently clipping at capacity. Enumerate allowed container/day combinations and apply local stream/frequency tariffs.",
+      "visual": "Animated container fill on a weekly timeline, linked to an enclosure footprint; drag an allowed pickup day and see which peak is removed at what recurring cost.",
+      "decision_changed": "Whether a larger bin or different pickup frequency resolves the observed peak more economically.",
+      "agent_role": "Extract bill line items, bin labels, and a manager's fill notes into typed streams, volume events, pickup calendar, footprint, and quote rules.",
+      "uncertainty": "No waste generation forecast, compaction factor, contamination probability, or automatic compliance conclusion. Weight restrictions and service eligibility remain supplied constraints.",
+      "data_access": "Oceanside's public 2026 WM tariff is a concrete local starting point; actual billed conditions and measurements needed. No nationwide tariff/data license established.",
+      "competition": "WM already sells selectable service levels; tariff tables and provider advice are the baseline. Proposed value is a measured multi-stream fill replay before changing service.",
+      "mvp": "One Oceanside restaurant, one fixed measured week, existing stream rules, and two allowed pickup schedules. Setup: manager records fill levels and verifies offered dates.",
+      "validation": "Reproduce current bill and compare modeled fills to observed pre-pickup fills; confirm the alternative with the service provider.",
+      "source_ids": [
+        "BUS-S10"
+      ],
+      "scores": {
+        "decision_value": 4,
+        "fidelity": 4,
+        "data": 4,
+        "visual": 5,
+        "scope": 4,
+        "commercial": 3,
+        "trust": 4
+      },
+      "gate": "conditional",
+      "gate_reason": "Meaningful visual and local tariff, but measuring volume and confirming service constraints add setup; national expansion is not an MVP requirement.",
+      "confidence": "medium"
+    },
+    {
+      "id": "BUSINESS-10",
+      "title": "Invoice payment-rail fees and cash-timing choice",
+      "goal": "Compare collection fees and cash availability for an existing B2B invoice book.",
+      "buyer": "Agency or trade-service owner with bookkeeper; trigger: large card fees or payment-provider renewal.",
+      "payer": "Business owner controls collection-service expenditure.",
+      "inputs": [
+        "Existing invoice amounts, explicit customer authorization/payment dates, and planned outgoing bill dates",
+        "Processor quotes including invoicing fee, verification, processing, and bank payout schedule",
+        "Opening available cash and user-supplied delay/return scenarios with transaction identifiers removed"
+      ],
+      "engine": "Per-invoice fees follow percentage/fixed/cap rules. Move authorized receipts through confirmation, processor availability, and bank payout dates using supplied business-day calendar/cutoffs. Cash balance = opening cash plus bank-available net receipts minus dated outflows. Show user-entered return/delay events separately.",
+      "visual": "Cash timeline displays pending, processor-available, and bank-available funds; toggle specific invoices between permitted rails and see fees and low-cash dates change.",
+      "decision_changed": "Whether cheaper collection remains worthwhile when settlement timing and verification charges affect a known payment calendar.",
+      "agent_role": "Turn processor terms and 'the supplier bill is Friday' into typed invoice events, fee caps, settlement stages, and outflow dates; expose missing payout assumptions.",
+      "uncertainty": "No prediction of when clients authorize payment, ACH adoption, default rates, or approval. Payment confirmation and processor settlement are not spendable-bank-cash guarantees.",
+      "data_access": "Customer invoice/quote data plus Stripe's public US bank-debit comparison. Account-specific payout schedule and additional invoice fees must be supplied; no bank connection in MVP.",
+      "competition": "Stripe offers alternative bank payment methods; Square invoices and reporting are established tools. The proposed gap is comparing rail tradeoffs against a business's dated obligations.",
+      "mvp": "One agency's next twenty already-authorized invoices and two offered rails over thirty days; no credit, investment, or debt advice. Setup: redacted invoice and outflow dates plus fee sheet.",
+      "validation": "Reconcile a closed month's fees and actual processor/bank dates; ask whether the owner can distinguish settlement stages and identify a funding gap.",
+      "source_ids": [
+        "BUS-S11",
+        "BUS-S01"
+      ],
+      "scores": {
+        "decision_value": 5,
+        "fidelity": 5,
+        "data": 4,
+        "visual": 4,
+        "scope": 4,
+        "commercial": 4,
+        "trust": 3
+      },
+      "gate": "conditional",
+      "gate_reason": "Strong cash arithmetic, but customer behavior, returns, account eligibility, and payout distinctions can mislead if generalized.",
+      "confidence": "medium"
+    }
+  ]
+}

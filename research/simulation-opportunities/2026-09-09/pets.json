@@ -1,0 +1,551 @@
+{
+  "domain": "pets",
+  "summary": "Best direct B2B hypotheses: grooming station/equipment purchase simulation (87), mobile grooming route plus fresh/gray-water capacity (87, conditional), and boarding room-inventory allocation (86). Exactly ten proposals with twelve opened primary/first-party sources. Strong incumbents mean counterfactual equipment decisions must demonstrate value beyond ordinary scheduling. No customer demand validation, biological simulation or live purchasing performed.",
+  "sources": [
+    {
+      "id": "P-S01",
+      "title": "Webinar Recap: Unleash Pawfect Schedules with Gingr Calendars",
+      "publisher": "Gingr",
+      "url": "https://www.gingrapp.com/blog/webinar-recap-unleash-pawfect-schedules-with-gingr-calendars",
+      "published_or_updated": null,
+      "accessed": "2026-09-09",
+      "claim_supported": "Existing room transfers, lodging utilization and capacity-aware booking; concrete boarding-software competition.",
+      "access_notes": "Opened and read room/calendar sections. Vendor capability evidence only; effectiveness claims not adopted. No account/API access or commercial reuse license established."
+    },
+    {
+      "id": "P-S02",
+      "title": "Automated Scheduling Solution for Pet Care Businesses",
+      "publisher": "MoeGo",
+      "url": "https://www.moego.pet/scheduling?hsLang=en",
+      "published_or_updated": null,
+      "accessed": "2026-09-09",
+      "claim_supported": "Existing availability, staff matching, booking limits and mobile routing; strong competition to a generic pet-service scheduler.",
+      "access_notes": "Opened official feature page. No claim that this page documents stage-level equipment simulation. Vendor marketing outcome claims excluded; APIs and exports not verified."
+    },
+    {
+      "id": "P-S03",
+      "title": "Pet Pro+ Van",
+      "publisher": "Wag'n Tails",
+      "url": "https://wagntails.com/all-vehicles/pet-pro-groom-van/",
+      "published_or_updated": null,
+      "accessed": "2026-09-09",
+      "claim_supported": "Purpose-built grooming vehicle with published physical dimensions and separate fresh/gray-water capacities.",
+      "access_notes": "Opened full product page; 50/50-gallon capacity shown. Promotional prices not used. Operator consumption and actual vehicle configuration still required; no vehicle safety validation."
+    },
+    {
+      "id": "P-S04",
+      "title": "The ReefCan reservoirs",
+      "publisher": "Red Sea",
+      "url": "https://redseafish.com/accessories/reefcan/",
+      "published_or_updated": null,
+      "accessed": "2026-09-09",
+      "claim_supported": "Reservoir capacity/footprint variants and fill/service openings support aquarium-cabinet equipment fit comparisons.",
+      "access_notes": "Opened and read dimensions/openings. Page links manufacturer configurator and AR tools. Do not infer universal ATO compatibility or welfare outcomes from marketing. No reuse license verified."
+    },
+    {
+      "id": "P-S05",
+      "title": "4 Stage Value 75GPD RO/DI System",
+      "publisher": "Bulk Reef Supply / BRS Fresh",
+      "url": "https://fresh.bulkreefsupply.com/75gpd-4-stage-value-ro-di-system-bulk-reef-supply.html",
+      "published_or_updated": null,
+      "accessed": "2026-09-09",
+      "claim_supported": "Rated production, approximate reject/product ratio and specified pressure/temperature conditions; actual performance varies.",
+      "access_notes": "Opened manufacturer/retailer product specification. Duplicate width specifications conflict, so measured footprint or exact datasheet required. No water-quality performance inference."
+    },
+    {
+      "id": "P-S06",
+      "title": "Southwest Airlines Contract of Carriage - Passenger, 57th Revised",
+      "publisher": "Southwest Airlines",
+      "url": "https://www.southwest.com/swa-resources/pdfs/corporate-commitments/contract-of-carriage.pdf?channel=mweb&clk=7396032",
+      "published_or_updated": "2026-09-03",
+      "accessed": "2026-09-09",
+      "claim_supported": "Carrier must fit underseat; animal must stand/move; seat, booking and carrier-count constraints; airline acceptance remains separate.",
+      "access_notes": "Opened 49-page official PDF and pet section on printed pages 27-28. Help-center carrier page returned zero parsed lines, so exact numeric help-page limits are not relied upon. Recheck policy for any live itinerary."
+    },
+    {
+      "id": "P-S07",
+      "title": "Extra Wide Walk-Thru Pet Gate, model 0930 PW",
+      "publisher": "Carlson Pet Products",
+      "url": "https://carlsonpetproducts.com/products/extra-wide-walk-thru-pet-gate-white",
+      "published_or_updated": null,
+      "accessed": "2026-09-09",
+      "claim_supported": "Allowed opening intervals differ with extensions and contain an unsupported width gap; passage and small-door dimensions provided.",
+      "access_notes": "Opened full product page. Explicit proprietary-content restriction present; no copied imagery, CAD or catalog bulk reuse authorized. Geometry is not containment or installation assurance."
+    },
+    {
+      "id": "P-S08",
+      "title": "Litter-Robot 4 specifications",
+      "publisher": "Whisker",
+      "url": "https://www.whisker.com/litter-robot-4",
+      "published_or_updated": null,
+      "accessed": "2026-09-09",
+      "claim_supported": "Unit footprint, height, entry dimensions, modular servicing and manufacturer 360-degree viewer.",
+      "access_notes": "Opened full product page and dimension section. Consumption and performance marketing not adopted. No catalog or 3D-asset reuse rights established."
+    },
+    {
+      "id": "P-S09",
+      "title": "Getting started with Litter-Robot 4",
+      "publisher": "Whisker",
+      "url": "https://www.litter-robot.com/getting-started/litter-robot-4",
+      "published_or_updated": null,
+      "accessed": "2026-09-09",
+      "claim_supported": "Placement requires firm/level surface, outlet access and avoiding contact with walls/corners; waste drawer must be removed for service.",
+      "access_notes": "Opened official setup/maintenance page. Manual PDF fetch failed, so readable HTML is used. No animal suitability, acclimation or maintenance-frequency recommendation made."
+    },
+    {
+      "id": "P-S10",
+      "title": "Smart Feed Automatic Dog and Cat Feeder, 2nd Generation",
+      "publisher": "PetSafe",
+      "url": "https://www.petsafe.com/product/smart-feed/?sku=PFD00-16828%3Fsku%3DPAL00-16965",
+      "published_or_updated": null,
+      "accessed": "2026-09-09",
+      "claim_supported": "Hopper capacity, discrete portion range, maximum scheduled meals and device requirements are published.",
+      "access_notes": "Opened official page, which redirects to current product route. Feeding, health and multi-pet suitability marketing excluded. No current app integration/API or battery-runtime assumption."
+    },
+    {
+      "id": "P-S11",
+      "title": "Dog Poop Bag Refill Rolls",
+      "publisher": "Earth Rated",
+      "url": "https://www.earthrated.com/products/bag-refills",
+      "published_or_updated": null,
+      "accessed": "2026-09-09",
+      "claim_supported": "Discrete refill-pack quantities and bag/dispenser product connection support inventory and order simulation.",
+      "access_notes": "Opened US product page and pack selector. User quotes and exact selected packs needed; environmental/leakproof marketing not treated as modeled outcomes. No catalog-feed license established."
+    },
+    {
+      "id": "P-S12",
+      "title": "Autoship & Save",
+      "publisher": "Chewy",
+      "url": "https://www.chewy.com/b/autoship-save-15682",
+      "published_or_updated": null,
+      "accessed": "2026-09-09",
+      "claim_supported": "Existing repeat-delivery scheduling; next-order date and recurring frequency are independent controls.",
+      "access_notes": "Opened official FAQ including change/skip/frequency rules. No account access, actual order, verified API or permission to automate purchasing."
+    }
+  ],
+  "ideas": [
+    {
+      "id": "PETS-01",
+      "title": "Boarding room allocation and expansion comparison",
+      "goal": "See whether approved room inventory can accommodate a specified set of stays before reserving capacity or buying additional kennel modules.",
+      "buyer": "Boarding manager or small kennel owner.",
+      "payer": "Facility owner / operations and equipment budget.",
+      "buying_trigger": "Holiday booking conflicts, a proposed room conversion, or kennel-module purchase.",
+      "setup_burden": "Medium: anonymized stays, arrival/departure times, room inventory, cleaning blocks and staff-approved eligibility; no animal medical history needed.",
+      "inputs": [
+        "Reservation notes or CSV with anonymous animal IDs",
+        "Approved room capacities and eligibility matrix",
+        "Fixed cleaning/maintenance blocks",
+        "Explicit no-sharing/no-adjacency constraints supplied by staff",
+        "Proposed already-approved room inventory and quote"
+      ],
+      "engine": "Interval assignment with discrete time boundaries and binary room eligibility; deterministic constraint enumeration for a small facility, preserving whole-stay room assignment unless staff permits transfers. Calculate conflicts and room-nights for the supplied bookings.",
+      "visual": "Scrub a lodging map linked to a stay timeline; add a proposed room and see exactly which unassigned stay becomes feasible.",
+      "decision_changed": "Reallocate existing rooms, change a proposed expansion mix, or decline/alter a specific booking request after staff review.",
+      "agent_role": "Translate messy booking notes into times, room categories, exclusions and cleaning intervals in the shared scenario; require explicit approval of any interpreted eligibility.",
+      "uncertainty": "No animal compatibility inference, stocking-density recommendation, welfare guarantee, revenue-demand forecast or relaxation of care constraints. Housing suitability is supplied by qualified staff.",
+      "data_access": "Customer-owned inventory and anonymized booking records suffice; Gingr describes relevant existing concepts. No verified Gingr API, export permission, UI-copy or licensing agreement.",
+      "competition": "Gingr already offers room transfers, lodging utilization and capacity-aware calendars. A counterfactual expansion/room-mix comparison is the proposed distinction; standalone payer remains unvalidated.",
+      "mvp": "One facility with twelve approved rooms, a seven-day booking list and one proposed inventory change.",
+      "validation": "Reproduce the manager's historical room allocation/conflicts, then compare the expansion choice with and without the counterfactual visual.",
+      "source_ids": [
+        "P-S01"
+      ],
+      "scores": {
+        "decision_value": 5,
+        "fidelity": 5,
+        "data": 4,
+        "visual": 4,
+        "scope": 4,
+        "commercial": 3,
+        "trust": 4
+      },
+      "gate": "pass",
+      "gate_reason": "Defensible allocation arithmetic if care/eligibility constraints are fixed inputs; incumbent overlap is commercially substantial.",
+      "confidence": "medium",
+      "operational_type": "direct B2B",
+      "weighted_score": 86
+    },
+    {
+      "id": "PETS-02",
+      "title": "Grooming station and equipment bottleneck planner",
+      "goal": "Determine whether a second tub or table changes completion capacity for an actual salon booking day.",
+      "buyer": "Salon owner or grooming operations lead.",
+      "payer": "Owner / grooming equipment capital budget.",
+      "buying_trigger": "Considering another workstation or recurring appointment spillover.",
+      "setup_burden": "Medium: timed observations of existing service stages, equipment needs, qualified-staff attendance and fixed cleaning/handling buffers.",
+      "inputs": [
+        "Appointment notes and booked service list",
+        "Observed stage durations approved by groomer",
+        "Stage equipment and continuous-attendance requirements",
+        "Existing tubs/tables and proposed equipment quote",
+        "Staff availability and fixed care/cleaning constraints"
+      ],
+      "engine": "Deterministic resource-constrained job-shop scheduling with stage precedence, non-preemptive durations, equipment capacities and staff attendance; compare fixed orders and small feasible reorderings. Enumerate proposed station additions.",
+      "visual": "Animate jobs through tub/preparation/table stages beside a resource Gantt chart; adding a table exposes whether the tub or attended work still limits completion.",
+      "decision_changed": "Buy a station, choose a different equipment type, or keep equipment and revise permissible booking sequence.",
+      "agent_role": "Convert salon shorthand and a purchase quote into inspectable stage/resource requirements; resolve duplicate/conflicting durations without inventing times from breed or photos.",
+      "uncertainty": "Times are recorded or explicit scenarios, not behavior predictions. Do not alter safe handling, supervision, drying settings, breaks or treatment processes to increase throughput; no worker profiling.",
+      "data_access": "Small anonymized booking lists and manual time observations are practical. MoeGo provides incumbent scheduling evidence, not a reusable simulator or verified integration.",
+      "competition": "MoeGo already offers smart availability, staff matching and booking limits. The hypothesis is that stage-level equipment counterfactuals answer a capital-purchase question ordinary booking views leave unresolved.",
+      "mvp": "One salon, one day, two trained operators and a comparison of one additional tub versus table, with all care stages fixed.",
+      "validation": "Replay a logged day's stage timestamps and identify whether a proposed purchase actually changes its limiting resource.",
+      "source_ids": [
+        "P-S02"
+      ],
+      "scores": {
+        "decision_value": 5,
+        "fidelity": 4,
+        "data": 4,
+        "visual": 5,
+        "scope": 4,
+        "commercial": 4,
+        "trust": 4
+      },
+      "gate": "pass",
+      "gate_reason": "Strong equipment-purchase link with operator-supplied process constraints; observed timings are necessary.",
+      "confidence": "medium",
+      "operational_type": "direct B2B",
+      "weighted_score": 87
+    },
+    {
+      "id": "PETS-03",
+      "title": "Mobile grooming van day-capacity comparison",
+      "goal": "Compare van water capacity and refill stops against a concrete booked route before choosing a van/upfit or service area.",
+      "buyer": "Independent mobile groomer or small fleet owner.",
+      "payer": "Owner / vehicle and operations budget.",
+      "buying_trigger": "Van/upfit purchase, adding a route, or repeated mid-day refill trips.",
+      "setup_burden": "Medium: recorded visit durations, water use, drive-time matrix, approved refill/disposal sites and exact vehicle capacities.",
+      "inputs": [
+        "Pasted appointment itinerary",
+        "Measured fresh-water consumption and gray-water accumulation per service",
+        "Fixed travel times and appointment windows",
+        "Verified van fresh/gray capacities and quote",
+        "Allowed refill/disposal stops and durations"
+      ],
+      "engine": "Deterministic itinerary timeline plus two inventory balances: fresh decreases, gray increases, each bounded by usable capacity. Enumerate a small set of visit orders and approved refill stops under supplied time windows.",
+      "visual": "Move a van marker through a schematic route while fresh/gray tank levels and arrival-time bands advance; compare two quoted capacities and the resulting required stop.",
+      "decision_changed": "Which approved van/upfit supports the specified route, or whether a refill arrangement resolves the bottleneck without changing vehicle.",
+      "agent_role": "Turn itinerary text and manufacturer specifications into a common scenario; distinguish nominal tank capacity from measured usable capacity and preserve waste-disposal restrictions.",
+      "uncertainty": "No traffic forecast, inferred water use from animal size, profit/demand promise, payload/axle/road-safety certification or tank retrofit instructions. Actual vehicle loading remains a separate manufacturer-qualified check.",
+      "data_access": "Wag'n Tails publishes separate tank capacities; owner logs and quotes supply the remainder. No maps API or automatic client-location sharing required; use anonymized stop IDs locally.",
+      "competition": "MoeGo already provides mobile routing, and Wag'n Tails supplies vehicle-selection material. Coupling a candidate van's capacities to the actual day is the proposed purchase-oriented distinction.",
+      "mvp": "One van, six appointments, two vehicle capacity records and one verified service stop; fixed observed drive times.",
+      "validation": "Replay a measured day and compare predicted refill/gray-tank limits and completion time with operator logs.",
+      "source_ids": [
+        "P-S03",
+        "P-S02"
+      ],
+      "scores": {
+        "decision_value": 5,
+        "fidelity": 4,
+        "data": 4,
+        "visual": 5,
+        "scope": 4,
+        "commercial": 4,
+        "trust": 4
+      },
+      "gate": "conditional",
+      "gate_reason": "Useful operational comparison once water logs exist; never present tank arithmetic as sufficient vehicle or care approval.",
+      "confidence": "medium",
+      "operational_type": "direct B2B",
+      "weighted_score": 87
+    },
+    {
+      "id": "PETS-04",
+      "title": "Aquarium cabinet reservoir and service-access fit planner",
+      "goal": "Choose a reserve-water container that fits existing aquarium equipment and can still be filled and serviced.",
+      "buyer": "Aquarium owner or aquarium-store installation specialist.",
+      "payer": "Consumer for equipment; aquarium store/service installer may pay for repeated job preparation.",
+      "buying_trigger": "Buying a larger reservoir or adding cabinet equipment.",
+      "setup_burden": "Medium: measured cabinet interior/opening, obstructions, existing equipment envelopes, user-required reserve volume and service clearances.",
+      "inputs": [
+        "Cabinet sketch and equipment list",
+        "Measured interior and door opening",
+        "Reservoir SKU dimensions and fill/tube opening locations",
+        "Fixed manufacturer service/clearance requirements",
+        "Customer volume requirement and quoted prices"
+      ],
+      "engine": "3D axis-aligned bounding-box placement plus door-opening/swept-path collision checks for insertion and servicing; enumerate permitted orientations and compare nominal capacity per feasible placement.",
+      "visual": "Exploded cabinet diagram with movable reservoir blocks; animate installation, lid/fill access and pump-removal envelope rather than displaying static footprint alone.",
+      "decision_changed": "Choose the slim or wide reservoir, place it elsewhere, or retain the existing setup if maintenance access is lost.",
+      "agent_role": "Extract manufacturer dimensions and informal cabinet constraints into one coordinate system with explicit service envelopes and provenance.",
+      "uncertainty": "No stocking or habitat suitability, evaporation forecast, water chemistry, flood/siphon guarantee or automatic-top-off system certification. A generic bounding box is only a geometric screen.",
+      "data_access": "Red Sea publishes ReefCan capacities, shapes and opening arrangements. User measurements avoid licensed CAD; catalog/3D-asset reuse and universal compatibility are not assumed.",
+      "competition": "Red Sea already links MyREEFER configuration and MyAR visualization tools and sells space-efficient reservoirs. The proposed niche is interior service-access comparison across a customer's existing equipment.",
+      "mvp": "One measured cabinet, two reservoir SKUs and three fixed existing equipment envelopes.",
+      "validation": "Check predicted insertion and service motions against a cardboard-size mockup and the actual cabinet.",
+      "source_ids": [
+        "P-S04"
+      ],
+      "scores": {
+        "decision_value": 4,
+        "fidelity": 5,
+        "data": 4,
+        "visual": 5,
+        "scope": 4,
+        "commercial": 2,
+        "trust": 4
+      },
+      "gate": "pass",
+      "gate_reason": "Defensible geometric purchase screen with a plausible store workflow; willingness to pay remains weakly evidenced.",
+      "confidence": "medium",
+      "operational_type": "mixed direct B2B installation and consumer",
+      "weighted_score": 83
+    },
+    {
+      "id": "PETS-05",
+      "title": "Aquarium-store water-production and storage purchase planner",
+      "goal": "Choose production-unit capacity versus storage volume for known aquarium-service pickup or dispatch batches.",
+      "buyer": "Aquarium-store owner or aquarium maintenance service manager.",
+      "payer": "Owner / preparation equipment and water budget.",
+      "buying_trigger": "Growing scheduled water demand or comparing a faster RO/DI unit against another storage container.",
+      "setup_burden": "Medium: timed measured production/reject rates under actual supply conditions, batch volumes/due times, tank capacity and allowed operating hours.",
+      "inputs": [
+        "Service orders or fixed customer pickup schedule",
+        "Operator-approved water quantities and existing preparation process",
+        "Measured production and reject rates",
+        "Candidate unit specs, rated conditions and quotes",
+        "Reservoir capacity, starting inventory and available run hours"
+      ],
+      "engine": "Piecewise linear inventory balance with bounded production, fixed withdrawals and storage caps; discrete job release/deadline rules reveal unfilled batches. Compare rated-condition scenarios separately from measured baseline.",
+      "visual": "Animate product/reject water streams and reservoir levels while a pickup timeline shows batches ready or short; enlarge tank versus production capacity interactively.",
+      "decision_changed": "Buy a faster unit, increase storage, begin production earlier or change a permitted pickup arrangement.",
+      "agent_role": "Translate invoices, a seller's gallons-per-day rating and shop notes into consistent rates, operating hours and batch deadlines.",
+      "uncertainty": "No water-quality, resin-life, contaminant removal, fish-health or chemistry inference. Rated flow varies with supply conditions; permitted water preparation and quantities are externally specified.",
+      "data_access": "BRS publishes rate and operating-condition specifications but notes real variation. Measured rates and current customer quotes are needed; no API/catalog reuse license established.",
+      "competition": "BRS already offers RO/DI product comparison and technical guidance. The proposed shop workflow combines production timing with inventory and dispatch commitments.",
+      "mvp": "One unit, one reservoir and a two-day list of fixed preparation/pickup jobs; compare two rate scenarios and two capacities.",
+      "validation": "Compare a logged production/withdrawal day with the model's inventory trajectory and pickup shortfalls.",
+      "source_ids": [
+        "P-S05"
+      ],
+      "scores": {
+        "decision_value": 5,
+        "fidelity": 4,
+        "data": 4,
+        "visual": 4,
+        "scope": 4,
+        "commercial": 3,
+        "trust": 4
+      },
+      "gate": "conditional",
+      "gate_reason": "Strong B2B allocation logic if rates are measured and chemical/biological suitability remains outside the model.",
+      "confidence": "medium",
+      "operational_type": "direct B2B",
+      "weighted_score": 82
+    },
+    {
+      "id": "PETS-06",
+      "title": "In-cabin carrier fit and trip-constraint purchase screen",
+      "goal": "Compare carrier candidates against documented airline and itinerary constraints before buying equipment or committing to a pet itinerary.",
+      "buyer": "Pet owner arranging travel; specialist pet-travel planner as secondary operator.",
+      "payer": "Consumer or travel-planning business project budget; airline/retailer embedding unvalidated.",
+      "buying_trigger": "Carrier purchase or booking a trip with an existing carrier.",
+      "setup_burden": "Medium: exact airline/flight/date, measured carrier exterior/interior, airline-confirmed seat-space envelope and owner-confirmed animal fit.",
+      "inputs": [
+        "Itinerary and airline policy text",
+        "Current carrier quotes and verified measurements",
+        "Airline-confirmed applicable size/seat constraints",
+        "Explicit passenger/carrier counts",
+        "Status of separate airline pet booking/acceptance"
+      ],
+      "engine": "Versioned rule evaluation for carrier count, permitted seating and required actions; axis-aligned dimension/fit screen with verified envelopes. Separate unknown, dimension conflict and confirmed human checks; no soft-carrier deformation guess.",
+      "visual": "Carrier and available-space boxes plus a trip-leg requirements timeline; swapping carrier or seat changes which constraints remain unresolved.",
+      "decision_changed": "Select a different carrier, obtain airline clarification, or alter an itinerary before purchase.",
+      "agent_role": "Turn airline policy prose, booking details and product dimensions into scoped constraints and missing confirmations, avoiding a generic 'airline approved' badge.",
+      "uncertainty": "Dimensions cannot establish whether an animal can stand/move comfortably or will be accepted. Policies, aircraft/seat space and flight capacity change; no health advice, welfare guarantee or live availability assumption.",
+      "data_access": "Southwest's dated official contract was read; live carrier-size help page did not yield parsable text. MVP uses airline-confirmed dimensions and user measurements; no booking API or scraped live availability.",
+      "competition": "Airline contract/help pages already provide requirements. The hypothesis is fewer unresolved cross-document constraints; no paid specialized comparison competitor was verified.",
+      "mvp": "One Southwest domestic itinerary and two measured carrier candidates, with explicit animal-fit and airline-acceptance checks remaining human decisions.",
+      "validation": "Compare the checklist with airline staff's written confirmation and test physical carrier fit without transporting an animal as a test.",
+      "source_ids": [
+        "P-S06"
+      ],
+      "scores": {
+        "decision_value": 4,
+        "fidelity": 4,
+        "data": 4,
+        "visual": 4,
+        "scope": 4,
+        "commercial": 2,
+        "trust": 3
+      },
+      "gate": "conditional",
+      "gate_reason": "A pre-purchase constraint screen only; cannot issue a travel acceptance or welfare verdict.",
+      "confidence": "medium",
+      "operational_type": "mainly consumer; potential service-provider B2B",
+      "weighted_score": 74
+    },
+    {
+      "id": "PETS-07",
+      "title": "Pet gate opening and extension-kit selector",
+      "goal": "Buy a gate/extension combination that fits a measured opening and preserves the required human passage.",
+      "buyer": "Pet owner or pet-equipment installer.",
+      "payer": "Consumer / installation project budget.",
+      "buying_trigger": "Moving home, changing a room boundary or ordering a replacement gate.",
+      "setup_burden": "Low: opening measurements at mount heights, mounting surfaces, passage width and exact manufacturer-approved extension combinations.",
+      "inputs": [
+        "Doorway sketch and measurements",
+        "Baseboard/mount obstruction dimensions",
+        "Selected gate model and official supported fit intervals",
+        "Approved extension kits",
+        "Required human passage and door swing"
+      ],
+      "engine": "Finite enumeration of manufacturer-approved combinations against disjoint fit intervals; collision checks for mounting and swing plus passage-width comparison. Do not add extension widths arithmetically unless that combination is documented.",
+      "visual": "Slide the opening width and watch fit intervals switch; assemble the actual kit and animate gate swing/passage envelope.",
+      "decision_changed": "Which gate/extension SKU to buy, or reject a model whose headline range hides a fit gap.",
+      "agent_role": "Extract exact model and allowed intervals from long product pages and map rough doorway notes into measured constraints.",
+      "uncertainty": "No prediction of jumping, climbing, squeezing, chewing or containment; no child-safety, stair installation or wall-strength assurance. Manufacturer installation instructions remain controlling.",
+      "data_access": "Carlson publishes model-specific disjoint intervals and door dimensions, with explicit proprietary-content restrictions. Independent arithmetic/user dimensions are practical; embedded catalog content requires rights review.",
+      "competition": "Carlson already lists extensions and detailed measurements. The distinctive value is showing disallowed combinations/intervals, not general gate recommendations.",
+      "mvp": "Model 0930 PW, its documented included extension and one measured level doorway.",
+      "validation": "Compare modeled fit intervals and included parts with the exact manufacturer's manual and an installer measurement.",
+      "source_ids": [
+        "P-S07"
+      ],
+      "scores": {
+        "decision_value": 3,
+        "fidelity": 5,
+        "data": 4,
+        "visual": 4,
+        "scope": 5,
+        "commercial": 2,
+        "trust": 3
+      },
+      "gate": "conditional",
+      "gate_reason": "Useful simple retail feature; geometric fit must not be mistaken for safe containment.",
+      "confidence": "high",
+      "operational_type": "mainly consumer",
+      "weighted_score": 76
+    },
+    {
+      "id": "PETS-08",
+      "title": "Automatic litter-box placement and maintenance-access planner",
+      "goal": "Check whether a proposed automatic litter box and approved accessories fit a room while retaining access for service.",
+      "buyer": "Cat owner or pet-equipment retail associate.",
+      "payer": "Consumer; retailer-funded fit widget remains a hypothesis.",
+      "buying_trigger": "Purchasing a large automatic litter box or selecting a new location.",
+      "setup_burden": "Low-medium: room/opening dimensions, floor type, outlet, exact unit/accessory dimensions and user-measured service envelopes.",
+      "inputs": [
+        "Room sketch and proposed placement",
+        "Unit footprint/height and approved accessory dimensions",
+        "Walls, doors and outlet position",
+        "Manufacturer placement constraints",
+        "Drawer-removal and cleaning-access envelopes"
+      ],
+      "engine": "2D/3D bounding-box and swept-volume collision checks with manufacturer placement predicates; compare installation state and service state separately.",
+      "visual": "Place a transparent unit in the measured room; pull the waste drawer and show clearances lost when accessories are added.",
+      "decision_changed": "Choose another location/accessory combination, a different product or defer purchase when service access is unresolved.",
+      "agent_role": "Turn room descriptions and setup instructions into dimensions, placement rules and checkable service actions, shared with drag controls.",
+      "uncertainty": "No animal-suitability, acceptance, odor, health-monitoring or safe unattended-use verdict. Do not invent clearance distances or recommend enclosing a unit where manufacturer requirements are unresolved.",
+      "data_access": "Whisker publishes physical dimensions and readable placement/service guidance. No permission to reuse proprietary 3D models or product photos established; basic original geometry suffices.",
+      "competition": "Whisker already provides a 360-degree viewer, accessories and setup guides. The proposed addition is the customer's actual service-access geometry.",
+      "mvp": "One Litter-Robot 4 and two open-room placements, using manufacturer-approved accessories only.",
+      "validation": "Use a measured box template and actual drawer-removal path to confirm a chosen placement before purchase.",
+      "source_ids": [
+        "P-S08",
+        "P-S09"
+      ],
+      "scores": {
+        "decision_value": 4,
+        "fidelity": 5,
+        "data": 4,
+        "visual": 5,
+        "scope": 4,
+        "commercial": 2,
+        "trust": 4
+      },
+      "gate": "pass",
+      "gate_reason": "Strong visual fit feature within strict manufacturer constraints; independent consumer software payer is unproven.",
+      "confidence": "high",
+      "operational_type": "consumer; possible retailer-funded widget",
+      "weighted_score": 83
+    },
+    {
+      "id": "PETS-09",
+      "title": "Feeder program compatibility and refill-workload comparison",
+      "goal": "Check whether a feeder can represent an already approved feeding schedule and estimate its refill workload.",
+      "buyer": "Pet owner following an existing schedule.",
+      "payer": "Consumer; equipment retailer embedding speculative.",
+      "buying_trigger": "Automatic-feeder purchase or replacing an incompatible device.",
+      "setup_burden": "Low-medium: externally established portions/times, actual selected-food dispensing measurement, usable hopper capacity and candidate device rules.",
+      "inputs": [
+        "Existing owner/veterinarian-established schedule without requesting new dietary advice",
+        "Device meal-count and portion-step constraints",
+        "Measured dispensing quantity for the selected food",
+        "Usable hopper inventory and planned manual checks",
+        "Candidate quotes and network/power requirements"
+      ],
+      "engine": "Discrete schedule representability: every portion/time must match supported steps and limits; hopper inventory subtracts specified dispenses and adds explicit refills. If a required portion is unsupported, flag it rather than round feeding amounts.",
+      "visual": "Play a clock and hopper-level chart; switch feeder to reveal unrepresentable portions and refill events.",
+      "decision_changed": "Choose a device that supports the existing schedule or retain manual feeding; understand maintenance burden.",
+      "agent_role": "Normalize device brochures and an existing schedule into unit-aware event records without recommending portions, frequency or diet.",
+      "uncertainty": "Dispensing inventory is not proof that an animal ate, that food remains suitable, or that unsupervised care is safe. No dietary/treatment changes, behavioral prediction, jam guarantee or inferred battery runtime.",
+      "data_access": "PetSafe publishes hopper and program limits. User calibration is required for actual food; no live feeder API or cloud integration verified.",
+      "competition": "PetSafe's own app already schedules meals and reports low/empty status. Pre-purchase schedule compatibility across devices is the narrow proposed addition.",
+      "mvp": "One externally approved daily schedule and two user-supplied device specifications; simulation only, with manual checks preserved.",
+      "validation": "Compare representable settings with the actual device interface and weigh test dispenses without changing an animal's schedule.",
+      "source_ids": [
+        "P-S10"
+      ],
+      "scores": {
+        "decision_value": 3,
+        "fidelity": 5,
+        "data": 4,
+        "visual": 3,
+        "scope": 5,
+        "commercial": 2,
+        "trust": 3
+      },
+      "gate": "conditional",
+      "gate_reason": "Simple arithmetic but easy to misread as feeding/care advice; low standalone commercial promise.",
+      "confidence": "medium",
+      "operational_type": "consumer",
+      "weighted_score": 73
+    },
+    {
+      "id": "PETS-10",
+      "title": "Pet-service waste-bag supply and reorder planner",
+      "goal": "Choose pack quantities and refill dates for known service operations without stockouts or excessive inventory.",
+      "buyer": "Boarding/daycare supplies lead, dog-walking business owner or household.",
+      "payer": "Business supplies budget or consumer.",
+      "buying_trigger": "Setting repeat deliveries, changing a service roster or reconciling surplus consumables.",
+      "setup_burden": "Low: bag counts on hand, measured consumption logs by service day, exact pack counts, quoted cost and delivery assumptions.",
+      "inputs": [
+        "Purchase receipts and inventory notes",
+        "Measured bags used per day or explicit service scenario",
+        "Exact pack quantities and dispenser requirements",
+        "Next delivery date and recurring interval",
+        "Storage limit, buffer choice and supplied delivery lead time"
+      ],
+      "engine": "Daily discrete inventory balance with integer pack orders; enumerate delivered cost under supplied prices/fees and user-set buffer. Model next shipment separately from subsequent recurrence.",
+      "visual": "Animate boxes filling a supplies shelf while individual service-day withdrawals drain inventory; moving a shipment reveals the first shortfall or excess shelf space.",
+      "decision_changed": "Choose smaller/more frequent packs, bulk supply, or adjust a pending delivery independently of the recurring cadence.",
+      "agent_role": "Convert receipts, 'we open a box about this often' notes and vendor recurring-order rules into pack counts, measured demand and two separate schedule controls.",
+      "uncertainty": "No bowel-frequency or animal-care inference; future consumption and delivery timing are explicit assumptions. Do not automatically order or alter a subscription.",
+      "data_access": "Earth Rated publishes discrete pack variants; Chewy documents separate next-order and recurring-frequency controls. No purchasing API or bulk catalog rights established; current customer quotes are the price source.",
+      "competition": "Chewy Autoship already supports recurring delivery and changes/skips. Simulation must show a consequential inventory mismatch beyond those controls; likely a feature, not a standalone business.",
+      "mvp": "One boarding site, one waste-bag SKU, six weeks of usage and two order schedules.",
+      "validation": "Reconcile a month of actual opening/closing stock and orders, then compare the chosen pack/frequency with observed leftovers.",
+      "source_ids": [
+        "P-S11",
+        "P-S12"
+      ],
+      "scores": {
+        "decision_value": 3,
+        "fidelity": 5,
+        "data": 5,
+        "visual": 3,
+        "scope": 5,
+        "commercial": 2,
+        "trust": 5
+      },
+      "gate": "pass",
+      "gate_reason": "Trustworthy low-burden quantity workflow, but weak independent payer and visual advantage.",
+      "confidence": "high",
+      "operational_type": "mixed direct B2B and consumer",
+      "weighted_score": 80
+    }
+  ]
+}

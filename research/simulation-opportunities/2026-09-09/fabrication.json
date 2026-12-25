@@ -1,0 +1,492 @@
+{
+  "domain": "fabrication",
+  "summary": "Recommend a direct B2B pilot with small cabinetry/furniture workshops: convert a real cut list and supplier quotes into an inspectable sheet purchase comparison (FAB-01). Strong alternatives are multicolor spool purchasing from verified slice totals (FAB-05) and complete quilting-class kit procurement (FAB-08); irregular laser-stock nesting (FAB-02) is a credible adjacent candidate. Twelve retained sources were opened/read, spanning vendor documentation, official software projects and one dated primary workflow discussion. Scores are analyst judgments, not measured market evidence. Customer data can stay local, but supplier catalog APIs, embedding rights, willingness to pay and sustained distribution are unverified. No machine safety, print quality, strength, biological behavior or manufacturing performance is predicted; time scenarios require supplied slicer estimates and observed shop overhead. No application, catalog, production, training or deployment work was performed.",
+  "sources": [
+    {
+      "id": "FAB-S01",
+      "title": "MaxCut Features",
+      "publisher": "MaxCut Software",
+      "url": "https://maxcutsoftware.com/features/",
+      "published_or_updated": "Not stated",
+      "accessed": "2026-09-09",
+      "claim_supported": "Existing cutting optimizer includes kerf, trim, grain alignment, costing and quotations; distinguishes free community and subscription business editions.",
+      "access_notes": "Opened public vendor feature comparison. Commercial product; no integration API or redistribution permission established. Separate cutting-optimization page initially opened but later line fetches failed; this accessible feature page is the retained citation."
+    },
+    {
+      "id": "FAB-S02",
+      "title": "Deepnest — open source nesting software",
+      "publisher": "Deepnest",
+      "url": "https://deepnest.io/",
+      "published_or_updated": "Not stated",
+      "accessed": "2026-09-09",
+      "claim_supported": "Irregular nesting application reads DXF/SVG, exports DXF/SVG, supports part-in-part placement and line merging; searches for improvements until stopped.",
+      "access_notes": "Opened and read official product page. It calls the application open source; exact repository/dependency licensing and any redistribution obligations were not audited. No solver optimum or reproducibility guarantee inferred."
+    },
+    {
+      "id": "FAB-S03",
+      "title": "3D Printing Price Calculator",
+      "publisher": "Prusa Research",
+      "url": "https://blog.prusa3d.com/3d-printing-price-calculator_38905/",
+      "published_or_updated": "Not stated on calculator",
+      "accessed": "2026-09-09",
+      "claim_supported": "Existing calculator accepts G-code or manually entered print time and filament weight, with spool, electricity, labor and machine-cost inputs.",
+      "access_notes": "Opened public interactive calculator and read its inputs. Default rates are illustrative vendor defaults, not adopted as customer facts. No published reusable API established."
+    },
+    {
+      "id": "FAB-S04",
+      "title": "Vendor bundles and updating process",
+      "publisher": "prusa3d / PrusaSlicer",
+      "url": "https://github.com/prusa3d/PrusaSlicer/wiki/Vendor-bundles-and-updating-process",
+      "published_or_updated": "2025-06-20",
+      "accessed": "2026-09-09",
+      "claim_supported": "Printer, print and filament presets are separate; bundles and compatibility constraints are versioned, and local configuration sources exist.",
+      "access_notes": "Opened official project wiki; displayed edit date read. Documentation is evidence for provenance requirements, not permission to redistribute vendor profiles or logos. Profile prices and example temperatures are not current recommendations."
+    },
+    {
+      "id": "FAB-S05",
+      "title": "Wipe tower",
+      "publisher": "Prusa Research Knowledge Base",
+      "url": "https://help.prusa3d.com/article/wipe-tower_125010",
+      "published_or_updated": "Not stated",
+      "accessed": "2026-09-09",
+      "claim_supported": "A batch shares a wipe tower; color changes influence tower material, and final geometry appears after slicing. Thus multiplying single-part material can misstate batch consumption.",
+      "access_notes": "Opened and read official documentation. Page appears under PrusaSlicer 2.9 legacy topics at access time; pin tested version. Do not generalize to other multi-material architectures or use experimental settings to promise savings."
+    },
+    {
+      "id": "FAB-S06",
+      "title": "Auto-arrange tool",
+      "publisher": "Prusa Research Knowledge Base",
+      "url": "https://help.prusa3d.com/article/auto-arrange-tool_1770",
+      "published_or_updated": "Not stated",
+      "accessed": "2026-09-09",
+      "claim_supported": "PrusaSlicer arranges objects on a bed with configurable spacing and Z-axis rotation.",
+      "access_notes": "Opened official documentation; legacy 2.9 topic label visible. Geometry placement alone does not establish printable supports, adhesion, mechanical quality or collision-free sequential printing."
+    },
+    {
+      "id": "FAB-S07",
+      "title": "#201 .25-inch Flat Cutter (Qty 2)",
+      "publisher": "Carbide 3D",
+      "url": "https://shop.carbide3d.com/products/201-25-end-mill-cutter",
+      "published_or_updated": "Not stated",
+      "accessed": "2026-09-09",
+      "claim_supported": "Manufacturer explicitly says a Nomad requires a .25-inch collet and nut for this cutter; tooling purchases have accessory dependencies.",
+      "access_notes": "Opened product page. Several numeric dimension cells were blank in retrieved text, so no cutting-length or reach values inferred. Listed availability and price are not used as reliable live inventory or quote data. No catalog API/reuse license established."
+    },
+    {
+      "id": "FAB-S08",
+      "title": "FashionFreedom/Seamly2D",
+      "publisher": "FashionFreedom",
+      "url": "https://github.com/FashionFreedom/Seamly2D",
+      "published_or_updated": "Not stated for README",
+      "accessed": "2026-09-09",
+      "claim_supported": "Open-source patternmaking project has GPLv3+ licensing and explicitly marks its user wiki as needing updates.",
+      "access_notes": "Opened official repository README and licensing section. Code licensing does not grant rights to third-party sewing patterns. Source reuse requires complying with applicable component licenses; prototype can consume user-exported outlines."
+    },
+    {
+      "id": "FAB-S09",
+      "title": "Creating Layouts with optimised space and pages",
+      "publisher": "Seamly Patterns Forum; participant/developer discussion",
+      "url": "https://forum.seamly.io/t/creating-layouts-with-optimised-space-and-pages/4358",
+      "published_or_updated": "2025-03-02 latest substantive posts read",
+      "accessed": "2026-09-09",
+      "claim_supported": "Firsthand discussion distinguishes printable paper layout from grain-constrained fabric markers and describes manual marker workflows.",
+      "access_notes": "Opened and read dated posts including 2025 discussion. Primary qualitative workflow evidence, not a current benchmark or proof the latest version lacks a feature. No representative demand or willingness-to-pay inference."
+    },
+    {
+      "id": "FAB-S10",
+      "title": "Quilting Calculators App",
+      "publisher": "Robert Kaufman Fabrics / Quilter's Paradise",
+      "url": "https://www.robertkaufman.com/quilting-calculators/",
+      "published_or_updated": "Not stated",
+      "accessed": "2026-09-09",
+      "claim_supported": "Existing calculators cover rectangular piece counts and backing, batting, borders, triangles and unit conversion.",
+      "access_notes": "Opened public publisher page. Marketing testimonials are not independent validation; app store availability and commercial integration rights unverified. No need to copy pattern artwork for rectangular arithmetic."
+    },
+    {
+      "id": "FAB-S11",
+      "title": "Hatch Embroidery Composer",
+      "publisher": "Wilcom / Hatch Embroidery",
+      "url": "https://hatchembroidery.com/products/hatch-embroidery/composer?setCurrencyId=2",
+      "published_or_updated": "Not stated; page describes Hatch 4",
+      "accessed": "2026-09-09",
+      "claim_supported": "Commercial embroidery software offers automatic multi-hoop layout, splitting, registration marks and preview/export.",
+      "access_notes": "Opened current vendor product page. Vendor claims about minimum hoopings and alignment not independently verified. Proprietary software; file-format parsing and integration/embedding rights not established."
+    },
+    {
+      "id": "FAB-S12",
+      "title": "How to load/unload mats and materials — Cricut Joy series machines",
+      "publisher": "Cricut Help Center",
+      "url": "https://help.cricut.com/hc/en-us/articles/360040664714-How-to-load-unload-mats-and-materials-Cricut-Joy-series-machines",
+      "published_or_updated": "Not stated in opened text",
+      "accessed": "2026-09-09",
+      "claim_supported": "Joy and Joy Xtra have model-specific continuous/repeated cut limits; Smart Material feed allowances consume material; Design Space already reports required material.",
+      "access_notes": "Opened official U.S.-English help article. Scope is the named Joy models; do not transfer dimensions to Maker/Explore. Public documentation is not a bulk catalog or artwork redistribution license."
+    }
+  ],
+  "ideas": [
+    {
+      "id": "FAB-01",
+      "title": "Supplier-quote-to-sheet-order planner",
+      "goal": "Buy the least-cost feasible mix of sheet sizes for a small cabinetry or furniture job.",
+      "buyer": "Cabinetmaker or workshop estimator; trigger: a customer cut list and two supplier quotes arrive before material ordering.",
+      "payer": "Workshop owner from materials/software budget; direct operational B2B. A supplier-embedded version is a separate, unvalidated distribution option.",
+      "inputs": [
+        "Confirmed rectangular cut dimensions and counts, pasted from notes or a quotation",
+        "Grain/rotation rules, measured kerf, edge trim and user-approved allowances",
+        "Available sheet dimensions, per-sheet prices, delivery/minimum-order charges and existing offcuts"
+      ],
+      "engine": "Versioned deterministic guillotine-compatible rectangle packing with fixed ordering/tie-breaks; enumerate quoted stock combinations. Purchase cost = sum(sheet_count × sheet_price) + entered delivery/fees. Yield = required part area / purchased area. Retained offcuts shown separately; feasible result, not promised global optimum.",
+      "visual": "Side-by-side cutting diagrams; change supplier or a dimension and watch an extra sheet appear/disappear, with cost and reusable offcuts linked to the layout.",
+      "decision_changed": "Whether a cheaper price per sheet or per area actually produces a cheaper complete order under the shop's cutting constraints.",
+      "agent_role": "Extract units, quantity shorthand, sheet SKUs and delivery conditions from messy quotes into confirmable controls; ask only for missing grain/kerf facts that could change the order.",
+      "uncertainty": "Input dimensions and workshop cut feasibility require confirmation; no timber quality, strength, warping or actual labor-time predictions. Prices are quote snapshots.",
+      "data_access": "Customer-owned cut lists and quotes are realistic local inputs. MaxCut is commercial precedent, not a licensed engine/API. Implement a bounded solver independently or license an appropriate implementation after review.",
+      "competition": "MaxCut already combines cutting and commercial costing. Hypothesis: quote ingestion and explicit cross-supplier purchase comparisons save enough preparation work to justify another tool.",
+      "mvp": "One material, rectangular panels, two quoted stock sizes, one saw workflow. Setup: confirm three workshop defaults once and each extracted quote field. Produce a draft buy list, not an order.",
+      "validation": "Replay ten completed workshop jobs against signed-off cut plans and invoices; require feasible dimensions/counts and measure quote-to-buy-list time against MaxCut/manual preparation.",
+      "source_ids": [
+        "FAB-S01"
+      ],
+      "scores": {
+        "decision_value": 5,
+        "fidelity": 5,
+        "data": 4,
+        "visual": 5,
+        "scope": 4,
+        "commercial": 3,
+        "trust": 5
+      },
+      "gate": "pass",
+      "gate_reason": "A bounded purchase consequence is directly inspectable from supplied dimensions and prices; willingness to pay remains untested.",
+      "confidence": "high"
+    },
+    {
+      "id": "FAB-02",
+      "title": "Irregular laser-blank purchase comparison",
+      "goal": "Choose acrylic/plywood blank formats and quantities for an irregular sign, ornament or craft batch.",
+      "buyer": "Laser-cutting microbusiness operator; trigger: a new vector design order would consume costly sheets or outsourced blank purchases.",
+      "payer": "Shop owner from materials budget; direct operational B2B, with craft consumers secondary.",
+      "inputs": [
+        "User-owned SVG outlines with scale confirmed and required counts",
+        "Candidate blank sizes/prices or remnant outlines",
+        "Operator-set part spacing, excluded areas and allowed rotations; approved identical material/thickness"
+      ],
+      "engine": "Polygon offset plus no-overlap polygon nesting; fixed rotation set, seed, iteration budget and tie-breaks. Enumerate sheet-format combinations; compute stock cost and utilization. Deepnest is a verified existing implementation/reference, but deterministic behavior and licensing require separate evaluation.",
+      "visual": "Drag a blank-size selector; irregular pieces repack and unused islands remain visible. Show why a smaller cheaper blank might force another purchase.",
+      "decision_changed": "Which actual stock package is economical for the job; optionally whether using a remnant avoids a new sheet.",
+      "agent_role": "Translate an email such as '60 ornaments, same acrylic as last time' and supplier pack descriptions into quantities, dimensions and explicit material assumptions.",
+      "uncertainty": "A nesting heuristic may miss a better layout. Geometric area does not predict cut quality or processing time; exclude heat behavior and unverified shared-line cutting savings.",
+      "data_access": "Use client-owned vectors and pasted quotes locally. Deepnest advertises SVG/DXF interchange and open source; exact license/dependencies and reuse rights not established in this pass.",
+      "competition": "Deepnest already performs irregular nesting. Added value must be verified in purchasing interpretation and saved scenario comparison, not claimed as new nesting technology.",
+      "mvp": "One SVG batch, two rectangular blank SKUs, no common-line cutting or toolpath export. Setup: clean closed outlines and confirm physical scale.",
+      "validation": "Compare proposed nests against shop-approved Deepnest layouts on ten past batches, recording validity, purchased sheets and preparation time; do not score only area efficiency.",
+      "source_ids": [
+        "FAB-S02"
+      ],
+      "scores": {
+        "decision_value": 4,
+        "fidelity": 4,
+        "data": 4,
+        "visual": 5,
+        "scope": 4,
+        "commercial": 3,
+        "trust": 4
+      },
+      "gate": "pass",
+      "gate_reason": "Geometric purchasing MVP is feasible without predicting laser performance; differentiated commercial demand is still a hypothesis.",
+      "confidence": "medium"
+    },
+    {
+      "id": "FAB-03",
+      "title": "Printer purchase by actual project envelope",
+      "goal": "Decide whether a candidate printer accommodates the intended models and useful batch sizes.",
+      "buyer": "First-time serious maker or print-bureau owner; trigger: comparing machine listings before purchase for a defined product family.",
+      "payer": "Consumer personally or print-shop owner from equipment budget; mixed consumer/direct B2B.",
+      "inputs": [
+        "Two candidate build envelopes from confirmed documentation or local profiles",
+        "One to three customer-owned meshes, confirmed units and intended orientations",
+        "Batch quantity plus user/slicer-confirmed brim, support and exclusion envelopes"
+      ],
+      "engine": "Mesh-envelope containment and fixed-rule 2D footprint packing within the usable bed, plus maximum height constraints. PrusaSlicer auto-arrange is verified precedent; use final sliced occupied geometry when available. Return geometric fit and plate counts only.",
+      "visual": "Swap translucent bed boxes beneath the same models; highlight overflow and animate required batches into separate plates.",
+      "decision_changed": "Whether paying for a larger machine solves a real fit/batch constraint, versus a specification difference irrelevant to the user's models.",
+      "agent_role": "Convert product listings and 'I want to make these organizers' into sourced bed controls and confirmed files; expose ambiguous units and accessory exclusions.",
+      "uncertainty": "Fit is necessary but not sufficient for successful printing. No predicted adhesion, supports quality, print speed, part strength, reliability or unattended operation.",
+      "data_access": "Local STL/3MF and user profiles avoid requiring a machine-catalog integration. Prusa documents versioned presets; profile and asset redistribution rights need review before a bundled catalog.",
+      "competition": "PrusaSlicer already allows arrangement for installed profiles. Hypothesis: guided comparison before purchase is useful to people who do not yet know how to configure multiple profiles.",
+      "mvp": "Compare two rectangular FFF printers and one flat-bottomed model at fixed orientation. Setup: verify units and usable bed dimensions; exact slicer fit remains the final check.",
+      "validation": "For ten chosen models, compare fit classifications and displayed occupied areas with native slicer output; separately interview buyers about whether this changed their shortlist.",
+      "source_ids": [
+        "FAB-S04",
+        "FAB-S06"
+      ],
+      "scores": {
+        "decision_value": 4,
+        "fidelity": 4,
+        "data": 4,
+        "visual": 5,
+        "scope": 4,
+        "commercial": 2,
+        "trust": 4
+      },
+      "gate": "conditional",
+      "gate_reason": "Good visual buying aid but modest recurring use and geometry can be mistaken for printability.",
+      "confidence": "medium"
+    },
+    {
+      "id": "FAB-04",
+      "title": "Print-bureau order: make, split or subcontract",
+      "goal": "Choose the affordable fulfillment plan for one print order using verified job estimates and supplier quotes.",
+      "buyer": "Small print-bureau estimator/operator; trigger: a rush or larger-than-usual order competes with already committed work.",
+      "payer": "Business owner from subcontracting/operations budget; direct operational B2B.",
+      "inputs": [
+        "Customer quantity and deadline from correspondence",
+        "Native slicer summary for each proposed batch/profile, dated vendor quote and lead-time commitment",
+        "Owner-entered available machine windows, measured setup/cleanup times, material and labor rates"
+      ],
+      "engine": "Deterministic list scheduling of a small fixed set of supplied batches; finish = prior availability + entered setup + slicer duration + entered turnaround. Enumerate in-house/subcontracted quantity splits and cost them. Time output is conditional on supplied estimates, not an invented machine benchmark.",
+      "visual": "A two-lane order timeline with a subcontract lane; drag batch allocation and see deadline slack and cost update.",
+      "decision_changed": "Whether to buy outside print service, accept a later date or allocate the order to existing machines.",
+      "agent_role": "Turn email deadlines, quote exclusions and slicer summaries into comparable complete scenarios, distinguishing customer promises from assumptions.",
+      "uncertainty": "Slicer estimates omit or approximate some real-world time; downtime, failed prints and vendor delays remain explicit user scenarios, never learned default probabilities. No factory-wide planning.",
+      "data_access": "Customer-owned job summaries and quotes; Prusa calculator validates the time/weight import workflow. No integration API or generic G-code parser compatibility assumed.",
+      "competition": "Prusa's price calculator already covers job costing; scheduling and quote comparison here are proposed additions, not a verified whitespace claim.",
+      "mvp": "One order, two existing printers, one outsourcing quote and manually confirmed slice summaries. Setup: enter availability and timed shop overhead; no live printer connection.",
+      "validation": "Replay five completed rush orders, reconcile arithmetic with the existing calculator and actual invoices, and compare estimated versus recorded completion while measuring changed make/buy choices.",
+      "source_ids": [
+        "FAB-S03",
+        "FAB-S04"
+      ],
+      "scores": {
+        "decision_value": 4,
+        "fidelity": 4,
+        "data": 4,
+        "visual": 4,
+        "scope": 4,
+        "commercial": 3,
+        "trust": 4
+      },
+      "gate": "conditional",
+      "gate_reason": "Must have customer slice summaries and observed overhead before timeline estimates are decision-worthy.",
+      "confidence": "medium"
+    },
+    {
+      "id": "FAB-05",
+      "title": "Color-spool purchasing for a print batch",
+      "goal": "Buy the correct whole spools or refills for a committed multicolor order without ignoring shared purge overhead.",
+      "buyer": "Small print-shop owner or product-making side business; trigger: incoming batch order and partly used color spools.",
+      "payer": "Owner from consumables budget; direct operational B2B, also useful to hobbyists.",
+      "inputs": [
+        "Required order quantity and color/SKU mapping from customer notes",
+        "Separately sliced and confirmed batch alternatives with total grams by color including purge/support",
+        "Measured remaining net filament by spool, reserve grams, offered spool sizes/prices and refill compatibility"
+      ],
+      "engine": "For each supplied batch alternative, sum grams by SKU; deficit = max(0, required + explicit reserve − usable stock). Enumerate integer spool purchases to cover deficits at quoted package prices. Count batch overhead from actual alternative slices rather than multiplying single-part grams.",
+      "visual": "Color-coded spool gauges drain across the batch timeline; compare small and large batches, showing the extra spool threshold and separately labeled process waste where available.",
+      "decision_changed": "Whether a batch strategy changes the number/colors of spools to purchase, and whether existing stock is adequate.",
+      "agent_role": "Map nicknames such as 'customer navy' and pack/refill descriptions into confirmed SKUs and quantities; request missing net weights instead of assuming full spools.",
+      "uncertainty": "Net weights, slicer material density and purge settings affect adequacy. No guarantee against runout or failed prints; reserves are buyer-controlled quantities. Different architectures need their own slices.",
+      "data_access": "Local user-supplied slicer tables and weighed stock; native summary import can start with manual confirmation. Prusa documents shared wipe towers, but automated per-color extraction across formats is unverified.",
+      "competition": "Native PrusaSlicer exposes slicing context and the Prusa calculator covers filament economics. Purchase-pack rounding across leftover colors is the differentiation hypothesis.",
+      "mvp": "One printer/profile, one three-color product, two verified batch alternatives and three spool offers. Setup: weigh existing spools with known tare and confirm color mapping.",
+      "validation": "Replay ten actual batches; reconcile purchased-package arithmetic exactly and compare estimated grams with measured net use. Test whether suggested consolidation changes a real consumables purchase.",
+      "source_ids": [
+        "FAB-S03",
+        "FAB-S05"
+      ],
+      "scores": {
+        "decision_value": 4,
+        "fidelity": 5,
+        "data": 4,
+        "visual": 5,
+        "scope": 4,
+        "commercial": 3,
+        "trust": 5
+      },
+      "gate": "pass",
+      "gate_reason": "Strong deterministic package arithmetic when final slice totals and weighed stock are supplied; do not infer consumption from model appearance.",
+      "confidence": "high"
+    },
+    {
+      "id": "FAB-06",
+      "title": "CNC cutter and collet purchase fit check",
+      "goal": "Identify whether a proposed cutter/accessory purchase satisfies a small job's stated geometric and compatibility requirements.",
+      "buyer": "Desktop CNC owner or workshop operator; trigger: buying a new bit for a pocket, slot or material thickness.",
+      "payer": "Maker personally or workshop owner from tooling budget; mixed consumer/direct B2B.",
+      "inputs": [
+        "Exact machine/router/collet model and manufacturer-stated compatibility",
+        "Verified tool shank/cutting diameters, supplier-listed accessory requirements",
+        "User-defined slot width, internal radius and depth; setup dimensions only when measured and understood"
+      ],
+      "engine": "Compatibility rule lookup plus geometric inequalities, e.g. cutter diameter ≤ stated slot width and nominal internal radius ≥ cutter radius for a simple circular endmill. Show missing data; no dynamics, feeds/speeds, collision clearance or safe stick-out calculation.",
+      "visual": "Scaled cross-section of cutter, slot and corner with dimension labels; accessory dependency graph explains an additional collet purchase.",
+      "decision_changed": "Whether the shopping list is missing a documented accessory or a cutter is plainly too large for a simple feature.",
+      "agent_role": "Separate similarly named cutter sizes, shank dimensions and collet requirements in listings and notes; never fill missing geometry from product photos.",
+      "uncertainty": "Geometric compatibility does not establish safe machining, reach, rigidity, spindle compatibility or tool life. Several retrieved catalog dimensions were blank, making a broad catalog premature.",
+      "data_access": "Carbide 3D product page supplies a specific Nomad collet/nut dependency; customer documents must fill missing values. No bulk catalog rights or API verified.",
+      "competition": "Manufacturer product guidance already handles some accessory dependencies. A complete competing selection/configurator survey remains unresolved; no whitespace claim.",
+      "mvp": "One manufacturer's explicit cutter-to-collet dependency and simple 2D slot/corner illustration. Setup: manual verification of every critical dimension.",
+      "validation": "Have a CNC instructor review ten documented purchase examples for correct compatibility statements and absence of unsupported safety inferences.",
+      "source_ids": [
+        "FAB-S07"
+      ],
+      "scores": {
+        "decision_value": 3,
+        "fidelity": 3,
+        "data": 2,
+        "visual": 4,
+        "scope": 3,
+        "commercial": 3,
+        "trust": 2
+      },
+      "gate": "defer",
+      "gate_reason": "Missing catalog values and risk of confusing fit with safe operation make this a weak first market.",
+      "confidence": "low"
+    },
+    {
+      "id": "FAB-07",
+      "title": "Fabric-width substitution and yardage purchase",
+      "goal": "Choose between available fabric widths and purchase lengths for an approved sewing pattern.",
+      "buyer": "Small garment maker, costume shop or experienced home sewer; trigger: specified fabric is unavailable or a competing width is cheaper.",
+      "payer": "Atelier owner from fabric budget or consumer personally; primarily direct B2B opportunity.",
+      "inputs": [
+        "User-owned scaled pattern outlines for the required size/count, with seam allowance confirmed",
+        "Grain directions, mirrored pairs, cut-on-fold/nap constraints and usable fabric widths",
+        "Quoted price per yard/metre, selling increments and operator-specified reserve or measured shrinkage allowance"
+      ],
+      "engine": "Constrained 2D strip packing with fixed ordering/rotation choices and manual placement; preserve grain and fold rules. Purchase length rounded up to seller increment; cost = purchased length × quoted rate. A feasible marker is not an optimality proof.",
+      "visual": "Same pieces on two fabric-width strips; drag allowed placements and see ordered yardage and residual length change.",
+      "decision_changed": "Whether a cheaper narrow fabric requires so much extra length that the wider offer is better, or whether the required piece cannot fit.",
+      "agent_role": "Convert pattern-envelope shorthand and supplier descriptions into confirmed pattern, direction and purchase controls; AI is especially useful in surfacing nap/fold assumptions.",
+      "uncertainty": "No garment fit, drape or stretch simulation. Directional prints and repeat matching require explicit constraints and are excluded from first MVP. Paper layouts cannot be assumed to be fabric markers.",
+      "data_access": "Local customer-owned outlines; purchased pattern copyright remains with its owner. Seamly2D is GPLv3+; its code license does not license imported patterns. Export interoperability and outline cleanup burden need a pilot.",
+      "competition": "Seamly2D and manual vector layout are precedents. Dated Seamly forum discussion identifies paper-versus-fabric layout friction; it does not prove the current version still lacks a marker tool.",
+      "mvp": "One simple non-directional woven garment, two fabric widths, fixed size and manually approved marker. Setup: expert confirms piece count, grain and scale.",
+      "validation": "Compare yardage and placements with an experienced cutter's full-scale marker for five real patterns; measure input cleanup time before treating this as low-friction.",
+      "source_ids": [
+        "FAB-S08",
+        "FAB-S09"
+      ],
+      "scores": {
+        "decision_value": 4,
+        "fidelity": 4,
+        "data": 3,
+        "visual": 5,
+        "scope": 3,
+        "commercial": 3,
+        "trust": 4
+      },
+      "gate": "conditional",
+      "gate_reason": "Compelling purchase consequence, but extracting trustworthy pattern geometry and textile constraints adds setup burden.",
+      "confidence": "medium"
+    },
+    {
+      "id": "FAB-08",
+      "title": "Quilting-class kit yield and fabric purchase",
+      "goal": "Purchase yardage or precut packs that produce complete kits for a scheduled class or small craft product run.",
+      "buyer": "Quilt-shop class organizer or kit seller; trigger: registration count changes or a fabric supplier offers different pack formats.",
+      "payer": "Shop owner from class/kit materials budget; direct operational B2B. Consumer quilt planning is secondary.",
+      "inputs": [
+        "Approved per-kit rectangle/strip cut list by fabric/color from the organizer's pattern",
+        "Student/kit count, usable width, trim and cutting allowances",
+        "Quoted bolt lengths, fat-quarter/strip pack contents, per-package prices and existing usable pieces"
+      ],
+      "engine": "Deterministic strip/rectangle cut counts with allowed orientations; integer kit yield = minimum over required fabric components of floor(available pieces / pieces per kit). Enumerate purchase packs and remaining inventory; keep distinct colors separate.",
+      "visual": "Animate a bolt or precut pack becoming labeled kit piles; highlight the fabric that leaves the last student short and the purchase needed to complete all kits.",
+      "decision_changed": "Whether to buy yardage or packs, how many packages to order, and whether one missing component limits the full class.",
+      "agent_role": "Translate a pattern supply list and class-registration note into cutting sizes, counts and required fabric groups, with finished dimensions distinguished from cut dimensions.",
+      "uncertainty": "Cutting errors and fabric loss are explicit reserves. No color harmony simulation or implicit substitutions; material equality and print direction must be approved.",
+      "data_access": "Customer-authored kit recipes or locally processed licensed pattern instructions. Robert Kaufman's calculator page is precedent; pattern art and reusable recipe distribution need separate rights.",
+      "competition": "Robert Kaufman/Quilter's Paradise calculators already handle rectangular yield and quilt material arithmetic. Proposed value is complete-kit bottleneck visualization across supplier package choices.",
+      "mvp": "One beginner class with rectangles/strips, two purchasing formats and a changing enrollment count. Setup: organizer confirms one reusable cut recipe.",
+      "validation": "Reproduce the cut and packing list for one completed class, then compare an upcoming order with organizer planning; count complete kits and time saved.",
+      "source_ids": [
+        "FAB-S10"
+      ],
+      "scores": {
+        "decision_value": 4,
+        "fidelity": 5,
+        "data": 4,
+        "visual": 4,
+        "scope": 4,
+        "commercial": 2,
+        "trust": 5
+      },
+      "gate": "pass",
+      "gate_reason": "Simple credible yield arithmetic and realistic customer data; narrow audience and paid demand are unproven.",
+      "confidence": "medium"
+    },
+    {
+      "id": "FAB-09",
+      "title": "Embroidery order: larger hoop or extra hoopings",
+      "goal": "Compare an existing-machine workflow with a compatible larger-hoop or outsourced option for a large design.",
+      "buyer": "Embroidery microbusiness operator or advanced hobbyist; trigger: a commissioned motif exceeds the current sewing field.",
+      "payer": "Business owner from equipment/service budget or consumer personally; mixed direct B2B/consumer.",
+      "inputs": [
+        "User-owned design's verified dimensions and native-software multi-hooping preview",
+        "Machine-specific supported hoop/sewing fields from supplied documentation",
+        "Confirmed hooping counts, operator-measured handling time, accessory price and subcontract quote"
+      ],
+      "engine": "Containment geometry for single-hoop fit; use native Hatch output for complex split/sequence counts rather than a new stitch simulator. Scenario handling time = confirmed hoopings × entered handling time; compare purchase and service costs under a user-entered repeated-order count.",
+      "visual": "Overlay sewing fields on the design and step through supplied hooping sequence; show which extra repositionings a larger compatible field removes.",
+      "decision_changed": "Whether a documented accessory or outsourcing purchase is justified for this order and a stated repeat volume.",
+      "agent_role": "Extract hoop model names, nominal versus usable fields and vendor quote conditions; turn 'large logo on these panels' into specific verified scenarios.",
+      "uncertainty": "Hoop overlap alone does not establish stitch feasibility, registration quality or sequence. No digitization, fabric distortion prediction or invented stitches-per-minute throughput.",
+      "data_access": "User-exported previews and dimensions avoid proprietary EMB parsing in MVP. Hatch is commercial software; API, format reuse and embedding rights were not established.",
+      "competition": "Hatch Composer already offers automatic multi-hooping, splitting and previews. Incremental equipment-purchase explanation may be too small to justify a separate product.",
+      "mvp": "One compatible hoop family and a design already checked in native software. Setup: owner supplies both native previews and observed handling time.",
+      "validation": "Compare displayed fit/hooping counts with an embroiderer's Hatch workflow and actual sample hoopings; test whether the comparison changes an accessory/service choice.",
+      "source_ids": [
+        "FAB-S11"
+      ],
+      "scores": {
+        "decision_value": 3,
+        "fidelity": 3,
+        "data": 3,
+        "visual": 5,
+        "scope": 3,
+        "commercial": 2,
+        "trust": 3
+      },
+      "gate": "defer",
+      "gate_reason": "Native software does the difficult work and dependencies make a general buying simulator costly to maintain.",
+      "confidence": "medium"
+    },
+    {
+      "id": "FAB-10",
+      "title": "Vinyl craft-order roll and cutter-size planner",
+      "goal": "Choose Smart Material rolls and, when relevant, machine size for a repeated decal order.",
+      "buyer": "Craft seller or event decorator; trigger: a quoted event quantity or long design may exceed the current cutter or available rolls.",
+      "payer": "Craft business owner from consumables/equipment budget; direct operational B2B, consumer use secondary.",
+      "inputs": [
+        "User-owned decal outlines or confirmed bounding dimensions and quantities by color",
+        "Exact Cricut Joy/Joy Xtra model and Smart Material format",
+        "Quoted roll dimensions/prices, unusable leftovers and model-specific feed allowances"
+      ],
+      "engine": "Deterministic row/strip packing in the documented usable width; enforce continuous-shape versus repeated-cut limits and per-load feed allowance. Round stock purchases to complete rolls; no print-then-cut registration or physical cutting performance prediction.",
+      "visual": "Unroll each color across an interactive strip; show feed-only ends, repeated designs and the extra roll caused by an added event table/decal.",
+      "decision_changed": "Whether existing rolls and machine width satisfy the order or a different package/workflow is necessary.",
+      "agent_role": "Turn event notes, repeated names/counts and retail roll descriptions into material demand, distinguishing printable width from advertised roll width.",
+      "uncertainty": "Cut quality, weeding time and material suitability are not inferred. Catalog limits are model-specific; design spacing and reserves come from the operator.",
+      "data_access": "Public Cricut docs provide named-model constraints and feed allowances; use user-owned vectors and quotes. No Design Space API, artwork reuse or catalog feed license established.",
+      "competition": "Design Space already calculates material needs. Hypothesis: comparing purchase-pack costs and leftovers before opening a full project adds value for repeat sellers.",
+      "mvp": "One repeated rectangular decal, one color, Joy versus Joy Xtra and two roll offers. Setup: confirm model and actual roll SKU; final layout checked in Design Space.",
+      "validation": "Compare required length and packing with Design Space for ten repeated layouts, then reconcile bought rolls and residual material from one real craft order.",
+      "source_ids": [
+        "FAB-S12"
+      ],
+      "scores": {
+        "decision_value": 3,
+        "fidelity": 5,
+        "data": 4,
+        "visual": 4,
+        "scope": 4,
+        "commercial": 2,
+        "trust": 5
+      },
+      "gate": "pass",
+      "gate_reason": "Credible narrow geometry/material MVP, but incumbents already address much of the workflow.",
+      "confidence": "medium"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+[
+  {
+    "heading": "Installation / One-Step Automated Install¶",
+    "anchor": "one-step-automated-install",
+    "text": "Those who want to get started quickly and conveniently may install Pi-hole using the following command:"
+  },
+  {
+    "heading": "Installation / One-Step Automated Install¶",
+    "anchor": "one-step-automated-install",
+    "text": "curl -sSL https://install.pi-hole.net | bash"
+  },
+  {
+    "heading": "Installation / One-Step Automated Install¶",
+    "anchor": "one-step-automated-install",
+    "text": "Info"
+  },
+  {
+    "heading": "Installation / One-Step Automated Install¶",
+    "anchor": "one-step-automated-install",
+    "text": "Piping to bash is a controversial topic, as it prevents you from reading code that is about to run on your system."
+  },
+  {
+    "heading": "Installation / One-Step Automated Install¶",
+    "anchor": "one-step-automated-install",
+    "text": "If you would prefer to review the code before installation, we provide these alternative installation methods."
+  },
+  {
+    "heading": "Installation / One-Step Automated Install¶ / Alternative 1: Clone our repository and run¶",
+    "anchor": "alternative-1-clone-our-repository-and-run",
+    "text": "git clone --depth 1 https://github.com/pi-hole/pi-hole.git Pi-hole cd \"Pi-hole/automated install/\" sudo bash basic-install.sh"
+  },
+  {
+    "heading": "Installation / One-Step Automated Install¶ / Alternative 2: Manually download the installer and run¶",
+    "anchor": "alternative-2-manually-download-the-installer-and-run",
+    "text": "wget -O basic-install.sh https://install.pi-hole.net sudo bash basic-install.sh"
+  },
+  {
+    "heading": "Installation / One-Step Automated Install¶ / Alternative 3: Use Docker to deploy Pi-hole¶",
+    "anchor": "alternative-3-use-docker-to-deploy-pi-hole",
+    "text": "Please refer to the Docker docs section to use the Official Docker Images."
+  },
+  {
+    "heading": "Installation / One-Step Automated Install¶ / Alternative 3: Use Docker to deploy Pi-hole¶",
+    "anchor": "alternative-3-use-docker-to-deploy-pi-hole",
+    "text": "December 13, 2025"
+  },
+  {
+    "heading": "Installation / One-Step Automated Install¶ / Alternative 3: Use Docker to deploy Pi-hole¶",
+    "anchor": "alternative-3-use-docker-to-deploy-pi-hole",
+    "text": "Back to top"
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "built_at": "2026-09-07T19:39:13.710103+00:00",
+  "collection": "pi_pico_evidence_20260907",
+  "model": "nomic-embed-text:latest",
+  "model_digest": "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f",
+  "dimensions": 768,
+  "distance": "cosine",
+  "cards": 43,
+  "corpus_sha256": "a2255d49a35ab5098478a8b6f42e0b9544932cb5f711a0682ab9fa4ff073f0f6",
+  "sources_sha256": "6e8dff4c5c83532240e7dfc5baf0e8820432314cc32dde06474a103a3cd71c84",
+  "demo_sha256_before_retrieval": "034da30ae09d76db8ad41006bac26b287667997b611ee13d0eeef910152aa386",
+  "build_seconds": 2.875,
+  "chroma_version": "1.5.9",
+  "included": "Evidence card text only; no demo questions, expected answers, prices or stock.",
+  "document_prefix": "search_document: ",
+  "query_prefix": "search_query: "
+}

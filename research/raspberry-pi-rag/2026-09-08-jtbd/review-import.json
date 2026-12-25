@@ -1,0 +1,46 @@
+{
+  "imported_at": "2026-09-09T07:23:24.726Z",
+  "version": 186,
+  "added_records": 39,
+  "groups": 9,
+  "variants": 18,
+  "original_records_preserved": 203,
+  "catalog_acceptances_preserved": 47,
+  "structural_issues": [],
+  "counts": {
+    "catalog": {
+      "total": 47,
+      "pending": 0,
+      "needs_changes": 0,
+      "accepted": 47,
+      "excluded": 0,
+      "needs_rereview": 0
+    },
+    "research": {
+      "total": 56,
+      "pending": 56,
+      "needs_changes": 0,
+      "accepted": 0,
+      "excluded": 0,
+      "needs_rereview": 0
+    },
+    "sources": {
+      "total": 96,
+      "pending": 96,
+      "needs_changes": 0,
+      "accepted": 0,
+      "excluded": 0,
+      "needs_rereview": 0
+    },
+    "conversations": {
+      "total": 43,
+      "pending": 43,
+      "needs_changes": 0,
+      "accepted": 0,
+      "excluded": 0,
+      "needs_rereview": 0
+    }
+  },
+  "backup": "D:\\AI\\BuildMate\\research\\retailer-review\\adafruit-pi-20260907\\workspace.json.before-jtbd-185.json",
+  "training_started": false
+}

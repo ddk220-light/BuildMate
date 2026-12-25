@@ -1,0 +1,503 @@
+{
+  "sources": [
+    {
+      "id": "F1",
+      "title": "Christensen Institute — Jobs to Be Done",
+      "url": "https://www.christenseninstitute.org/theory/jobs-to-be-done/",
+      "kind": "framework",
+      "finding": "A job concerns progress in a particular circumstance, with functional, emotional and social dimensions.",
+      "limit": "Framework guidance; it does not identify Adafruit customer jobs.",
+      "access": "page_text",
+      "researchedAt": "2026-09-08"
+    },
+    {
+      "id": "F2",
+      "title": "Bob Moesta — What is Jobs to Be Done?",
+      "url": "https://jobstobedone.org/learn/",
+      "kind": "framework",
+      "finding": "Existing habits and anxieties compete with the attraction of a new solution.",
+      "limit": "Switching reasons below are hypotheses until buying or switching interviews test them.",
+      "access": "page_text",
+      "researchedAt": "2026-09-08"
+    },
+    {
+      "id": "F3",
+      "title": "NN/g — Personas vs. Jobs-to-Be-Done",
+      "url": "https://www.nngroup.com/articles/personas-jobs-be-done/",
+      "kind": "framework",
+      "finding": "Personas and jobs can be used together; one persona can have several jobs, and a job can span personas.",
+      "limit": "The requested three-per-persona grouping is an authoring choice, not a market segmentation result.",
+      "access": "page_text",
+      "researchedAt": "2026-09-08"
+    },
+    {
+      "id": "A1",
+      "title": "Adafruit — Raspberry Pi catalog",
+      "url": "https://www.adafruit.com/category/105",
+      "kind": "retailer",
+      "finding": "The storefront exposes search, categories, product listings, prices and availability.",
+      "limit": "Confirms an existing shopping tool. No buyer usage frequencies or conversion data were collected; this is not a catalog refresh.",
+      "access": "page_text",
+      "researchedAt": "2026-09-08"
+    },
+    {
+      "id": "A2",
+      "title": "Adafruit — Which CircuitPython board is right for you?",
+      "url": "https://learn.adafruit.com/choose-your-circuitpython-board/overview",
+      "kind": "retailer",
+      "finding": "A selection guide addresses overlapping board features and reasons to choose among them.",
+      "limit": "Broader than Pi/Pico. It establishes decision support, not the prevalence of our proposed jobs.",
+      "access": "page_text",
+      "researchedAt": "2026-09-08"
+    },
+    {
+      "id": "A3",
+      "title": "Adafruit — Getting started with Pico and CircuitPython",
+      "url": "https://learn.adafruit.com/getting-started-with-raspberry-pi-pico-circuitpython?view=all",
+      "kind": "retailer",
+      "finding": "A learning route connects board preparation, programming tools and examples.",
+      "limit": "An available guide is not evidence of which learning route an individual buyer uses. Version-specific advice needs its own check.",
+      "access": "page_text",
+      "researchedAt": "2026-09-08"
+    },
+    {
+      "id": "A4",
+      "title": "Adafruit — Support channels",
+      "url": "https://www.adafruit.com/support?main_page=support",
+      "kind": "retailer",
+      "finding": "Technical support is routed to forums; nontechnical order questions use customer support. Product pages link relevant information.",
+      "limit": "Do not represent support as private engineering consultation or promise presales answers. Current-tool sequences below are inferred.",
+      "access": "page_text",
+      "researchedAt": "2026-09-08"
+    },
+    {
+      "id": "A5",
+      "title": "Adafruit — Pico WH product page",
+      "url": "https://www.adafruit.com/product/5544",
+      "kind": "retailer",
+      "finding": "The exact product listing identifies presoldered headers and wireless capability.",
+      "limit": "Illustrates why the purchased variant matters. This page is an information source, not a recommendation or a current stock guarantee.",
+      "access": "page_text",
+      "researchedAt": "2026-09-08"
+    },
+    {
+      "id": "R1",
+      "title": "Raspberry Pi — Pico board documentation",
+      "url": "https://www.raspberrypi.com/documentation/microcontrollers/pico-series.html",
+      "kind": "manufacturer",
+      "finding": "Official documentation distinguishes Pico variants and their programming and hardware details.",
+      "limit": "Use current sections for an exact compatibility claim; similar names do not establish interchangeability.",
+      "access": "search_indexed_text",
+      "researchedAt": "2026-09-08"
+    },
+    {
+      "id": "R2",
+      "title": "Raspberry Pi — Product series explained",
+      "url": "https://www.raspberrypi.com/news/raspberry-pi-product-series-explained/",
+      "kind": "manufacturer",
+      "finding": "The manufacturer explains the different board families and presents comparison tables.",
+      "limit": "Published 2024-10-30; a useful orientation source, not an exhaustive current SKU list or a workload benchmark.",
+      "access": "page_text",
+      "researchedAt": "2026-09-08"
+    },
+    {
+      "id": "C1",
+      "title": "CircuitPython — Board downloads",
+      "url": "https://circuitpython.org/downloads",
+      "kind": "manufacturer",
+      "finding": "Board-specific download pages offer a way to check the exact software target.",
+      "limit": "A listed firmware target does not prove every library or tutorial is compatible.",
+      "access": "page_text",
+      "researchedAt": "2026-09-08"
+    },
+    {
+      "id": "E09",
+      "title": "Prior audience research — customer display mismatch",
+      "url": "https://forums.adafruit.com/viewtopic.php?t=221855",
+      "kind": "prior_discussion",
+      "finding": "A shopper reported a purchased board/display combination that did not fit their confidence and setup needs.",
+      "limit": "Search-indexed discussion retained in the prior audience evidence register; direct access returned 403. Illustrates a problem, not its frequency.",
+      "access": "prior_research_search_indexed_text",
+      "researchedAt": "2026-09-08"
+    },
+    {
+      "id": "E13",
+      "title": "Prior audience research — tutorial and product mismatch",
+      "url": "https://forums.adafruit.com/viewtopic.php?t=160540",
+      "kind": "prior_discussion",
+      "finding": "A customer reported a mismatch between a purchased display and the linked tutorial.",
+      "limit": "Retained search-indexed example from the prior research. It does not validate our full purchasing job or present-day technical compatibility.",
+      "access": "prior_research_search_indexed_text",
+      "researchedAt": "2026-09-08"
+    },
+    {
+      "id": "E16",
+      "title": "Prior audience research — reusing parts and availability",
+      "url": "https://forums.adafruit.com/viewtopic.php?t=222870",
+      "kind": "prior_discussion",
+      "finding": "A software-oriented builder wanted to reuse parts and encountered availability and electronics uncertainties.",
+      "limit": "Qualitative illustration; our purchasing and switching hypotheses have not been tested with this customer.",
+      "access": "prior_research_search_indexed_text",
+      "researchedAt": "2026-09-08"
+    }
+  ],
+  "jobs": [
+    {
+      "id": "robin-resolve-choice",
+      "personaId": "hobbyist",
+      "data": {
+        "title": "Get past confusing choices and buy with confidence",
+        "situation": "I am ready to buy a Pi or Pico, but similar names and competing advice keep sending me back to search.",
+        "motivation": "Understand the few differences that matter to me and settle on a defensible choice.",
+        "outcome": "Stop second-guessing the purchase and spend my time using the board.",
+        "currentTools": [
+          {
+            "name": "Adafruit search and product tabs",
+            "usage": "Search board names and compare descriptions, prices and stock across open tabs.",
+            "friction": "I have to decide which differences are relevant and keep track of them myself.",
+            "url": "https://www.adafruit.com/category/105"
+          },
+          {
+            "name": "Board-selection guides",
+            "usage": "Read family explainers to understand the terminology.",
+            "friction": "General guidance still has to be translated to the variants currently offered.",
+            "url": "https://learn.adafruit.com/choose-your-circuitpython-board/overview"
+          },
+          {
+            "name": "Search engines and forum threads",
+            "usage": "Look for comparisons and a second opinion before committing.",
+            "friction": "Other people's constraints can differ from mine; a popular answer may not settle my choice.",
+            "url": "https://www.adafruit.com/support?main_page=support"
+          }
+        ],
+        "buildmateRole": "Turn my stated buying constraints into three explained, purchasable Pi/Pico options. Put the meaningful differences and exact Adafruit variants together so I can compare without reconstructing the answer across tabs.",
+        "switchRequirement": "I would try it if the explanations are specific to my concerns, link to checkable sources and let me disagree. Generic rankings or unexplained certainty would send me back to search.",
+        "purchaseOutcome": "Buy one Pi or Pico from Adafruit and understand the main reason I chose it.",
+        "notes": "Hypothesis: repeated comparison and uncertainty cause this visit. The existence of guides and forums supports the alternatives; no study establishes Robin's actual browsing sequence."
+      },
+      "evidenceIds": [
+        "A1",
+        "A2",
+        "R2"
+      ]
+    },
+    {
+      "id": "robin-avoid-setup-surprises",
+      "personaId": "hobbyist",
+      "data": {
+        "title": "Buy something I can use without unexpected setup work",
+        "situation": "I am about to spend money, but I am unsure whether a listing assumes tools, skills or equipment I do not have.",
+        "motivation": "Know which board fits my existing setup and how much extra effort the purchase implies.",
+        "outcome": "Avoid buying a board that sits unused or requires another round of shopping before I can begin.",
+        "currentTools": [
+          {
+            "name": "Product descriptions and photographs",
+            "usage": "Inspect the exact variant, included headers, connectors and listed contents.",
+            "friction": "A familiar product name can hide a different assembly or connection requirement.",
+            "url": "https://www.adafruit.com/product/5544"
+          },
+          {
+            "name": "Adafruit setup guides",
+            "usage": "Read the preparation and equipment sections before buying.",
+            "friction": "I must reconcile the guide's example with my own computer, tools and the actual listing.",
+            "url": "https://learn.adafruit.com/getting-started-with-raspberry-pi-pico-circuitpython?view=all"
+          },
+          {
+            "name": "Adafruit forums / technical support",
+            "usage": "Search for similar setup questions and ask a specific unresolved product question.",
+            "friction": "I first need enough vocabulary and product detail to explain what I am uncertain about.",
+            "url": "https://www.adafruit.com/support?main_page=support"
+          }
+        ],
+        "buildmateRole": "Compare three suitable Pi/Pico variants against what I already own and the setup effort I accept. Surface the prerequisites and cost implications that change the board decision without turning the answer into a parts basket.",
+        "switchRequirement": "The comparison must distinguish included parts from assumed equipment and name any unverified fit. I need to see why the easier option is actually easier for me.",
+        "purchaseOutcome": "Buy one Pi or Pico from Adafruit with the required setup effort understood before checkout.",
+        "notes": "The exact setup preferences are assumptions. Listing details and a prior customer mismatch support investigating this job, not claiming it is common."
+      },
+      "evidenceIds": [
+        "A5",
+        "A3",
+        "A4",
+        "E09"
+      ]
+    },
+    {
+      "id": "robin-follow-trusted-instructions",
+      "personaId": "hobbyist",
+      "data": {
+        "title": "Turn trusted instructions into the right item to buy",
+        "situation": "I have found instructions I trust, but I am unsure which current Adafruit listing matches the board they name.",
+        "motivation": "Identify a suitable purchase and understand any change from the instructions before paying.",
+        "outcome": "Keep the confidence of following a known path without accidentally buying an incompatible variant.",
+        "currentTools": [
+          {
+            "name": "Tutorial text and its product links",
+            "usage": "Read the named board and follow links to the store.",
+            "friction": "An example may refer to an older model, a different variant or a listing I cannot buy.",
+            "url": "https://learn.adafruit.com/getting-started-with-raspberry-pi-pico-circuitpython?view=all"
+          },
+          {
+            "name": "Adafruit catalog search",
+            "usage": "Search for the named item and compare available alternatives.",
+            "friction": "The store describes each item, while I have to check the substitution against the instructions.",
+            "url": "https://www.adafruit.com/category/105"
+          },
+          {
+            "name": "Documentation and matching forum discussions",
+            "usage": "Check whether a different board changes the software or connections.",
+            "friction": "Similar-looking examples can obscure which differences are safe to ignore.",
+            "url": "https://forums.adafruit.com/viewtopic.php?t=160540"
+          }
+        ],
+        "buildmateRole": "Use pasted tutorial text as buying context, identify its requirements and compare three relevant Adafruit Pi/Pico choices. Explain what stays the same, what changes and what is unverified for each choice.",
+        "switchRequirement": "I would switch if I can verify the mapping to the original instructions and control which changes I accept. It must not invent compatibility or silently rewrite the tutorial.",
+        "purchaseOutcome": "Buy one Pi or Pico from Adafruit with the differences from the trusted instructions made explicit.",
+        "notes": "Text input is the planned first advisor input; this job definition does not run tutorial analysis. The tutorial is an input to the buying job, not a separate project journey."
+      },
+      "evidenceIds": [
+        "A3",
+        "A1",
+        "R1",
+        "E13"
+      ]
+    },
+    {
+      "id": "alex-approachable-first-purchase",
+      "personaId": "student",
+      "data": {
+        "title": "Make a first purchase I can learn with",
+        "situation": "I want to start learning physical computing and am ready to buy, but I cannot yet judge the unfamiliar hardware and software choices.",
+        "motivation": "Choose a board with an understandable learning route that matches my starting knowledge.",
+        "outcome": "Feel capable of getting started and know where to go after the purchase.",
+        "currentTools": [
+          {
+            "name": "Adafruit beginner guides",
+            "usage": "Look at the programming environment and introductory explanations.",
+            "friction": "I may not know whether the guide assumes experience or equipment I lack.",
+            "url": "https://learn.adafruit.com/getting-started-with-raspberry-pi-pico-circuitpython?view=all"
+          },
+          {
+            "name": "Raspberry Pi family explainers",
+            "usage": "Compare what a Pi computer and a Pico are intended to do.",
+            "friction": "Specifications alone do not tell me which learning experience will suit me.",
+            "url": "https://www.raspberrypi.com/news/raspberry-pi-product-series-explained/"
+          },
+          {
+            "name": "Teacher, mentor or beginner community",
+            "usage": "Ask what they would start with and why.",
+            "friction": "The advice may reflect their background rather than mine; I still have to find the exact product.",
+            "url": "https://www.adafruit.com/support?main_page=support"
+          }
+        ],
+        "buildmateRole": "Present three Pi/Pico purchases through their learning approach and prerequisites, using language suited to the experience I describe. Include a credible starting resource and let me add context without needing technical vocabulary.",
+        "switchRequirement": "I need explanations I can understand, a source I can follow and visible assumptions if I skip a question. Pressure to buy the most powerful board would reduce trust.",
+        "purchaseOutcome": "Buy an approachable Pi or Pico from Adafruit with a clear learning route for that board.",
+        "notes": "Learners include students and independent adults. Mentor use and confidence gains are proposed behavior and outcomes to validate, not measured customer findings."
+      },
+      "evidenceIds": [
+        "A3",
+        "R2",
+        "A4"
+      ]
+    },
+    {
+      "id": "alex-meet-learning-requirements",
+      "personaId": "student",
+      "data": {
+        "title": "Buy the right variant for the material I am following",
+        "situation": "A class, lesson or tutorial specifies hardware, and I need to buy my own board without misunderstanding the names or requirements.",
+        "motivation": "Separate required features from example choices and confirm which listing follows the material.",
+        "outcome": "Keep up with the learning material and avoid spending time fixing a purchasing mismatch.",
+        "currentTools": [
+          {
+            "name": "Course handout, parts list or tutorial",
+            "usage": "Read the required board name, software and any permitted substitutions.",
+            "friction": "A shorthand name or old link may leave the exact variant unclear.",
+            "url": "https://learn.adafruit.com/getting-started-with-raspberry-pi-pico-circuitpython?view=all"
+          },
+          {
+            "name": "Adafruit product pages",
+            "usage": "Match the listed board, headers and connectivity to the requirement.",
+            "friction": "The cheapest or newest variant is not automatically an acceptable substitute.",
+            "url": "https://www.adafruit.com/product/5544"
+          },
+          {
+            "name": "Instructor, tutorial author or software documentation",
+            "usage": "Resolve whether a substitution preserves the expected instructions and tools.",
+            "friction": "I have to describe the difference accurately and reconcile the answer with what is purchasable.",
+            "url": "https://circuitpython.org/downloads"
+          }
+        ],
+        "buildmateRole": "Translate pasted requirements into a comparison of three relevant Pi/Pico offers, separating verified matches from alternatives that require changes. Keep an instructor's stated requirements visible when ranking the choices.",
+        "switchRequirement": "I would use it if it shows the exact requirement behind each match and admits when confirmation from the instructor or source is still needed. It cannot replace the authority of the course.",
+        "purchaseOutcome": "Buy a Pi or Pico from Adafruit that meets the learning requirements, with any substitution understood.",
+        "notes": "Course purchasing is a hypothesis for Alex. The cited learning and variant tools exist; no specific course's requirements or student purchase was observed."
+      },
+      "evidenceIds": [
+        "A3",
+        "A5",
+        "C1",
+        "R1"
+      ]
+    },
+    {
+      "id": "alex-affordable-complete-start",
+      "personaId": "student",
+      "data": {
+        "title": "Stay within my real starting budget",
+        "situation": "I have a firm spending limit, and the board's headline price may not include everything I need to start using it.",
+        "motivation": "Compare the cost consequences of suitable board choices using the equipment I already have.",
+        "outcome": "Make the purchase without discovering essential costs that stop me from beginning.",
+        "currentTools": [
+          {
+            "name": "Adafruit listings and included-items sections",
+            "usage": "Compare board prices, variants and any included setup items.",
+            "friction": "A low board price alone does not reveal what I still need to supply.",
+            "url": "https://www.adafruit.com/category/105"
+          },
+          {
+            "name": "Guide equipment lists",
+            "usage": "Check computer, cable, power and preparation assumptions.",
+            "friction": "I must connect those assumptions to each candidate and to what I own.",
+            "url": "https://learn.adafruit.com/getting-started-with-raspberry-pi-pico-circuitpython?view=all"
+          },
+          {
+            "name": "My own notes and checkout",
+            "usage": "Write down missing essentials and review the retailer's final charges.",
+            "friction": "Manual totals are easy to lose track of, and shipping or tax only becomes clear with checkout details.",
+            "url": ""
+          }
+        ],
+        "buildmateRole": "Explain the budget implications of three suitable Pi/Pico options, distinguishing the board price from additional essentials I would need. Respect owned equipment and show the dated price source; the final price remains the retailer's checkout.",
+        "switchRequirement": "I need an honest distinction between known prices, estimated extras and checkout charges. I would not trust a low headline total that omits required equipment.",
+        "purchaseOutcome": "Buy one suitable Pi or Pico from Adafruit whose board choice and essential setup fit the spending limit I confirm.",
+        "notes": "A budget limit and manual notes are persona assumptions. This job scopes board selection; it does not authorize a basket builder or claim a current all-in quote."
+      },
+      "evidenceIds": [
+        "A1",
+        "A3",
+        "A5"
+      ]
+    },
+    {
+      "id": "morgan-verify-technical-fit",
+      "personaId": "experienced-builder",
+      "data": {
+        "title": "Verify technical fit before committing to a purchase",
+        "situation": "I have decided to buy another board and know my non-negotiable software or hardware requirements, but need to check the exact available variants.",
+        "motivation": "Find evidence that a candidate meets those requirements and expose the remaining uncertainty.",
+        "outcome": "Commit to the purchase without creating avoidable integration work later.",
+        "currentTools": [
+          {
+            "name": "Manufacturer documentation and datasheets",
+            "usage": "Check interfaces, variant differences, programming support and operating constraints.",
+            "friction": "I must assemble the relevant evidence across several sections and map it to the retailer SKU.",
+            "url": "https://www.raspberrypi.com/documentation/microcontrollers/pico-series.html"
+          },
+          {
+            "name": "Software and library documentation",
+            "usage": "Check exact board targets, supported versions and dependencies.",
+            "friction": "A supported board target alone does not prove the full software combination works.",
+            "url": "https://circuitpython.org/downloads"
+          },
+          {
+            "name": "Adafruit product pages and forums",
+            "usage": "Confirm the sold variant and look for reports about the specific combination.",
+            "friction": "A similar report may involve another revision, accessory or software version.",
+            "url": "https://www.adafruit.com/support?main_page=support"
+          }
+        ],
+        "buildmateRole": "Compare three Adafruit Pi/Pico choices against the requirements I supply. Attach the relevant evidence to each trade-off and separate verified compatibility from assumptions so I can inspect the conclusion quickly.",
+        "switchRequirement": "I would use it only if I can trace compatibility claims to exact versions and sources, correct its assumptions and avoid repeating information I already gave.",
+        "purchaseOutcome": "Buy one Pi or Pico from Adafruit with the important compatibility checks documented.",
+        "notes": "Technical fit is supported as a decision concern; the saved persona's workflow and expected time saving remain hypotheses. BuildMate would organize evidence, not certify an engineering design."
+      },
+      "evidenceIds": [
+        "R1",
+        "C1",
+        "A4",
+        "E16"
+      ]
+    },
+    {
+      "id": "morgan-compatible-replacement",
+      "personaId": "experienced-builder",
+      "data": {
+        "title": "Find a replacement without starting over",
+        "situation": "I need to buy a replacement or additional unit, but the board I used before is unavailable or the store now offers different variants.",
+        "motivation": "Identify an available substitute while preserving the software, peripherals and setup I want to keep.",
+        "outcome": "Complete the purchase with a clear view of migration work and avoid an unnecessary redesign.",
+        "currentTools": [
+          {
+            "name": "Previous order, board label and personal notes",
+            "usage": "Identify the exact old variant and the configuration that worked.",
+            "friction": "A remembered family name can miss the revision or assembly detail that matters.",
+            "url": ""
+          },
+          {
+            "name": "Adafruit catalog and stock information",
+            "usage": "Search for the old board and possible replacements.",
+            "friction": "Availability does not establish whether an alternative is interchangeable.",
+            "url": "https://www.adafruit.com/category/105"
+          },
+          {
+            "name": "Manufacturer docs and support discussions",
+            "usage": "Compare hardware, software and connection changes against the old setup.",
+            "friction": "I have to join the differences into a migration decision and separate reports from guarantees.",
+            "url": "https://www.raspberrypi.com/documentation/microcontrollers/pico-series.html"
+          }
+        ],
+        "buildmateRole": "Compare three purchasable Pi/Pico candidates against my known board and the parts of the setup I want to preserve. State the required changes for each, and let me rule out changes I will not accept.",
+        "switchRequirement": "I would switch if it respects the old setup, checks the exact sold variant and clearly labels unverified replacements. Calling the newest model a drop-in replacement would lose me.",
+        "purchaseOutcome": "Buy a replacement or additional Pi/Pico from Adafruit with the compatibility differences and migration effort understood.",
+        "notes": "This job begins after a new purchase is needed; deciding whether any purchase is necessary is outside this instance. Availability problems and reuse appear in prior qualitative research, not a representative buyer study."
+      },
+      "evidenceIds": [
+        "A1",
+        "R1",
+        "A5",
+        "E16"
+      ]
+    },
+    {
+      "id": "morgan-justify-capability",
+      "personaId": "experienced-builder",
+      "data": {
+        "title": "Judge whether extra capability is worth the price",
+        "situation": "I am buying a board and have several technically plausible choices, but the value of paying for more memory, performance or connectivity is unclear.",
+        "motivation": "Connect the added cost to requirements or limitations that matter to me.",
+        "outcome": "Buy sufficient capability with a reasoned trade-off instead of overbuying or repeating a known limitation.",
+        "currentTools": [
+          {
+            "name": "Adafruit price and specification tabs",
+            "usage": "Compare the price difference and the features of candidate variants.",
+            "friction": "The extra specification does not by itself show a useful benefit for my use.",
+            "url": "https://www.adafruit.com/category/105"
+          },
+          {
+            "name": "Official documentation and relevant measurements",
+            "usage": "Check capacity limits and consult measurements from my own existing setup when available.",
+            "friction": "Headline performance and someone else's benchmark may not represent my conditions.",
+            "url": "https://www.raspberrypi.com/news/raspberry-pi-product-series-explained/"
+          },
+          {
+            "name": "Specialist forums and software requirements",
+            "usage": "Look for evidence about the specific resource or connectivity concern.",
+            "friction": "I must judge whether the configuration and assumptions behind the answer match mine.",
+            "url": "https://www.adafruit.com/support?main_page=support"
+          }
+        ],
+        "buildmateRole": "Explain three Pi/Pico options in terms of sufficient capability, useful headroom and the compromises I would accept. Ground the reasoning in the supplied requirements and available evidence, not invented memory thresholds or benchmark numbers.",
+        "switchRequirement": "I need to see which extra capability solves which requirement and where evidence is missing. I would leave if the explanation is simply that more expensive means better.",
+        "purchaseOutcome": "Buy one Pi or Pico from Adafruit with a clear justification for the capability and price chosen.",
+        "notes": "Willingness to pay and use of personal measurements are hypotheses. Family comparison documentation is not evidence for a specific workload's memory or performance requirement."
+      },
+      "evidenceIds": [
+        "A1",
+        "R2",
+        "R1",
+        "A4"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+## Uh oh!
+There was an error while loading. Please reload this page.
+
+## Uh oh!
+raspberrypi / picamera2 Public
+
+## Uh oh!
+Notifications You must be signed in to change notification settings
+
+## Uh oh!
+Fork 257
+
+## Uh oh!
+Star 1.2k
+
+## Uh oh!
+mainBranchesTagsGo to fileCodeOpen more actions menu
+
+## Uh oh! / History
+690 Commits690 Commits
+
+## Uh oh! / Folders and files
+Name Name Last commit message Last commit date
+
+## Uh oh! / Folders and files
+.github .github
+
+## Uh oh! / Folders and files
+picamera2 picamera2
+
+## Uh oh! / Folders and files
+tools tools
+
+## Uh oh! / Folders and files
+.gitignore .gitignore
+
+## Uh oh! / Folders and files
+.pre-commit-config.yaml .pre-commit-config.yaml
+
+## Uh oh! / Folders and files
+CHANGELOG.md CHANGELOG.md
+
+## Uh oh! / Folders and files
+LICENSE LICENSE
+
+## Uh oh! / Folders and files
+README.md README.md
+
+## Uh oh! / Folders and files
+pyproject.toml pyproject.toml
+
+## Uh oh! / Folders and files
+pyrightconfig.json pyrightconfig.json
+
+## Uh oh! / Folders and files
+requirements-test.txt requirements-test.txt
+
+## Uh oh! / Folders and files
+View all files
+
+## Picamera2 / Picamera2 is currently available here as a beta release. This means there may still be some issues and bugs which we shall work on fixing, and where users identify particularly useful features we may still consider implementing them. Mostly we shall be working on bugs, stability, support, examples and documentation, as well as keeping up with ongoing libcamera development. There will also be quite a strong presumption against making signficant code changes unless it seems absolutely necessary, especially any that break existing behaviour or APIs.
+Picamera2 is the libcamera-based replacement for Picamera which was a Python interface to the Raspberry Pi's legacy camera stack. Picamera2 also presents an easy to use Python API.
+
+## Picamera2 / Picamera2 is currently available here as a beta release. This means there may still be some issues and bugs which we shall work on fixing, and where users identify particularly useful features we may still consider implementing them. Mostly we shall be working on bugs, stability, support, examples and documentation, as well as keeping up with ongoing libcamera development. There will also be quite a strong presumption against making signficant code changes unless it seems absolutely necessary, especially any that break existing behaviour or APIs.
+You can find documentation here which should help you to get started.
+
+## Picamera2 / Picamera2 is currently available here as a beta release. This means there may still be some issues and bugs which we shall work on fixing, and where users identify particularly useful features we may still consider implementing them. Mostly we shall be working on bugs, stability, support, examples and documentation, as well as keeping up with ongoing libcamera development. There will also be quite a strong presumption against making signficant code changes unless it seems absolutely necessary, especially any that break existing behaviour or APIs.
+There are also many examples, some further Qt application examples and the automated test suite in the separate picamera2-examples repository.
+
+## Picamera2 / Installation
+Picamera2 is only supported on Raspberry Pi OS Bullseye (or later) images, both 32 and 64-bit. As of September 2022, Picamera2 is pre-installed on Raspberry Pi OS images, but not on Raspberry Pi OS Lite images. It works on all Raspberry Pi boards right down to the Pi Zero, although performance in some areas may be worse on less powerful devices.
+
+## Picamera2 / Installation
+Picamera2 is not supported on:
+
+## Picamera2 / Installation
+Images based on Buster or earlier releases.
+
+## Picamera2 / Installation
+Raspberry Pi OS Legacy images.
+
+## Picamera2 / Installation
+Bullseye (or later) images where the legacy camera stack has been re-enabled.
+
+## Picamera2 / Installation
+On systems where Picamera2 is supported but not pre-installed, you can install it with
+
+## Picamera2 / Installation
+sudo apt install python3-picamera2 --no-install-recommends
+
+## Picamera2 / Installation
+to get a slightly reduced installation with fewer of the window system related elements (this would be suitable for installing on a Raspberry Pi OS Lite system), or
+
+## Picamera2 / Installation
+sudo apt install python3-picamera2
+
+## Picamera2 / Installation
+for a full installation.
+
+## Picamera2 / Installation
+Picamera2 can be installed using pip, however, we recommend installing through apt as this guarantees you will get versions of Picamera2 and the underlying libcamera libraries that have been confirmed as working together.
+
+## Picamera2 / Contributing
+Please note that the "main" branch of this repository corresponds to the currently released version of Picamera2 so that the examples there can be referred to by users. Development for forthcoming releases happens on the "next" branch.
+
+## Picamera2 / Contributing
+We are happy to receive pull requests (normally for the "next" branch) that will fix bugs, add features and generally improve the code. Pull requests should be:
+
+## Picamera2 / Contributing
+Restricted to one change or feature each. Please try to avoid "drive-by fixes" especially in a larger set of changes, as it can make them harder to review.
+
+## Picamera2 / Contributing
+The commit history should consist of a number of commits that are as easy to review as possible. In particular this means:
+
+## Picamera2 / Contributing
+Where one commit is fixing errors in an earlier commit in the set, please simply merge them.
+
+## Picamera2 / Contributing
+Where a commit is reverting a commit from earlier in the set, please remove the commit entirely.
+
+## Picamera2 / Contributing
+Please avoid adding merge commits or any other unnecessary commits.
+
+## Picamera2 / Contributing
+The commit message should have a short single line at the top which is nonetheless as descriptive as possible. After that we encourage more lines explaining in a little more detail exactly what has been done.
+
+## Picamera2 / Contributing
+In general, we don't need to see all the trials, errors and bug-fixes that went into this change, we only want to understand how it works now!
+
+## Picamera2 / Contributing
+Try to ensure that the automated tests are working after all the commits in the set. This avoids other developers going back to an arbitrary earlier commit and finding that things don't work. There can be occasions when other problems cause test failures beyond our control, so we'll just have to remain alert to these and work around them as best we can.
+
+## Picamera2 / Contributing
+Where changes are likely to be more involved, or may change public APIs, authors should start a discussion with us first so that we can agree a good way forward.
+
+## Picamera2 / Contributing
+Before submitting a pull request, please ensure that all the automated tests are passing. They live in the picamera2-examples repository and can be run using its run_tests.py script. Please use run_tests.py --help for more information.
+
+## Picamera2 / Contributing
+Any documentation should be updated accordingly. New examples and tests should be included wherever possible, as pull requests against the picamera2-examples repository. Also consider making an entry in the change log.
+
+## Picamera2 / Contributing
+The author of the pull request needs to agree that they are donating the work to this project and to Raspberry Pi Ltd., so that we can continue to distribute it as open source to all our users. To indicate your agreement to this, we would ask that you finish commit messages with a blank line followed by Signed-off-by: Your Name <your.email@your.domain>.
+
+## Picamera2 / Contributing
+We'd like to conform to the common Python PEP 8 coding style wherever possible. To facilitate this we would recommend using our pre-commit hook, which can be installed by doing the following in the root of the repository:
+
+## Picamera2 / Contributing
+pip3 install pre-commit pre-commit install
+
+## Picamera2 / Contributing
+This will install flake8 in a venv and will perform linting of changes prior to committing.
+
+## Picamera2 / Contributing
+Thank you!
+
+## Picamera2 / About
+New libcamera based python library
+
+## Picamera2 / About / Resources
+ReadmeBSD-2-Clause licenseActivityCustom properties
+
+## Picamera2 / About / Stars
+1.2k stars
+
+## Picamera2 / About / Watchers
+38 watching
+
+## Picamera2 / About / Forks
+257 forksReport repository

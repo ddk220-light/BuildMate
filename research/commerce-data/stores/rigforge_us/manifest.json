@@ -1,0 +1,40 @@
+{
+  "slug": "rigforge_us",
+  "name": "RigForge PC",
+  "domain": "rigforge.example",
+  "locale": "en-US",
+  "currency": "USD",
+  "currency_symbol": "$",
+  "tagline": "PC components, GPUs, PSUs and compact cases with verified compatibility",
+  "brand_voice": "Precise, helpful PC builder advisor; checks every socket, clearance and watt before recommending.",
+  "skills": [
+    "pc_build"
+  ],
+  "mode_weights": {
+    "taste": 0.1,
+    "tradeoff": 0.3,
+    "compatibility": 0.6
+  },
+  "fulfillment": {
+    "ship_from_country": "US",
+    "domestic": {
+      "standard_days": 4,
+      "express_days": 2,
+      "express_fee": 24,
+      "shipping_fee": 9.95,
+      "free_shipping_over": 150
+    },
+    "cod": {
+      "enabled": false
+    },
+    "international": null,
+    "postal_table": null,
+    "same_day": null
+  },
+  "data": {
+    "offers": "research/commerce-data/stores/rigforge_us/offers.json",
+    "specs": "research/commerce-data/stores/rigforge_us/specs.json",
+    "policies": "research/commerce-data/stores/rigforge_us/policy_chunks.json"
+  },
+  "adapter": null
+}

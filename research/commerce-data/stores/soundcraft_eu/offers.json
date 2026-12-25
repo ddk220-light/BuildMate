@@ -1,0 +1,661 @@
+[
+  {
+    "product_id": "sc-01",
+    "title": "Solano Studio Open 250Ω",
+    "url": "https://example.com/products/sc-01",
+    "vendor": "SoundCraft",
+    "currency": "EUR",
+    "price_min": 159,
+    "price_max": 159,
+    "available": true,
+    "options": [],
+    "tags": [
+      "open-back",
+      "studio",
+      "mixing",
+      "250ohm",
+      "wired"
+    ],
+    "image_url": null,
+    "description_text": "Open-back reference studio headphones (250Ω) with wide soundstage and velour pads. Terminates in 3.5mm with 6.35mm screw-on adapter. Needs a headphone amp or audio interface for phones/laptops."
+  },
+  {
+    "product_id": "sc-02",
+    "title": "Solano Studio Open 32Ω",
+    "url": "https://example.com/products/sc-02",
+    "vendor": "SoundCraft",
+    "currency": "EUR",
+    "price_min": 149,
+    "price_max": 149,
+    "available": true,
+    "options": [],
+    "tags": [
+      "open-back",
+      "studio",
+      "32ohm",
+      "wired"
+    ],
+    "image_url": null,
+    "description_text": "Easy-to-drive 32Ω open-back headphones for home music listening and casual mixing directly from laptops or phones. Natural neutral tuning, 235g weight."
+  },
+  {
+    "product_id": "sc-03",
+    "title": "Solano Closed Pro 80Ω",
+    "url": "https://example.com/products/sc-03",
+    "vendor": "SoundCraft",
+    "currency": "EUR",
+    "price_min": 139,
+    "price_max": 139,
+    "available": true,
+    "options": [],
+    "tags": [
+      "closed-back",
+      "studio",
+      "tracking",
+      "isolation"
+    ],
+    "image_url": null,
+    "description_text": "Closed-back studio monitor headphones (80Ω) with strong passive isolation for vocal tracking and noisy offices. Detachable 3.5mm cable."
+  },
+  {
+    "product_id": "sc-04",
+    "title": "Norte QuietWave ANC",
+    "url": "https://example.com/products/sc-04",
+    "vendor": "SoundCraft",
+    "currency": "EUR",
+    "price_min": 219,
+    "price_max": 219,
+    "available": true,
+    "options": [],
+    "tags": [
+      "anc",
+      "bluetooth",
+      "commute",
+      "wireless",
+      "travel"
+    ],
+    "image_url": null,
+    "description_text": "Over-ear Bluetooth ANC wireless headphones with 38h battery, multipoint pairing, built-in mic for calls, and 3.5mm backup cable. Warm balanced sound."
+  },
+  {
+    "product_id": "sc-05",
+    "title": "Norte Commute Lite ANC",
+    "url": "https://example.com/products/sc-05",
+    "vendor": "SoundCraft",
+    "currency": "EUR",
+    "price_min": 119,
+    "price_max": 119,
+    "available": true,
+    "options": [],
+    "tags": [
+      "anc",
+      "bluetooth",
+      "commute",
+      "budget"
+    ],
+    "image_url": null,
+    "description_text": "Affordable lightweight ANC wireless headphones (210g) with 28h battery, clear voice mic and USB-C fast charging. Slightly bass-boosted tuning."
+  },
+  {
+    "product_id": "sc-06",
+    "title": "Vela Reference HD 300Ω",
+    "url": "https://example.com/products/sc-06",
+    "vendor": "SoundCraft",
+    "currency": "EUR",
+    "price_min": 299,
+    "price_max": 299,
+    "available": true,
+    "options": [],
+    "tags": [
+      "open-back",
+      "audiophile",
+      "300ohm",
+      "6.35mm"
+    ],
+    "image_url": null,
+    "description_text": "Flagship 300Ω open-back audiophile headphones with airy midrange and 6.35mm cable. Requires a dedicated desktop DAC/amp or interface."
+  },
+  {
+    "product_id": "sc-07",
+    "title": "Vela Planar Studio 150Ω",
+    "url": "https://example.com/products/sc-07",
+    "vendor": "SoundCraft",
+    "currency": "EUR",
+    "price_min": 349,
+    "price_max": 349,
+    "available": true,
+    "options": [],
+    "tags": [
+      "open-back",
+      "planar",
+      "150ohm",
+      "balanced"
+    ],
+    "image_url": null,
+    "description_text": "Planar magnetic open-back headphones (150Ω) for ultra-fast bass transient detail. Includes balanced 4.4mm and 6.35mm cables."
+  },
+  {
+    "product_id": "sc-08",
+    "title": "Mira Closed Bass 32Ω",
+    "url": "https://example.com/products/sc-08",
+    "vendor": "SoundCraft",
+    "currency": "EUR",
+    "price_min": 89,
+    "price_max": 89,
+    "available": true,
+    "options": [],
+    "tags": [
+      "closed-back",
+      "budget",
+      "wired",
+      "32ohm"
+    ],
+    "image_url": null,
+    "description_text": "Punchy closed-back headphones (32Ω) that isolate well on buses and run loudly from any phone. Foldable design."
+  },
+  {
+    "product_id": "sc-09",
+    "title": "Pulso Low-Lag Gaming 2.4GHz",
+    "url": "https://example.com/products/sc-09",
+    "vendor": "SoundCraft",
+    "currency": "EUR",
+    "price_min": 129,
+    "price_max": 129,
+    "available": true,
+    "options": [],
+    "tags": [
+      "gaming",
+      "wireless",
+      "2.4ghz",
+      "mic",
+      "low-latency"
+    ],
+    "image_url": null,
+    "description_text": "Closed-back wireless gaming headset with 2.4GHz USB-C low-latency dongle (<18ms), flip-to-mute boom mic, and Bluetooth dual mode."
+  },
+  {
+    "product_id": "sc-10",
+    "title": "Pulso Wired Esports 32Ω",
+    "url": "https://example.com/products/sc-10",
+    "vendor": "SoundCraft",
+    "currency": "EUR",
+    "price_min": 79,
+    "price_max": 79,
+    "available": true,
+    "options": [],
+    "tags": [
+      "gaming",
+      "wired",
+      "mic",
+      "3.5mm"
+    ],
+    "image_url": null,
+    "description_text": "Zero-latency wired closed-back gaming headset (32Ω) with detachable cardioid boom mic and breathable fabric pads."
+  },
+  {
+    "product_id": "sc-11",
+    "title": "Brisa On-Ear Classic 32Ω",
+    "url": "https://example.com/products/sc-11",
+    "vendor": "SoundCraft",
+    "currency": "EUR",
+    "price_min": 65,
+    "price_max": 65,
+    "available": true,
+    "options": [],
+    "tags": [
+      "on-ear",
+      "retro",
+      "lightweight",
+      "wired"
+    ],
+    "image_url": null,
+    "description_text": "Featherweight 125g retro on-ear headphones with warm midrange and inline mic. Great for walking and podcasts."
+  },
+  {
+    "product_id": "sc-12",
+    "title": "Alba In-Ear Monitor IEM-1",
+    "url": "https://example.com/products/sc-12",
+    "vendor": "SoundCraft",
+    "currency": "EUR",
+    "price_min": 49,
+    "price_max": 49,
+    "available": true,
+    "options": [],
+    "tags": [
+      "iem",
+      "wired",
+      "budget",
+      "isolation"
+    ],
+    "image_url": null,
+    "description_text": "Single dynamic-driver wired IEM with snug ear-hook fit, passive -26dB isolation, and detachable 3.5mm cable. Warm balanced sound."
+  },
+  {
+    "product_id": "sc-13",
+    "title": "Alba In-Ear Monitor Pro Dual",
+    "url": "https://example.com/products/sc-13",
+    "vendor": "SoundCraft",
+    "currency": "EUR",
+    "price_min": 109,
+    "price_max": 109,
+    "available": true,
+    "options": [],
+    "tags": [
+      "iem",
+      "wired",
+      "stage",
+      "detail"
+    ],
+    "image_url": null,
+    "description_text": "Dual-driver hybrid IEM tuned for crisp vocal clarity and tight sub-bass. Includes 3.5mm cable and silicone/foam tips."
+  },
+  {
+    "product_id": "sc-14",
+    "title": "Alba USB-C Commute IEM",
+    "url": "https://example.com/products/sc-14",
+    "vendor": "SoundCraft",
+    "currency": "EUR",
+    "price_min": 39,
+    "price_max": 39,
+    "available": true,
+    "options": [],
+    "tags": [
+      "iem",
+      "usb-c",
+      "mic",
+      "calls"
+    ],
+    "image_url": null,
+    "description_text": "USB-C wired earbuds with inline mic and controls for phones/laptops without a headphone jack."
+  },
+  {
+    "product_id": "sc-15",
+    "title": "Klang Pocket USB-C DAC/Amp",
+    "url": "https://example.com/products/sc-15",
+    "vendor": "SoundCraft",
+    "currency": "EUR",
+    "price_min": 69,
+    "price_max": 69,
+    "available": true,
+    "options": [],
+    "tags": [
+      "dac",
+      "amp",
+      "portable",
+      "usb-c"
+    ],
+    "image_url": null,
+    "description_text": "Compact USB-C dongle DAC/amp delivering 280mW at 32Ω (drives up to 300Ω headphones cleanly from phone or laptop). 3.5mm output."
+  },
+  {
+    "product_id": "sc-16",
+    "title": "Klang Desk DAC/Amp D1",
+    "url": "https://example.com/products/sc-16",
+    "vendor": "SoundCraft",
+    "currency": "EUR",
+    "price_min": 129,
+    "price_max": 129,
+    "available": true,
+    "options": [],
+    "tags": [
+      "dac",
+      "amp",
+      "desktop",
+      "usb-c",
+      "6.35mm"
+    ],
+    "image_url": null,
+    "description_text": "Desktop USB-C DAC/amp with 3.5mm + 6.35mm outputs, physical volume knob, and 650mW output (easily powers 250–300Ω studio cans)."
+  },
+  {
+    "product_id": "sc-17",
+    "title": "Klang Balanced Amp Pro",
+    "url": "https://example.com/products/sc-17",
+    "vendor": "SoundCraft",
+    "currency": "EUR",
+    "price_min": 199,
+    "price_max": 199,
+    "available": true,
+    "options": [],
+    "tags": [
+      "dac",
+      "amp",
+      "balanced",
+      "4.4mm"
+    ],
+    "image_url": null,
+    "description_text": "Desktop balanced DAC/amp with 4.4mm Pentaconn + 6.35mm outputs and 1200mW power for planar and 300Ω headphones."
+  },
+  {
+    "product_id": "sc-18",
+    "title": "Voz USB-C Podcast Mic",
+    "url": "https://example.com/products/sc-18",
+    "vendor": "SoundCraft",
+    "currency": "EUR",
+    "price_min": 79,
+    "price_max": 79,
+    "available": true,
+    "options": [],
+    "tags": [
+      "mic",
+      "usb-c",
+      "podcast",
+      "calls"
+    ],
+    "image_url": null,
+    "description_text": "Plug-and-play cardioid USB-C microphone with mute button, gain knob and zero-latency 3.5mm headphone monitor jack. Works directly with laptops."
+  },
+  {
+    "product_id": "sc-19",
+    "title": "Voz Condenser USB Mini",
+    "url": "https://example.com/products/sc-19",
+    "vendor": "SoundCraft",
+    "currency": "EUR",
+    "price_min": 59,
+    "price_max": 59,
+    "available": true,
+    "options": [],
+    "tags": [
+      "mic",
+      "usb-c",
+      "streaming",
+      "budget"
+    ],
+    "image_url": null,
+    "description_text": "Compact USB-C condenser mic ideal for quiet home offices and video calls. Includes desk tripod."
+  },
+  {
+    "product_id": "sc-20",
+    "title": "Voz Studio XLR Dynamic",
+    "url": "https://example.com/products/sc-20",
+    "vendor": "SoundCraft",
+    "currency": "EUR",
+    "price_min": 119,
+    "price_max": 119,
+    "available": true,
+    "options": [],
+    "tags": [
+      "mic",
+      "xlr",
+      "broadcast",
+      "studio"
+    ],
+    "image_url": null,
+    "description_text": "Broadcast-grade XLR dynamic microphone with strong room-noise rejection. Requires an XLR audio interface or preamp (not direct USB)."
+  },
+  {
+    "product_id": "sc-21",
+    "title": "Voz Studio XLR Condenser",
+    "url": "https://example.com/products/sc-21",
+    "vendor": "SoundCraft",
+    "currency": "EUR",
+    "price_min": 149,
+    "price_max": 149,
+    "available": true,
+    "options": [],
+    "tags": [
+      "mic",
+      "xlr",
+      "vocals",
+      "condenser"
+    ],
+    "image_url": null,
+    "description_text": "Large-diaphragm XLR condenser mic for treated studios and vocal recording. Requires 48V phantom power from an audio interface."
+  },
+  {
+    "product_id": "sc-22",
+    "title": "Norte ANC Earbuds Pocket",
+    "url": "https://example.com/products/sc-22",
+    "vendor": "SoundCraft",
+    "currency": "EUR",
+    "price_min": 99,
+    "price_max": 99,
+    "available": true,
+    "options": [],
+    "tags": [
+      "tws",
+      "anc",
+      "bluetooth",
+      "commute"
+    ],
+    "image_url": null,
+    "description_text": "Compact true-wireless ANC earbuds with transparency mode, IPX4 splash resistance and 26h case battery."
+  },
+  {
+    "product_id": "sc-23",
+    "title": "Norte Sport TWS",
+    "url": "https://example.com/products/sc-23",
+    "vendor": "SoundCraft",
+    "currency": "EUR",
+    "price_min": 79,
+    "price_max": 79,
+    "available": true,
+    "options": [],
+    "tags": [
+      "tws",
+      "bluetooth",
+      "sport",
+      "ipx7"
+    ],
+    "image_url": null,
+    "description_text": "Secure wing-tip Bluetooth earbuds (IPX7 waterproof) for running. No ANC for outdoor traffic awareness."
+  },
+  {
+    "product_id": "sc-24",
+    "title": "6.35mm to 3.5mm Gold Adapter",
+    "url": "https://example.com/products/sc-24",
+    "vendor": "SoundCraft",
+    "currency": "EUR",
+    "price_min": 9,
+    "price_max": 9,
+    "available": true,
+    "options": [],
+    "tags": [
+      "adapter",
+      "cable",
+      "6.35mm",
+      "3.5mm"
+    ],
+    "image_url": null,
+    "description_text": "Gold-plated TRS adapter to connect 6.35mm studio headphones to a 3.5mm jack."
+  },
+  {
+    "product_id": "sc-25",
+    "title": "Replacement Velour Earpads (Solano)",
+    "url": "https://example.com/products/sc-25",
+    "vendor": "SoundCraft",
+    "currency": "EUR",
+    "price_min": 24,
+    "price_max": 24,
+    "available": true,
+    "options": [],
+    "tags": [
+      "earpads",
+      "replacement",
+      "comfort"
+    ],
+    "image_url": null,
+    "description_text": "Soft breathable velour replacement earpads for Solano Studio Open/Closed series."
+  },
+  {
+    "product_id": "sc-26",
+    "title": "Coiled 3m Studio Cable (3.5mm)",
+    "url": "https://example.com/products/sc-26",
+    "vendor": "SoundCraft",
+    "currency": "EUR",
+    "price_min": 19,
+    "price_max": 19,
+    "available": true,
+    "options": [],
+    "tags": [
+      "cable",
+      "replacement",
+      "wired"
+    ],
+    "image_url": null,
+    "description_text": "Durable coiled 3m replacement cable with locking 3.5mm plug and 6.35mm adapter."
+  },
+  {
+    "product_id": "sc-27",
+    "title": "Balanced 4.4mm Cable (1.5m)",
+    "url": "https://example.com/products/sc-27",
+    "vendor": "SoundCraft",
+    "currency": "EUR",
+    "price_min": 35,
+    "price_max": 35,
+    "available": true,
+    "options": [],
+    "tags": [
+      "cable",
+      "balanced",
+      "4.4mm"
+    ],
+    "image_url": null,
+    "description_text": "Braided 1.5m balanced 4.4mm upgrade cable for Vela Planar and compatible amps."
+  },
+  {
+    "product_id": "sc-28",
+    "title": "Hard EVA Headphone Case",
+    "url": "https://example.com/products/sc-28",
+    "vendor": "SoundCraft",
+    "currency": "EUR",
+    "price_min": 29,
+    "price_max": 29,
+    "available": true,
+    "options": [],
+    "tags": [
+      "case",
+      "travel",
+      "protection"
+    ],
+    "image_url": null,
+    "description_text": "Crush-resistant zippered travel case fitting most over-ear headphones."
+  },
+  {
+    "product_id": "sc-29",
+    "title": "Foam Boom Pop Filter",
+    "url": "https://example.com/products/sc-29",
+    "vendor": "SoundCraft",
+    "currency": "EUR",
+    "price_min": 14,
+    "price_max": 14,
+    "available": true,
+    "options": [],
+    "tags": [
+      "mic",
+      "pop-filter",
+      "accessory"
+    ],
+    "image_url": null,
+    "description_text": "Dual-layer acoustic pop filter that reduces plosives on USB and XLR mics."
+  },
+  {
+    "product_id": "sc-30",
+    "title": "Desktop Boom Arm Pro",
+    "url": "https://example.com/products/sc-30",
+    "vendor": "SoundCraft",
+    "currency": "EUR",
+    "price_min": 45,
+    "price_max": 45,
+    "available": true,
+    "options": [],
+    "tags": [
+      "mic",
+      "arm",
+      "desk"
+    ],
+    "image_url": null,
+    "description_text": "Steel articulated mic boom arm with clamp mount and cable channels (supports up to 1.2 kg)."
+  },
+  {
+    "product_id": "sc-31",
+    "title": "Audio Interface Duo 2x2 USB-C",
+    "url": "https://example.com/products/sc-31",
+    "vendor": "SoundCraft",
+    "currency": "EUR",
+    "price_min": 139,
+    "price_max": 139,
+    "available": true,
+    "options": [],
+    "tags": [
+      "interface",
+      "xlr",
+      "48v",
+      "usb-c"
+    ],
+    "image_url": null,
+    "description_text": "2-in/2-out USB-C audio interface with 48V phantom power for XLR mics and a clean headphone amp (drives up to 250Ω)."
+  },
+  {
+    "product_id": "sc-32",
+    "title": "Solano Studio Open 250Ω — B-Stock",
+    "url": "https://example.com/products/sc-32",
+    "vendor": "SoundCraft",
+    "currency": "EUR",
+    "price_min": 129,
+    "price_max": 129,
+    "available": true,
+    "options": [],
+    "tags": [
+      "open-back",
+      "studio",
+      "b-stock"
+    ],
+    "image_url": null,
+    "description_text": "Refurbished B-stock 250Ω open-back headphones with full 2-year warranty."
+  },
+  {
+    "product_id": "sc-33",
+    "title": "USB-C Splitter (Charge + 3.5mm)",
+    "url": "https://example.com/products/sc-33",
+    "vendor": "SoundCraft",
+    "currency": "EUR",
+    "price_min": 18,
+    "price_max": 18,
+    "available": true,
+    "options": [],
+    "tags": [
+      "adapter",
+      "usb-c",
+      "phone"
+    ],
+    "image_url": null,
+    "description_text": "Pass-through USB-C adapter to charge your phone while listening on 3.5mm wired headphones."
+  },
+  {
+    "product_id": "sc-34",
+    "title": "Memory Foam Earpad Upgrade",
+    "url": "https://example.com/products/sc-34",
+    "vendor": "SoundCraft",
+    "currency": "EUR",
+    "price_min": 22,
+    "price_max": 22,
+    "available": true,
+    "options": [],
+    "tags": [
+      "earpads",
+      "isolation",
+      "closed-back"
+    ],
+    "image_url": null,
+    "description_text": "Plush memory-foam pads that boost passive isolation on closed-back headphones."
+  },
+  {
+    "product_id": "sc-35",
+    "title": "Acoustic Isolation Desk Pad",
+    "url": "https://example.com/products/sc-35",
+    "vendor": "SoundCraft",
+    "currency": "EUR",
+    "price_min": 32,
+    "price_max": 32,
+    "available": true,
+    "options": [],
+    "tags": [
+      "desk",
+      "studio",
+      "accessory"
+    ],
+    "image_url": null,
+    "description_text": "Dense foam monitor pad reducing desk vibration for clearer audio."
+  }
+]

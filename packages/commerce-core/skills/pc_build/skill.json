@@ -1,0 +1,27 @@
+{
+  "name": "pc_build",
+  "version": "1.0.0",
+  "description": "Helping builders pick compatible PC components (CPU, motherboard, RAM, GPU, PSU, cooler, case, storage) within budget and form-factor constraints.",
+  "mode_weights": { "taste": 0.1, "tradeoff": 0.3, "compatibility": 0.6 },
+  "slots": [
+    { "name": "target_use", "type": "string", "description": "gaming_1080p | gaming_1440p | workstation | quiet_home | upgrade" },
+    { "name": "form_factor", "type": "string", "description": "atx | matx | any" },
+    { "name": "max_gpu_length_mm", "type": "number", "description": "existing case GPU clearance in mm if upgrading" },
+    { "name": "noise_priority", "type": "boolean", "description": "prioritizes low noise" }
+  ],
+  "tools": ["check_pc_compatibility"],
+  "blocks": ["say", "ask", "kit", "compare", "products", "answer"],
+  "verifiers": ["pc_compat_criticals"],
+  "extract": [
+    { "name": "product_type", "type": "string", "description": "type", "enum": ["cpu", "motherboard", "ram", "gpu", "psu", "case", "cooler", "ssd"] },
+    { "name": "socket", "type": "string", "description": "CPU/mobo/cooler socket (AM5 or LGA1700)" },
+    { "name": "ram_type", "type": "string", "description": "DDR4 or DDR5" },
+    { "name": "form_factor", "type": "string", "description": "ATX | mATX" },
+    { "name": "tdp_w", "type": "number", "description": "power draw/rating in watts" },
+    { "name": "wattage_w", "type": "number", "description": "PSU rated wattage" },
+    { "name": "length_mm", "type": "number", "description": "GPU length in mm" },
+    { "name": "max_gpu_length_mm", "type": "number", "description": "case max GPU clearance in mm" },
+    { "name": "capacity_gb", "type": "number", "description": "RAM or SSD capacity in GB" }
+  ],
+  "adapter": null
+}

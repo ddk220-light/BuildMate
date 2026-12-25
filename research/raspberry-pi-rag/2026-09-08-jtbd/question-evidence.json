@@ -1,0 +1,345 @@
+{
+  "questions": [
+    {
+      "group_id": "JT01",
+      "persona_id": "hobbyist",
+      "job_id": "robin-resolve-choice",
+      "question": "I'm shopping for a Pi or Pico and the names are confusing. What should I buy?",
+      "research_question": "Pico firmware vs Linux; exact variants; setup and Wi-Fi differences.",
+      "clarification": {
+        "needed": true,
+        "reason": "Linux versus embedded control changes the entire shortlist.",
+        "question": "Do you want to run computer apps on the board itself, or mainly connect buttons and sensors? You can skip this and compare the options with assumptions.",
+        "answered": "Mostly buttons and sensors; I already have a laptop.",
+        "skipped": "Skip for now—show me the options."
+      },
+      "evidence_card_ids": [
+        "J-K01",
+        "J-K02",
+        "J-K03",
+        "J-K04",
+        "J-K07",
+        "J-K08"
+      ],
+      "source_ids": [
+        "J-S01",
+        "J-S02",
+        "J-S04",
+        "J-S03",
+        "J-S05",
+        "J-S09",
+        "J-S10",
+        "J-S07",
+        "J-S06"
+      ],
+      "catalog_sku_ids": [
+        "6328",
+        "6006",
+        "6087",
+        "3055",
+        "4795"
+      ],
+      "distinction": "Technical claims link to source cards. Offer facts come from catalog. User constraints are synthetic context; option judgments are authored inference."
+    },
+    {
+      "group_id": "JT02",
+      "persona_id": "hobbyist",
+      "job_id": "robin-avoid-setup-surprises",
+      "question": "I want a Pi or Pico I can use with my laptop without a lot of setup surprises.",
+      "research_question": "Presoldered versus loose headers; Linux prerequisites; board-only versus included equipment.",
+      "clarification": {
+        "needed": true,
+        "reason": "Fitted headers versus soldering changes setup effort; laptop ownership is known.",
+        "question": "Are you comfortable soldering headers, or would you prefer a board with them already fitted? You can skip this and compare the options with assumptions.",
+        "answered": "I don't want to solder anything.",
+        "skipped": "Skip for now—show me the options."
+      },
+      "evidence_card_ids": [
+        "J-K03",
+        "J-K05",
+        "J-K01",
+        "J-K02",
+        "J-K04",
+        "J-K07",
+        "J-K08"
+      ],
+      "source_ids": [
+        "J-S01",
+        "J-S02",
+        "J-S04",
+        "J-S03",
+        "J-S05",
+        "J-S09",
+        "J-S10",
+        "J-S07",
+        "J-S06"
+      ],
+      "catalog_sku_ids": [
+        "6328",
+        "4027",
+        "3055",
+        "6006",
+        "5526"
+      ],
+      "distinction": "Technical claims link to source cards. Offer facts come from catalog. User constraints are synthetic context; option judgments are authored inference."
+    },
+    {
+      "group_id": "JT03",
+      "persona_id": "hobbyist",
+      "job_id": "robin-follow-trusted-instructions",
+      "question": "I found a Pico W tutorial. Can you help me buy the right board for it?\n\nPasted requirements (paraphrased for this example): use a Raspberry Pi Pico W or Pico 2 W, install WipperSnapper for that board, and connect it to Adafruit IO over Wi-Fi.",
+      "research_question": "Pasted relevant tutorial requirements; Pico W/2W support; no-code cloud dependence; exact variants.",
+      "clarification": {
+        "needed": true,
+        "reason": "The pasted requirements name a firmware and network path; preserving it determines compatibility.",
+        "question": "Do you want to keep the tutorial's WipperSnapper software, or are you open to another programming approach? You can skip this and compare the options with assumptions.",
+        "answered": "Keep WipperSnapper and the Wi-Fi approach.",
+        "skipped": "Skip for now—show me the options."
+      },
+      "evidence_card_ids": [
+        "J-K06",
+        "J-K02",
+        "J-K03",
+        "J-K04"
+      ],
+      "source_ids": [
+        "J-S01",
+        "J-S04",
+        "J-S03",
+        "J-S05",
+        "J-S09",
+        "J-S10",
+        "J-S08"
+      ],
+      "catalog_sku_ids": [
+        "5526",
+        "6087",
+        "5544",
+        "6315"
+      ],
+      "distinction": "Technical claims link to source cards. Offer facts come from catalog. User constraints are synthetic context; option judgments are authored inference."
+    },
+    {
+      "group_id": "JT04",
+      "persona_id": "student",
+      "job_id": "alex-approachable-first-purchase",
+      "question": "I know a little Python and want to buy my first board to learn with.",
+      "research_question": "MicroPython/CircuitPython first learning path versus Linux; equipment and growth without upselling.",
+      "clarification": {
+        "needed": true,
+        "reason": "The learning environment determines whether embedded control or a Linux computer is useful.",
+        "question": "Would you rather program circuits from your existing computer, or learn to use Linux on the Pi itself? You can skip this and compare the options with assumptions.",
+        "answered": "I'd like to program circuits from my laptop first.",
+        "skipped": "Skip for now—show me the options."
+      },
+      "evidence_card_ids": [
+        "J-K07",
+        "J-K01",
+        "J-K02",
+        "J-K03",
+        "J-K04",
+        "J-K08"
+      ],
+      "source_ids": [
+        "J-S01",
+        "J-S02",
+        "J-S04",
+        "J-S03",
+        "J-S05",
+        "J-S09",
+        "J-S10",
+        "J-S07",
+        "J-S06"
+      ],
+      "catalog_sku_ids": [
+        "6328",
+        "6006",
+        "5526",
+        "3055",
+        "4795"
+      ],
+      "distinction": "Technical claims link to source cards. Offer facts come from catalog. User constraints are synthetic context; option judgments are authored inference."
+    },
+    {
+      "group_id": "JT05",
+      "persona_id": "student",
+      "job_id": "alex-meet-learning-requirements",
+      "question": "I need to buy a board for some learning material and don't want the wrong version.",
+      "research_question": "Course constraints supplied by fictional user; H headers; RP2040 vs RP2350; matching firmware; stock conditions.",
+      "clarification": {
+        "needed": true,
+        "reason": "Course-specific hardware and software requirements cannot be inferred.",
+        "question": "What exact board or required features do the materials name? You can skip this and compare the options with assumptions.",
+        "answered": "They say a Pico H with MicroPython and fitted headers. The instructor allows a Pico 2 with its matching MicroPython firmware; Wi-Fi isn't needed.",
+        "skipped": "Skip for now—show me the options."
+      },
+      "evidence_card_ids": [
+        "J-K04",
+        "J-K01",
+        "J-K02",
+        "J-K03"
+      ],
+      "source_ids": [
+        "J-S01",
+        "J-S02",
+        "J-S04",
+        "J-S03",
+        "J-S05",
+        "J-S09",
+        "J-S10"
+      ],
+      "catalog_sku_ids": [
+        "6328",
+        "5525",
+        "6315",
+        "5526"
+      ],
+      "distinction": "Technical claims link to source cards. Offer facts come from catalog. User constraints are synthetic context; option judgments are authored inference."
+    },
+    {
+      "group_id": "JT06",
+      "persona_id": "student",
+      "job_id": "alex-affordable-complete-start",
+      "question": "I have $15 to get started with a Pi or Pico. Which one should I buy?",
+      "research_question": "Board price vs essential setup and checkout charges; headers; electronics budget constraints.",
+      "clarification": {
+        "needed": true,
+        "reason": "Total starting budget depends on equipment already owned.",
+        "question": "What equipment do you already have that you can use with the board? You can skip this and compare the options with assumptions.",
+        "answered": "A laptop, a USB data cable, a breadboard and jumper wires, but no soldering tools.",
+        "skipped": "Skip for now—show me the options."
+      },
+      "evidence_card_ids": [
+        "J-K05",
+        "J-K01",
+        "J-K02",
+        "J-K03",
+        "J-K04"
+      ],
+      "source_ids": [
+        "J-S01",
+        "J-S02",
+        "J-S04",
+        "J-S03",
+        "J-S05",
+        "J-S09",
+        "J-S10",
+        "J-S07"
+      ],
+      "catalog_sku_ids": [
+        "6328",
+        "5525",
+        "6315",
+        "5526",
+        "6087"
+      ],
+      "distinction": "Technical claims link to source cards. Offer facts come from catalog. User constraints are synthetic context; option judgments are authored inference."
+    },
+    {
+      "group_id": "JT07",
+      "persona_id": "experienced-builder",
+      "job_id": "morgan-verify-technical-fit",
+      "question": "I'm buying another board for a small Linux service. Which Pi should I compare?",
+      "research_question": "Pico exclusion for Linux host; Pi 3B/B+/4 ports; power/storage prerequisites; no throughput guarantees.",
+      "clarification": {
+        "needed": true,
+        "reason": "Ethernet is a hard interface constraint.",
+        "question": "Do you require built-in wired Ethernet? You can skip this and compare the options with assumptions.",
+        "answered": "Yes. I need wired Ethernet, and USB ports for existing devices.",
+        "skipped": "Skip for now—show me the options."
+      },
+      "evidence_card_ids": [
+        "J-K08",
+        "J-K01",
+        "J-K07",
+        "J-K10"
+      ],
+      "source_ids": [
+        "J-S01",
+        "J-S02",
+        "J-S07",
+        "J-S06",
+        "J-S03"
+      ],
+      "catalog_sku_ids": [
+        "3055",
+        "3775",
+        "4296",
+        "4027"
+      ],
+      "distinction": "Technical claims link to source cards. Offer facts come from catalog. User constraints are synthetic context; option judgments are authored inference."
+    },
+    {
+      "group_id": "JT08",
+      "persona_id": "experienced-builder",
+      "job_id": "morgan-compatible-replacement",
+      "question": "I need another board for an existing Pico setup. What can I buy without starting over?",
+      "research_question": "Exact old board; match or substitute; W vs 2W firmware; headers and software differences; no drop-in guarantee.",
+      "clarification": {
+        "needed": true,
+        "reason": "A replacement depends on the old board and firmware identity.",
+        "question": "Which exact Pico variant and firmware are you using now? You can skip this and compare the options with assumptions.",
+        "answered": "Pico W with MicroPython. I want to retain Wi-Fi and the existing external GPIO connections.",
+        "skipped": "Skip for now—show me the options."
+      },
+      "evidence_card_ids": [
+        "J-K09",
+        "J-K02",
+        "J-K03",
+        "J-K04",
+        "J-K01"
+      ],
+      "source_ids": [
+        "J-S01",
+        "J-S02",
+        "J-S04",
+        "J-S03",
+        "J-S05",
+        "J-S09",
+        "J-S10"
+      ],
+      "catalog_sku_ids": [
+        "5526",
+        "6087",
+        "5544",
+        "6328"
+      ],
+      "distinction": "Technical claims link to source cards. Offer facts come from catalog. User constraints are synthetic context; option judgments are authored inference."
+    },
+    {
+      "group_id": "JT09",
+      "persona_id": "experienced-builder",
+      "job_id": "morgan-justify-capability",
+      "question": "I'm buying another Pi. How do I tell whether paying for more memory is worth it?",
+      "research_question": "User-supplied measurement vs published requirement; 4/8GB trade-off; Pi5 power/platform changes; no RAM performance guarantee.",
+      "clarification": {
+        "needed": true,
+        "reason": "Memory capacity should follow requirements or measurements.",
+        "question": "What workload or observed memory use are you sizing it for? You can skip this and compare the options with assumptions.",
+        "answered": "The same Linux service on a Pi 4. I've measured roughly 3 GB peak total system memory, and expect some growth.",
+        "skipped": "Skip for now—show me the options."
+      },
+      "evidence_card_ids": [
+        "J-K10",
+        "J-K11",
+        "J-K08",
+        "J-K01",
+        "J-K07"
+      ],
+      "source_ids": [
+        "J-S01",
+        "J-S02",
+        "J-S07",
+        "J-S06",
+        "J-S03"
+      ],
+      "catalog_sku_ids": [
+        "4296",
+        "4564",
+        "5813",
+        "3055"
+      ],
+      "distinction": "Technical claims link to source cards. Offer facts come from catalog. User constraints are synthetic context; option judgments are authored inference."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "retailer": "zocivoci",
+  "domain": "zocivoci.com",
+  "vertical": "gifts",
+  "retrieved_at": "2026-12-22T19:08:14.931Z",
+  "collections_count": 99,
+  "raw_products_count": 641,
+  "filtered_offers_count": 641,
+  "in_stock_count": 640,
+  "multi_variant_count": 224,
+  "customization_audit": {
+    "requires_photo_count": 451,
+    "requires_text_or_engraving_count": 353,
+    "lead_time_mentioned_count": 6,
+    "by_product_kind": {
+      "frame_wall_decor": 69,
+      "stationery": 4,
+      "other": 91,
+      "lamp": 284,
+      "caricature": 116,
+      "nameplate": 48,
+      "keepsake_accessory": 20,
+      "clock": 9
+    }
+  },
+  "price_range_inr": {
+    "min": 0,
+    "max": 9999
+  }
+}

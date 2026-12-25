@@ -1,0 +1,86 @@
+{
+  "dataset_id": "adafruit-pi-pico-development-20260907-v1",
+  "structural_smoke_check": "passed",
+  "conversations": 25,
+  "messages": 150,
+  "assistant_reference_targets": 75,
+  "review_status_counts": {
+    "human_review_pending": 25
+  },
+  "assistant_action_counts": {
+    "clarify": 43,
+    "recommend": 26,
+    "no_match": 6
+  },
+  "final_action_counts": {
+    "recommend": 14,
+    "no_match": 4,
+    "clarify": 7
+  },
+  "conversation_counts_by_evidence_category": {
+    "board_facts": 22,
+    "constraints": 12,
+    "extras_total_cost": 15,
+    "reference_projects": 13,
+    "software_compatibility": 12,
+    "tradeoffs": 15
+  },
+  "distinct_cards_referenced": 43,
+  "corpus_cards_total": 43,
+  "unreferenced_card_ids": [],
+  "distinct_catalog_offers_referenced": 25,
+  "scenario_family_count": 20,
+  "knowledge_gap_conversations": [
+    "DEV01",
+    "DEV02",
+    "DEV04",
+    "DEV05",
+    "DEV06",
+    "DEV07",
+    "DEV08",
+    "DEV09",
+    "DEV10",
+    "DEV11",
+    "DEV12",
+    "DEV13",
+    "DEV14",
+    "DEV15",
+    "DEV16",
+    "DEV17",
+    "DEV18",
+    "DEV19",
+    "DEV20",
+    "DEV21",
+    "DEV23",
+    "DEV24",
+    "DEV25"
+  ],
+  "inputs": {
+    "catalog": {
+      "path": "../../raspberry-pi-spike/2026-09-07/catalog-normalized.json",
+      "sha256": "148fc807b40166c6655e1d6f5303b1185216d10b972dc4c054dc1485ba99c969"
+    },
+    "corpus": {
+      "path": "../../raspberry-pi-rag/2026-09-07/corpus.json",
+      "sha256": "a2255d49a35ab5098478a8b6f42e0b9544932cb5f711a0682ab9fa4ff073f0f6"
+    },
+    "sources": {
+      "path": "../../raspberry-pi-rag/2026-09-07/sources.json",
+      "sha256": "6e8dff4c5c83532240e7dfc5baf0e8820432314cc32dde06474a103a3cd71c84"
+    },
+    "offer_mappings": {
+      "path": "../../raspberry-pi-rag/2026-09-07/offer-mappings.json",
+      "sha256": "f29bcd03554472fa733c81740ccf554b507c973260ec065f36444a1b1f9a01f7"
+    }
+  },
+  "conversations_sha256": "38f12facdaf958d2d623d84b76de48032da2eb67ba9be5f7008409e31878a595",
+  "model_answer_generation_run": false,
+  "retrieval_run_for_this_dataset": false,
+  "human_semantic_review_complete": false,
+  "limits": [
+    "Reference IDs, role order, counts and replay boundaries were checked; answer semantics and all natural-language constraints still require human review.",
+    "Category/card coverage describes authored references, not successful retrieval or model answer quality.",
+    "Later replay inputs contain earlier reference assistant messages; this is teacher-forced history, not an autonomous full-conversation test.",
+    "Reference labels and target answers must not be sent to the answer model or indexed into RAG."
+  ]
+}

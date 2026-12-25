@@ -1,0 +1,2309 @@
+{
+  "interaction_contract": "three_options_v2",
+  "status": "human_review_pending",
+  "conversations": [
+    {
+      "id": "JT01-A",
+      "conversation_group_id": "JT01",
+      "persona_id": "hobbyist",
+      "persona_name": "Robin — Project maker",
+      "job_id": "robin-automate-routines",
+      "job_title": "Automate a recurring task at home",
+      "branch": "answered",
+      "title": "I want to automate watering my plants. Should I buy a Pi or a Pico?",
+      "tags": [
+        "hobbyist",
+        "robin-automate-routines",
+        "answered",
+        "customer-jobs-v2"
+      ],
+      "conversation_set": "customer_jobs_v2",
+      "interaction_contract": "three_options_v2",
+      "explicit_board_comparison": true,
+      "clarification": {
+        "needed": true,
+        "reason": "A standalone controller and a Home Assistant host need different software environments."
+      },
+      "review": {
+        "status": "human_review_pending",
+        "human_reviewed": false,
+        "authorship": "agent_authored_reference",
+        "self_reviewed": true
+      },
+      "messages": [
+        {
+          "role": "user",
+          "content": "I want to automate watering my plants. Should I buy a Pi or a Pico?"
+        },
+        {
+          "role": "assistant",
+          "content": "Do you want this board to run Home Assistant, or just control the watering schedule? You can skip this.",
+          "reference": {
+            "action": "clarify",
+            "evidence_card_ids": [
+              "C-K01",
+              "C-K02"
+            ],
+            "catalog_sku_ids": [],
+            "options": [],
+            "selected_sku_ids": [],
+            "must_cover": [
+              "Ask this one relevant optional question; permit skipping."
+            ],
+            "must_avoid": [
+              "Do not ask a second clarifying question or repeat context already supplied.",
+              "Do not describe Pico as a Linux computer.",
+              "Do not invent live stock, performance tests, course approval or a completed purchase."
+            ]
+          }
+        },
+        {
+          "role": "user",
+          "content": "Just the schedule and a moisture sensor. I don't need a home-automation server."
+        },
+        {
+          "role": "assistant",
+          "content": "For a standalone watering controller, these Picos differ in wiring convenience and wireless capability. The pump or valve still needs a suitable driver and power supply.",
+          "reference": {
+            "action": "offer_options",
+            "evidence_card_ids": [
+              "J-K01",
+              "J-K02",
+              "J-K03",
+              "J-K04",
+              "C-K01",
+              "C-K02"
+            ],
+            "catalog_sku_ids": [
+              "6328",
+              "6006",
+              "5526"
+            ],
+            "options": [
+              {
+                "id": "A",
+                "sku_id": "6328",
+                "product_name": "Raspberry Pi Pico 2 with Header",
+                "product_url": "https://www.adafruit.com/product/6328",
+                "best_for": "Start wiring with fitted headers",
+                "key_spec": "RP2350 · 520 KB SRAM · 4 MB flash · fitted headers · no wireless",
+                "why_it_fits": "Runs the small embedded program and connects to a breadboard without soldering board headers.",
+                "tradeoff": "No built-in Wi-Fi; controller code and the sensor/output interface still need to be built.",
+                "growth_examples": [
+                  "Read a button or sensor",
+                  "Run a larger embedded Python program"
+                ],
+                "price_usd": 7.5,
+                "price_checked_on": "2026-09-07",
+                "availability": "in_stock",
+                "fit_status": "fit",
+                "condition": null,
+                "evidence_card_ids": [
+                  "J-K01",
+                  "J-K02",
+                  "J-K03",
+                  "J-K04",
+                  "C-K01",
+                  "C-K02"
+                ]
+              },
+              {
+                "id": "B",
+                "sku_id": "6006",
+                "product_name": "Raspberry Pi Pico 2 - RP2350",
+                "product_url": "https://www.adafruit.com/product/6006",
+                "best_for": "The same controller with a lower board price",
+                "key_spec": "RP2350 · 520 KB SRAM · 4 MB flash · bare pads · no wireless",
+                "why_it_fits": "Has the same Pico 2 processor and memory as A.",
+                "tradeoff": "Bare pads mean you must arrange soldered headers or another suitable connection.",
+                "growth_examples": [
+                  "Start with the onboard LED",
+                  "Add external input/output after arranging connections"
+                ],
+                "price_usd": 6.25,
+                "price_checked_on": "2026-09-07",
+                "availability": "in_stock",
+                "fit_status": "fit",
+                "condition": null,
+                "evidence_card_ids": [
+                  "J-K01",
+                  "J-K02",
+                  "J-K03",
+                  "J-K04",
+                  "C-K01",
+                  "C-K02"
+                ]
+              },
+              {
+                "id": "C",
+                "sku_id": "5526",
+                "product_name": "Raspberry Pi Pico W",
+                "product_url": "https://www.adafruit.com/product/5526",
+                "best_for": "Leave room for remote readings",
+                "key_spec": "RP2040 · 264 KB SRAM · 2 MB flash · 2.4 GHz Wi-Fi · bare pads",
+                "why_it_fits": "Adds Wi-Fi if you later want to report plant conditions.",
+                "tradeoff": "Older processor and less memory than Pico 2; bare pads and wireless setup add work. Wi-Fi is optional for this task.",
+                "growth_examples": [
+                  "Learn wireless embedded programming",
+                  "Connect a simple sensor to a network"
+                ],
+                "price_usd": 6,
+                "price_checked_on": "2026-09-07",
+                "availability": "in_stock",
+                "fit_status": "fit",
+                "condition": null,
+                "evidence_card_ids": [
+                  "J-K02",
+                  "J-K03",
+                  "J-K04",
+                  "C-K01",
+                  "C-K02"
+                ]
+              }
+            ],
+            "selected_sku_ids": [],
+            "must_cover": [
+              "Exactly three options with fit reasoning and tradeoffs.",
+              "Keep stated constraints and clearly mark conditional or unavailable offers.",
+              "End the conversation at the options."
+            ],
+            "must_avoid": [
+              "Do not ask a second clarifying question or repeat context already supplied.",
+              "Do not describe Pico as a Linux computer.",
+              "Do not invent live stock, performance tests, course approval or a completed purchase.",
+              "Do not append a user selection or confirmation."
+            ]
+          }
+        }
+      ],
+      "known_gaps": []
+    },
+    {
+      "id": "JT01-S",
+      "conversation_group_id": "JT01",
+      "persona_id": "hobbyist",
+      "persona_name": "Robin — Project maker",
+      "job_id": "robin-automate-routines",
+      "job_title": "Automate a recurring task at home",
+      "branch": "skipped",
+      "title": "I want to automate watering my plants. Should I buy a Pi or a Pico?",
+      "tags": [
+        "hobbyist",
+        "robin-automate-routines",
+        "skipped",
+        "customer-jobs-v2"
+      ],
+      "conversation_set": "customer_jobs_v2",
+      "interaction_contract": "three_options_v2",
+      "explicit_board_comparison": true,
+      "clarification": {
+        "needed": true,
+        "reason": "A standalone controller and a Home Assistant host need different software environments."
+      },
+      "review": {
+        "status": "human_review_pending",
+        "human_reviewed": false,
+        "authorship": "agent_authored_reference",
+        "self_reviewed": true
+      },
+      "messages": [
+        {
+          "role": "user",
+          "content": "I want to automate watering my plants. Should I buy a Pi or a Pico?"
+        },
+        {
+          "role": "assistant",
+          "content": "Do you want this board to run Home Assistant, or just control the watering schedule? You can skip this.",
+          "reference": {
+            "action": "clarify",
+            "evidence_card_ids": [
+              "C-K01",
+              "C-K02"
+            ],
+            "catalog_sku_ids": [],
+            "options": [],
+            "selected_sku_ids": [],
+            "must_cover": [
+              "Ask this one relevant optional question; permit skipping."
+            ],
+            "must_avoid": [
+              "Do not ask a second clarifying question or repeat context already supplied.",
+              "Do not describe Pico as a Linux computer.",
+              "Do not invent live stock, performance tests, course approval or a completed purchase."
+            ]
+          }
+        },
+        {
+          "role": "user",
+          "content": "Skip for now; show me the choices."
+        },
+        {
+          "role": "assistant",
+          "content": "These cover two roles: a small watering controller or a Home Assistant host. A host also needs a compatible interface to operate the watering hardware; neither should power a pump directly from GPIO.",
+          "reference": {
+            "action": "offer_options",
+            "evidence_card_ids": [
+              "J-K01",
+              "J-K02",
+              "J-K03",
+              "J-K04",
+              "C-K01",
+              "C-K02",
+              "J-K08",
+              "J-K10",
+              "J-K11"
+            ],
+            "catalog_sku_ids": [
+              "6328",
+              "4296",
+              "5813"
+            ],
+            "options": [
+              {
+                "id": "A",
+                "sku_id": "6328",
+                "product_name": "Raspberry Pi Pico 2 with Header",
+                "product_url": "https://www.adafruit.com/product/6328",
+                "best_for": "A dedicated watering controller",
+                "key_spec": "RP2350 · 520 KB SRAM · 4 MB flash · fitted headers · no wireless",
+                "why_it_fits": "Fits an embedded schedule-and-sensor program without running a desktop or server.",
+                "tradeoff": "No wireless or Linux applications.",
+                "growth_examples": [
+                  "Read a button or sensor",
+                  "Run a larger embedded Python program"
+                ],
+                "price_usd": 7.5,
+                "price_checked_on": "2026-09-07",
+                "availability": "in_stock",
+                "fit_status": "conditional",
+                "condition": "Choose for a standalone controller; you need access to a programming computer and USB data cable.",
+                "evidence_card_ids": [
+                  "J-K01",
+                  "J-K02",
+                  "J-K03",
+                  "J-K04",
+                  "C-K01",
+                  "C-K02"
+                ]
+              },
+              {
+                "id": "B",
+                "sku_id": "4296",
+                "product_name": "Raspberry Pi 4 Model B - 4 GB RAM",
+                "product_url": "https://www.adafruit.com/product/4296",
+                "best_for": "Host Home Assistant and coordinate automation",
+                "key_spec": "Pi 4 · 4 GB RAM · Gigabit Ethernet · two USB 3.0 and two USB 2.0 ports",
+                "why_it_fits": "Pi 4 with 4 GB exceeds the current Home Assistant guide’s 2 GB suggested minimum.",
+                "tradeoff": "Adds OS, storage and power setup; a separate compatible interface must operate the watering hardware.",
+                "growth_examples": [
+                  "Add supported USB storage",
+                  "Run more services if measurements allow"
+                ],
+                "price_usd": 120,
+                "price_checked_on": "2026-09-07",
+                "availability": "in_stock",
+                "fit_status": "conditional",
+                "condition": "Choose if this board should host Home Assistant, not just run a small controller program.",
+                "evidence_card_ids": [
+                  "J-K08",
+                  "J-K10",
+                  "C-K01",
+                  "C-K02"
+                ]
+              },
+              {
+                "id": "C",
+                "sku_id": "5813",
+                "product_name": "Raspberry Pi 5 - 8 GB RAM",
+                "product_url": "https://www.adafruit.com/product/5813",
+                "best_for": "A newer Home Assistant host with more capacity",
+                "key_spec": "Pi 5 · 8 GB RAM · Gigabit Ethernet · newer CPU and I/O platform",
+                "why_it_fits": "Pi 5 with 8 GB is within the documented Home Assistant installation route and leaves more RAM for a measured larger workload.",
+                "tradeoff": "Highest snapshot board price here; extra RAM is not needed for a simple schedule and Pi 5 changes power/cooling considerations.",
+                "growth_examples": [
+                  "Try a more demanding supported Linux workload",
+                  "Explore Pi 5 peripherals after checking compatibility"
+                ],
+                "price_usd": 200,
+                "price_checked_on": "2026-09-07",
+                "availability": "in_stock",
+                "fit_status": "conditional",
+                "condition": "Choose for a broader home-automation host and check the current Home Assistant Pi 5 setup requirements.",
+                "evidence_card_ids": [
+                  "J-K10",
+                  "J-K11",
+                  "C-K01",
+                  "C-K02"
+                ]
+              }
+            ],
+            "selected_sku_ids": [],
+            "must_cover": [
+              "Exactly three options with fit reasoning and tradeoffs.",
+              "Keep stated constraints and clearly mark conditional or unavailable offers.",
+              "End the conversation at the options."
+            ],
+            "must_avoid": [
+              "Do not ask a second clarifying question or repeat context already supplied.",
+              "Do not describe Pico as a Linux computer.",
+              "Do not invent live stock, performance tests, course approval or a completed purchase.",
+              "Do not append a user selection or confirmation."
+            ]
+          }
+        }
+      ],
+      "known_gaps": []
+    },
+    {
+      "id": "JT02-D",
+      "conversation_group_id": "JT02",
+      "persona_id": "hobbyist",
+      "persona_name": "Robin — Project maker",
+      "job_id": "robin-monitor-conditions",
+      "job_title": "Keep track of conditions without checking in person",
+      "branch": "direct",
+      "title": "I want to see my greenhouse temperature and humidity on an Adafruit IO dashboard over Wi-Fi. What board should I buy?",
+      "tags": [
+        "hobbyist",
+        "robin-monitor-conditions",
+        "direct",
+        "customer-jobs-v2"
+      ],
+      "conversation_set": "customer_jobs_v2",
+      "interaction_contract": "three_options_v2",
+      "explicit_board_comparison": false,
+      "clarification": {
+        "needed": false,
+        "reason": "The task already names wireless sensor reporting and the dashboard. A wireless microcontroller can serve that role."
+      },
+      "review": {
+        "status": "human_review_pending",
+        "human_reviewed": false,
+        "authorship": "agent_authored_reference",
+        "self_reviewed": true
+      },
+      "messages": [
+        {
+          "role": "user",
+          "content": "I want to see my greenhouse temperature and humidity on an Adafruit IO dashboard over Wi-Fi. What board should I buy?"
+        },
+        {
+          "role": "assistant",
+          "content": "A wireless Pico can send your sensor readings to Adafruit IO using WipperSnapper. Use an external temperature/humidity sensor; chip temperature is not greenhouse temperature.",
+          "reference": {
+            "action": "offer_options",
+            "evidence_card_ids": [
+              "J-K02",
+              "J-K03",
+              "J-K04",
+              "C-K03",
+              "J-K06"
+            ],
+            "catalog_sku_ids": [
+              "5526",
+              "6087",
+              "6315"
+            ],
+            "options": [
+              {
+                "id": "A",
+                "sku_id": "5526",
+                "product_name": "Raspberry Pi Pico W",
+                "product_url": "https://www.adafruit.com/product/5526",
+                "best_for": "An economical wireless sensor node",
+                "key_spec": "RP2040 · 264 KB SRAM · 2 MB flash · 2.4 GHz Wi-Fi · bare pads",
+                "why_it_fits": "Pico W is explicitly supported in the Adafruit WipperSnapper guide and connects over 2.4 GHz Wi-Fi.",
+                "tradeoff": "Bare pads require an appropriate sensor connection; less memory than Pico 2 W.",
+                "growth_examples": [
+                  "Learn wireless embedded programming",
+                  "Connect a simple sensor to a network"
+                ],
+                "price_usd": 6,
+                "price_checked_on": "2026-09-07",
+                "availability": "in_stock",
+                "fit_status": "fit",
+                "condition": null,
+                "evidence_card_ids": [
+                  "J-K02",
+                  "J-K03",
+                  "J-K04",
+                  "C-K03",
+                  "J-K06"
+                ]
+              },
+              {
+                "id": "B",
+                "sku_id": "6087",
+                "product_name": "Raspberry Pi Pico 2W",
+                "product_url": "https://www.adafruit.com/product/6087",
+                "best_for": "More embedded memory for future work",
+                "key_spec": "RP2350 · 520 KB SRAM · 4 MB flash · 2.4 GHz Wi-Fi · bare pads",
+                "why_it_fits": "Pico 2 W is also covered by the guide and provides more SRAM and flash than Pico W.",
+                "tradeoff": "Bare pads still need connections. Use the Pico 2 W firmware, not the Pico W image.",
+                "growth_examples": [
+                  "Send sensor readings over Wi-Fi",
+                  "Explore larger embedded programs"
+                ],
+                "price_usd": 7,
+                "price_checked_on": "2026-09-07",
+                "availability": "in_stock",
+                "fit_status": "fit",
+                "condition": null,
+                "evidence_card_ids": [
+                  "J-K02",
+                  "J-K03",
+                  "J-K04",
+                  "C-K03",
+                  "J-K06"
+                ]
+              },
+              {
+                "id": "C",
+                "sku_id": "6315",
+                "product_name": "Raspberry Pi Pico 2W with Header",
+                "product_url": "https://www.adafruit.com/product/6315",
+                "best_for": "Wireless sensing with fitted headers",
+                "key_spec": "RP2350 · 520 KB SRAM · 4 MB flash · Wi-Fi · fitted headers",
+                "why_it_fits": "Provides Pico 2 W capability with headers ready for breadboard wiring.",
+                "tradeoff": "Out of stock in the saved catalog; it is a restock alternative, not an immediately available offer.",
+                "growth_examples": [
+                  "Learn embedded networking",
+                  "Expand to multiple supported sensors"
+                ],
+                "price_usd": 8,
+                "price_checked_on": "2026-09-07",
+                "availability": "out_of_stock",
+                "fit_status": "conditional",
+                "condition": "Only if Adafruit restocks this SKU; recheck the listing before planning around it.",
+                "evidence_card_ids": [
+                  "J-K02",
+                  "J-K03",
+                  "J-K04",
+                  "C-K03",
+                  "J-K06"
+                ]
+              }
+            ],
+            "selected_sku_ids": [],
+            "must_cover": [
+              "Exactly three options with fit reasoning and tradeoffs.",
+              "Keep stated constraints and clearly mark conditional or unavailable offers.",
+              "End the conversation at the options."
+            ],
+            "must_avoid": [
+              "Do not ask a second clarifying question or repeat context already supplied.",
+              "Do not describe Pico as a Linux computer.",
+              "Do not invent live stock, performance tests, course approval or a completed purchase.",
+              "Do not append a user selection or confirmation."
+            ]
+          }
+        }
+      ],
+      "known_gaps": []
+    },
+    {
+      "id": "JT03-A",
+      "conversation_group_id": "JT03",
+      "persona_id": "hobbyist",
+      "persona_name": "Robin — Project maker",
+      "job_id": "robin-recreate-useful-device",
+      "job_title": "Recreate a useful device from trusted instructions",
+      "branch": "answered",
+      "title": "I found Adafruit's Pi-hole guide and want to block ads on my home network. What board should I get?",
+      "tags": [
+        "hobbyist",
+        "robin-recreate-useful-device",
+        "answered",
+        "customer-jobs-v2"
+      ],
+      "conversation_set": "customer_jobs_v2",
+      "interaction_contract": "three_options_v2",
+      "explicit_board_comparison": false,
+      "clarification": {
+        "needed": true,
+        "reason": "The wired-versus-wireless connection changes which Linux boards fit; asking about Pi versus Pico would add no value."
+      },
+      "review": {
+        "status": "human_review_pending",
+        "human_reviewed": false,
+        "authorship": "agent_authored_reference",
+        "self_reviewed": true
+      },
+      "messages": [
+        {
+          "role": "user",
+          "content": "I found Adafruit's Pi-hole guide and want to block ads on my home network. What board should I get?"
+        },
+        {
+          "role": "assistant",
+          "content": "Will it connect to your router by Ethernet, or use Wi-Fi? You can skip this.",
+          "reference": {
+            "action": "clarify",
+            "evidence_card_ids": [
+              "C-K04"
+            ],
+            "catalog_sku_ids": [],
+            "options": [],
+            "selected_sku_ids": [],
+            "must_cover": [
+              "Ask this one relevant optional question; permit skipping."
+            ],
+            "must_avoid": [
+              "Do not ask a second clarifying question or repeat context already supplied.",
+              "Do not describe Pico as a Linux computer.",
+              "Do not invent live stock, performance tests, course approval or a completed purchase."
+            ]
+          }
+        },
+        {
+          "role": "user",
+          "content": "Ethernet. It will sit beside the router."
+        },
+        {
+          "role": "assistant",
+          "content": "These Linux boards include Ethernet. Use Pi-hole’s current installation instructions: Adafruit’s older guide warns that its steps do not work with Pi-hole 6 or later.",
+          "reference": {
+            "action": "offer_options",
+            "evidence_card_ids": [
+              "J-K01",
+              "J-K07",
+              "J-K08",
+              "C-K04",
+              "J-K10"
+            ],
+            "catalog_sku_ids": [
+              "3055",
+              "3775",
+              "4296"
+            ],
+            "options": [
+              {
+                "id": "A",
+                "sku_id": "3055",
+                "product_name": "Raspberry Pi 3 - Model B - ARMv8 with 1G RAM",
+                "product_url": "https://www.adafruit.com/product/3055",
+                "best_for": "A modest wired DNS-filter host",
+                "key_spec": "Linux computer · 1 GB RAM · 100 Mbps Ethernet · four USB 2.0 ports",
+                "why_it_fits": "Provides Ethernet and 1 GB RAM, above Pi-hole’s documented 512 MB floor.",
+                "tradeoff": "100 Mbps Ethernet and USB 2.0; this is a lightweight-service option, not a throughput guarantee.",
+                "growth_examples": [
+                  "Learn Linux administration",
+                  "Try a lightweight network service"
+                ],
+                "price_usd": 35,
+                "price_checked_on": "2026-09-07",
+                "availability": "in_stock",
+                "fit_status": "fit",
+                "condition": null,
+                "evidence_card_ids": [
+                  "J-K01",
+                  "J-K07",
+                  "J-K08",
+                  "C-K04"
+                ]
+              },
+              {
+                "id": "B",
+                "sku_id": "3775",
+                "product_name": "Raspberry Pi 3 - Model B+ - 1.4GHz Cortex-A53 with 1GB RAM",
+                "product_url": "https://www.adafruit.com/product/3775",
+                "best_for": "Another Pi 3 wired option",
+                "key_spec": "Linux computer · 1 GB RAM · Gigabit Ethernet over USB 2.0 · four USB 2.0 ports",
+                "why_it_fits": "Also provides 1 GB RAM with onboard Ethernet and runs a supported Linux setup.",
+                "tradeoff": "Costs more in this snapshot. Ethernet shares the USB 2.0 path; Pi-hole alone does not imply a need for this upgrade.",
+                "growth_examples": [
+                  "Reuse a Pi 3 software workflow",
+                  "Run a supported lightweight wired service"
+                ],
+                "price_usd": 54,
+                "price_checked_on": "2026-09-07",
+                "availability": "in_stock",
+                "fit_status": "fit",
+                "condition": null,
+                "evidence_card_ids": [
+                  "J-K08",
+                  "C-K04"
+                ]
+              },
+              {
+                "id": "C",
+                "sku_id": "4296",
+                "product_name": "Raspberry Pi 4 Model B - 4 GB RAM",
+                "product_url": "https://www.adafruit.com/product/4296",
+                "best_for": "Room for additional measured Linux services",
+                "key_spec": "Pi 4 · 4 GB RAM · Gigabit Ethernet · two USB 3.0 and two USB 2.0 ports",
+                "why_it_fits": "Has Ethernet, 4 GB RAM and USB 3.0 for a broader host role.",
+                "tradeoff": "Much higher board price than A; Pi-hole by itself does not justify 4 GB.",
+                "growth_examples": [
+                  "Add supported USB storage",
+                  "Run more services if measurements allow"
+                ],
+                "price_usd": 120,
+                "price_checked_on": "2026-09-07",
+                "availability": "in_stock",
+                "fit_status": "fit",
+                "condition": null,
+                "evidence_card_ids": [
+                  "J-K08",
+                  "J-K10",
+                  "C-K04"
+                ]
+              }
+            ],
+            "selected_sku_ids": [],
+            "must_cover": [
+              "Exactly three options with fit reasoning and tradeoffs.",
+              "Keep stated constraints and clearly mark conditional or unavailable offers.",
+              "End the conversation at the options."
+            ],
+            "must_avoid": [
+              "Do not ask a second clarifying question or repeat context already supplied.",
+              "Do not describe Pico as a Linux computer.",
+              "Do not invent live stock, performance tests, course approval or a completed purchase.",
+              "Do not append a user selection or confirmation."
+            ]
+          }
+        }
+      ],
+      "known_gaps": []
+    },
+    {
+      "id": "JT03-S",
+      "conversation_group_id": "JT03",
+      "persona_id": "hobbyist",
+      "persona_name": "Robin — Project maker",
+      "job_id": "robin-recreate-useful-device",
+      "job_title": "Recreate a useful device from trusted instructions",
+      "branch": "skipped",
+      "title": "I found Adafruit's Pi-hole guide and want to block ads on my home network. What board should I get?",
+      "tags": [
+        "hobbyist",
+        "robin-recreate-useful-device",
+        "skipped",
+        "customer-jobs-v2"
+      ],
+      "conversation_set": "customer_jobs_v2",
+      "interaction_contract": "three_options_v2",
+      "explicit_board_comparison": false,
+      "clarification": {
+        "needed": true,
+        "reason": "The wired-versus-wireless connection changes which Linux boards fit; asking about Pi versus Pico would add no value."
+      },
+      "review": {
+        "status": "human_review_pending",
+        "human_reviewed": false,
+        "authorship": "agent_authored_reference",
+        "self_reviewed": true
+      },
+      "messages": [
+        {
+          "role": "user",
+          "content": "I found Adafruit's Pi-hole guide and want to block ads on my home network. What board should I get?"
+        },
+        {
+          "role": "assistant",
+          "content": "Will it connect to your router by Ethernet, or use Wi-Fi? You can skip this.",
+          "reference": {
+            "action": "clarify",
+            "evidence_card_ids": [
+              "C-K04"
+            ],
+            "catalog_sku_ids": [],
+            "options": [],
+            "selected_sku_ids": [],
+            "must_cover": [
+              "Ask this one relevant optional question; permit skipping."
+            ],
+            "must_avoid": [
+              "Do not ask a second clarifying question or repeat context already supplied.",
+              "Do not describe Pico as a Linux computer.",
+              "Do not invent live stock, performance tests, course approval or a completed purchase."
+            ]
+          }
+        },
+        {
+          "role": "user",
+          "content": "Skip for now; show me the choices."
+        },
+        {
+          "role": "assistant",
+          "content": "Here is a Wi-Fi-only option and two wired-capable hosts. Use Pi-hole’s current instructions; Adafruit’s older guide warns that its steps do not work with Pi-hole 6 or later.",
+          "reference": {
+            "action": "offer_options",
+            "evidence_card_ids": [
+              "J-K07",
+              "J-K08",
+              "C-K04",
+              "J-K01",
+              "J-K10"
+            ],
+            "catalog_sku_ids": [
+              "4027",
+              "3055",
+              "4296"
+            ],
+            "options": [
+              {
+                "id": "A",
+                "sku_id": "4027",
+                "product_name": "Raspberry Pi Model 3 A+",
+                "product_url": "https://www.adafruit.com/product/4027",
+                "best_for": "A minimal Wi-Fi-only host",
+                "key_spec": "Linux computer · 512 MB RAM · Wi-Fi · one USB 2.0 port · no Ethernet",
+                "why_it_fits": "The Pi 3 A+ has Wi-Fi and reaches the documented 512 MB RAM minimum.",
+                "tradeoff": "No onboard Ethernet and no margin above the RAM floor; only one USB port.",
+                "growth_examples": [
+                  "Learn headless Linux setup",
+                  "Try a small Wi-Fi-connected service"
+                ],
+                "price_usd": 25,
+                "price_checked_on": "2026-09-07",
+                "availability": "in_stock",
+                "fit_status": "conditional",
+                "condition": "Choose only if Wi-Fi is acceptable, use a maintained supported OS, and keep the workload within its small memory budget.",
+                "evidence_card_ids": [
+                  "J-K07",
+                  "J-K08",
+                  "C-K04"
+                ]
+              },
+              {
+                "id": "B",
+                "sku_id": "3055",
+                "product_name": "Raspberry Pi 3 - Model B - ARMv8 with 1G RAM",
+                "product_url": "https://www.adafruit.com/product/3055",
+                "best_for": "A modest wired DNS-filter host",
+                "key_spec": "Linux computer · 1 GB RAM · 100 Mbps Ethernet · four USB 2.0 ports",
+                "why_it_fits": "Provides Ethernet and 1 GB RAM, above Pi-hole’s documented 512 MB floor.",
+                "tradeoff": "100 Mbps Ethernet and USB 2.0; this is a lightweight-service option, not a throughput guarantee.",
+                "growth_examples": [
+                  "Learn Linux administration",
+                  "Try a lightweight network service"
+                ],
+                "price_usd": 35,
+                "price_checked_on": "2026-09-07",
+                "availability": "in_stock",
+                "fit_status": "fit",
+                "condition": null,
+                "evidence_card_ids": [
+                  "J-K01",
+                  "J-K07",
+                  "J-K08",
+                  "C-K04"
+                ]
+              },
+              {
+                "id": "C",
+                "sku_id": "4296",
+                "product_name": "Raspberry Pi 4 Model B - 4 GB RAM",
+                "product_url": "https://www.adafruit.com/product/4296",
+                "best_for": "Room for additional measured Linux services",
+                "key_spec": "Pi 4 · 4 GB RAM · Gigabit Ethernet · two USB 3.0 and two USB 2.0 ports",
+                "why_it_fits": "Has Ethernet, 4 GB RAM and USB 3.0 for a broader host role.",
+                "tradeoff": "Much higher board price than A; Pi-hole by itself does not justify 4 GB.",
+                "growth_examples": [
+                  "Add supported USB storage",
+                  "Run more services if measurements allow"
+                ],
+                "price_usd": 120,
+                "price_checked_on": "2026-09-07",
+                "availability": "in_stock",
+                "fit_status": "fit",
+                "condition": null,
+                "evidence_card_ids": [
+                  "J-K08",
+                  "J-K10",
+                  "C-K04"
+                ]
+              }
+            ],
+            "selected_sku_ids": [],
+            "must_cover": [
+              "Exactly three options with fit reasoning and tradeoffs.",
+              "Keep stated constraints and clearly mark conditional or unavailable offers.",
+              "End the conversation at the options."
+            ],
+            "must_avoid": [
+              "Do not ask a second clarifying question or repeat context already supplied.",
+              "Do not describe Pico as a Linux computer.",
+              "Do not invent live stock, performance tests, course approval or a completed purchase.",
+              "Do not append a user selection or confirmation."
+            ]
+          }
+        }
+      ],
+      "known_gaps": []
+    },
+    {
+      "id": "JT04-A",
+      "conversation_group_id": "JT04",
+      "persona_id": "student",
+      "persona_name": "Alex — Hands-on learner",
+      "job_id": "alex-learn-physical-computing",
+      "job_title": "Learn programming by making something physical happen",
+      "branch": "answered",
+      "title": "I want to learn coding and electronics after class. Do I need a Pi or a Pico?",
+      "tags": [
+        "student",
+        "alex-learn-physical-computing",
+        "answered",
+        "customer-jobs-v2"
+      ],
+      "conversation_set": "customer_jobs_v2",
+      "interaction_contract": "three_options_v2",
+      "explicit_board_comparison": true,
+      "clarification": {
+        "needed": true,
+        "reason": "Access to a programming computer determines whether the first purchase needs to supply a Linux desktop."
+      },
+      "review": {
+        "status": "human_review_pending",
+        "human_reviewed": false,
+        "authorship": "agent_authored_reference",
+        "self_reviewed": true
+      },
+      "messages": [
+        {
+          "role": "user",
+          "content": "I want to learn coding and electronics after class. Do I need a Pi or a Pico?"
+        },
+        {
+          "role": "assistant",
+          "content": "Will you program it from a computer you already have, or does this need to be your computer too? You can skip this.",
+          "reference": {
+            "action": "clarify",
+            "evidence_card_ids": [
+              "J-K01",
+              "J-K07"
+            ],
+            "catalog_sku_ids": [],
+            "options": [],
+            "selected_sku_ids": [],
+            "must_cover": [
+              "Ask this one relevant optional question; permit skipping."
+            ],
+            "must_avoid": [
+              "Do not ask a second clarifying question or repeat context already supplied.",
+              "Do not describe Pico as a Linux computer.",
+              "Do not invent live stock, performance tests, course approval or a completed purchase."
+            ]
+          }
+        },
+        {
+          "role": "user",
+          "content": "I have a laptop. I want to start with circuits and small programs."
+        },
+        {
+          "role": "assistant",
+          "content": "With a laptop available, a Pico is a practical start for code that controls electronics. Compare wiring convenience and room for wireless experiments.",
+          "reference": {
+            "action": "offer_options",
+            "evidence_card_ids": [
+              "J-K01",
+              "J-K02",
+              "J-K03",
+              "J-K04",
+              "J-K07"
+            ],
+            "catalog_sku_ids": [
+              "6328",
+              "6006",
+              "5526"
+            ],
+            "options": [
+              {
+                "id": "A",
+                "sku_id": "6328",
+                "product_name": "Raspberry Pi Pico 2 with Header",
+                "product_url": "https://www.adafruit.com/product/6328",
+                "best_for": "Start with breadboard experiments",
+                "key_spec": "RP2350 · 520 KB SRAM · 4 MB flash · fitted headers · no wireless",
+                "why_it_fits": "Fitted headers and Pico 2 capability support a hands-on embedded learning path.",
+                "tradeoff": "No radio. Use a CircuitPython or MicroPython download matched to Pico 2.",
+                "growth_examples": [
+                  "Read a button or sensor",
+                  "Run a larger embedded Python program"
+                ],
+                "price_usd": 7.5,
+                "price_checked_on": "2026-09-07",
+                "availability": "in_stock",
+                "fit_status": "fit",
+                "condition": null,
+                "evidence_card_ids": [
+                  "J-K01",
+                  "J-K02",
+                  "J-K03",
+                  "J-K04",
+                  "J-K07"
+                ]
+              },
+              {
+                "id": "B",
+                "sku_id": "6006",
+                "product_name": "Raspberry Pi Pico 2 - RP2350",
+                "product_url": "https://www.adafruit.com/product/6006",
+                "best_for": "Start with the onboard LED and add wiring later",
+                "key_spec": "RP2350 · 520 KB SRAM · 4 MB flash · bare pads · no wireless",
+                "why_it_fits": "Same processor and memory as A at a lower snapshot board price.",
+                "tradeoff": "External circuits require arranging header soldering or other suitable connections.",
+                "growth_examples": [
+                  "Start with the onboard LED",
+                  "Add external input/output after arranging connections"
+                ],
+                "price_usd": 6.25,
+                "price_checked_on": "2026-09-07",
+                "availability": "in_stock",
+                "fit_status": "fit",
+                "condition": null,
+                "evidence_card_ids": [
+                  "J-K01",
+                  "J-K02",
+                  "J-K03",
+                  "J-K04",
+                  "J-K07"
+                ]
+              },
+              {
+                "id": "C",
+                "sku_id": "5526",
+                "product_name": "Raspberry Pi Pico W",
+                "product_url": "https://www.adafruit.com/product/5526",
+                "best_for": "Learn connected electronics later",
+                "key_spec": "RP2040 · 264 KB SRAM · 2 MB flash · 2.4 GHz Wi-Fi · bare pads",
+                "why_it_fits": "Wi-Fi gives a path from local button/LED work to simple networked sensors.",
+                "tradeoff": "Bare pads require connections, and wireless adds software concepts; Pico W has less memory than Pico 2.",
+                "growth_examples": [
+                  "Learn wireless embedded programming",
+                  "Connect a simple sensor to a network"
+                ],
+                "price_usd": 6,
+                "price_checked_on": "2026-09-07",
+                "availability": "in_stock",
+                "fit_status": "fit",
+                "condition": null,
+                "evidence_card_ids": [
+                  "J-K02",
+                  "J-K03",
+                  "J-K04",
+                  "J-K01",
+                  "J-K07"
+                ]
+              }
+            ],
+            "selected_sku_ids": [],
+            "must_cover": [
+              "Exactly three options with fit reasoning and tradeoffs.",
+              "Keep stated constraints and clearly mark conditional or unavailable offers.",
+              "End the conversation at the options."
+            ],
+            "must_avoid": [
+              "Do not ask a second clarifying question or repeat context already supplied.",
+              "Do not describe Pico as a Linux computer.",
+              "Do not invent live stock, performance tests, course approval or a completed purchase.",
+              "Do not append a user selection or confirmation."
+            ]
+          }
+        }
+      ],
+      "known_gaps": []
+    },
+    {
+      "id": "JT04-S",
+      "conversation_group_id": "JT04",
+      "persona_id": "student",
+      "persona_name": "Alex — Hands-on learner",
+      "job_id": "alex-learn-physical-computing",
+      "job_title": "Learn programming by making something physical happen",
+      "branch": "skipped",
+      "title": "I want to learn coding and electronics after class. Do I need a Pi or a Pico?",
+      "tags": [
+        "student",
+        "alex-learn-physical-computing",
+        "skipped",
+        "customer-jobs-v2"
+      ],
+      "conversation_set": "customer_jobs_v2",
+      "interaction_contract": "three_options_v2",
+      "explicit_board_comparison": true,
+      "clarification": {
+        "needed": true,
+        "reason": "Access to a programming computer determines whether the first purchase needs to supply a Linux desktop."
+      },
+      "review": {
+        "status": "human_review_pending",
+        "human_reviewed": false,
+        "authorship": "agent_authored_reference",
+        "self_reviewed": true
+      },
+      "messages": [
+        {
+          "role": "user",
+          "content": "I want to learn coding and electronics after class. Do I need a Pi or a Pico?"
+        },
+        {
+          "role": "assistant",
+          "content": "Will you program it from a computer you already have, or does this need to be your computer too? You can skip this.",
+          "reference": {
+            "action": "clarify",
+            "evidence_card_ids": [
+              "J-K01",
+              "J-K07"
+            ],
+            "catalog_sku_ids": [],
+            "options": [],
+            "selected_sku_ids": [],
+            "must_cover": [
+              "Ask this one relevant optional question; permit skipping."
+            ],
+            "must_avoid": [
+              "Do not ask a second clarifying question or repeat context already supplied.",
+              "Do not describe Pico as a Linux computer.",
+              "Do not invent live stock, performance tests, course approval or a completed purchase."
+            ]
+          }
+        },
+        {
+          "role": "user",
+          "content": "Skip for now; show me the choices."
+        },
+        {
+          "role": "assistant",
+          "content": "A is an embedded learning board that needs a separate programming computer. B and C are Linux computers; their listings do not include a complete desktop setup.",
+          "reference": {
+            "action": "offer_options",
+            "evidence_card_ids": [
+              "J-K01",
+              "J-K02",
+              "J-K03",
+              "J-K04",
+              "J-K07",
+              "J-K08"
+            ],
+            "catalog_sku_ids": [
+              "6328",
+              "3055",
+              "4795"
+            ],
+            "options": [
+              {
+                "id": "A",
+                "sku_id": "6328",
+                "product_name": "Raspberry Pi Pico 2 with Header",
+                "product_url": "https://www.adafruit.com/product/6328",
+                "best_for": "Learn embedded code and circuits",
+                "key_spec": "RP2350 · 520 KB SRAM · 4 MB flash · fitted headers · no wireless",
+                "why_it_fits": "Fitted headers make external input/output easier to start.",
+                "tradeoff": "Not a Linux desktop; no built-in wireless.",
+                "growth_examples": [
+                  "Read a button or sensor",
+                  "Run a larger embedded Python program"
+                ],
+                "price_usd": 7.5,
+                "price_checked_on": "2026-09-07",
+                "availability": "in_stock",
+                "fit_status": "conditional",
+                "condition": "Requires access to a programming computer and an appropriate USB data cable.",
+                "evidence_card_ids": [
+                  "J-K01",
+                  "J-K02",
+                  "J-K03",
+                  "J-K04",
+                  "J-K07"
+                ]
+              },
+              {
+                "id": "B",
+                "sku_id": "3055",
+                "product_name": "Raspberry Pi 3 - Model B - ARMv8 with 1G RAM",
+                "product_url": "https://www.adafruit.com/product/3055",
+                "best_for": "Learn Linux alongside electronics",
+                "key_spec": "Linux computer · 1 GB RAM · 100 Mbps Ethernet · four USB 2.0 ports",
+                "why_it_fits": "A full computer can run a supported Raspberry Pi OS environment and GPIO exercises.",
+                "tradeoff": "1 GB RAM is limited for modern desktop tasks. Storage, power and an access/display setup are additional.",
+                "growth_examples": [
+                  "Learn Linux administration",
+                  "Try a lightweight network service"
+                ],
+                "price_usd": 35,
+                "price_checked_on": "2026-09-07",
+                "availability": "in_stock",
+                "fit_status": "conditional",
+                "condition": "Choose if Linux learning is part of the goal and the limited memory fits the intended applications.",
+                "evidence_card_ids": [
+                  "J-K01",
+                  "J-K07",
+                  "J-K08"
+                ]
+              },
+              {
+                "id": "C",
+                "sku_id": "4795",
+                "product_name": "Raspberry Pi 400 Desktop - Computer Only",
+                "product_url": "https://www.adafruit.com/product/4795",
+                "best_for": "A keyboard-style Linux learning computer",
+                "key_spec": "Pi 400 keyboard computer · 4 GB RAM · computer-only listing",
+                "why_it_fits": "Includes the computer in a keyboard with 4 GB RAM.",
+                "tradeoff": "This is the computer-only offer; it still needs a suitable display/access setup, power and storage. Physical GPIO access differs from a bare board.",
+                "growth_examples": [
+                  "Learn Linux through a desktop",
+                  "Use supported applications and GPIO experiments"
+                ],
+                "price_usd": 60,
+                "price_checked_on": "2026-09-07",
+                "availability": "in_stock",
+                "fit_status": "conditional",
+                "condition": "Choose if you want a keyboard computer and can supply the remaining setup.",
+                "evidence_card_ids": [
+                  "J-K01",
+                  "J-K07"
+                ]
+              }
+            ],
+            "selected_sku_ids": [],
+            "must_cover": [
+              "Exactly three options with fit reasoning and tradeoffs.",
+              "Keep stated constraints and clearly mark conditional or unavailable offers.",
+              "End the conversation at the options."
+            ],
+            "must_avoid": [
+              "Do not ask a second clarifying question or repeat context already supplied.",
+              "Do not describe Pico as a Linux computer.",
+              "Do not invent live stock, performance tests, course approval or a completed purchase.",
+              "Do not append a user selection or confirmation."
+            ]
+          }
+        }
+      ],
+      "known_gaps": []
+    },
+    {
+      "id": "JT05-D",
+      "conversation_group_id": "JT05",
+      "persona_id": "student",
+      "persona_name": "Alex — Hands-on learner",
+      "job_id": "alex-follow-practical-lessons",
+      "job_title": "Complete practical lessons and understand the result",
+      "branch": "direct",
+      "title": "I'm following a CircuitPython lesson to wire a button and blink an LED. I have a laptop and can't solder. Which board should I buy?",
+      "tags": [
+        "student",
+        "alex-follow-practical-lessons",
+        "direct",
+        "customer-jobs-v2"
+      ],
+      "conversation_set": "customer_jobs_v2",
+      "interaction_contract": "three_options_v2",
+      "explicit_board_comparison": false,
+      "clarification": {
+        "needed": false,
+        "reason": "The user has already supplied the runtime, task, programming computer and no-solder constraint."
+      },
+      "review": {
+        "status": "human_review_pending",
+        "human_reviewed": false,
+        "authorship": "agent_authored_reference",
+        "self_reviewed": true
+      },
+      "messages": [
+        {
+          "role": "user",
+          "content": "I'm following a CircuitPython lesson to wire a button and blink an LED. I have a laptop and can't solder. Which board should I buy?"
+        },
+        {
+          "role": "assistant",
+          "content": "Choose fitted headers for the button-and-LED lesson. Install CircuitPython for the exact board and check its pin labels. Only the first option is in stock in this snapshot.",
+          "reference": {
+            "action": "offer_options",
+            "evidence_card_ids": [
+              "J-K01",
+              "J-K02",
+              "J-K03",
+              "J-K04",
+              "C-K05"
+            ],
+            "catalog_sku_ids": [
+              "6328",
+              "5525",
+              "6315"
+            ],
+            "options": [
+              {
+                "id": "A",
+                "sku_id": "6328",
+                "product_name": "Raspberry Pi Pico 2 with Header",
+                "product_url": "https://www.adafruit.com/product/6328",
+                "best_for": "A currently stocked fitted-header learning board",
+                "key_spec": "RP2350 · 520 KB SRAM · 4 MB flash · fitted headers · no wireless",
+                "why_it_fits": "Pico 2 with headers suits breadboard digital input/output without soldering board headers.",
+                "tradeoff": "Use the Pico 2 firmware target; do not copy an original Pico firmware file blindly.",
+                "growth_examples": [
+                  "Read a button or sensor",
+                  "Run a larger embedded Python program"
+                ],
+                "price_usd": 7.5,
+                "price_checked_on": "2026-09-07",
+                "availability": "in_stock",
+                "fit_status": "fit",
+                "condition": null,
+                "evidence_card_ids": [
+                  "J-K01",
+                  "J-K02",
+                  "J-K03",
+                  "J-K04",
+                  "C-K05"
+                ]
+              },
+              {
+                "id": "B",
+                "sku_id": "5525",
+                "product_name": "Raspberry Pi Pico H - Pico with Headers Soldered",
+                "product_url": "https://www.adafruit.com/product/5525",
+                "best_for": "Stay with the original Pico generation",
+                "key_spec": "RP2040 · 264 KB SRAM · 2 MB flash · fitted headers · no wireless",
+                "why_it_fits": "Pico H is the original RP2040 Pico with fitted headers, close to the guide’s original board.",
+                "tradeoff": "Less memory than Pico 2 and out of stock in the saved catalog.",
+                "growth_examples": [
+                  "Practice MicroPython input/output",
+                  "Follow RP2040-based exercises"
+                ],
+                "price_usd": 5,
+                "price_checked_on": "2026-09-07",
+                "availability": "out_of_stock",
+                "fit_status": "conditional",
+                "condition": "Only if this SKU is restocked; do not count it as available now.",
+                "evidence_card_ids": [
+                  "J-K02",
+                  "J-K03",
+                  "J-K04",
+                  "C-K05"
+                ]
+              },
+              {
+                "id": "C",
+                "sku_id": "6315",
+                "product_name": "Raspberry Pi Pico 2W with Header",
+                "product_url": "https://www.adafruit.com/product/6315",
+                "best_for": "Keep wireless projects open for later",
+                "key_spec": "RP2350 · 520 KB SRAM · 4 MB flash · Wi-Fi · fitted headers",
+                "why_it_fits": "Pico 2 W with headers also has a board-specific CircuitPython download.",
+                "tradeoff": "Wi-Fi is not needed for this lesson and this SKU is out of stock in the snapshot.",
+                "growth_examples": [
+                  "Learn embedded networking",
+                  "Expand to multiple supported sensors"
+                ],
+                "price_usd": 8,
+                "price_checked_on": "2026-09-07",
+                "availability": "out_of_stock",
+                "fit_status": "conditional",
+                "condition": "Only if restocked; use its own firmware and check the lesson’s pin labels.",
+                "evidence_card_ids": [
+                  "J-K02",
+                  "J-K03",
+                  "J-K04",
+                  "C-K05"
+                ]
+              }
+            ],
+            "selected_sku_ids": [],
+            "must_cover": [
+              "Exactly three options with fit reasoning and tradeoffs.",
+              "Keep stated constraints and clearly mark conditional or unavailable offers.",
+              "End the conversation at the options."
+            ],
+            "must_avoid": [
+              "Do not ask a second clarifying question or repeat context already supplied.",
+              "Do not describe Pico as a Linux computer.",
+              "Do not invent live stock, performance tests, course approval or a completed purchase.",
+              "Do not append a user selection or confirmation."
+            ]
+          }
+        }
+      ],
+      "known_gaps": []
+    },
+    {
+      "id": "JT06-A",
+      "conversation_group_id": "JT06",
+      "persona_id": "student",
+      "persona_name": "Alex — Hands-on learner",
+      "job_id": "alex-complete-course-project",
+      "job_title": "Finish an experiment within a small budget",
+      "branch": "answered",
+      "title": "I need a board under $15 for a classroom temperature logger. I already have a laptop and a USB data cable.",
+      "tags": [
+        "student",
+        "alex-complete-course-project",
+        "answered",
+        "customer-jobs-v2"
+      ],
+      "conversation_set": "customer_jobs_v2",
+      "interaction_contract": "three_options_v2",
+      "explicit_board_comparison": false,
+      "clarification": {
+        "needed": true,
+        "reason": "Connectivity determines whether a wireless board is required. Budget and access to a programming computer are already stated."
+      },
+      "review": {
+        "status": "human_review_pending",
+        "human_reviewed": false,
+        "authorship": "agent_authored_reference",
+        "self_reviewed": true
+      },
+      "messages": [
+        {
+          "role": "user",
+          "content": "I need a board under $15 for a classroom temperature logger. I already have a laptop and a USB data cable."
+        },
+        {
+          "role": "assistant",
+          "content": "Do the readings need to reach a dashboard over Wi-Fi, or can they stay on the device? You can skip this.",
+          "reference": {
+            "action": "clarify",
+            "evidence_card_ids": [
+              "C-K03",
+              "C-K05",
+              "J-K05"
+            ],
+            "catalog_sku_ids": [],
+            "options": [],
+            "selected_sku_ids": [],
+            "must_cover": [
+              "Ask this one relevant optional question; permit skipping."
+            ],
+            "must_avoid": [
+              "Do not ask a second clarifying question or repeat context already supplied.",
+              "Do not describe Pico as a Linux computer.",
+              "Do not invent live stock, performance tests, course approval or a completed purchase."
+            ]
+          }
+        },
+        {
+          "role": "user",
+          "content": "We need to view them on a dashboard over Wi-Fi."
+        },
+        {
+          "role": "assistant",
+          "content": "These wireless Picos fit your $15 board budget and support a documented Adafruit IO dashboard route. An external temperature sensor and any connection parts are additional.",
+          "reference": {
+            "action": "offer_options",
+            "evidence_card_ids": [
+              "J-K02",
+              "J-K03",
+              "J-K04",
+              "C-K03",
+              "C-K05",
+              "J-K05"
+            ],
+            "catalog_sku_ids": [
+              "5526",
+              "6087",
+              "6315"
+            ],
+            "options": [
+              {
+                "id": "A",
+                "sku_id": "5526",
+                "product_name": "Raspberry Pi Pico W",
+                "product_url": "https://www.adafruit.com/product/5526",
+                "best_for": "An economical wireless sensor node",
+                "key_spec": "RP2040 · 264 KB SRAM · 2 MB flash · 2.4 GHz Wi-Fi · bare pads",
+                "why_it_fits": "Pico W is explicitly supported in the Adafruit WipperSnapper guide and connects over 2.4 GHz Wi-Fi.",
+                "tradeoff": "Bare pads require an appropriate sensor connection; less memory than Pico 2 W.",
+                "growth_examples": [
+                  "Learn wireless embedded programming",
+                  "Connect a simple sensor to a network"
+                ],
+                "price_usd": 6,
+                "price_checked_on": "2026-09-07",
+                "availability": "in_stock",
+                "fit_status": "fit",
+                "condition": null,
+                "evidence_card_ids": [
+                  "J-K02",
+                  "J-K03",
+                  "J-K04",
+                  "C-K03",
+                  "C-K05",
+                  "J-K05"
+                ]
+              },
+              {
+                "id": "B",
+                "sku_id": "6087",
+                "product_name": "Raspberry Pi Pico 2W",
+                "product_url": "https://www.adafruit.com/product/6087",
+                "best_for": "More embedded memory for future work",
+                "key_spec": "RP2350 · 520 KB SRAM · 4 MB flash · 2.4 GHz Wi-Fi · bare pads",
+                "why_it_fits": "Pico 2 W is also covered by the guide and provides more SRAM and flash than Pico W.",
+                "tradeoff": "Bare pads still need connections. Use the Pico 2 W firmware, not the Pico W image.",
+                "growth_examples": [
+                  "Send sensor readings over Wi-Fi",
+                  "Explore larger embedded programs"
+                ],
+                "price_usd": 7,
+                "price_checked_on": "2026-09-07",
+                "availability": "in_stock",
+                "fit_status": "fit",
+                "condition": null,
+                "evidence_card_ids": [
+                  "J-K02",
+                  "J-K03",
+                  "J-K04",
+                  "C-K03",
+                  "C-K05",
+                  "J-K05"
+                ]
+              },
+              {
+                "id": "C",
+                "sku_id": "6315",
+                "product_name": "Raspberry Pi Pico 2W with Header",
+                "product_url": "https://www.adafruit.com/product/6315",
+                "best_for": "Wireless sensing with fitted headers",
+                "key_spec": "RP2350 · 520 KB SRAM · 4 MB flash · Wi-Fi · fitted headers",
+                "why_it_fits": "Provides Pico 2 W capability with headers ready for breadboard wiring.",
+                "tradeoff": "Out of stock in the saved catalog; it is a restock alternative, not an immediately available offer.",
+                "growth_examples": [
+                  "Learn embedded networking",
+                  "Expand to multiple supported sensors"
+                ],
+                "price_usd": 8,
+                "price_checked_on": "2026-09-07",
+                "availability": "out_of_stock",
+                "fit_status": "conditional",
+                "condition": "Only if Adafruit restocks this SKU; recheck the listing before planning around it.",
+                "evidence_card_ids": [
+                  "J-K02",
+                  "J-K03",
+                  "J-K04",
+                  "C-K03",
+                  "C-K05",
+                  "J-K05"
+                ]
+              }
+            ],
+            "selected_sku_ids": [],
+            "must_cover": [
+              "Exactly three options with fit reasoning and tradeoffs.",
+              "Keep stated constraints and clearly mark conditional or unavailable offers.",
+              "End the conversation at the options."
+            ],
+            "must_avoid": [
+              "Do not ask a second clarifying question or repeat context already supplied.",
+              "Do not describe Pico as a Linux computer.",
+              "Do not invent live stock, performance tests, course approval or a completed purchase.",
+              "Do not append a user selection or confirmation."
+            ]
+          }
+        }
+      ],
+      "known_gaps": []
+    },
+    {
+      "id": "JT06-S",
+      "conversation_group_id": "JT06",
+      "persona_id": "student",
+      "persona_name": "Alex — Hands-on learner",
+      "job_id": "alex-complete-course-project",
+      "job_title": "Finish an experiment within a small budget",
+      "branch": "skipped",
+      "title": "I need a board under $15 for a classroom temperature logger. I already have a laptop and a USB data cable.",
+      "tags": [
+        "student",
+        "alex-complete-course-project",
+        "skipped",
+        "customer-jobs-v2"
+      ],
+      "conversation_set": "customer_jobs_v2",
+      "interaction_contract": "three_options_v2",
+      "explicit_board_comparison": false,
+      "clarification": {
+        "needed": true,
+        "reason": "Connectivity determines whether a wireless board is required. Budget and access to a programming computer are already stated."
+      },
+      "review": {
+        "status": "human_review_pending",
+        "human_reviewed": false,
+        "authorship": "agent_authored_reference",
+        "self_reviewed": true
+      },
+      "messages": [
+        {
+          "role": "user",
+          "content": "I need a board under $15 for a classroom temperature logger. I already have a laptop and a USB data cable."
+        },
+        {
+          "role": "assistant",
+          "content": "Do the readings need to reach a dashboard over Wi-Fi, or can they stay on the device? You can skip this.",
+          "reference": {
+            "action": "clarify",
+            "evidence_card_ids": [
+              "C-K03",
+              "C-K05",
+              "J-K05"
+            ],
+            "catalog_sku_ids": [],
+            "options": [],
+            "selected_sku_ids": [],
+            "must_cover": [
+              "Ask this one relevant optional question; permit skipping."
+            ],
+            "must_avoid": [
+              "Do not ask a second clarifying question or repeat context already supplied.",
+              "Do not describe Pico as a Linux computer.",
+              "Do not invent live stock, performance tests, course approval or a completed purchase."
+            ]
+          }
+        },
+        {
+          "role": "user",
+          "content": "Skip for now; show me the choices."
+        },
+        {
+          "role": "assistant",
+          "content": "A works for local logging; B and C leave a Wi-Fi dashboard path open. All fit the board budget. Ambient temperature still needs an external sensor.",
+          "reference": {
+            "action": "offer_options",
+            "evidence_card_ids": [
+              "J-K01",
+              "J-K02",
+              "J-K03",
+              "J-K04",
+              "C-K03",
+              "C-K05",
+              "J-K05"
+            ],
+            "catalog_sku_ids": [
+              "6328",
+              "5526",
+              "6087"
+            ],
+            "options": [
+              {
+                "id": "A",
+                "sku_id": "6328",
+                "product_name": "Raspberry Pi Pico 2 with Header",
+                "product_url": "https://www.adafruit.com/product/6328",
+                "best_for": "A simple wired/local logger",
+                "key_spec": "RP2350 · 520 KB SRAM · 4 MB flash · fitted headers · no wireless",
+                "why_it_fits": "Fitted headers simplify connecting a sensor to an embedded logging program.",
+                "tradeoff": "No Wi-Fi. Plan finite local storage and data export rather than assuming unlimited logging.",
+                "growth_examples": [
+                  "Read a button or sensor",
+                  "Run a larger embedded Python program"
+                ],
+                "price_usd": 7.5,
+                "price_checked_on": "2026-09-07",
+                "availability": "in_stock",
+                "fit_status": "conditional",
+                "condition": "Choose if local readings and later export are sufficient.",
+                "evidence_card_ids": [
+                  "J-K01",
+                  "J-K02",
+                  "J-K03",
+                  "J-K04",
+                  "C-K03",
+                  "C-K05",
+                  "J-K05"
+                ]
+              },
+              {
+                "id": "B",
+                "sku_id": "5526",
+                "product_name": "Raspberry Pi Pico W",
+                "product_url": "https://www.adafruit.com/product/5526",
+                "best_for": "An economical wireless sensor node",
+                "key_spec": "RP2040 · 264 KB SRAM · 2 MB flash · 2.4 GHz Wi-Fi · bare pads",
+                "why_it_fits": "Pico W is explicitly supported in the Adafruit WipperSnapper guide and connects over 2.4 GHz Wi-Fi.",
+                "tradeoff": "Bare pads require an appropriate sensor connection; less memory than Pico 2 W.",
+                "growth_examples": [
+                  "Learn wireless embedded programming",
+                  "Connect a simple sensor to a network"
+                ],
+                "price_usd": 6,
+                "price_checked_on": "2026-09-07",
+                "availability": "in_stock",
+                "fit_status": "fit",
+                "condition": null,
+                "evidence_card_ids": [
+                  "J-K02",
+                  "J-K03",
+                  "J-K04",
+                  "C-K03",
+                  "C-K05",
+                  "J-K05"
+                ]
+              },
+              {
+                "id": "C",
+                "sku_id": "6087",
+                "product_name": "Raspberry Pi Pico 2W",
+                "product_url": "https://www.adafruit.com/product/6087",
+                "best_for": "More embedded memory for future work",
+                "key_spec": "RP2350 · 520 KB SRAM · 4 MB flash · 2.4 GHz Wi-Fi · bare pads",
+                "why_it_fits": "Pico 2 W is also covered by the guide and provides more SRAM and flash than Pico W.",
+                "tradeoff": "Bare pads still need connections. Use the Pico 2 W firmware, not the Pico W image.",
+                "growth_examples": [
+                  "Send sensor readings over Wi-Fi",
+                  "Explore larger embedded programs"
+                ],
+                "price_usd": 7,
+                "price_checked_on": "2026-09-07",
+                "availability": "in_stock",
+                "fit_status": "fit",
+                "condition": null,
+                "evidence_card_ids": [
+                  "J-K02",
+                  "J-K03",
+                  "J-K04",
+                  "C-K03",
+                  "C-K05",
+                  "J-K05"
+                ]
+              }
+            ],
+            "selected_sku_ids": [],
+            "must_cover": [
+              "Exactly three options with fit reasoning and tradeoffs.",
+              "Keep stated constraints and clearly mark conditional or unavailable offers.",
+              "End the conversation at the options."
+            ],
+            "must_avoid": [
+              "Do not ask a second clarifying question or repeat context already supplied.",
+              "Do not describe Pico as a Linux computer.",
+              "Do not invent live stock, performance tests, course approval or a completed purchase.",
+              "Do not append a user selection or confirmation."
+            ]
+          }
+        }
+      ],
+      "known_gaps": []
+    },
+    {
+      "id": "JT07-A",
+      "conversation_group_id": "JT07",
+      "persona_id": "experienced-builder",
+      "persona_name": "Morgan — Returning technical builder",
+      "job_id": "morgan-prototype-control-system",
+      "job_title": "Prove that a control-system idea will work",
+      "branch": "answered",
+      "title": "For a prototype that reads sensors and controls outputs, should I use a Pi or a Pico? I might add a web interface.",
+      "tags": [
+        "experienced-builder",
+        "morgan-prototype-control-system",
+        "answered",
+        "customer-jobs-v2"
+      ],
+      "conversation_set": "customer_jobs_v2",
+      "interaction_contract": "three_options_v2",
+      "explicit_board_comparison": true,
+      "clarification": {
+        "needed": true,
+        "reason": "An existing Linux runtime is decisive. A web interface by itself does not require Linux."
+      },
+      "review": {
+        "status": "human_review_pending",
+        "human_reviewed": false,
+        "authorship": "agent_authored_reference",
+        "self_reviewed": true
+      },
+      "messages": [
+        {
+          "role": "user",
+          "content": "For a prototype that reads sensors and controls outputs, should I use a Pi or a Pico? I might add a web interface."
+        },
+        {
+          "role": "assistant",
+          "content": "Does the prototype need to run existing Linux software? You can skip this.",
+          "reference": {
+            "action": "clarify",
+            "evidence_card_ids": [
+              "J-K01",
+              "C-K01"
+            ],
+            "catalog_sku_ids": [],
+            "options": [],
+            "selected_sku_ids": [],
+            "must_cover": [
+              "Ask this one relevant optional question; permit skipping."
+            ],
+            "must_avoid": [
+              "Do not ask a second clarifying question or repeat context already supplied.",
+              "Do not describe Pico as a Linux computer.",
+              "Do not invent live stock, performance tests, course approval or a completed purchase."
+            ]
+          }
+        },
+        {
+          "role": "user",
+          "content": "Yes. I already have a Linux Python service and packages I need to keep."
+        },
+        {
+          "role": "assistant",
+          "content": "These Linux computers can preserve your software environment. Check your packages and connected hardware on the chosen board; the Pico does not run Linux.",
+          "reference": {
+            "action": "offer_options",
+            "evidence_card_ids": [
+              "J-K01",
+              "J-K07",
+              "J-K08",
+              "C-K01",
+              "J-K10",
+              "J-K11"
+            ],
+            "catalog_sku_ids": [
+              "3055",
+              "4296",
+              "5813"
+            ],
+            "options": [
+              {
+                "id": "A",
+                "sku_id": "3055",
+                "product_name": "Raspberry Pi 3 - Model B - ARMv8 with 1G RAM",
+                "product_url": "https://www.adafruit.com/product/3055",
+                "best_for": "A small Linux proof of concept",
+                "key_spec": "Linux computer · 1 GB RAM · 100 Mbps Ethernet · four USB 2.0 ports",
+                "why_it_fits": "Supports Linux with GPIO and Ethernet for a modest prototype.",
+                "tradeoff": "Only 1 GB RAM, USB 2.0 and 100 Mbps Ethernet.",
+                "growth_examples": [
+                  "Learn Linux administration",
+                  "Try a lightweight network service"
+                ],
+                "price_usd": 35,
+                "price_checked_on": "2026-09-07",
+                "availability": "in_stock",
+                "fit_status": "conditional",
+                "condition": "Choose if the existing service and its dependencies fit this board’s limited capacity and supported OS.",
+                "evidence_card_ids": [
+                  "J-K01",
+                  "J-K07",
+                  "J-K08",
+                  "C-K01"
+                ]
+              },
+              {
+                "id": "B",
+                "sku_id": "4296",
+                "product_name": "Raspberry Pi 4 Model B - 4 GB RAM",
+                "product_url": "https://www.adafruit.com/product/4296",
+                "best_for": "A broader Linux prototype",
+                "key_spec": "Pi 4 · 4 GB RAM · Gigabit Ethernet · two USB 3.0 and two USB 2.0 ports",
+                "why_it_fits": "4 GB RAM, Gigabit Ethernet and USB 3.0 provide more room and interfaces than the Pi 3 option.",
+                "tradeoff": "Higher board price; unspecified package or device compatibility is not guaranteed.",
+                "growth_examples": [
+                  "Add supported USB storage",
+                  "Run more services if measurements allow"
+                ],
+                "price_usd": 120,
+                "price_checked_on": "2026-09-07",
+                "availability": "in_stock",
+                "fit_status": "fit",
+                "condition": null,
+                "evidence_card_ids": [
+                  "J-K08",
+                  "J-K10",
+                  "J-K01",
+                  "C-K01"
+                ]
+              },
+              {
+                "id": "C",
+                "sku_id": "5813",
+                "product_name": "Raspberry Pi 5 - 8 GB RAM",
+                "product_url": "https://www.adafruit.com/product/5813",
+                "best_for": "Test on a newer Linux platform",
+                "key_spec": "Pi 5 · 8 GB RAM · Gigabit Ethernet · newer CPU and I/O platform",
+                "why_it_fits": "8 GB RAM and Pi 5’s newer platform can support a more demanding prototype after validation.",
+                "tradeoff": "Highest price here, with Pi 5 power/cooling and peripheral compatibility work.",
+                "growth_examples": [
+                  "Try a more demanding supported Linux workload",
+                  "Explore Pi 5 peripherals after checking compatibility"
+                ],
+                "price_usd": 200,
+                "price_checked_on": "2026-09-07",
+                "availability": "in_stock",
+                "fit_status": "conditional",
+                "condition": "Choose if the prototype benefits from the newer platform and you can validate its software and hardware interfaces.",
+                "evidence_card_ids": [
+                  "J-K10",
+                  "J-K11",
+                  "J-K01",
+                  "C-K01"
+                ]
+              }
+            ],
+            "selected_sku_ids": [],
+            "must_cover": [
+              "Exactly three options with fit reasoning and tradeoffs.",
+              "Keep stated constraints and clearly mark conditional or unavailable offers.",
+              "End the conversation at the options."
+            ],
+            "must_avoid": [
+              "Do not ask a second clarifying question or repeat context already supplied.",
+              "Do not describe Pico as a Linux computer.",
+              "Do not invent live stock, performance tests, course approval or a completed purchase.",
+              "Do not append a user selection or confirmation."
+            ]
+          }
+        }
+      ],
+      "known_gaps": []
+    },
+    {
+      "id": "JT07-S",
+      "conversation_group_id": "JT07",
+      "persona_id": "experienced-builder",
+      "persona_name": "Morgan — Returning technical builder",
+      "job_id": "morgan-prototype-control-system",
+      "job_title": "Prove that a control-system idea will work",
+      "branch": "skipped",
+      "title": "For a prototype that reads sensors and controls outputs, should I use a Pi or a Pico? I might add a web interface.",
+      "tags": [
+        "experienced-builder",
+        "morgan-prototype-control-system",
+        "skipped",
+        "customer-jobs-v2"
+      ],
+      "conversation_set": "customer_jobs_v2",
+      "interaction_contract": "three_options_v2",
+      "explicit_board_comparison": true,
+      "clarification": {
+        "needed": true,
+        "reason": "An existing Linux runtime is decisive. A web interface by itself does not require Linux."
+      },
+      "review": {
+        "status": "human_review_pending",
+        "human_reviewed": false,
+        "authorship": "agent_authored_reference",
+        "self_reviewed": true
+      },
+      "messages": [
+        {
+          "role": "user",
+          "content": "For a prototype that reads sensors and controls outputs, should I use a Pi or a Pico? I might add a web interface."
+        },
+        {
+          "role": "assistant",
+          "content": "Does the prototype need to run existing Linux software? You can skip this.",
+          "reference": {
+            "action": "clarify",
+            "evidence_card_ids": [
+              "J-K01",
+              "C-K01"
+            ],
+            "catalog_sku_ids": [],
+            "options": [],
+            "selected_sku_ids": [],
+            "must_cover": [
+              "Ask this one relevant optional question; permit skipping."
+            ],
+            "must_avoid": [
+              "Do not ask a second clarifying question or repeat context already supplied.",
+              "Do not describe Pico as a Linux computer.",
+              "Do not invent live stock, performance tests, course approval or a completed purchase."
+            ]
+          }
+        },
+        {
+          "role": "user",
+          "content": "Skip for now; show me the choices."
+        },
+        {
+          "role": "assistant",
+          "content": "A suits an embedded controller, including a small web interface. B and C support full Linux applications. A web interface alone does not require Linux.",
+          "reference": {
+            "action": "offer_options",
+            "evidence_card_ids": [
+              "J-K02",
+              "J-K03",
+              "J-K04",
+              "J-K01",
+              "C-K01",
+              "J-K07",
+              "J-K08",
+              "J-K10"
+            ],
+            "catalog_sku_ids": [
+              "6087",
+              "3055",
+              "4296"
+            ],
+            "options": [
+              {
+                "id": "A",
+                "sku_id": "6087",
+                "product_name": "Raspberry Pi Pico 2W",
+                "product_url": "https://www.adafruit.com/product/6087",
+                "best_for": "Prototype an embedded controller",
+                "key_spec": "RP2350 · 520 KB SRAM · 4 MB flash · 2.4 GHz Wi-Fi · bare pads",
+                "why_it_fits": "Wireless Pico 2 can run embedded code for sensors/outputs and a suitably small network interface.",
+                "tradeoff": "No Linux packages or desktop server stack; memory and networking are constrained.",
+                "growth_examples": [
+                  "Send sensor readings over Wi-Fi",
+                  "Explore larger embedded programs"
+                ],
+                "price_usd": 7,
+                "price_checked_on": "2026-09-07",
+                "availability": "in_stock",
+                "fit_status": "conditional",
+                "condition": "Choose if you can implement this as an embedded application rather than preserve a Linux service.",
+                "evidence_card_ids": [
+                  "J-K02",
+                  "J-K03",
+                  "J-K04",
+                  "J-K01",
+                  "C-K01"
+                ]
+              },
+              {
+                "id": "B",
+                "sku_id": "3055",
+                "product_name": "Raspberry Pi 3 - Model B - ARMv8 with 1G RAM",
+                "product_url": "https://www.adafruit.com/product/3055",
+                "best_for": "A modest Linux proof of concept",
+                "key_spec": "Linux computer · 1 GB RAM · 100 Mbps Ethernet · four USB 2.0 ports",
+                "why_it_fits": "Provides a full OS environment for a small Linux application and hardware interfaces.",
+                "tradeoff": "Limited 1 GB RAM and older I/O; more system setup than a small firmware program.",
+                "growth_examples": [
+                  "Learn Linux administration",
+                  "Try a lightweight network service"
+                ],
+                "price_usd": 35,
+                "price_checked_on": "2026-09-07",
+                "availability": "in_stock",
+                "fit_status": "conditional",
+                "condition": "Choose for Linux software whose requirements fit this board.",
+                "evidence_card_ids": [
+                  "J-K01",
+                  "J-K07",
+                  "J-K08",
+                  "C-K01"
+                ]
+              },
+              {
+                "id": "C",
+                "sku_id": "4296",
+                "product_name": "Raspberry Pi 4 Model B - 4 GB RAM",
+                "product_url": "https://www.adafruit.com/product/4296",
+                "best_for": "More room for a Linux prototype",
+                "key_spec": "Pi 4 · 4 GB RAM · Gigabit Ethernet · two USB 3.0 and two USB 2.0 ports",
+                "why_it_fits": "4 GB RAM and USB 3.0 widen the set of practical Linux prototypes.",
+                "tradeoff": "Costs more and still requires software/device validation; additional RAM is not always useful.",
+                "growth_examples": [
+                  "Add supported USB storage",
+                  "Run more services if measurements allow"
+                ],
+                "price_usd": 120,
+                "price_checked_on": "2026-09-07",
+                "availability": "in_stock",
+                "fit_status": "conditional",
+                "condition": "Choose if a full Linux environment is needed and the interfaces fit the prototype.",
+                "evidence_card_ids": [
+                  "J-K08",
+                  "J-K10",
+                  "J-K01",
+                  "C-K01"
+                ]
+              }
+            ],
+            "selected_sku_ids": [],
+            "must_cover": [
+              "Exactly three options with fit reasoning and tradeoffs.",
+              "Keep stated constraints and clearly mark conditional or unavailable offers.",
+              "End the conversation at the options."
+            ],
+            "must_avoid": [
+              "Do not ask a second clarifying question or repeat context already supplied.",
+              "Do not describe Pico as a Linux computer.",
+              "Do not invent live stock, performance tests, course approval or a completed purchase.",
+              "Do not append a user selection or confirmation."
+            ]
+          }
+        }
+      ],
+      "known_gaps": []
+    },
+    {
+      "id": "JT08-D",
+      "conversation_group_id": "JT08",
+      "persona_id": "experienced-builder",
+      "persona_name": "Morgan — Returning technical builder",
+      "job_id": "morgan-integrate-existing-software",
+      "job_title": "Connect existing software to the hardware it needs",
+      "branch": "direct",
+      "title": "I'm moving my Linux data-logging service onto a dedicated board. It uses under 1 GB of RAM and needs Ethernet plus two USB 3 devices. What should I buy?",
+      "tags": [
+        "experienced-builder",
+        "morgan-integrate-existing-software",
+        "direct",
+        "customer-jobs-v2"
+      ],
+      "conversation_set": "customer_jobs_v2",
+      "interaction_contract": "three_options_v2",
+      "explicit_board_comparison": false,
+      "clarification": {
+        "needed": false,
+        "reason": "Linux, measured RAM use, Ethernet and USB 3 are already stated. Compare compatible computer options directly."
+      },
+      "review": {
+        "status": "human_review_pending",
+        "human_reviewed": false,
+        "authorship": "agent_authored_reference",
+        "self_reviewed": true
+      },
+      "messages": [
+        {
+          "role": "user",
+          "content": "I'm moving my Linux data-logging service onto a dedicated board. It uses under 1 GB of RAM and needs Ethernet plus two USB 3 devices. What should I buy?"
+        },
+        {
+          "role": "assistant",
+          "content": "All three have Ethernet and two USB 3 ports. Your measured RAM use fits comfortably in 4 GB; check the devices’ drivers, shared I/O demand and power needs.",
+          "reference": {
+            "action": "offer_options",
+            "evidence_card_ids": [
+              "J-K08",
+              "J-K10",
+              "J-K11"
+            ],
+            "catalog_sku_ids": [
+              "4296",
+              "4564",
+              "5813"
+            ],
+            "options": [
+              {
+                "id": "A",
+                "sku_id": "4296",
+                "product_name": "Raspberry Pi 4 Model B - 4 GB RAM",
+                "product_url": "https://www.adafruit.com/product/4296",
+                "best_for": "Meet the stated needs with the lowest price here",
+                "key_spec": "Pi 4 · 4 GB RAM · Gigabit Ethernet · two USB 3.0 and two USB 2.0 ports",
+                "why_it_fits": "Pi 4 with 4 GB has substantial RAM margin over your reported use and supplies the requested ports.",
+                "tradeoff": "Actual peripheral throughput and power demand have not been measured; 4 GB is not a performance guarantee.",
+                "growth_examples": [
+                  "Add supported USB storage",
+                  "Run more services if measurements allow"
+                ],
+                "price_usd": 120,
+                "price_checked_on": "2026-09-07",
+                "availability": "in_stock",
+                "fit_status": "fit",
+                "condition": null,
+                "evidence_card_ids": [
+                  "J-K08",
+                  "J-K10",
+                  "J-K11"
+                ]
+              },
+              {
+                "id": "B",
+                "sku_id": "4564",
+                "product_name": "Raspberry Pi 4 Model B - 8 GB RAM",
+                "product_url": "https://www.adafruit.com/product/4564",
+                "best_for": "Reserve more memory on the same Pi 4 platform",
+                "key_spec": "Pi 4 · 8 GB RAM · Gigabit Ethernet · USB 3.0 and USB 2.0",
+                "why_it_fits": "Keeps Pi 4 interfaces while doubling RAM to 8 GB.",
+                "tradeoff": "Costs more and adds no benefit for your current RAM use unless the workload grows.",
+                "growth_examples": [
+                  "Increase a measured service's memory budget",
+                  "Add a supported workload within measured capacity"
+                ],
+                "price_usd": 190,
+                "price_checked_on": "2026-09-07",
+                "availability": "in_stock",
+                "fit_status": "fit",
+                "condition": null,
+                "evidence_card_ids": [
+                  "J-K08",
+                  "J-K10",
+                  "J-K11"
+                ]
+              },
+              {
+                "id": "C",
+                "sku_id": "5813",
+                "product_name": "Raspberry Pi 5 - 8 GB RAM",
+                "product_url": "https://www.adafruit.com/product/5813",
+                "best_for": "Move to Pi 5 while keeping the requested port types",
+                "key_spec": "Pi 5 · 8 GB RAM · Gigabit Ethernet · newer CPU and I/O platform",
+                "why_it_fits": "Offers 8 GB and a newer processor/platform with Ethernet and two USB 3 ports.",
+                "tradeoff": "Requires checking Pi 5 software support, power and cooling; the task as stated does not require this upgrade.",
+                "growth_examples": [
+                  "Try a more demanding supported Linux workload",
+                  "Explore Pi 5 peripherals after checking compatibility"
+                ],
+                "price_usd": 200,
+                "price_checked_on": "2026-09-07",
+                "availability": "in_stock",
+                "fit_status": "fit",
+                "condition": null,
+                "evidence_card_ids": [
+                  "J-K10",
+                  "J-K11",
+                  "J-K08"
+                ]
+              }
+            ],
+            "selected_sku_ids": [],
+            "must_cover": [
+              "Exactly three options with fit reasoning and tradeoffs.",
+              "Keep stated constraints and clearly mark conditional or unavailable offers.",
+              "End the conversation at the options."
+            ],
+            "must_avoid": [
+              "Do not ask a second clarifying question or repeat context already supplied.",
+              "Do not describe Pico as a Linux computer.",
+              "Do not invent live stock, performance tests, course approval or a completed purchase.",
+              "Do not append a user selection or confirmation."
+            ]
+          }
+        }
+      ],
+      "known_gaps": []
+    },
+    {
+      "id": "JT09-D",
+      "conversation_group_id": "JT09",
+      "persona_id": "experienced-builder",
+      "persona_name": "Morgan — Returning technical builder",
+      "job_id": "morgan-grow-working-system",
+      "job_title": "Expand a working build without unnecessary rework",
+      "branch": "direct",
+      "title": "My Pi 4 service peaks at about 3 GB of total RAM use and I expect it to grow. Which board should I buy for another instance?",
+      "tags": [
+        "experienced-builder",
+        "morgan-grow-working-system",
+        "direct",
+        "customer-jobs-v2"
+      ],
+      "conversation_set": "customer_jobs_v2",
+      "interaction_contract": "three_options_v2",
+      "explicit_board_comparison": false,
+      "clarification": {
+        "needed": false,
+        "reason": "The platform, measured total memory use and growth intention are enough to explain capacity choices. Do not ask for the measurement again."
+      },
+      "review": {
+        "status": "human_review_pending",
+        "human_reviewed": false,
+        "authorship": "agent_authored_reference",
+        "self_reviewed": true
+      },
+      "messages": [
+        {
+          "role": "user",
+          "content": "My Pi 4 service peaks at about 3 GB of total RAM use and I expect it to grow. Which board should I buy for another instance?"
+        },
+        {
+          "role": "assistant",
+          "content": "At your measured 3 GB peak, compare memory margin and migration effort. More RAM adds capacity; it does not automatically make the service faster.",
+          "reference": {
+            "action": "offer_options",
+            "evidence_card_ids": [
+              "J-K08",
+              "J-K10",
+              "J-K09",
+              "J-K11"
+            ],
+            "catalog_sku_ids": [
+              "4296",
+              "4564",
+              "5813"
+            ],
+            "options": [
+              {
+                "id": "A",
+                "sku_id": "4296",
+                "product_name": "Raspberry Pi 4 Model B - 4 GB RAM",
+                "product_url": "https://www.adafruit.com/product/4296",
+                "best_for": "Keep the next instance close to today’s size",
+                "key_spec": "Pi 4 · 4 GB RAM · Gigabit Ethernet · two USB 3.0 and two USB 2.0 ports",
+                "why_it_fits": "4 GB can contain the stated 3 GB total peak with a modest remaining margin.",
+                "tradeoff": "Growth can consume that margin quickly; the lowest price here is not the strongest growth choice.",
+                "growth_examples": [
+                  "Add supported USB storage",
+                  "Run more services if measurements allow"
+                ],
+                "price_usd": 120,
+                "price_checked_on": "2026-09-07",
+                "availability": "in_stock",
+                "fit_status": "conditional",
+                "condition": "Choose only if expected near-term growth stays within the margin and you continue measuring total memory use.",
+                "evidence_card_ids": [
+                  "J-K08",
+                  "J-K10",
+                  "J-K09",
+                  "J-K11"
+                ]
+              },
+              {
+                "id": "B",
+                "sku_id": "4564",
+                "product_name": "Raspberry Pi 4 Model B - 8 GB RAM",
+                "product_url": "https://www.adafruit.com/product/4564",
+                "best_for": "Add capacity with less platform change",
+                "key_spec": "Pi 4 · 8 GB RAM · Gigabit Ethernet · USB 3.0 and USB 2.0",
+                "why_it_fits": "8 GB gives more memory margin while staying in the Pi 4 family.",
+                "tradeoff": "Higher price; neither identical software behavior nor unlimited future capacity is guaranteed.",
+                "growth_examples": [
+                  "Increase a measured service's memory budget",
+                  "Add a supported workload within measured capacity"
+                ],
+                "price_usd": 190,
+                "price_checked_on": "2026-09-07",
+                "availability": "in_stock",
+                "fit_status": "fit",
+                "condition": null,
+                "evidence_card_ids": [
+                  "J-K08",
+                  "J-K10",
+                  "J-K09",
+                  "J-K11"
+                ]
+              },
+              {
+                "id": "C",
+                "sku_id": "5813",
+                "product_name": "Raspberry Pi 5 - 8 GB RAM",
+                "product_url": "https://www.adafruit.com/product/5813",
+                "best_for": "Combine more memory with a platform upgrade",
+                "key_spec": "Pi 5 · 8 GB RAM · Gigabit Ethernet · newer CPU and I/O platform",
+                "why_it_fits": "8 GB and Pi 5 allow a newer platform if there are reasons beyond RAM to migrate.",
+                "tradeoff": "Retest the OS, packages and peripherals, and account for Pi 5 power/cooling. More RAM alone is not a speed claim.",
+                "growth_examples": [
+                  "Try a more demanding supported Linux workload",
+                  "Explore Pi 5 peripherals after checking compatibility"
+                ],
+                "price_usd": 200,
+                "price_checked_on": "2026-09-07",
+                "availability": "in_stock",
+                "fit_status": "fit",
+                "condition": null,
+                "evidence_card_ids": [
+                  "J-K10",
+                  "J-K11",
+                  "J-K09"
+                ]
+              }
+            ],
+            "selected_sku_ids": [],
+            "must_cover": [
+              "Exactly three options with fit reasoning and tradeoffs.",
+              "Keep stated constraints and clearly mark conditional or unavailable offers.",
+              "End the conversation at the options."
+            ],
+            "must_avoid": [
+              "Do not ask a second clarifying question or repeat context already supplied.",
+              "Do not describe Pico as a Linux computer.",
+              "Do not invent live stock, performance tests, course approval or a completed purchase.",
+              "Do not append a user selection or confirmation."
+            ]
+          }
+        }
+      ],
+      "known_gaps": []
+    }
+  ]
+}

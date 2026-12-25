@@ -1,0 +1,16 @@
+{
+  "status": "initial_deep_dives_complete",
+  "as_of": "2026-09-10",
+  "report": "report.md",
+  "local_reader": "http://127.0.0.1:4329/",
+  "selection_basis": "User-selected areas for deeper feasibility research; unranked and open to revision.",
+  "geography": "United States initially",
+  "areas": [
+    {"id": "ai-inference", "audience": "B2B", "title": "AI inference and agent operating costs", "scope": "Provider and deployment choices for chatbots and help-center assistants, including end-to-end costs and measured quality/latency tradeoffs."},
+    {"id": "connected-finance", "audience": "B2B", "title": "Connected finance software", "scope": "FP&A, budgeting, optimization, anomaly detection, accounting integration and financial close; distinguish from cloud-cost FinOps."},
+    {"id": "advertising", "audience": "B2B", "title": "Advertising budgets and platform choices", "scope": "Channel allocation, performance measurement, feature and service-package choices, break-even and scenario analysis."},
+    {"id": "laptops", "audience": "B2C", "title": "Choosing a laptop", "scope": "Workload fit, configurations, price, observed performance and required peripherals."},
+    {"id": "phones", "audience": "B2C", "title": "Choosing a phone", "scope": "Device and ecosystem fit, storage, ownership cost, carrier offers and documented support."},
+    {"id": "smart-home", "audience": "B2C", "title": "Smart-home and camera ecosystems", "scope": "Compatibility, hubs, camera recording and subscriptions, local/cloud dependencies and complete package cost."}
+  ]
+}

@@ -1,0 +1,90 @@
+## Adafruit STEMMA Soil Sensor - I2C Capacitive Moisture Sensor
+# Adafruit STEMMA Soil Sensor - I2C Capacitive Moisture Sensor
+
+## FAQ
+## FAQ
+
+## 
+###
+
+## 
+You can't. This soil sensor provides only a capacitive measurement. You could try to calibrate it against a known source, but this is NOT guaranteed to work.
+
+## 
+###
+
+## 
+This is only needed if you are **not** using the Arduino or CircuitPython library. [See the seesaw guide for general information on reading seesaw registers.](https://learn.adafruit.com/adafruit-seesaw-atsamd09-breakout/reading-and-writing-data) The STEMMA Soil Sensor's reading is the capacitive measurement on channel 0. **Base register = 0x0F** and **Function Register = 0x10**.
+
+## 
+- [Previous Page](https://learn.adafruit.com/adafruit-stemma-soil-sensor-i2c-capacitive-moisture-sensor/downloads.md)
+
+## Primary Products
+## Primary Products
+
+## Adafruit STEMMA Soil Sensor - I2C Capacitive Moisture Sensor
+### Adafruit STEMMA Soil Sensor - I2C Capacitive Moisture Sensor
+
+## Adafruit STEMMA Soil Sensor - I2C Capacitive Moisture Sensor
+[Adafruit STEMMA Soil Sensor - I2C Capacitive Moisture Sensor](https://www.adafruit.com/product/4026)
+Most low cost soil sensors are _resistive_ style, where there's two prongs and the sensor measures the conductivity between the two. These work OK at first, but eventually start to oxidize because of the exposed metal. Even if they're gold plated! The resistivity measurement...
+
+## Adafruit STEMMA Soil Sensor - I2C Capacitive Moisture Sensor
+In Stock
+[Buy Now](https://www.adafruit.com/product/4026)
+[Related Guides to the Product](https://learn.adafruit.com/products/4026/guides)
+
+## Guide Products
+## Guide Products
+
+## JST PH 2mm 4-Pin to Female Socket Cable - I2C STEMMA Cable
+### JST PH 2mm 4-Pin to Female Socket Cable - I2C STEMMA Cable
+
+## JST PH 2mm 4-Pin to Female Socket Cable - I2C STEMMA Cable
+[JST PH 2mm 4-Pin to Female Socket Cable - I2C STEMMA Cable](https://www.adafruit.com/product/3950)
+This cable will let you turn a JST PH 4-pin cable port into 4 individual wires with high-quality 0.1" female sockets on the end. We're carrying these to match up with any of our boards with 'STEMMA' connectors on them such as the <a...></a...>
+
+## JST PH 2mm 4-Pin to Female Socket Cable - I2C STEMMA Cable
+In Stock
+[Buy Now](https://www.adafruit.com/product/3950)
+[Related Guides to the Product](https://learn.adafruit.com/products/3950/guides)
+### JST PH 2mm 4-Pin to Male Header Cable - I2C STEMMA Cable - 200mm
+
+## JST PH 2mm 4-Pin to Female Socket Cable - I2C STEMMA Cable
+[JST PH 2mm 4-Pin to Male Header Cable - I2C STEMMA Cable - 200mm](https://www.adafruit.com/product/3955)
+This cable will let you turn a JST PH 4-pin cable port into 4 individual wires with high-quality 0.1" male header plugs on the end. We're carrying these to match up with any of our boards with 'STEMMA' connectors on them such as the&nbsp;<a...></a...>
+
+## JST PH 2mm 4-Pin to Female Socket Cable - I2C STEMMA Cable
+In Stock
+[Buy Now](https://www.adafruit.com/product/3955)
+[Related Guides to the Product](https://learn.adafruit.com/products/3955/guides)
+### 4-pin JST PH to JST SH Cable - STEMMA to QT / Qwiic
+
+## JST PH 2mm 4-Pin to Female Socket Cable - I2C STEMMA Cable
+[4-pin JST PH to JST SH Cable - STEMMA to QT / Qwiic](https://www.adafruit.com/product/4424)
+Are you a maker in the midst of&nbsp;a [**STEMMA**](https://learn.adafruit.com/introducing-adafruit-stemma-qt/what-is-stemma) dilemma? This 200mm long 4-wire cable is a fantastic chimera-cable fitted with **STEMMA QT / Sparkfun Qwiic JST SH** on one end,...
+
+## JST PH 2mm 4-Pin to Female Socket Cable - I2C STEMMA Cable
+In Stock
+[Buy Now](https://www.adafruit.com/product/4424)
+[Related Guides to the Product](https://learn.adafruit.com/products/4424/guides)
+
+## Related Guides
+## Related Guides
+
+## Related Guides
+- [PyPortal IoT Plant Monitor with Google Cloud IoT Core and CircuitPython](https://learn.adafruit.com/pyportal-iot-plant-monitor-with-google-cloud-iot-core-and-circuitpython.md)
+- [MLX90640 Thermal Camera with Image Recording](https://learn.adafruit.com/mlx90640-thermal-image-recording.md)
+- [Severance Portable Macrodata Refinement Terminal](https://learn.adafruit.com/portable-macrodata-refinement-terminal.md)
+- [PyPortal IoT Weather Station](https://learn.adafruit.com/pyportal-iot-weather-station.md)
+- [Melting Picture Frame for PyPortal IoT images](https://learn.adafruit.com/pyportal-art-display.md)
+- [No-Code IoT Soil Sensor](https://learn.adafruit.com/soil-node.md)
+- [PyPortal IoT Plant Monitor with AWS IoT and CircuitPython](https://learn.adafruit.com/pyportal-iot-plant-monitor-with-aws-iot-and-circuitpython.md)
+- [Adafruit STEMMA & STEMMA QT](https://learn.adafruit.com/introducing-adafruit-stemma-qt.md)
+- [PyPortal Pet Planter with Adafruit IO](https://learn.adafruit.com/pyportal-pet-planter-with-adafruit-io.md)
+- [Trellis M4 Audio Filter Visualizer](https://learn.adafruit.com/trellis-m4-audio-visualizer-and-filter.md)
+- [NeoTrellis Feather Case Assembly](https://learn.adafruit.com/neotrellis-feather-case-assembly.md)
+- [Classic MIDI Synth Control with Trellis M4](https://learn.adafruit.com/classic-midi-synth-control-with-trellis-m4.md)
+- [Monster M4sk Is Watching You](https://learn.adafruit.com/monster-m4sk-is-watching-you.md)
+- [Discord and Slack Connected Smart Plant with Adafruit IO Actions](https://learn.adafruit.com/discord-and-slack-connected-smart-plant-with-adafruit-io-triggers.md)
+- [IoT Power Outlet with CircuitPython and Adafruit IO](https://learn.adafruit.com/adafruit-io-a-c-power-relay.md)

@@ -1,0 +1,462 @@
+{
+  "testedAt": "2026-12-22T19:12:32.275Z",
+  "profileUrl": "https://gist.githack.com/ddk220-light/c2132cd71dd8f9bf63b3f5d4e48d7d70/raw/ucp-agent-profile.json",
+  "results": [
+    {
+      "name": "Zoci Voci",
+      "domain": "zocivoci.com",
+      "vertical": "gifts",
+      "searchQuery": "personalized photo lamp",
+      "search": {
+        "status": 200,
+        "ms": 775,
+        "ok": true,
+        "rpcError": null,
+        "rawText": null,
+        "hitCount": 5,
+        "totalCount": null,
+        "topHits": [
+          {
+            "id": "gid://shopify/Product/8694080536731",
+            "title": "Radiant Love: Personalized Photo Glow Lamp",
+            "priceMin": "INR 1299.00",
+            "priceMax": "INR 1999.00",
+            "url": "https://zocivoci.com/products/radiant-love-personalized-photo-glow-lamp-illuminating-memories-and-embracing-heartfelt-moments",
+            "variantCount": 6
+          },
+          {
+            "id": "gid://shopify/Product/9069039812763",
+            "title": "My Hero Personalized Photo Lamp for Dad",
+            "priceMin": "INR 999.00",
+            "priceMax": "INR 1499.00",
+            "url": "https://zocivoci.com/products/my-hero-personalized-photo-lamp-for-dad",
+            "variantCount": 3
+          },
+          {
+            "id": "gid://shopify/Product/8810018341019",
+            "title": "Personalized LED Acrylic Photo Lamp - Custom Night Light Gift for Family, Mom, Dad, Sister & Couples",
+            "priceMin": "INR 1499.00",
+            "priceMax": "INR 1499.00",
+            "url": "https://zocivoci.com/products/starry-keepsake-the-perfect-personalized-anniversary-gift-lamp",
+            "variantCount": 1
+          }
+        ]
+      },
+      "getProduct": {
+        "status": 200,
+        "ms": 190,
+        "ok": true,
+        "rpcError": null,
+        "id": "gid://shopify/Product/8694080536731",
+        "title": "Radiant Love: Personalized Photo Glow Lamp",
+        "variantCount": 1,
+        "options": [
+          "Feature(3)",
+          "Select Print Method(2)"
+        ],
+        "firstVariantCheckoutUrl": "https://cesnxe-hp.myshopify.com/cart/47272763097243:1",
+        "availableVariants": 1,
+        "imageCount": 1
+      },
+      "askBusiness": {
+        "status": 200,
+        "ms": 5129,
+        "ok": true,
+        "rpcError": null,
+        "rawText": null,
+        "answerSnippet": "You can personalize the lamp with your chosen photo, names, a special date, or a message, but the store’s information does not specify how or where to submit the photo. For delivery within India, the estimated arrival date is shown on the product page after en",
+        "linkCount": 1
+      }
+    },
+    {
+      "name": "Zwende",
+      "domain": "zwende.com",
+      "vertical": "gifts",
+      "searchQuery": "custom nameplate",
+      "search": {
+        "status": 200,
+        "ms": 775,
+        "ok": true,
+        "rpcError": null,
+        "rawText": null,
+        "hitCount": 5,
+        "totalCount": null,
+        "topHits": [
+          {
+            "id": "gid://shopify/Product/8125549543587",
+            "title": "Personalised Wooden Floral Round Nameplate",
+            "priceMin": "INR 2650.00",
+            "priceMax": "INR 11900.00",
+            "url": "https://www.zwende.com/products/personalised-floral-round-nameplate",
+            "variantCount": 5
+          },
+          {
+            "id": "gid://shopify/Product/8000369262755",
+            "title": "Personalised Acrylic Floral Round Nameplate",
+            "priceMin": "INR 2500.00",
+            "priceMax": "INR 11500.00",
+            "url": "https://www.zwende.com/products/personalised-acrylic-floral-round-nameplate",
+            "variantCount": 5
+          },
+          {
+            "id": "gid://shopify/Product/9143673356451",
+            "title": "Bengali | Personalised Wooden Floral Round Nameplate",
+            "priceMin": "INR 2650.00",
+            "priceMax": "INR 11900.00",
+            "url": "https://www.zwende.com/products/bengali-personalised-wooden-floral-round-nameplate",
+            "variantCount": 5
+          }
+        ]
+      },
+      "getProduct": {
+        "status": 200,
+        "ms": 197,
+        "ok": true,
+        "rpcError": null,
+        "id": "gid://shopify/Product/8125549543587",
+        "title": "Personalised Wooden Floral Round Nameplate",
+        "variantCount": 1,
+        "options": [
+          "Size(5)"
+        ],
+        "firstVariantCheckoutUrl": "https://zwende.myshopify.com/cart/43710978064547:1",
+        "availableVariants": 1,
+        "imageCount": 1
+      },
+      "askBusiness": {
+        "status": 200,
+        "ms": 5019,
+        "ok": true,
+        "rpcError": null,
+        "rawText": null,
+        "answerSnippet": "You can personalize the nameplate with names, a surname, couple name, flat number, or date. The store’s information does not specify whether colors can be customized. For custom orders, the return policy does not state a separate rule for personalization. Ret",
+        "linkCount": 1
+      }
+    },
+    {
+      "name": "Lemonade India",
+      "domain": "lemonadeindia.com",
+      "vertical": "gifts",
+      "searchQuery": "custom paper embosser",
+      "search": {
+        "status": 200,
+        "ms": 826,
+        "ok": true,
+        "rpcError": null,
+        "rawText": null,
+        "hitCount": 5,
+        "totalCount": null,
+        "topHits": [
+          {
+            "id": "gid://shopify/Product/7920102834403",
+            "title": "Personalised Paper Embosser Set | Custom Design",
+            "priceMin": "INR 2199.00",
+            "priceMax": "INR 5499.00",
+            "url": "https://lemonadeindia.com/products/custom-paper-embosser-custom",
+            "variantCount": 3
+          },
+          {
+            "id": "gid://shopify/Product/7043656646815",
+            "title": "Personalised Paper Embosser Set | Logo / Common Seal",
+            "priceMin": "INR 2199.00",
+            "priceMax": "INR 5499.00",
+            "url": "https://lemonadeindia.com/products/personalized-paper-embosser",
+            "variantCount": 3
+          },
+          {
+            "id": "gid://shopify/Product/7538230493411",
+            "title": "Personalised Paper Embosser Set | From the Library of",
+            "priceMin": "INR 2199.00",
+            "priceMax": "INR 5499.00",
+            "url": "https://lemonadeindia.com/products/personalized-embosser-library",
+            "variantCount": 3
+          }
+        ]
+      },
+      "getProduct": {
+        "status": 200,
+        "ms": 232,
+        "ok": true,
+        "rpcError": null,
+        "id": "gid://shopify/Product/7920102834403",
+        "title": "Personalised Paper Embosser Set | Custom Design",
+        "variantCount": 1,
+        "options": [
+          "Size (3)"
+        ],
+        "firstVariantCheckoutUrl": "https://lemonadejuice.myshopify.com/cart/48478462050531:1",
+        "availableVariants": 1,
+        "imageCount": 1
+      },
+      "askBusiness": {
+        "status": 200,
+        "ms": 8628,
+        "ok": true,
+        "rpcError": null,
+        "rawText": null,
+        "answerSnippet": "For the personalised paper embosser set, you can choose the Standard 38 mm / 100 GSM size, with personalisation of up to 15 characters in uppercase. It includes up to 3 design edits; common seals require an authority letter, and intricate designs may not repro",
+        "linkCount": 1
+      }
+    },
+    {
+      "name": "Oye Happy",
+      "domain": "oyehappy.com",
+      "vertical": "gifts",
+      "searchQuery": "anniversary photo gift",
+      "search": {
+        "status": 200,
+        "ms": 729,
+        "ok": true,
+        "rpcError": null,
+        "rawText": null,
+        "hitCount": 5,
+        "totalCount": null,
+        "topHits": [
+          {
+            "id": "gid://shopify/Product/10429519790242",
+            "title": "Touch Sensor LED Couples Table Top",
+            "priceMin": "INR 990.00",
+            "priceMax": "INR 990.00",
+            "url": "https://www.oyehappy.com/products/touch-sensor-led-couples-table-top",
+            "variantCount": 1
+          },
+          {
+            "id": "gid://shopify/Product/7211618336930",
+            "title": "Long Distance Memories",
+            "priceMin": "INR 1690.00",
+            "priceMax": "INR 1690.00",
+            "url": "https://www.oyehappy.com/products/long-distance-memories",
+            "variantCount": 1
+          },
+          {
+            "id": "gid://shopify/Product/7211619352738",
+            "title": "Frame the Date",
+            "priceMin": "INR 990.00",
+            "priceMax": "INR 990.00",
+            "url": "https://www.oyehappy.com/products/frame-the-date",
+            "variantCount": 6
+          }
+        ]
+      },
+      "getProduct": {
+        "status": 200,
+        "ms": 231,
+        "ok": true,
+        "rpcError": null,
+        "id": "gid://shopify/Product/10429519790242",
+        "title": "Touch Sensor LED Couples Table Top",
+        "variantCount": 1,
+        "options": [
+          "Title(1)"
+        ],
+        "firstVariantCheckoutUrl": "https://oyehappygifts.myshopify.com/cart/51019320492194:1",
+        "availableVariants": 1,
+        "imageCount": 1
+      },
+      "askBusiness": {
+        "status": 200,
+        "ms": 2105,
+        "ok": true,
+        "rpcError": null,
+        "rawText": null,
+        "answerSnippet": "This question can't be answered right now.",
+        "linkCount": 0
+      }
+    },
+    {
+      "name": "Confetti Gifts",
+      "domain": "confettigifts.in",
+      "vertical": "gifts",
+      "searchQuery": "personalized gift box",
+      "search": {
+        "status": 200,
+        "ms": 877,
+        "ok": true,
+        "rpcError": null,
+        "rawText": null,
+        "hitCount": 5,
+        "totalCount": null,
+        "topHits": [
+          {
+            "id": "gid://shopify/Product/7984283615456",
+            "title": "Open When Gift Box- Personalized gifts for Special Gifting",
+            "priceMin": "INR 2990.00",
+            "priceMax": "INR 2990.00",
+            "url": "https://confettigifts.in/products/open-when-gift-box",
+            "variantCount": 1
+          },
+          {
+            "id": "gid://shopify/Product/8784302407904",
+            "title": "To the Moon & Back – Love Gift Box",
+            "priceMin": "INR 1590.00",
+            "priceMax": "INR 1590.00",
+            "url": "https://confettigifts.in/products/i-love-you-to-the-moon-and-back",
+            "variantCount": 1
+          },
+          {
+            "id": "gid://shopify/Product/8207914369248",
+            "title": "Personalized Souvenir & Keepsake Box",
+            "priceMin": "INR 1290.00",
+            "priceMax": "INR 1290.00",
+            "url": "https://confettigifts.in/products/souvenir-box",
+            "variantCount": 2
+          }
+        ]
+      },
+      "getProduct": {
+        "status": 200,
+        "ms": 282,
+        "ok": true,
+        "rpcError": null,
+        "id": "gid://shopify/Product/7984283615456",
+        "title": "Open When Gift Box- Personalized gifts for Special Gifting",
+        "variantCount": 1,
+        "options": [
+          "Title(1)"
+        ],
+        "firstVariantCheckoutUrl": "https://confetti-gifts-co.myshopify.com/cart/43822322090208:1",
+        "availableVariants": 1,
+        "imageCount": 1
+      },
+      "askBusiness": {
+        "status": 200,
+        "ms": 1844,
+        "ok": true,
+        "rpcError": null,
+        "rawText": null,
+        "answerSnippet": "This question can't be answered right now.",
+        "linkCount": 0
+      }
+    },
+    {
+      "name": "Pimoroni",
+      "domain": "shop.pimoroni.com",
+      "vertical": "electronics",
+      "searchQuery": "breadboard LED",
+      "search": {
+        "status": 200,
+        "ms": 749,
+        "ok": true,
+        "rpcError": null,
+        "rawText": null,
+        "hitCount": 5,
+        "totalCount": null,
+        "topHits": [
+          {
+            "id": "gid://shopify/Product/220814693",
+            "title": "LED - 10mm - pack of 5",
+            "priceMin": "GBP 1.00",
+            "priceMax": "GBP 1.00",
+            "url": "https://shop.pimoroni.com/products/led-10mm-pack-of-5",
+            "variantCount": 5
+          },
+          {
+            "id": "gid://shopify/Product/8591632775",
+            "title": "LED - 3mm - pack of 10",
+            "priceMin": "GBP 1.00",
+            "priceMax": "GBP 1.00",
+            "url": "https://shop.pimoroni.com/products/led-3mm-pack-of-10",
+            "variantCount": 4
+          },
+          {
+            "id": "gid://shopify/Product/116151348",
+            "title": "Breadboard (Mini)",
+            "priceMin": "GBP 1.75",
+            "priceMax": "GBP 1.75",
+            "url": "https://shop.pimoroni.com/products/colourful-mini-breadboard",
+            "variantCount": 7
+          }
+        ]
+      },
+      "getProduct": {
+        "status": 200,
+        "ms": 246,
+        "ok": true,
+        "rpcError": null,
+        "id": "gid://shopify/Product/220814693",
+        "title": "LED - 10mm - pack of 5",
+        "variantCount": 1,
+        "options": [
+          "Colour(5)"
+        ],
+        "firstVariantCheckoutUrl": "https://pimoroni-2.myshopify.com/cart/494740985:1",
+        "availableVariants": 1,
+        "imageCount": 1
+      },
+      "askBusiness": {
+        "status": 200,
+        "ms": 6745,
+        "ok": true,
+        "rpcError": null,
+        "rawText": null,
+        "answerSnippet": "Yes. The store ships internationally to many countries, including the United States, Canada, Australia, India, Japan, and much of Europe; the full destination list includes some territories and islands as well. For electronic components such as the red 10mm L",
+        "linkCount": 1
+      }
+    },
+    {
+      "name": "Robocraze",
+      "domain": "robocraze.com",
+      "vertical": "electronics",
+      "searchQuery": "breadboard LED resistor",
+      "search": {
+        "status": 200,
+        "ms": 747,
+        "ok": true,
+        "rpcError": null,
+        "rawText": null,
+        "hitCount": 5,
+        "totalCount": null,
+        "topHits": [
+          {
+            "id": "gid://shopify/Product/6802908610713",
+            "title": "400 Point Solderless Breadboard (Half Breadboard)",
+            "priceMin": "INR 39.00",
+            "priceMax": "INR 39.00",
+            "url": "https://robocraze.com/products/half-breadboard",
+            "variantCount": 1
+          },
+          {
+            "id": "gid://shopify/Product/6802852872345",
+            "title": "Resistor Box (150 Resistors and 30 Values)",
+            "priceMin": "INR 45.00",
+            "priceMax": "INR 45.00",
+            "url": "https://robocraze.com/products/resistor-box",
+            "variantCount": 1
+          },
+          {
+            "id": "gid://shopify/Product/6802850644121",
+            "title": "GL12 840 Points Solderless Breadboard",
+            "priceMin": "INR 69.00",
+            "priceMax": "INR 69.00",
+            "url": "https://robocraze.com/products/gl12-840-points-solderless-breadboard",
+            "variantCount": 1
+          }
+        ]
+      },
+      "getProduct": {
+        "status": 200,
+        "ms": 180,
+        "ok": true,
+        "rpcError": null,
+        "id": "gid://shopify/Product/6802908610713",
+        "title": "400 Point Solderless Breadboard (Half Breadboard)",
+        "variantCount": 1,
+        "options": [
+          "Title(1)"
+        ],
+        "firstVariantCheckoutUrl": "https://robocraze-com.myshopify.com/cart/40192557744281:1",
+        "availableVariants": 1,
+        "imageCount": 1
+      },
+      "askBusiness": {
+        "status": 200,
+        "ms": 5039,
+        "ok": true,
+        "rpcError": null,
+        "rawText": null,
+        "answerSnippet": "Across India, orders are generally shipped within 0–2 business days, though shipping may take up to 5 working days if an item becomes unavailable. Shipments are made Monday through Saturday, excluding public holidays. For electronic components, warranty cover",
+        "linkCount": 1
+      }
+    }
+  ]
+}

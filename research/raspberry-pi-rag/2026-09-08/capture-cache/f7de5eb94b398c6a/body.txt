@@ -1,0 +1,123 @@
+## Adafruit MOSFET Driver
+# Adafruit MOSFET Driver
+
+## Pinouts
+## Pinouts
+
+## Pinouts
+![](https://cdn-learn.adafruit.com/assets/assets/000/117/036/medium800/adafruit_products_front_back.jpg?1670884256)
+
+## Power Pins
+## Power Pins
+
+## Power Pins
+- **V+** - this is the power pin. It is rated for 3V to 30V. You can use a voltage much higher than the signal voltage - so even if you are using a 3V microcontroller, this pin can get up to 30V power.
+- **GND** - common ground for power and logic.
+
+## Input Pin
+## Input Pin
+
+## Input Pin
+- **In** - this is the signal input pin. When the pin is high, the **Out** put pin is triggered and switched to ground. The signal can be between 2.5V and 20V
+
+## Output Pin
+## Output Pin
+
+## Output Pin
+- **Out** - this is the signal output pin. It can be used for driving motors, inductors, high power LEDs, single-color LED strips, or other loads up with to 1.5 Amps continuous draw, 3 Amp peak. It is switched to ground when the **In** pin is high.&nbsp;
+
+## Output Pin
+Warning:
+
+## STEMMA JST PH
+## STEMMA JST PH
+
+## STEMMA JST PH
+- [**STEMMA JST PH**](https://learn.adafruit.com/introducing-adafruit-stemma-qt) - 2mm pitch STEMMA JST port with connections for **V+** , **GND** and **In**. Plug in a [3-pin STEMMA JST PH cable](https://www.adafruit.com/category/619) with headers or alligator clips on the end and you can easily wire this board up without any soldering at all. Note that the JST PH connector is only rated for 2 Amps continuous.
+
+## Output Terminal Blocks
+## Output Terminal Blocks
+
+## Output Terminal Blocks
+- **Terminal Blocks** - two terminal blocks are located on the front of the board for the output. One block is connected to power, labeled **+** , and the other, labeled **-** , is connected to **Out** and is switched to ground when the **In** pin is high.&nbsp;
+
+## Signal LED and LED Jumper
+## Signal LED and LED Jumper
+
+## Signal LED and LED Jumper
+- **Signal LED -** In the lower left corner, below the STEMMA connector, on the front of the board, is the signal LED, labeled **Sig**. It is the red LED. The Signal LED lights up to let you know when the load is being triggered.
+- **Signal LED jumper** - This jumper is located on the back of the board directly above the **GND** pin and is labeled **Sig**. Cut the trace on this jumper to cut power to the "Sig" LED.
+
+## Power LED and LED Jumper
+## Power LED and LED Jumper
+
+## Power LED and LED Jumper
+- **Power LED -** In the upper left corner, above the STEMMA connector, on the front of the board, is the power LED, labeled **ON**. It is the green LED.
+- **Power LED jumper** - This jumper is located on the back of the board directly behind the JST-PH **In** pin and is labeled **On**. Cut the trace on this jumper to cut power to the "on" LED.
+
+## Power LED and LED Jumper
+- [Previous Page](https://learn.adafruit.com/adafruit-mosfet-driver/overview.md)
+- [Next Page](https://learn.adafruit.com/adafruit-mosfet-driver/plugging-into-the-terminal-block.md)
+
+## Primary Products
+## Primary Products
+
+## Adafruit MOSFET Driver - For Motors, Solenoids, LEDs, etc
+### Adafruit MOSFET Driver - For Motors, Solenoids, LEDs, etc
+
+## Adafruit MOSFET Driver - For Motors, Solenoids, LEDs, etc
+[Adafruit MOSFET Driver - For Motors, Solenoids, LEDs, etc](https://www.adafruit.com/product/5648)
+[Sparky the Blue Smoke Monster](https://www.youtube.com/watch?v=RTPHjhjUl0E) shows up whenever the magic smoke is let out&nbsp;of an electronic component. And his very favorite is whenever folks first start with electronics and robotics: wiring up a motor or solenoid or high power...
+
+## Adafruit MOSFET Driver - For Motors, Solenoids, LEDs, etc
+In Stock
+[Buy Now](https://www.adafruit.com/product/5648)
+[Related Guides to the Product](https://learn.adafruit.com/products/5648/guides)
+
+## Guide Products
+## Guide Products
+
+## DC Toy / Hobby Motor - 130 Size
+### DC Toy / Hobby Motor - 130 Size
+
+## DC Toy / Hobby Motor - 130 Size
+[DC Toy / Hobby Motor - 130 Size](https://www.adafruit.com/product/711)
+These are standard '130 size' DC hobby motors. They come with a wider operating range than most toy motors: from 4.5 to 9VDC instead of 1.5-4.5V. This range makes them perfect for controlling with an Adafruit Motor Shield, or with an Arduino where you are more likely to have 5 or 9V...
+
+## DC Toy / Hobby Motor - 130 Size
+In Stock
+[Buy Now](https://www.adafruit.com/product/711)
+[Related Guides to the Product](https://learn.adafruit.com/products/711/guides)
+### Mini Push-Pull Solenoid - 5V
+
+## DC Toy / Hobby Motor - 130 Size
+[Mini Push-Pull Solenoid - 5V](https://www.adafruit.com/product/2776)
+Solenoids are basically electromagnets: they are made of a coil of copper wire with an armature (a slug of metal) in the middle. When the coil is energized, the slug is pulled into the center of the coil. This makes the solenoid able to pull (from one end) or push (from the other).
+
+## DC Toy / Hobby Motor - 130 Size
+This...
+
+## DC Toy / Hobby Motor - 130 Size
+In Stock
+[Buy Now](https://www.adafruit.com/product/2776)
+[Related Guides to the Product](https://learn.adafruit.com/products/2776/guides)
+
+## Related Guides
+## Related Guides
+
+## Related Guides
+- [Make it Move with Crickit](https://learn.adafruit.com/make-it-move-with-crickit.md)
+- [Crickit Paddle Wheel Boat](https://learn.adafruit.com/crickit-boat.md)
+- [Yoga Pose Chime](https://learn.adafruit.com/yoga-pose-chime.md)
+- [Introducing Adafruit Crickit #MakeRobotFriend](https://learn.adafruit.com/adafruit-crickit-creative-robotic-interactive-construction-kit.md)
+- [CRICKIT Exhibit Demo Board](https://learn.adafruit.com/crickit-exhibit-demo-board.md)
+- [DC, Servo, Stepper Motors and Solenoids with the Pico](https://learn.adafruit.com/use-dc-stepper-servo-motor-solenoid-rp2040-pico.md)
+- [MIDI Solenoid Drummer](https://learn.adafruit.com/midi-solenoid-drummer.md)
+- [Improve the Low Speed of Brushed DC Motors](https://learn.adafruit.com/improve-low-speed-performance-of-brushed-dc-motors.md)
+- [A CircuitPython BLE Remote Control On/Off Switch](https://learn.adafruit.com/circuitpython-ble-remote-control-on-off.md)
+- [Make It Bubble](https://learn.adafruit.com/make-it-bubble.md)
+- [Robotic Xylophone with Adafruit Grand Central](https://learn.adafruit.com/robotic-xylophone-with-circuit-python.md)
+- [Professor Bubbleton’s Breathing Head in a Jar](https://learn.adafruit.com/professor-bubbleton-s-breathing-head-in-a-jar.md)
+- [Automatic Dice Roller](https://learn.adafruit.com/automatic-dice-roller.md)
+- [Not A Typewriter](https://learn.adafruit.com/not-a-typewriter.md)
+- [Using micro:bit and CRICKIT with MicroPython](https://learn.adafruit.com/using-micro-bit-and-crickit-with-micropython.md)

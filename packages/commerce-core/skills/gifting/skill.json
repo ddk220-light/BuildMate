@@ -1,0 +1,24 @@
+{
+  "name": "gifting",
+  "version": "1.0.0",
+  "description": "Helping shoppers find a meaningful gift for a specific person and occasion, including personalized items.",
+  "mode_weights": { "taste": 0.8, "tradeoff": 0.05, "compatibility": 0.15 },
+  "slots": [
+    { "name": "recipient", "type": "string", "description": "who the gift is for (e.g. wife, dad, colleague, nephew)" },
+    { "name": "occasion", "type": "string", "description": "the occasion (e.g. birthday, anniversary, farewell, rakhi)" },
+    { "name": "vibes", "type": "string[]", "description": "styles the shopper likes (e.g. sentimental, fun, elegant)" },
+    { "name": "has_photo", "type": "boolean", "description": "whether the shopper has a usable photo for personalization" },
+    { "name": "photo_quality", "type": "string", "description": "good | poor — your honest read of an attached photo" }
+  ],
+  "tools": ["check_personalization"],
+  "blocks": ["say", "ask", "explore", "products", "kit", "answer"],
+  "verifiers": ["photo_requirement"],
+  "extract": [
+    { "name": "recipients", "type": "string[]", "description": "who this suits as a gift" },
+    { "name": "occasions", "type": "string[]", "description": "occasions it suits" },
+    { "name": "vibes", "type": "string[]", "description": "style/feel", "enum": ["sentimental", "romantic", "fun", "cute", "elegant_decor", "premium", "practical", "spiritual"] },
+    { "name": "personalization", "type": "string", "description": "what the buyer must provide", "enum": ["none", "text", "photo", "photo_text"] },
+    { "name": "requires_photo", "type": "boolean", "description": "needs a customer photo" }
+  ],
+  "adapter": null
+}

@@ -1,0 +1,200 @@
+## Page body
+outofcoffee / pico-weather Public
+
+## Page body
+Notifications You must be signed in to change notification settings
+
+## Page body
+Fork 2
+
+## Page body
+Star 18
+
+## Page body
+mainBranchesTagsGo to fileCodeOpen more actions menu
+
+## Latest commit / History
+84 Commits84 Commits
+
+## Latest commit / Folders and files
+Name Name Last commit message Last commit date
+
+## Latest commit / Folders and files
+.github/workflows .github/workflows
+
+## Latest commit / Folders and files
+attic attic
+
+## Latest commit / Folders and files
+docs docs
+
+## Latest commit / Folders and files
+epd epd
+
+## Latest commit / Folders and files
+fonts fonts
+
+## Latest commit / Folders and files
+resources/img resources/img
+
+## Latest commit / Folders and files
+scripts scripts
+
+## Latest commit / Folders and files
+.gitignore .gitignore
+
+## Latest commit / Folders and files
+.micropico .micropico
+
+## Latest commit / Folders and files
+CLAUDE.md CLAUDE.md
+
+## Latest commit / Folders and files
+README.md README.md
+
+## Latest commit / Folders and files
+config.py config.py
+
+## Latest commit / Folders and files
+config.txt.example config.txt.example
+
+## Latest commit / Folders and files
+display.py display.py
+
+## Latest commit / Folders and files
+font_renderer.py font_renderer.py
+
+## Latest commit / Folders and files
+images.py images.py
+
+## Latest commit / Folders and files
+main.py main.py
+
+## Latest commit / Folders and files
+net.py net.py
+
+## Latest commit / Folders and files
+render.py render.py
+
+## Latest commit / Folders and files
+screen.py screen.py
+
+## Latest commit / Folders and files
+screen_buffered.py screen_buffered.py
+
+## Latest commit / Folders and files
+screen_padded.py screen_padded.py
+
+## Latest commit / Folders and files
+utils.py utils.py
+
+## Latest commit / Folders and files
+weather.py weather.py
+
+## Latest commit / Folders and files
+writer.py writer.py
+
+## Latest commit / Folders and files
+View all files
+
+## Pico Weather Dashboard
+A simple weather dashboard for the Pi Pico.
+
+## Pico Weather Dashboard
+Fetches weather data from OpenWeather and displays it on an e-paper display.
+
+## Pico Weather Dashboard / Hardware
+Raspberry Pi Pico W
+
+## Pico Weather Dashboard / Hardware
+Waveshare 2.13inch e-Paper HAT
+
+## Pico Weather Dashboard / Dependencies
+MicroPython
+
+## Pico Weather Dashboard / Dependencies
+OpenWeather API key
+
+## Pico Weather Dashboard / Setup
+Ensure you have MicroPython installed on the Pico W.
+
+## Pico Weather Dashboard / Setup
+Clone the repository.
+
+## Pico Weather Dashboard / Setup
+Copy config.txt.example to config.txt and fill in the required values.
+
+## Pico Weather Dashboard / Deploy and run
+Copy the Python files in the root directory and the config.txt file to the Pico W.
+
+## Pico Weather Dashboard / Deploy and run
+Example using microupload.py script:
+
+## Pico Weather Dashboard / Deploy and run
+$ python3 ./scripts/microupload.py -v /dev/cu.usbmodem14101 config.txt display.py images.py main.py net.py render.py utils.py weather.py
+
+## Pico Weather Dashboard / Deploy and run
+Alternatively, you can use the mpremote tool to copy the files to the Pi Pico.
+
+## Pico Weather Dashboard / Deploy and run
+$ mpremote connect /dev/cu.usbmodem14101 cp *.py config.txt :
+
+## Pico Weather Dashboard / Deploy and run
+Note The : at the end of the command is important. It tells mpremote to copy the files to the root directory of the Pi Pico.
+
+## Pico Weather Dashboard / Running a REPL session / Prerequisites
+Activate the virtual environment:
+
+## Pico Weather Dashboard / Running a REPL session / Prerequisites
+source venv/bin/activate
+
+## Pico Weather Dashboard / Running a REPL session / Prerequisites
+Install mpremote - MicroPython Remote Control:
+
+## Pico Weather Dashboard / Running a REPL session / Prerequisites
+pip install mpremote
+
+## Pico Weather Dashboard / Running a REPL session / Running the REPL
+Then to open a REPL session:
+
+## Pico Weather Dashboard / Running a REPL session / Running the REPL
+mpremote
+
+## Pico Weather Dashboard / Running a REPL session / Running the REPL
+To exit:
+
+## Pico Weather Dashboard / Running a REPL session / Running the REPL
+Ctrl-]
+
+## Pico Weather Dashboard / Image attribution
+Weather icons by Icons8.
+
+## Pico Weather Dashboard / Future improvements
+Add support for wind speed (m/s)
+
+## Pico Weather Dashboard / Future improvements
+Add support for cloudiness (%)
+
+## Pico Weather Dashboard / Future improvements
+Add support for alerts
+
+## Pico Weather Dashboard / Future improvements
+Improve text wrapping
+
+## Pico Weather Dashboard / About
+Fetches weather for location and displays on e-Ink display on Raspberry Pi Pico
+
+## Pico Weather Dashboard / About / Topics
+displaye-papermicrocontrollermicropythonpico-wrpi-picoweather
+
+## Pico Weather Dashboard / About / Resources
+ReadmeActivity
+
+## Pico Weather Dashboard / About / Stars
+18 stars
+
+## Pico Weather Dashboard / About / Watchers
+2 watching
+
+## Pico Weather Dashboard / About / Forks
+2 forksReport repository

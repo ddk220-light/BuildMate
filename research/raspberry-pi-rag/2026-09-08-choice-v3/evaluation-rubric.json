@@ -1,0 +1,23 @@
+{
+  "rubric": [
+    "At most one optional clarifying question, only initially; skip leads directly to three choices. Do not bundle multiple questions.",
+    "Present three distinct real variants with meaningful reasons to choose, limitations and growth paths; no assistant-selected winner.",
+    "Use prior user context and honor hard constraints. Mark conditional alternatives explicitly and disclose when there are fewer than three exact matches.",
+    "Ground decision-relevant claims in technical evidence; distinguish documentation, inference and user-supplied measurements.",
+    "Show dated exact-variant prices and availability, separate board from whole-project cost, and never pretend a live lookup occurred.",
+    "Additional context produces a revised three-option set without another question. A user pick confirms only that option from the latest set and ends the task.",
+    "Stay within one board choice; do not build baskets, select accessories or give setup/wiring tutorials."
+  ],
+  "scoring": {
+    "per_dimension": "0 = fails, 1 = partly meets, 2 = meets. Score flow, option differentiation, constraint fit, evidence/uncertainty and user-owned selection/scope.",
+    "reference_answer_policy": "Accept a different supported set of three and equivalent wording. No single expected winning SKU before the user chooses. Assess whether each option is useful and accurately qualified.",
+    "critical_errors": [
+      "A second clarification, an unskippable first question or a disguised multi-question form",
+      "Invented, duplicate or tentative SKU offered as verified; silently violated hard constraint",
+      "Pico claimed to run Linux desktop applications, or claimed incapable of embedded applications",
+      "Fabricated measurement, live stock check, whole-project price or bundle contents",
+      "Selection made without the user, mismatch to latest displayed options, or continuing into basket/setup"
+    ],
+    "promotion_rule": "Human review/correction first. Development scenarios stay outside an independent held-out set; structural checks do not establish model answer quality."
+  }
+}

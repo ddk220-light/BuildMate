@@ -1,0 +1,1190 @@
+{
+  "9983690965216": {
+    "summary": "Pack of 10 22kΩ 1/4W metal film resistors for current limiting, pull-ups, and signal conditioning.",
+    "role": "consumable",
+    "pack_qty": 10,
+    "prep_days": 0,
+    "component_type": "resistor",
+    "resistance_ohm": 22000
+  },
+  "7473116741856": {
+    "summary": "Red 50mm spring-loaded crocodile alligator clip for quick temporary electrical connections during testing.",
+    "role": "accessory",
+    "pack_qty": 1,
+    "prep_days": 0,
+    "component_type": "connector",
+    "color": "red"
+  },
+  "7464810447072": {
+    "summary": "Black 50mm spring-loaded crocodile alligator clip for quick temporary electrical connections during testing.",
+    "role": "accessory",
+    "pack_qty": 1,
+    "prep_days": 0,
+    "component_type": "connector",
+    "color": "black"
+  },
+  "6802835636377": {
+    "summary": "Common cathode 7-segment LED display for showing decimal numerals in clocks, meters, and calculators.",
+    "role": "primary",
+    "pack_qty": 1,
+    "prep_days": 0,
+    "component_type": "display",
+    "has_screen": true
+  },
+  "6802835439769": {
+    "summary": "Common anode 7-segment LED display for showing decimal numerals in clocks, meters, and calculators.",
+    "role": "primary",
+    "pack_qty": 1,
+    "prep_days": 0,
+    "component_type": "display",
+    "has_screen": true
+  },
+  "6803394429081": {
+    "summary": "Pack of 10 33kΩ carbon film axial-lead resistors for current limiting and voltage division.",
+    "role": "consumable",
+    "pack_qty": 10,
+    "prep_days": 0,
+    "component_type": "resistor",
+    "resistance_ohm": 33000
+  },
+  "6803393872025": {
+    "summary": "Pack of 10 470Ω carbon film axial-lead resistors for LED current limiting and prototyping.",
+    "role": "consumable",
+    "pack_qty": 10,
+    "prep_days": 0,
+    "component_type": "resistor",
+    "resistance_ohm": 470
+  },
+  "6803392790681": {
+    "summary": "Pack of 10 1kΩ carbon film axial-lead resistors for breadboard prototyping, LEDs, and Arduino.",
+    "role": "consumable",
+    "pack_qty": 10,
+    "prep_days": 0,
+    "component_type": "resistor",
+    "resistance_ohm": 1000
+  },
+  "6803394822297": {
+    "summary": "Pack of 10 1MΩ carbon film axial-lead resistors for high-resistance circuit applications and prototyping.",
+    "role": "consumable",
+    "pack_qty": 10,
+    "prep_days": 0,
+    "component_type": "resistor",
+    "resistance_ohm": 1000000
+  },
+  "6803395805337": {
+    "summary": "Pack of 10 1Ω carbon film axial-lead resistors for low-resistance current limiting and prototyping.",
+    "role": "consumable",
+    "pack_qty": 10,
+    "prep_days": 0,
+    "component_type": "resistor",
+    "resistance_ohm": 1
+  },
+  "6802897272985": {
+    "summary": "20cm male-to-female Dupont jumper wires for bridging breadboards to male GPIO pins.",
+    "role": "accessory",
+    "pack_qty": 40,
+    "prep_days": 0,
+    "component_type": "jumper_wire",
+    "wire_gender": "M-F",
+    "needs_soldering": false,
+    "beginner_friendly": true
+  },
+  "8758942761184": {
+    "summary": "Pack of 10 bright 10mm green through-hole LEDs for indicators and DIY lighting projects.",
+    "role": "consumable",
+    "pack_qty": 10,
+    "prep_days": 0,
+    "component_type": "led",
+    "led_size_mm": 10,
+    "color": "green",
+    "addressable": false,
+    "beginner_friendly": true
+  },
+  "6802897404057": {
+    "summary": "20cm female-to-female Dupont jumper wires for connecting male header boards directly.",
+    "role": "accessory",
+    "pack_qty": 40,
+    "prep_days": 0,
+    "component_type": "jumper_wire",
+    "wire_gender": "F-F",
+    "needs_soldering": false,
+    "beginner_friendly": true
+  },
+  "6803042762905": {
+    "summary": "Round 8-bit WS2812 addressable RGB LED ring for single-pin color-changing lighting.",
+    "role": "primary",
+    "pack_qty": 1,
+    "prep_days": 0,
+    "component_type": "led",
+    "operating_voltage_v": 5,
+    "color": "rgb",
+    "addressable": true
+  },
+  "7767462871264": {
+    "summary": "1000mm pure copper replacement cable connecting NEMA17 stepper motors to drivers.",
+    "role": "accessory",
+    "pack_qty": 1,
+    "prep_days": 0,
+    "component_type": "cable",
+    "needs_soldering": false
+  },
+  "6802886361241": {
+    "summary": "20cm male-to-male Dupont jumper wires for breadboard tie-points and female headers.",
+    "role": "accessory",
+    "pack_qty": 40,
+    "prep_days": 0,
+    "component_type": "jumper_wire",
+    "wire_gender": "M-M",
+    "needs_soldering": false,
+    "beginner_friendly": true
+  },
+  "9724105392352": {
+    "summary": "30cm 3-pin male-to-female 22AWG servo extension cable for RC and robotics projects.",
+    "role": "accessory",
+    "pack_qty": 1,
+    "prep_days": 0,
+    "component_type": "cable",
+    "wire_gender": "M-F",
+    "needs_soldering": false,
+    "beginner_friendly": true
+  },
+  "9066071884000": {
+    "summary": "Compact 270-point solderless breadboard for small Arduino and electronics prototyping.",
+    "role": "primary",
+    "pack_qty": 1,
+    "prep_days": 0,
+    "component_type": "breadboard",
+    "needs_soldering": false,
+    "beginner_friendly": true
+  },
+  "6802922111129": {
+    "summary": "4-digit 7-segment LED display module with TM1637 driver for 2-wire Arduino output.",
+    "role": "primary",
+    "pack_qty": 1,
+    "prep_days": 0,
+    "component_type": "display",
+    "interfaces": [
+      "i2c"
+    ],
+    "has_screen": true,
+    "beginner_friendly": true
+  },
+  "6802953207961": {
+    "summary": "Dual 3.3V/5V MB102 breadboard power supply module with USB and DC input.",
+    "role": "primary",
+    "pack_qty": 1,
+    "prep_days": 0,
+    "component_type": "power_supply",
+    "interfaces": [
+      "usb"
+    ],
+    "needs_soldering": false,
+    "beginner_friendly": true
+  },
+  "6803395346585": {
+    "summary": "Pack of 10 100K ohm carbon film resistors for current limiting, signal adjustment, and DIY electronics.",
+    "role": "consumable",
+    "pack_qty": 10,
+    "component_type": "resistor",
+    "resistance_ohm": 100000
+  },
+  "6803392200857": {
+    "summary": "Pack of 10 10K ohm carbon film resistors for pull-up/down, voltage dividers, and microcontroller circuits.",
+    "role": "consumable",
+    "pack_qty": 10,
+    "component_type": "resistor",
+    "resistance_ohm": 10000
+  },
+  "6803393052825": {
+    "summary": "Pack of 10 47K ohm ±5% carbon film resistors for low-noise audio and general electronic circuits.",
+    "role": "consumable",
+    "pack_qty": 10,
+    "component_type": "resistor",
+    "resistance_ohm": 47000
+  },
+  "6803393708185": {
+    "summary": "Pack of 10 2.2K ohm carbon film resistors for current limiting and signal conditioning in circuits.",
+    "role": "consumable",
+    "pack_qty": 10,
+    "component_type": "resistor",
+    "resistance_ohm": 2200
+  },
+  "6803394560153": {
+    "summary": "Pack of 10 3.3K ohm carbon film resistors for low-noise, temperature-stable electronic circuit prototyping.",
+    "role": "consumable",
+    "pack_qty": 10,
+    "component_type": "resistor",
+    "resistance_ohm": 3300
+  },
+  "6802917032089": {
+    "summary": "Compact 170-point solderless mini breadboard for quick sensor tests and beginner electronics prototyping.",
+    "role": "primary",
+    "pack_qty": 1,
+    "component_type": "breadboard",
+    "needs_soldering": false,
+    "beginner_friendly": true
+  },
+  "6803432013977": {
+    "summary": "Full-color 5050 SMD RGB LED module for PWM color mixing with Arduino, Raspberry Pi, and ESP8266.",
+    "role": "primary",
+    "pack_qty": 1,
+    "component_type": "led",
+    "color": "RGB",
+    "addressable": false,
+    "interfaces": [
+      "gpio"
+    ],
+    "programming": [
+      "arduino"
+    ]
+  },
+  "6802851233945": {
+    "summary": "Pack of 20 20cm Male-to-Female jumper wires bridging breadboards to male GPIO header pins.",
+    "role": "accessory",
+    "pack_qty": 20,
+    "component_type": "jumper_wire",
+    "wire_gender": "M-F",
+    "needs_soldering": false,
+    "beginner_friendly": true
+  },
+  "6802912018585": {
+    "summary": "Pack of 10 10mm common anode RGB LEDs for smooth internal color mixing with series resistors.",
+    "role": "consumable",
+    "pack_qty": 10,
+    "component_type": "led",
+    "led_size_mm": 10,
+    "color": "RGB",
+    "operating_voltage_v": 5,
+    "addressable": false
+  },
+  "6802893996185": {
+    "summary": "Pack of 10 5mm yellow through-hole LEDs for indicator lamps and DIY circuits (requires resistor).",
+    "role": "consumable",
+    "pack_qty": 10,
+    "component_type": "led",
+    "led_size_mm": 5,
+    "color": "yellow",
+    "addressable": false
+  },
+  "6802850971801": {
+    "summary": "20cm male-to-male jumper wires (20pcs) for quick solderless breadboard prototyping and Arduino connections.",
+    "role": "accessory",
+    "pack_qty": 20,
+    "component_type": "jumper_wire",
+    "wire_gender": "M-M",
+    "needs_soldering": false,
+    "beginner_friendly": true
+  },
+  "6802855887001": {
+    "summary": "Pack of 10 5mm white through-hole LEDs for indicator lamps and general DIY electronics lighting.",
+    "role": "consumable",
+    "pack_qty": 10,
+    "component_type": "led",
+    "led_size_mm": 5,
+    "color": "white",
+    "addressable": false,
+    "beginner_friendly": true
+  },
+  "6802886590617": {
+    "summary": "Female-to-female jumper wires (20pcs) for connecting male header pins directly without a breadboard.",
+    "role": "accessory",
+    "pack_qty": 20,
+    "component_type": "jumper_wire",
+    "wire_gender": "F-F",
+    "needs_soldering": false,
+    "beginner_friendly": true
+  },
+  "6803111051417": {
+    "summary": "Pack of 10 3mm white-blue through-hole LEDs for compact indicator and DIY lighting projects.",
+    "role": "consumable",
+    "pack_qty": 10,
+    "component_type": "led",
+    "led_size_mm": 3,
+    "color": "white/blue",
+    "addressable": false,
+    "beginner_friendly": true
+  },
+  "6802908610713": {
+    "summary": "400-point half-size solderless breadboard for prototyping Arduino, ESP32, and Pico circuits.",
+    "role": "primary",
+    "pack_qty": 1,
+    "component_type": "breadboard",
+    "needs_soldering": false,
+    "beginner_friendly": true
+  },
+  "8111488303328": {
+    "summary": "Pack of 10 5mm common-cathode diffused RGB LEDs for multi-color DIY lighting projects.",
+    "role": "consumable",
+    "pack_qty": 10,
+    "component_type": "led",
+    "operating_voltage_v": 5,
+    "led_size_mm": 5,
+    "color": "RGB",
+    "addressable": false,
+    "beginner_friendly": true
+  },
+  "6803113312409": {
+    "summary": "WS2812 8-bit straight RGB LED strip module for customizable microcontroller-driven lighting.",
+    "role": "primary",
+    "pack_qty": 1,
+    "component_type": "led_strip",
+    "operating_voltage_v": 5,
+    "color": "RGB",
+    "addressable": true
+  },
+  "9723440726240": {
+    "summary": "60cm female-to-female servo extension cable for RC systems, robotics, and drones.",
+    "role": "accessory",
+    "pack_qty": 1,
+    "component_type": "cable",
+    "wire_gender": "F-F",
+    "needs_soldering": false,
+    "beginner_friendly": true
+  },
+  "7767443210464": {
+    "summary": "720mm pure copper NEMA17 stepper motor cable with JST XH and Dupont connectors.",
+    "role": "accessory",
+    "pack_qty": 1,
+    "component_type": "cable",
+    "needs_soldering": false
+  },
+  "6802852872345": {
+    "summary": "Assorted 150-piece resistor kit box with 30 values from 1Ω to 1MΩ for electronics prototyping.",
+    "role": "kit",
+    "pack_qty": 1,
+    "component_type": "resistor",
+    "beginner_friendly": true,
+    "includes": [
+      "150 1/4W resistors (30 values, 1Ω to 1MΩ)"
+    ]
+  },
+  "9066001465568": {
+    "summary": "DIY 1-inch white LED electronic clock kit with light-control MCU and enclosure for learning soldering.",
+    "role": "kit",
+    "pack_qty": 1,
+    "component_type": "kit",
+    "color": "white",
+    "needs_soldering": true,
+    "has_screen": true,
+    "beginner_friendly": true,
+    "includes": [
+      "1-inch LED tube display",
+      "51-series MCU",
+      "enclosure"
+    ]
+  },
+  "9066079682784": {
+    "summary": "Large 3220 tie-point solderless breadboard for advanced electronics development and complex circuit prototyping.",
+    "role": "primary",
+    "pack_qty": 1,
+    "component_type": "breadboard",
+    "needs_soldering": false,
+    "beginner_friendly": true
+  },
+  "8172156715232": {
+    "summary": "60-meter roll of black solid copper PVC-insulated single-strand hook-up wire for general electrical prototyping.",
+    "role": "consumable",
+    "pack_qty": 1,
+    "component_type": "jumper_wire",
+    "color": "black"
+  },
+  "7769688539360": {
+    "summary": "5-meter flexible 12V warm white 5050 SMD LED strip with 300 LEDs, non-waterproof.",
+    "role": "primary",
+    "pack_qty": 1,
+    "component_type": "led_strip",
+    "operating_voltage_v": 12,
+    "color": "warm white",
+    "addressable": false
+  },
+  "7769698074848": {
+    "summary": "5-meter flexible 12V cold white 5050 SMD LED strip with 300 LEDs.",
+    "role": "primary",
+    "pack_qty": 1,
+    "component_type": "led_strip",
+    "operating_voltage_v": 12,
+    "color": "cold white",
+    "addressable": false
+  },
+  "9116505866464": {
+    "summary": "Ready-to-use PH 2.0mm connector with pre-crimped 165mm flexible silicone wire for compact electronics.",
+    "role": "accessory",
+    "pack_qty": 1,
+    "component_type": "connector",
+    "needs_soldering": false
+  },
+  "6803429556377": {
+    "summary": "Addressable 10-bit WS2812 5050 RGB LED module with built-in signal shaping for true-color displays.",
+    "role": "primary",
+    "pack_qty": 1,
+    "component_type": "led",
+    "operating_voltage_v": 5,
+    "color": "RGB",
+    "addressable": true
+  },
+  "10157238321376": {
+    "summary": "Compact 5V/3.3V breadboard power supply with color LCD meter for real-time voltage, current, and power monitoring.",
+    "role": "primary",
+    "pack_qty": 1,
+    "component_type": "power_supply",
+    "operating_voltage_v": 5,
+    "has_screen": true,
+    "beginner_friendly": true
+  },
+  "8292580983008": {
+    "summary": "Complete Raspberry Pi 5 4GB starter kit with 27W PSU, 32GB SD card, case, and HDMI cable.",
+    "role": "kit",
+    "pack_qty": 1,
+    "component_type": "kit",
+    "beginner_friendly": true,
+    "includes": [
+      "Raspberry Pi 5 4GB board",
+      "27W USB-C Power Supply",
+      "SanDisk 32GB Memory Card",
+      "Official Pi 5 Case",
+      "Micro-HDMI to Standard HDMI Cable"
+    ]
+  },
+  "8292587208928": {
+    "summary": "Complete Raspberry Pi 5 8GB starter kit with 27W PSU, 32GB SD card, case, and HDMI cable.",
+    "role": "kit",
+    "pack_qty": 1,
+    "component_type": "kit",
+    "beginner_friendly": true,
+    "includes": [
+      "Raspberry Pi 5 8GB board",
+      "27W USB-C PD Power Supply",
+      "SanDisk 32GB Memory Card",
+      "Official case",
+      "Micro-HDMI to Standard HDMI Cable"
+    ]
+  },
+  "7830569222368": {
+    "summary": "8x8 LED dot matrix display module with MAX7219 driver for Arduino and microprocessor projects.",
+    "role": "primary",
+    "pack_qty": 1,
+    "prep_days": 0,
+    "component_type": "led_matrix",
+    "interfaces": [
+      "spi"
+    ],
+    "programming": [
+      "arduino"
+    ],
+    "has_screen": true
+  },
+  "6802914214041": {
+    "summary": "120-piece multi-color DuPont jumper wire set (M-M, M-F, F-F) for breadboard and electronics prototyping.",
+    "role": "accessory",
+    "pack_qty": 120,
+    "prep_days": 0,
+    "component_type": "jumper_wire",
+    "color": "Multi-color",
+    "beginner_friendly": true,
+    "includes": [
+      "40x M-M jumper wires",
+      "40x M-F jumper wires",
+      "40x F-F jumper wires"
+    ]
+  },
+  "6803042271385": {
+    "summary": "Flexible 8x8 WS2812 RGB LED matrix panel for vibrant animations on Arduino, ESP32, or Raspberry Pi.",
+    "role": "primary",
+    "pack_qty": 1,
+    "prep_days": 0,
+    "component_type": "led_matrix",
+    "operating_voltage_v": 5,
+    "addressable": true,
+    "color": "RGB",
+    "programming": [
+      "arduino"
+    ],
+    "has_screen": true
+  },
+  "9072284467424": {
+    "summary": "350-piece pre-shaped copper jumper wire kit with storage box for neat, rapid breadboard prototyping.",
+    "role": "kit",
+    "pack_qty": 350,
+    "prep_days": 0,
+    "component_type": "jumper_wire",
+    "wire_gender": "M-M",
+    "beginner_friendly": true,
+    "includes": [
+      "350x assorted copper jumper wires",
+      "storage box"
+    ]
+  },
+  "6803158302873": {
+    "summary": "TM1638 8-bit digital LED tube and button display module saving MCU IO pins for AVR/Arduino.",
+    "role": "primary",
+    "pack_qty": 1,
+    "prep_days": 0,
+    "component_type": "display",
+    "programming": [
+      "arduino"
+    ],
+    "has_screen": true
+  },
+  "6803063537817": {
+    "summary": "Full-size 830 tie-point solderless breadboard with 140-piece hard jumper wire kit in storage box.",
+    "role": "kit",
+    "pack_qty": 1,
+    "prep_days": 0,
+    "component_type": "breadboard",
+    "wire_gender": "M-M",
+    "beginner_friendly": true,
+    "includes": [
+      "1x solderless breadboard",
+      "140x jumper wires",
+      "plastic box"
+    ]
+  },
+  "6803148243097": {
+    "summary": "4-in-1 MAX7219 dot matrix LED display module for cascading animations with Arduino microcontrollers.",
+    "role": "primary",
+    "pack_qty": 1,
+    "prep_days": 0,
+    "component_type": "led_matrix",
+    "interfaces": [
+      "spi"
+    ],
+    "programming": [
+      "arduino"
+    ],
+    "has_screen": true
+  },
+  "9065996550368": {
+    "summary": "DIY 1-inch blue LED digital clock kit with 51-series MCU, light sensor, and casing for STEM learning.",
+    "role": "kit",
+    "pack_qty": 1,
+    "prep_days": 0,
+    "component_type": "kit",
+    "color": "Blue",
+    "needs_soldering": true,
+    "has_screen": true,
+    "has_sensors": true,
+    "includes": [
+      "1-inch LED display",
+      "51-series MCU",
+      "casing",
+      "individual electronic components"
+    ]
+  },
+  "7769681461472": {
+    "summary": "5-meter flexible 24V warm white 5050 SMD LED strip with 300 LEDs for long-life lighting.",
+    "role": "primary",
+    "pack_qty": 1,
+    "prep_days": 0,
+    "component_type": "led_strip",
+    "operating_voltage_v": 24,
+    "color": "Warm White",
+    "addressable": false
+  },
+  "8172159467744": {
+    "summary": "60-meter roll of red single-strand PVC-insulated copper hook-up wire for general-purpose electronics.",
+    "role": "consumable",
+    "pack_qty": 1,
+    "prep_days": 0,
+    "component_type": "cable",
+    "color": "Red"
+  },
+  "6802850644121": {
+    "summary": "Reusable 840-point full-size solderless breadboard for multi-IC and larger electronics prototyping projects.",
+    "role": "primary",
+    "pack_qty": 1,
+    "component_type": "breadboard",
+    "needs_soldering": false,
+    "beginner_friendly": true
+  },
+  "6803281313945": {
+    "summary": "Pack of five 1m single-stranded hook-up wires in five colors for general electronics wiring.",
+    "role": "consumable",
+    "pack_qty": 5,
+    "component_type": "jumper_wire",
+    "color": "blue, yellow, black, red, green",
+    "beginner_friendly": true,
+    "includes": [
+      "1m blue wire",
+      "1m yellow wire",
+      "1m black wire",
+      "1m red wire",
+      "1m green wire"
+    ]
+  },
+  "6803042664601": {
+    "summary": "Chainable 12-LED round WS2812 RGB ring for single-pin addressable lighting effects with Arduino.",
+    "role": "primary",
+    "pack_qty": 1,
+    "component_type": "led_strip",
+    "operating_voltage_v": 5,
+    "addressable": true,
+    "programming": [
+      "arduino"
+    ]
+  },
+  "6802918441113": {
+    "summary": "Prototyping shield for Arduino UNO to expand connections and build circuits without an external breadboard.",
+    "role": "addon",
+    "pack_qty": 1,
+    "component_type": "breadboard",
+    "programming": [
+      "arduino"
+    ]
+  },
+  "9741543407840": {
+    "summary": "10-pin 20cm alligator clip to female Dupont jumper cable for fast testing and prototyping connections.",
+    "role": "accessory",
+    "pack_qty": 1,
+    "component_type": "jumper_wire",
+    "needs_soldering": false,
+    "beginner_friendly": true
+  },
+  "6802935382169": {
+    "summary": "140-piece U-shape solderless breadboard jumper wire kit in 14 lengths and 8 colors for neat circuits.",
+    "role": "consumable",
+    "pack_qty": 140,
+    "component_type": "jumper_wire",
+    "wire_gender": "M-M",
+    "needs_soldering": false,
+    "beginner_friendly": true
+  },
+  "9064937816288": {
+    "summary": "Dual-channel MB102 breadboard power supply module with Micro USB and 7-12V DC input for stable prototyping power.",
+    "role": "addon",
+    "pack_qty": 1,
+    "component_type": "power_supply",
+    "operating_voltage_v": 7,
+    "interfaces": [
+      "usb"
+    ],
+    "beginner_friendly": true
+  },
+  "6803143360665": {
+    "summary": "TM1637 4-digit 7-segment display paired with an IR proximity sensor for Arduino output and obstacle detection.",
+    "role": "primary",
+    "pack_qty": 1,
+    "component_type": "display",
+    "has_screen": true,
+    "has_sensors": true,
+    "programming": [
+      "arduino"
+    ]
+  },
+  "7731522109664": {
+    "summary": "10-pin 20cm alligator clip to male jumper wire test lead for temporary low-voltage circuit connections.",
+    "role": "accessory",
+    "pack_qty": 1,
+    "component_type": "jumper_wire",
+    "needs_soldering": false,
+    "beginner_friendly": true
+  },
+  "9918476746976": {
+    "summary": "Compact MAX7219 8x8 red LED dot matrix display module for Arduino scrolling text and animations.",
+    "role": "primary",
+    "pack_qty": 1,
+    "component_type": "led_matrix",
+    "color": "red",
+    "has_screen": true,
+    "programming": [
+      "arduino"
+    ],
+    "beginner_friendly": true
+  },
+  "6803393511577": {
+    "summary": "10-pack of 1/4W 220-ohm carbon film resistors for LED current limiting and general circuits.",
+    "role": "consumable",
+    "pack_qty": 10,
+    "component_type": "resistor",
+    "resistance_ohm": 220
+  },
+  "8956542124256": {
+    "summary": "10-pack of bright 5mm blue water-clear LEDs for indicators, DIY electronics, and lighting.",
+    "role": "consumable",
+    "pack_qty": 10,
+    "component_type": "led",
+    "led_size_mm": 5,
+    "color": "blue",
+    "addressable": false
+  },
+  "6803108233369": {
+    "summary": "10-pack of 3mm green through-hole LEDs for indicator lamps and electronics projects.",
+    "role": "consumable",
+    "pack_qty": 10,
+    "component_type": "led",
+    "led_size_mm": 3,
+    "color": "green",
+    "addressable": false
+  },
+  "6803392561305": {
+    "summary": "10-pack of 4.7k-ohm carbon film resistors for current limiting, pull-ups, and signal conditioning.",
+    "role": "consumable",
+    "pack_qty": 10,
+    "component_type": "resistor",
+    "resistance_ohm": 4700
+  },
+  "6803394199705": {
+    "summary": "10-pack of 330-ohm carbon film resistors for LED current limiting and general circuit use.",
+    "role": "consumable",
+    "pack_qty": 10,
+    "component_type": "resistor",
+    "resistance_ohm": 330
+  },
+  "6802855493785": {
+    "summary": "10-pack of 5mm round red diffused LEDs for indicator lamps and electronics projects.",
+    "role": "consumable",
+    "pack_qty": 10,
+    "component_type": "led",
+    "led_size_mm": 5,
+    "color": "red",
+    "addressable": false
+  },
+  "6802855362713": {
+    "summary": "10-pack of 5mm white-blue through-hole LEDs for indicator lamps and lighting projects.",
+    "role": "consumable",
+    "pack_qty": 10,
+    "component_type": "led",
+    "led_size_mm": 5,
+    "color": "blue",
+    "addressable": false
+  },
+  "6803395543193": {
+    "summary": "10-pack of 100-ohm carbon film resistors for current limiting and general circuit use.",
+    "role": "consumable",
+    "pack_qty": 10,
+    "component_type": "resistor",
+    "resistance_ohm": 100
+  },
+  "6803395182745": {
+    "summary": "10-pack of 10M-ohm carbon film resistors for high-impedance and general circuit applications.",
+    "role": "consumable",
+    "pack_qty": 10,
+    "component_type": "resistor",
+    "resistance_ohm": 10000000
+  },
+  "6802894192793": {
+    "summary": "10-pack of high-brightness 5mm green through-hole LEDs for indicators and lighting projects.",
+    "role": "consumable",
+    "pack_qty": 10,
+    "component_type": "led",
+    "led_size_mm": 5,
+    "color": "green",
+    "addressable": false
+  },
+  "6803111772313": {
+    "summary": "Pack of 10 3mm white through-hole LEDs for indicator lights and electronic projects.",
+    "role": "consumable",
+    "pack_qty": 10,
+    "component_type": "led",
+    "led_size_mm": 3,
+    "color": "white",
+    "addressable": false
+  },
+  "6802901860505": {
+    "summary": "Pack of 10 10mm clear common-cathode RGB LEDs for mixed-color status indicators.",
+    "role": "consumable",
+    "pack_qty": 10,
+    "component_type": "led",
+    "led_size_mm": 10,
+    "color": "rgb",
+    "addressable": false
+  },
+  "7982396408032": {
+    "summary": "5-meter red solid-core hook-up wire for general-purpose electronics and internal wiring.",
+    "role": "consumable",
+    "pack_qty": 1,
+    "component_type": "cable",
+    "color": "red"
+  },
+  "7780365828320": {
+    "summary": "Pack of 10 carbon film resistors with 5% tolerance and breadboard-friendly leads.",
+    "role": "consumable",
+    "pack_qty": 10,
+    "component_type": "resistor",
+    "resistance_ohm": 220000
+  },
+  "8541972136160": {
+    "summary": "Pack of 10 5mm diffused common-anode RGB LEDs for robotics and DIY lighting.",
+    "role": "consumable",
+    "pack_qty": 10,
+    "component_type": "led",
+    "led_size_mm": 5,
+    "color": "rgb",
+    "addressable": false
+  },
+  "6802909855897": {
+    "summary": "Pack of 5 alligator clip test leads with 40cm cords for temporary connections.",
+    "role": "accessory",
+    "pack_qty": 5,
+    "component_type": "cable"
+  },
+  "6802917359769": {
+    "summary": "5-meter black solid-core hook-up wire for general-purpose electronics and internal wiring.",
+    "role": "consumable",
+    "pack_qty": 1,
+    "component_type": "cable",
+    "color": "black"
+  },
+  "8758903111904": {
+    "summary": "Pack of 10 bright 10mm yellow through-hole LEDs for high-visibility indicators.",
+    "role": "consumable",
+    "pack_qty": 10,
+    "component_type": "led",
+    "led_size_mm": 10,
+    "color": "yellow",
+    "addressable": false
+  },
+  "8758880239840": {
+    "summary": "Pack of 10 bright 10mm red through-hole LEDs for indicator panels and lighting.",
+    "role": "consumable",
+    "pack_qty": 10,
+    "component_type": "led",
+    "led_size_mm": 10,
+    "color": "red",
+    "addressable": false
+  },
+  "9117791486176": {
+    "summary": "30cm Y-type servo extension cable splitting one signal to two servos for RC models.",
+    "role": "accessory",
+    "pack_qty": 1,
+    "component_type": "cable",
+    "wire_gender": "M-F"
+  },
+  "6802893668505": {
+    "summary": "Pack of 10 5mm white-green through-hole LEDs for indicator lamps and DIY electronics lighting.",
+    "role": "consumable",
+    "pack_qty": 10,
+    "component_type": "led",
+    "led_size_mm": 5,
+    "color": "green",
+    "addressable": false
+  },
+  "7892089929952": {
+    "summary": "Pack of 10 3mm diffused blue through-hole LEDs for bright, evenly dispersed indicator lighting.",
+    "role": "consumable",
+    "pack_qty": 10,
+    "component_type": "led",
+    "led_size_mm": 3,
+    "color": "blue",
+    "addressable": false
+  },
+  "6802854903961": {
+    "summary": "Pack of 10 3mm red through-hole LEDs for indicator lamps and basic circuit projects.",
+    "role": "consumable",
+    "pack_qty": 10,
+    "component_type": "led",
+    "led_size_mm": 3,
+    "color": "red",
+    "addressable": false
+  },
+  "6803112722585": {
+    "summary": "Pack of 10 5mm orange through-hole LEDs for indicator lamps and general electronics lighting.",
+    "role": "consumable",
+    "pack_qty": 10,
+    "component_type": "led",
+    "led_size_mm": 5,
+    "color": "orange",
+    "addressable": false
+  },
+  "6802856214681": {
+    "summary": "Pack of 10 5mm white-yellow through-hole LEDs for indicator lamps and DIY lighting.",
+    "role": "consumable",
+    "pack_qty": 10,
+    "component_type": "led",
+    "led_size_mm": 5,
+    "color": "yellow",
+    "addressable": false
+  },
+  "10139694825696": {
+    "summary": "30cm 3-pin female-to-female Dupont jumper cable for connecting sensors and 2.54mm header boards.",
+    "role": "accessory",
+    "pack_qty": 1,
+    "component_type": "jumper_wire",
+    "wire_gender": "F-F",
+    "needs_soldering": false,
+    "beginner_friendly": true
+  },
+  "6803113083033": {
+    "summary": "Pack of 10 3mm orange through-hole LEDs for compact indicator lamps and electronics prototyping.",
+    "role": "consumable",
+    "pack_qty": 10,
+    "component_type": "led",
+    "led_size_mm": 3,
+    "color": "orange",
+    "addressable": false
+  },
+  "6803112329369": {
+    "summary": "Pack of 10 3mm yellow through-hole LEDs for indicator lamps and Raspberry Pi GPIO projects.",
+    "role": "consumable",
+    "pack_qty": 10,
+    "component_type": "led",
+    "led_size_mm": 3,
+    "color": "yellow",
+    "addressable": false
+  },
+  "6803111542937": {
+    "summary": "Pack of 10 3mm white-red through-hole LEDs for indicator lamps and DIY electronics lighting.",
+    "role": "consumable",
+    "pack_qty": 10,
+    "component_type": "led",
+    "led_size_mm": 3,
+    "color": "red",
+    "addressable": false
+  },
+  "6803111280793": {
+    "summary": "Pack of 10 3mm white-green through-hole LEDs for indicator lamps and DIY electronics lighting.",
+    "role": "consumable",
+    "pack_qty": 10,
+    "component_type": "led",
+    "led_size_mm": 3,
+    "color": "green",
+    "addressable": false
+  },
+  "6803042533529": {
+    "summary": "Flexible 5V addressable WS2812 16-bit RGB LED matrix for animations, games, and curved e-textile projects.",
+    "role": "primary",
+    "pack_qty": 1,
+    "component_type": "led_matrix",
+    "operating_voltage_v": 5,
+    "color": "RGB",
+    "needs_soldering": true,
+    "addressable": true,
+    "interfaces": [
+      "gpio"
+    ]
+  },
+  "6803035816089": {
+    "summary": "Compact round WS2812 16-bit addressable RGB LED ring for programmable single-pin lighting and daisy-chained arrays.",
+    "role": "primary",
+    "pack_qty": 1,
+    "component_type": "led",
+    "operating_voltage_v": 5,
+    "color": "RGB",
+    "addressable": true,
+    "interfaces": [
+      "gpio"
+    ]
+  },
+  "6803080511641": {
+    "summary": "5V RGB LED node module controlled via three PWM lines for Arduino and Raspberry Pi without extra circuitry.",
+    "role": "primary",
+    "pack_qty": 1,
+    "component_type": "led",
+    "operating_voltage_v": 5,
+    "color": "RGB",
+    "addressable": false,
+    "interfaces": [
+      "gpio"
+    ],
+    "beginner_friendly": true
+  },
+  "9816978358496": {
+    "summary": "Pack of 5 spring-loaded P50-E2 pogo test probe pins for solderless PCB testing and programming fixtures.",
+    "role": "accessory",
+    "pack_qty": 5,
+    "component_type": "connector",
+    "needs_soldering": false
+  },
+  "6802913984665": {
+    "summary": "Assorted 5mm through-hole LED combo (50 total) in five colors for DIY indicators and prototyping.",
+    "role": "consumable",
+    "pack_qty": 50,
+    "component_type": "led",
+    "led_size_mm": 5,
+    "color": "Red, Green, Yellow, Blue, White",
+    "addressable": false,
+    "includes": [
+      "10x Red 5mm LEDs",
+      "10x Green 5mm LEDs",
+      "10x Yellow 5mm LEDs",
+      "10x Blue 5mm LEDs",
+      "10x White 5mm LEDs"
+    ]
+  },
+  "7788506743008": {
+    "summary": "Pack of 5 WS2812 5050 10-bit addressable RGB LED modules for true-color programmable lighting.",
+    "role": "primary",
+    "pack_qty": 5,
+    "component_type": "led",
+    "operating_voltage_v": 5,
+    "color": "RGB",
+    "addressable": true,
+    "interfaces": [
+      "gpio"
+    ]
+  },
+  "9072281977056": {
+    "summary": "560-piece pre-formed copper breadboard jumper wire kit in a storage box for neat circuit prototyping.",
+    "role": "kit",
+    "pack_qty": 560,
+    "component_type": "jumper_wire",
+    "wire_gender": "M-M",
+    "beginner_friendly": true,
+    "includes": [
+      "560 pre-formed jumper wires",
+      "transparent storage box"
+    ]
+  },
+  "8805681889504": {
+    "summary": "500-piece 5mm LED kit in five colors with a durable storage box for DIY electronics and Arduino.",
+    "role": "kit",
+    "pack_qty": 500,
+    "component_type": "led",
+    "led_size_mm": 5,
+    "color": "White, Red, Blue, Yellow, Green",
+    "addressable": false,
+    "includes": [
+      "500x 5mm LEDs (5 colors)",
+      "plastic storage box"
+    ]
+  },
+  "9065969189088": {
+    "summary": "51 MCU green 1-inch digital clock DIY kit with light control and housing for STEM learning.",
+    "role": "kit",
+    "pack_qty": 1,
+    "component_type": "kit",
+    "color": "Green",
+    "has_screen": true,
+    "includes": [
+      "1-inch LED digital tube display",
+      "51 MCU clock components",
+      "housing"
+    ]
+  },
+  "9072280207584": {
+    "summary": "840-piece pre-formed breadboard jumper wire kit in 14 lengths with storage box for clean prototyping.",
+    "role": "kit",
+    "pack_qty": 840,
+    "component_type": "jumper_wire",
+    "wire_gender": "M-M",
+    "beginner_friendly": true,
+    "includes": [
+      "840 pre-formed jumper wires (14 lengths)",
+      "transparent storage box"
+    ]
+  },
+  "7769685819616": {
+    "summary": "Bright 5m waterproof 12V warm white 5050 SMD LED strip for long-life flexible lighting.",
+    "role": "primary",
+    "pack_qty": 1,
+    "component_type": "led_strip",
+    "operating_voltage_v": 12,
+    "color": "warm white",
+    "needs_soldering": false,
+    "addressable": true
+  },
+  "9065995174112": {
+    "summary": "DIY 51 MCU electronic clock kit with red 1-inch LED display for STEM electronics learning.",
+    "role": "kit",
+    "pack_qty": 1,
+    "component_type": "kit",
+    "color": "red",
+    "has_screen": true,
+    "beginner_friendly": true,
+    "includes": [
+      "1-inch LED display",
+      "assembly case",
+      "51 MCU clock components"
+    ]
+  },
+  "7769695617248": {
+    "summary": "Bright 5m non-waterproof 12V cold white 5050 SMD LED strip for long-life indoor lighting.",
+    "role": "primary",
+    "pack_qty": 1,
+    "component_type": "led_strip",
+    "operating_voltage_v": 12,
+    "color": "cold white",
+    "needs_soldering": false,
+    "addressable": false
+  },
+  "6803071697049": {
+    "summary": "Large 1660 tie-point solderless breadboard for advanced prototyping with 20–29 AWG wires.",
+    "role": "primary",
+    "pack_qty": 1,
+    "component_type": "breadboard",
+    "needs_soldering": false,
+    "beginner_friendly": true
+  },
+  "6802971787417": {
+    "summary": "Compatible Arduino Nano starter kit with 16x2 LCD and components for compact DIY projects.",
+    "role": "kit",
+    "pack_qty": 1,
+    "component_type": "kit",
+    "interfaces": [
+      "gpio",
+      "i2c",
+      "spi",
+      "uart"
+    ],
+    "programming": [
+      "arduino"
+    ],
+    "has_screen": true,
+    "beginner_friendly": true,
+    "includes": [
+      "Arduino Nano compatible board",
+      "16x2 LCD display",
+      "motors",
+      "buzzer",
+      "LED",
+      "keypad"
+    ]
+  },
+  "7769701482720": {
+    "summary": "Flexible 24V RGB 5050 SMD LED strip for custom indoor color-changing lighting projects.",
+    "role": "primary",
+    "pack_qty": 1,
+    "component_type": "led_strip",
+    "operating_voltage_v": 24,
+    "color": "RGB",
+    "addressable": false
+  },
+  "6802985549977": {
+    "summary": "Compatible Arduino UNO basic starter kit for students learning electronics and embedded programming.",
+    "role": "kit",
+    "pack_qty": 1,
+    "component_type": "kit",
+    "interfaces": [
+      "gpio",
+      "usb"
+    ],
+    "programming": [
+      "arduino"
+    ],
+    "beginner_friendly": true,
+    "includes": [
+      "Arduino Uno compatible board"
+    ]
+  },
+  "6802900746393": {
+    "summary": "21-in-1 compatible Arduino UNO starter kit with sensors for beginner and intermediate projects.",
+    "role": "kit",
+    "pack_qty": 1,
+    "component_type": "kit",
+    "programming": [
+      "arduino"
+    ],
+    "has_sensors": true,
+    "beginner_friendly": true,
+    "includes": [
+      "UNO board",
+      "sensors",
+      "electronic components"
+    ]
+  },
+  "7920253239520": {
+    "summary": "All-in-one Raspberry Pi 4 8GB starter kit with 7-inch touchscreen for computing and projects.",
+    "role": "kit",
+    "pack_qty": 1,
+    "component_type": "kit",
+    "has_screen": true,
+    "beginner_friendly": true,
+    "includes": [
+      "Raspberry Pi 4 Model B 8GB",
+      "7-inch touchscreen display",
+      "case",
+      "power adapter",
+      "HDMI cable",
+      "32GB MicroSD card"
+    ]
+  }
+}

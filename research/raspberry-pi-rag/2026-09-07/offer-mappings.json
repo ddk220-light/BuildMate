@@ -1,0 +1,1024 @@
+{
+  "schema_version": "0.1",
+  "checked_on": "2026-09-07",
+  "status": "identity_and_selected_variant_attributes_only_not_full_spec_or_bundle_validation",
+  "method": "Manual review of every selected catalog title, with relevant description/raw-link checks, matched to official product families. Manufacturer feature support is cross-referenced; retailer assembly variants are retained. Full description and bundle reconciliation is not complete. Human review pending.",
+  "offers": [
+    {
+      "sku_id": "4295",
+      "family": "pi4",
+      "variant_attributes": {
+        "ram_gb": 1
+      },
+      "offer_kind": "board",
+      "identity_status": "agent_checked_catalog_label_against_manufacturer_family",
+      "bundle_contents_status": "not_a_bundle",
+      "manufacturer_source_ids": [
+        "rpi-pi4"
+      ],
+      "catalog_evidence": {
+        "path": "../../raspberry-pi-spike/2026-09-07/catalog-normalized.json",
+        "sku_id": "4295",
+        "fields": [
+          "name",
+          "description_text"
+        ]
+      }
+    },
+    {
+      "sku_id": "4292",
+      "family": "pi4",
+      "variant_attributes": {
+        "ram_gb": 2
+      },
+      "offer_kind": "board",
+      "identity_status": "agent_checked_catalog_label_against_manufacturer_family",
+      "bundle_contents_status": "not_a_bundle",
+      "manufacturer_source_ids": [
+        "rpi-pi4"
+      ],
+      "catalog_evidence": {
+        "path": "../../raspberry-pi-spike/2026-09-07/catalog-normalized.json",
+        "sku_id": "4292",
+        "fields": [
+          "name",
+          "description_text"
+        ]
+      }
+    },
+    {
+      "sku_id": "4296",
+      "family": "pi4",
+      "variant_attributes": {
+        "ram_gb": 4
+      },
+      "offer_kind": "board",
+      "identity_status": "agent_checked_catalog_label_against_manufacturer_family",
+      "bundle_contents_status": "not_a_bundle",
+      "manufacturer_source_ids": [
+        "rpi-pi4"
+      ],
+      "catalog_evidence": {
+        "path": "../../raspberry-pi-spike/2026-09-07/catalog-normalized.json",
+        "sku_id": "4296",
+        "fields": [
+          "name",
+          "description_text"
+        ]
+      }
+    },
+    {
+      "sku_id": "4564",
+      "family": "pi4",
+      "variant_attributes": {
+        "ram_gb": 8
+      },
+      "offer_kind": "board",
+      "identity_status": "agent_checked_catalog_label_against_manufacturer_family",
+      "bundle_contents_status": "not_a_bundle",
+      "manufacturer_source_ids": [
+        "rpi-pi4"
+      ],
+      "catalog_evidence": {
+        "path": "../../raspberry-pi-spike/2026-09-07/catalog-normalized.json",
+        "sku_id": "4564",
+        "fields": [
+          "name",
+          "description_text"
+        ]
+      }
+    },
+    {
+      "sku_id": "6447",
+      "family": "pi5",
+      "variant_attributes": {
+        "ram_gb": 1
+      },
+      "offer_kind": "board",
+      "identity_status": "agent_checked_catalog_label_against_manufacturer_family",
+      "bundle_contents_status": "not_a_bundle",
+      "manufacturer_source_ids": [
+        "rpi-pi5"
+      ],
+      "catalog_evidence": {
+        "path": "../../raspberry-pi-spike/2026-09-07/catalog-normalized.json",
+        "sku_id": "6447",
+        "fields": [
+          "name",
+          "description_text"
+        ]
+      }
+    },
+    {
+      "sku_id": "6007",
+      "family": "pi5",
+      "variant_attributes": {
+        "ram_gb": 2
+      },
+      "offer_kind": "board",
+      "identity_status": "agent_checked_catalog_label_against_manufacturer_family",
+      "bundle_contents_status": "not_a_bundle",
+      "manufacturer_source_ids": [
+        "rpi-pi5"
+      ],
+      "catalog_evidence": {
+        "path": "../../raspberry-pi-spike/2026-09-07/catalog-normalized.json",
+        "sku_id": "6007",
+        "fields": [
+          "name",
+          "description_text"
+        ]
+      }
+    },
+    {
+      "sku_id": "5812",
+      "family": "pi5",
+      "variant_attributes": {
+        "ram_gb": 4
+      },
+      "offer_kind": "board",
+      "identity_status": "agent_checked_catalog_label_against_manufacturer_family",
+      "bundle_contents_status": "not_a_bundle",
+      "manufacturer_source_ids": [
+        "rpi-pi5"
+      ],
+      "catalog_evidence": {
+        "path": "../../raspberry-pi-spike/2026-09-07/catalog-normalized.json",
+        "sku_id": "5812",
+        "fields": [
+          "name",
+          "description_text"
+        ]
+      }
+    },
+    {
+      "sku_id": "5813",
+      "family": "pi5",
+      "variant_attributes": {
+        "ram_gb": 8
+      },
+      "offer_kind": "board",
+      "identity_status": "agent_checked_catalog_label_against_manufacturer_family",
+      "bundle_contents_status": "not_a_bundle",
+      "manufacturer_source_ids": [
+        "rpi-pi5"
+      ],
+      "catalog_evidence": {
+        "path": "../../raspberry-pi-spike/2026-09-07/catalog-normalized.json",
+        "sku_id": "5813",
+        "fields": [
+          "name",
+          "description_text"
+        ]
+      }
+    },
+    {
+      "sku_id": "6125",
+      "family": "pi5",
+      "variant_attributes": {
+        "ram_gb": 16
+      },
+      "offer_kind": "board",
+      "identity_status": "agent_checked_catalog_label_against_manufacturer_family",
+      "bundle_contents_status": "not_a_bundle",
+      "manufacturer_source_ids": [
+        "rpi-pi5"
+      ],
+      "catalog_evidence": {
+        "path": "../../raspberry-pi-spike/2026-09-07/catalog-normalized.json",
+        "sku_id": "6125",
+        "fields": [
+          "name",
+          "description_text"
+        ]
+      }
+    },
+    {
+      "sku_id": "4027",
+      "family": "pi3aplus",
+      "variant_attributes": {
+        "ram_mb": 512
+      },
+      "offer_kind": "board",
+      "identity_status": "agent_checked_catalog_label_against_manufacturer_family",
+      "bundle_contents_status": "not_a_bundle",
+      "manufacturer_source_ids": [
+        "rpi-pi3aplus"
+      ],
+      "catalog_evidence": {
+        "path": "../../raspberry-pi-spike/2026-09-07/catalog-normalized.json",
+        "sku_id": "4027",
+        "fields": [
+          "name",
+          "description_text"
+        ]
+      }
+    },
+    {
+      "sku_id": "3055",
+      "family": "pi3b",
+      "variant_attributes": {
+        "ram_gb": 1
+      },
+      "offer_kind": "board",
+      "identity_status": "agent_checked_catalog_label_against_manufacturer_family",
+      "bundle_contents_status": "not_a_bundle",
+      "manufacturer_source_ids": [
+        "rpi-pi3b"
+      ],
+      "catalog_evidence": {
+        "path": "../../raspberry-pi-spike/2026-09-07/catalog-normalized.json",
+        "sku_id": "3055",
+        "fields": [
+          "name",
+          "description_text"
+        ]
+      }
+    },
+    {
+      "sku_id": "3775",
+      "family": "pi3bplus",
+      "variant_attributes": {
+        "ram_gb": 1
+      },
+      "offer_kind": "board",
+      "identity_status": "agent_checked_catalog_label_against_manufacturer_family",
+      "bundle_contents_status": "not_a_bundle",
+      "manufacturer_source_ids": [
+        "rpi-pi3bplus"
+      ],
+      "catalog_evidence": {
+        "path": "../../raspberry-pi-spike/2026-09-07/catalog-normalized.json",
+        "sku_id": "3775",
+        "fields": [
+          "name",
+          "description_text"
+        ]
+      }
+    },
+    {
+      "sku_id": "1914",
+      "family": "pi1bplus",
+      "variant_attributes": {
+        "ram_mb": 512
+      },
+      "offer_kind": "board",
+      "identity_status": "agent_checked_catalog_label_against_manufacturer_family",
+      "bundle_contents_status": "not_a_bundle",
+      "manufacturer_source_ids": [
+        "rpi-pi1bplus"
+      ],
+      "catalog_evidence": {
+        "path": "../../raspberry-pi-spike/2026-09-07/catalog-normalized.json",
+        "sku_id": "1914",
+        "fields": [
+          "name",
+          "description_text"
+        ]
+      }
+    },
+    {
+      "sku_id": "2885",
+      "family": "zero",
+      "variant_attributes": {
+        "ram_mb": 512,
+        "revision": "1.3",
+        "headers": "unpopulated",
+        "wireless": false
+      },
+      "offer_kind": "board",
+      "identity_status": "agent_checked_catalog_label_against_manufacturer_family",
+      "bundle_contents_status": "not_a_bundle",
+      "manufacturer_source_ids": [
+        "rpi-zero"
+      ],
+      "catalog_evidence": {
+        "path": "../../raspberry-pi-spike/2026-09-07/catalog-normalized.json",
+        "sku_id": "2885",
+        "fields": [
+          "name",
+          "description_text"
+        ]
+      }
+    },
+    {
+      "sku_id": "3400",
+      "family": "zerow",
+      "variant_attributes": {
+        "ram_mb": 512,
+        "headers": "unpopulated",
+        "wireless": true
+      },
+      "offer_kind": "board",
+      "identity_status": "agent_checked_catalog_label_against_manufacturer_family",
+      "bundle_contents_status": "not_a_bundle",
+      "manufacturer_source_ids": [
+        "rpi-zerow"
+      ],
+      "catalog_evidence": {
+        "path": "../../raspberry-pi-spike/2026-09-07/catalog-normalized.json",
+        "sku_id": "3400",
+        "fields": [
+          "name",
+          "description_text"
+        ]
+      }
+    },
+    {
+      "sku_id": "3708",
+      "family": "zerow",
+      "variant_attributes": {
+        "ram_mb": 512,
+        "headers": "presoldered",
+        "wireless": true
+      },
+      "offer_kind": "board",
+      "identity_status": "agent_checked_catalog_label_against_manufacturer_family",
+      "bundle_contents_status": "not_a_bundle",
+      "manufacturer_source_ids": [
+        "rpi-zerow"
+      ],
+      "catalog_evidence": {
+        "path": "../../raspberry-pi-spike/2026-09-07/catalog-normalized.json",
+        "sku_id": "3708",
+        "fields": [
+          "name",
+          "description_text"
+        ]
+      }
+    },
+    {
+      "sku_id": "5291",
+      "family": "zero2w",
+      "variant_attributes": {
+        "ram_mb": 512,
+        "headers": "unpopulated",
+        "wireless": true
+      },
+      "offer_kind": "board",
+      "identity_status": "agent_checked_catalog_label_against_manufacturer_family",
+      "bundle_contents_status": "not_a_bundle",
+      "manufacturer_source_ids": [
+        "rpi-zero2"
+      ],
+      "catalog_evidence": {
+        "path": "../../raspberry-pi-spike/2026-09-07/catalog-normalized.json",
+        "sku_id": "5291",
+        "fields": [
+          "name",
+          "description_text"
+        ]
+      }
+    },
+    {
+      "sku_id": "6008",
+      "family": "zero2w",
+      "variant_attributes": {
+        "ram_mb": 512,
+        "headers": "presoldered_retailer_variant",
+        "wireless": true
+      },
+      "offer_kind": "board",
+      "identity_status": "agent_checked_catalog_label_against_manufacturer_family",
+      "bundle_contents_status": "not_a_bundle",
+      "manufacturer_source_ids": [
+        "rpi-zero2"
+      ],
+      "catalog_evidence": {
+        "path": "../../raspberry-pi-spike/2026-09-07/catalog-normalized.json",
+        "sku_id": "6008",
+        "fields": [
+          "name",
+          "description_text"
+        ]
+      }
+    },
+    {
+      "sku_id": "4795",
+      "family": "pi400",
+      "variant_attributes": {
+        "ram_gb": 4
+      },
+      "offer_kind": "board",
+      "identity_status": "agent_checked_catalog_label_against_manufacturer_family",
+      "bundle_contents_status": "not_a_bundle",
+      "manufacturer_source_ids": [
+        "rpi-keyboards"
+      ],
+      "catalog_evidence": {
+        "path": "../../raspberry-pi-spike/2026-09-07/catalog-normalized.json",
+        "sku_id": "4795",
+        "fields": [
+          "name",
+          "description_text"
+        ]
+      }
+    },
+    {
+      "sku_id": "6111",
+      "family": "pi500",
+      "variant_attributes": {
+        "ram_gb": 8
+      },
+      "offer_kind": "board",
+      "identity_status": "agent_checked_catalog_label_against_manufacturer_family",
+      "bundle_contents_status": "not_a_bundle",
+      "manufacturer_source_ids": [
+        "rpi-keyboards"
+      ],
+      "catalog_evidence": {
+        "path": "../../raspberry-pi-spike/2026-09-07/catalog-normalized.json",
+        "sku_id": "6111",
+        "fields": [
+          "name",
+          "description_text"
+        ]
+      }
+    },
+    {
+      "sku_id": "6416",
+      "family": "pi500plus",
+      "variant_attributes": {
+        "ram_gb": 16,
+        "ssd_gb": 256
+      },
+      "offer_kind": "board",
+      "identity_status": "agent_checked_catalog_label_against_manufacturer_family",
+      "bundle_contents_status": "not_a_bundle",
+      "manufacturer_source_ids": [
+        "rpi-keyboards"
+      ],
+      "catalog_evidence": {
+        "path": "../../raspberry-pi-spike/2026-09-07/catalog-normalized.json",
+        "sku_id": "6416",
+        "fields": [
+          "name",
+          "description_text"
+        ]
+      }
+    },
+    {
+      "sku_id": "4782",
+      "family": "cm4",
+      "variant_attributes": {
+        "ram_gb": 1,
+        "emmc_gb": 0,
+        "wireless": false
+      },
+      "offer_kind": "board",
+      "identity_status": "agent_checked_catalog_label_against_manufacturer_family",
+      "bundle_contents_status": "not_a_bundle",
+      "manufacturer_source_ids": [
+        "rpi-cm4"
+      ],
+      "catalog_evidence": {
+        "path": "../../raspberry-pi-spike/2026-09-07/catalog-normalized.json",
+        "sku_id": "4782",
+        "fields": [
+          "name",
+          "description_text"
+        ]
+      }
+    },
+    {
+      "sku_id": "4791",
+      "family": "cm4",
+      "variant_attributes": {
+        "ram_gb": 2,
+        "emmc_gb": 16,
+        "wireless": true
+      },
+      "offer_kind": "board",
+      "identity_status": "agent_checked_catalog_label_against_manufacturer_family",
+      "bundle_contents_status": "not_a_bundle",
+      "manufacturer_source_ids": [
+        "rpi-cm4"
+      ],
+      "catalog_evidence": {
+        "path": "../../raspberry-pi-spike/2026-09-07/catalog-normalized.json",
+        "sku_id": "4791",
+        "fields": [
+          "name",
+          "description_text"
+        ]
+      }
+    },
+    {
+      "sku_id": "4790",
+      "family": "cm4",
+      "variant_attributes": {
+        "ram_gb": 2,
+        "emmc_gb": 8,
+        "wireless": true
+      },
+      "offer_kind": "board",
+      "identity_status": "agent_checked_catalog_label_against_manufacturer_family",
+      "bundle_contents_status": "not_a_bundle",
+      "manufacturer_source_ids": [
+        "rpi-cm4"
+      ],
+      "catalog_evidence": {
+        "path": "../../raspberry-pi-spike/2026-09-07/catalog-normalized.json",
+        "sku_id": "4790",
+        "fields": [
+          "name",
+          "description_text"
+        ]
+      }
+    },
+    {
+      "sku_id": "4982",
+      "family": "cm4",
+      "variant_attributes": {
+        "ram_gb": 4,
+        "emmc_gb": 32,
+        "wireless": true
+      },
+      "offer_kind": "board",
+      "identity_status": "agent_checked_catalog_label_against_manufacturer_family",
+      "bundle_contents_status": "not_a_bundle",
+      "manufacturer_source_ids": [
+        "rpi-cm4"
+      ],
+      "catalog_evidence": {
+        "path": "../../raspberry-pi-spike/2026-09-07/catalog-normalized.json",
+        "sku_id": "4982",
+        "fields": [
+          "name",
+          "description_text"
+        ]
+      }
+    },
+    {
+      "sku_id": "4864",
+      "family": "pico",
+      "variant_attributes": {
+        "headers": "unpopulated",
+        "wireless": false
+      },
+      "offer_kind": "board",
+      "identity_status": "agent_checked_catalog_label_against_manufacturer_family",
+      "bundle_contents_status": "not_a_bundle",
+      "manufacturer_source_ids": [
+        "rpi-pico"
+      ],
+      "catalog_evidence": {
+        "path": "../../raspberry-pi-spike/2026-09-07/catalog-normalized.json",
+        "sku_id": "4864",
+        "fields": [
+          "name",
+          "description_text"
+        ]
+      }
+    },
+    {
+      "sku_id": "4883",
+      "family": "pico",
+      "variant_attributes": {
+        "headers": "loose_unsoldered_in_package",
+        "wireless": false
+      },
+      "offer_kind": "board",
+      "identity_status": "agent_checked_catalog_label_against_manufacturer_family",
+      "bundle_contents_status": "not_a_bundle",
+      "manufacturer_source_ids": [
+        "rpi-pico"
+      ],
+      "catalog_evidence": {
+        "path": "../../raspberry-pi-spike/2026-09-07/catalog-normalized.json",
+        "sku_id": "4883",
+        "fields": [
+          "name",
+          "description_text"
+        ]
+      }
+    },
+    {
+      "sku_id": "5525",
+      "family": "pico",
+      "variant_attributes": {
+        "headers": "presoldered",
+        "wireless": false
+      },
+      "offer_kind": "board",
+      "identity_status": "agent_checked_catalog_label_against_manufacturer_family",
+      "bundle_contents_status": "not_a_bundle",
+      "manufacturer_source_ids": [
+        "rpi-pico"
+      ],
+      "catalog_evidence": {
+        "path": "../../raspberry-pi-spike/2026-09-07/catalog-normalized.json",
+        "sku_id": "5525",
+        "fields": [
+          "name",
+          "description_text"
+        ]
+      }
+    },
+    {
+      "sku_id": "5526",
+      "family": "picow",
+      "variant_attributes": {
+        "headers": "unpopulated",
+        "wireless": true
+      },
+      "offer_kind": "board",
+      "identity_status": "agent_checked_catalog_label_against_manufacturer_family",
+      "bundle_contents_status": "not_a_bundle",
+      "manufacturer_source_ids": [
+        "rpi-pico"
+      ],
+      "catalog_evidence": {
+        "path": "../../raspberry-pi-spike/2026-09-07/catalog-normalized.json",
+        "sku_id": "5526",
+        "fields": [
+          "name",
+          "description_text"
+        ]
+      }
+    },
+    {
+      "sku_id": "5544",
+      "family": "picow",
+      "variant_attributes": {
+        "headers": "presoldered",
+        "wireless": true
+      },
+      "offer_kind": "board",
+      "identity_status": "agent_checked_catalog_label_against_manufacturer_family",
+      "bundle_contents_status": "not_a_bundle",
+      "manufacturer_source_ids": [
+        "rpi-pico"
+      ],
+      "catalog_evidence": {
+        "path": "../../raspberry-pi-spike/2026-09-07/catalog-normalized.json",
+        "sku_id": "5544",
+        "fields": [
+          "name",
+          "description_text"
+        ]
+      }
+    },
+    {
+      "sku_id": "6006",
+      "family": "pico2",
+      "variant_attributes": {
+        "headers": "unpopulated",
+        "wireless": false
+      },
+      "offer_kind": "board",
+      "identity_status": "agent_checked_catalog_label_against_manufacturer_family",
+      "bundle_contents_status": "not_a_bundle",
+      "manufacturer_source_ids": [
+        "rpi-pico2"
+      ],
+      "catalog_evidence": {
+        "path": "../../raspberry-pi-spike/2026-09-07/catalog-normalized.json",
+        "sku_id": "6006",
+        "fields": [
+          "name",
+          "description_text"
+        ]
+      }
+    },
+    {
+      "sku_id": "6328",
+      "family": "pico2",
+      "variant_attributes": {
+        "headers": "presoldered",
+        "wireless": false
+      },
+      "offer_kind": "board",
+      "identity_status": "agent_checked_catalog_label_against_manufacturer_family",
+      "bundle_contents_status": "not_a_bundle",
+      "manufacturer_source_ids": [
+        "rpi-pico2"
+      ],
+      "catalog_evidence": {
+        "path": "../../raspberry-pi-spike/2026-09-07/catalog-normalized.json",
+        "sku_id": "6328",
+        "fields": [
+          "name",
+          "description_text"
+        ]
+      }
+    },
+    {
+      "sku_id": "6087",
+      "family": "pico2w",
+      "variant_attributes": {
+        "headers": "unpopulated",
+        "wireless": true
+      },
+      "offer_kind": "board",
+      "identity_status": "agent_checked_catalog_label_against_manufacturer_family",
+      "bundle_contents_status": "not_a_bundle",
+      "manufacturer_source_ids": [
+        "rpi-pico2"
+      ],
+      "catalog_evidence": {
+        "path": "../../raspberry-pi-spike/2026-09-07/catalog-normalized.json",
+        "sku_id": "6087",
+        "fields": [
+          "name",
+          "description_text"
+        ]
+      }
+    },
+    {
+      "sku_id": "6315",
+      "family": "pico2w",
+      "variant_attributes": {
+        "headers": "presoldered",
+        "wireless": true
+      },
+      "offer_kind": "board",
+      "identity_status": "agent_checked_catalog_label_against_manufacturer_family",
+      "bundle_contents_status": "not_a_bundle",
+      "manufacturer_source_ids": [
+        "rpi-pico2"
+      ],
+      "catalog_evidence": {
+        "path": "../../raspberry-pi-spike/2026-09-07/catalog-normalized.json",
+        "sku_id": "6315",
+        "fields": [
+          "name",
+          "description_text"
+        ]
+      }
+    },
+    {
+      "sku_id": "4709",
+      "family": "pi4",
+      "variant_attributes": {
+        "ram_gb": 2
+      },
+      "offer_kind": "bundle",
+      "identity_status": "agent_checked_catalog_label_against_manufacturer_family",
+      "bundle_contents_status": "primary_board_identified_full_contents_not_reconciled",
+      "manufacturer_source_ids": [
+        "rpi-pi4"
+      ],
+      "catalog_evidence": {
+        "path": "../../raspberry-pi-spike/2026-09-07/catalog-normalized.json",
+        "sku_id": "4709",
+        "fields": [
+          "name",
+          "description_text"
+        ]
+      }
+    },
+    {
+      "sku_id": "4724",
+      "family": "pi4",
+      "variant_attributes": {
+        "ram_gb": 8
+      },
+      "offer_kind": "bundle",
+      "identity_status": "agent_checked_catalog_label_against_manufacturer_family",
+      "bundle_contents_status": "primary_board_identified_full_contents_not_reconciled",
+      "manufacturer_source_ids": [
+        "rpi-pi4"
+      ],
+      "catalog_evidence": {
+        "path": "../../raspberry-pi-spike/2026-09-07/catalog-normalized.json",
+        "sku_id": "4724",
+        "fields": [
+          "name",
+          "description_text"
+        ]
+      }
+    },
+    {
+      "sku_id": "2733",
+      "family": "pi3b",
+      "variant_attributes": {},
+      "offer_kind": "bundle",
+      "identity_status": "tentative_pi3b_candidate_exact_model_unconfirmed",
+      "identity_note": "Snapshot title and description say Raspberry Pi 3 Computer without explicitly naming Model B. The pi3b family value is a candidate association only; confirm the exact board before using it as a purchase constraint or training label.",
+      "bundle_contents_status": "primary_board_identified_full_contents_not_reconciled",
+      "manufacturer_source_ids": [
+        "rpi-pi3b"
+      ],
+      "catalog_evidence": {
+        "path": "../../raspberry-pi-spike/2026-09-07/catalog-normalized.json",
+        "sku_id": "2733",
+        "fields": [
+          "name",
+          "description_text"
+        ]
+      }
+    },
+    {
+      "sku_id": "3192",
+      "family": "zerow",
+      "variant_attributes": {
+        "ram_mb": 512
+      },
+      "offer_kind": "bundle",
+      "identity_status": "agent_checked_catalog_label_against_manufacturer_family",
+      "bundle_contents_status": "primary_board_identified_full_contents_not_reconciled",
+      "manufacturer_source_ids": [
+        "rpi-zerow"
+      ],
+      "catalog_evidence": {
+        "path": "../../raspberry-pi-spike/2026-09-07/catalog-normalized.json",
+        "sku_id": "3192",
+        "fields": [
+          "name",
+          "description_text"
+        ]
+      }
+    },
+    {
+      "sku_id": "3409",
+      "family": "zerow",
+      "variant_attributes": {
+        "ram_mb": 512
+      },
+      "offer_kind": "bundle",
+      "identity_status": "agent_checked_catalog_label_against_manufacturer_family",
+      "bundle_contents_status": "primary_board_identified_full_contents_not_reconciled",
+      "manufacturer_source_ids": [
+        "rpi-zerow"
+      ],
+      "catalog_evidence": {
+        "path": "../../raspberry-pi-spike/2026-09-07/catalog-normalized.json",
+        "sku_id": "3409",
+        "fields": [
+          "name",
+          "description_text"
+        ]
+      }
+    },
+    {
+      "sku_id": "3410",
+      "family": "zerow",
+      "variant_attributes": {
+        "ram_mb": 512
+      },
+      "offer_kind": "bundle",
+      "identity_status": "agent_checked_catalog_label_against_manufacturer_family",
+      "bundle_contents_status": "primary_board_identified_full_contents_not_reconciled",
+      "manufacturer_source_ids": [
+        "rpi-zerow"
+      ],
+      "catalog_evidence": {
+        "path": "../../raspberry-pi-spike/2026-09-07/catalog-normalized.json",
+        "sku_id": "3410",
+        "fields": [
+          "name",
+          "description_text"
+        ]
+      }
+    },
+    {
+      "sku_id": "3414",
+      "family": "zerow",
+      "variant_attributes": {
+        "ram_mb": 512
+      },
+      "offer_kind": "bundle",
+      "identity_status": "agent_checked_catalog_label_against_manufacturer_family",
+      "bundle_contents_status": "primary_board_identified_full_contents_not_reconciled",
+      "manufacturer_source_ids": [
+        "rpi-zerow"
+      ],
+      "catalog_evidence": {
+        "path": "../../raspberry-pi-spike/2026-09-07/catalog-normalized.json",
+        "sku_id": "3414",
+        "fields": [
+          "name",
+          "description_text"
+        ]
+      }
+    },
+    {
+      "sku_id": "3415",
+      "family": "zerow",
+      "variant_attributes": {
+        "ram_mb": 512
+      },
+      "offer_kind": "bundle",
+      "identity_status": "agent_checked_catalog_label_against_manufacturer_family",
+      "bundle_contents_status": "primary_board_identified_full_contents_not_reconciled",
+      "manufacturer_source_ids": [
+        "rpi-zerow"
+      ],
+      "catalog_evidence": {
+        "path": "../../raspberry-pi-spike/2026-09-07/catalog-normalized.json",
+        "sku_id": "3415",
+        "fields": [
+          "name",
+          "description_text"
+        ]
+      }
+    },
+    {
+      "sku_id": "3411",
+      "family": "zerow",
+      "variant_attributes": {
+        "ram_mb": 512
+      },
+      "offer_kind": "bundle",
+      "identity_status": "agent_checked_catalog_label_against_manufacturer_family",
+      "bundle_contents_status": "primary_board_identified_full_contents_not_reconciled",
+      "manufacturer_source_ids": [
+        "rpi-zerow"
+      ],
+      "catalog_evidence": {
+        "path": "../../raspberry-pi-spike/2026-09-07/catalog-normalized.json",
+        "sku_id": "3411",
+        "fields": [
+          "name",
+          "description_text"
+        ]
+      }
+    },
+    {
+      "sku_id": "3412",
+      "family": "zerow",
+      "variant_attributes": {
+        "ram_mb": 512
+      },
+      "offer_kind": "bundle",
+      "identity_status": "agent_checked_catalog_label_against_manufacturer_family",
+      "bundle_contents_status": "primary_board_identified_full_contents_not_reconciled",
+      "manufacturer_source_ids": [
+        "rpi-zerow"
+      ],
+      "catalog_evidence": {
+        "path": "../../raspberry-pi-spike/2026-09-07/catalog-normalized.json",
+        "sku_id": "3412",
+        "fields": [
+          "name",
+          "description_text"
+        ]
+      }
+    },
+    {
+      "sku_id": "4796",
+      "family": "pi400",
+      "variant_attributes": {
+        "ram_gb": 4
+      },
+      "offer_kind": "bundle",
+      "identity_status": "agent_checked_catalog_label_against_manufacturer_family",
+      "bundle_contents_status": "primary_board_identified_full_contents_not_reconciled",
+      "manufacturer_source_ids": [
+        "rpi-keyboards"
+      ],
+      "catalog_evidence": {
+        "path": "../../raspberry-pi-spike/2026-09-07/catalog-normalized.json",
+        "sku_id": "4796",
+        "fields": [
+          "name",
+          "description_text"
+        ]
+      }
+    },
+    {
+      "sku_id": "6123",
+      "family": "pi500",
+      "variant_attributes": {
+        "ram_gb": 8
+      },
+      "offer_kind": "bundle",
+      "identity_status": "agent_checked_catalog_label_against_manufacturer_family",
+      "bundle_contents_status": "primary_board_identified_full_contents_not_reconciled",
+      "manufacturer_source_ids": [
+        "rpi-keyboards"
+      ],
+      "catalog_evidence": {
+        "path": "../../raspberry-pi-spike/2026-09-07/catalog-normalized.json",
+        "sku_id": "6123",
+        "fields": [
+          "name",
+          "description_text"
+        ]
+      }
+    },
+    {
+      "sku_id": "6439",
+      "family": "pi500plus",
+      "variant_attributes": {
+        "ram_gb": 16,
+        "ssd_gb": 256
+      },
+      "offer_kind": "bundle",
+      "identity_status": "agent_checked_catalog_label_against_manufacturer_family",
+      "bundle_contents_status": "primary_board_identified_full_contents_not_reconciled",
+      "manufacturer_source_ids": [
+        "rpi-keyboards"
+      ],
+      "catalog_evidence": {
+        "path": "../../raspberry-pi-spike/2026-09-07/catalog-normalized.json",
+        "sku_id": "6439",
+        "fields": [
+          "name",
+          "description_text"
+        ]
+      }
+    }
+  ]
+}

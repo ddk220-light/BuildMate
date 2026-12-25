@@ -1,0 +1,569 @@
+[
+  {
+    "product_id": "rf-cpu-1",
+    "title": "Ryzen 5 7600 (AM5, 65W)",
+    "url": "https://example.com/products/rf-cpu-1",
+    "vendor": "RigForge",
+    "currency": "USD",
+    "price_min": 199,
+    "price_max": 199,
+    "available": true,
+    "options": [],
+    "tags": [
+      "cpu",
+      "am5",
+      "gaming",
+      "budget"
+    ],
+    "image_url": null,
+    "description_text": "6-core AM5 gaming CPU, 65W TDP, includes basic low-profile cooler. Needs AM5 motherboard + DDR5 RAM."
+  },
+  {
+    "product_id": "rf-cpu-2",
+    "title": "Ryzen 7 7800X3D (AM5, 120W)",
+    "url": "https://example.com/products/rf-cpu-2",
+    "vendor": "RigForge",
+    "currency": "USD",
+    "price_min": 369,
+    "price_max": 369,
+    "available": true,
+    "options": [],
+    "tags": [
+      "cpu",
+      "am5",
+      "gaming",
+      "high-end"
+    ],
+    "image_url": null,
+    "description_text": "8-core AM5 3D V-Cache flagship gaming CPU, 120W TDP. Needs dedicated cooler + DDR5."
+  },
+  {
+    "product_id": "rf-cpu-3",
+    "title": "Ryzen 9 7900 (AM5, 65W)",
+    "url": "https://example.com/products/rf-cpu-3",
+    "vendor": "RigForge",
+    "currency": "USD",
+    "price_min": 389,
+    "price_max": 389,
+    "available": true,
+    "options": [],
+    "tags": [
+      "cpu",
+      "am5",
+      "workstation",
+      "quiet"
+    ],
+    "image_url": null,
+    "description_text": "12-core AM5 workstation CPU, efficient 65W TDP for quiet rendering/compiling."
+  },
+  {
+    "product_id": "rf-cpu-4",
+    "title": "Core i5-13400F (LGA1700, 65W)",
+    "url": "https://example.com/products/rf-cpu-4",
+    "vendor": "RigForge",
+    "currency": "USD",
+    "price_min": 159,
+    "price_max": 159,
+    "available": true,
+    "options": [],
+    "tags": [
+      "cpu",
+      "lga1700",
+      "budget",
+      "gaming"
+    ],
+    "image_url": null,
+    "description_text": "10-core LGA1700 budget gaming CPU (no integrated GPU). Needs LGA1700 board."
+  },
+  {
+    "product_id": "rf-cpu-5",
+    "title": "Core i7-14700K (LGA1700, 125W)",
+    "url": "https://example.com/products/rf-cpu-5",
+    "vendor": "RigForge",
+    "currency": "USD",
+    "price_min": 359,
+    "price_max": 359,
+    "available": true,
+    "options": [],
+    "tags": [
+      "cpu",
+      "lga1700",
+      "workstation",
+      "creator"
+    ],
+    "image_url": null,
+    "description_text": "20-core LGA1700 hybrid CPU for heavy video editing & gaming. Runs warm — pair with strong cooler."
+  },
+  {
+    "product_id": "rf-mb-1",
+    "title": "B650M Pro mATX (AM5, DDR5)",
+    "url": "https://example.com/products/rf-mb-1",
+    "vendor": "RigForge",
+    "currency": "USD",
+    "price_min": 129,
+    "price_max": 129,
+    "available": true,
+    "options": [],
+    "tags": [
+      "motherboard",
+      "am5",
+      "matx",
+      "ddr5"
+    ],
+    "image_url": null,
+    "description_text": "Compact mATX AM5 motherboard supporting DDR5 RAM and dual M.2 NVMe slots."
+  },
+  {
+    "product_id": "rf-mb-2",
+    "title": "B650 Tomahawk ATX (AM5, DDR5)",
+    "url": "https://example.com/products/rf-mb-2",
+    "vendor": "RigForge",
+    "currency": "USD",
+    "price_min": 189,
+    "price_max": 189,
+    "available": true,
+    "options": [],
+    "tags": [
+      "motherboard",
+      "am5",
+      "atx",
+      "ddr5"
+    ],
+    "image_url": null,
+    "description_text": "Full-size ATX AM5 motherboard with robust VRMs, Wi-Fi 6E and DDR5 support."
+  },
+  {
+    "product_id": "rf-mb-3",
+    "title": "B760M DS3H mATX (LGA1700, DDR4)",
+    "url": "https://example.com/products/rf-mb-3",
+    "vendor": "RigForge",
+    "currency": "USD",
+    "price_min": 99,
+    "price_max": 99,
+    "available": true,
+    "options": [],
+    "tags": [
+      "motherboard",
+      "lga1700",
+      "matx",
+      "ddr4"
+    ],
+    "image_url": null,
+    "description_text": "Budget mATX LGA1700 motherboard using affordable DDR4 RAM."
+  },
+  {
+    "product_id": "rf-mb-4",
+    "title": "Z790 Edge ATX (LGA1700, DDR5)",
+    "url": "https://example.com/products/rf-mb-4",
+    "vendor": "RigForge",
+    "currency": "USD",
+    "price_min": 229,
+    "price_max": 229,
+    "available": true,
+    "options": [],
+    "tags": [
+      "motherboard",
+      "lga1700",
+      "atx",
+      "ddr5"
+    ],
+    "image_url": null,
+    "description_text": "Full-size ATX LGA1700 board supporting DDR5 and overclocking."
+  },
+  {
+    "product_id": "rf-ram-1",
+    "title": "32GB DDR5-6000 CL30 (2x16GB)",
+    "url": "https://example.com/products/rf-ram-1",
+    "vendor": "RigForge",
+    "currency": "USD",
+    "price_min": 99,
+    "price_max": 99,
+    "available": true,
+    "options": [],
+    "tags": [
+      "ram",
+      "ddr5",
+      "32gb"
+    ],
+    "image_url": null,
+    "description_text": "Sweet-spot 32GB DDR5 dual-channel kit for AM5 and DDR5 LGA1700 boards."
+  },
+  {
+    "product_id": "rf-ram-2",
+    "title": "16GB DDR5-5200 (2x8GB)",
+    "url": "https://example.com/products/rf-ram-2",
+    "vendor": "RigForge",
+    "currency": "USD",
+    "price_min": 59,
+    "price_max": 59,
+    "available": true,
+    "options": [],
+    "tags": [
+      "ram",
+      "ddr5",
+      "16gb",
+      "budget"
+    ],
+    "image_url": null,
+    "description_text": "Entry 16GB DDR5 memory kit for tight budgets."
+  },
+  {
+    "product_id": "rf-ram-3",
+    "title": "32GB DDR4-3200 CL16 (2x16GB)",
+    "url": "https://example.com/products/rf-ram-3",
+    "vendor": "RigForge",
+    "currency": "USD",
+    "price_min": 59,
+    "price_max": 59,
+    "available": true,
+    "options": [],
+    "tags": [
+      "ram",
+      "ddr4",
+      "32gb",
+      "budget"
+    ],
+    "image_url": null,
+    "description_text": "Reliable 32GB DDR4 kit (incompatible with DDR5 boards)."
+  },
+  {
+    "product_id": "rf-ram-4",
+    "title": "64GB DDR5-5600 (2x32GB)",
+    "url": "https://example.com/products/rf-ram-4",
+    "vendor": "RigForge",
+    "currency": "USD",
+    "price_min": 189,
+    "price_max": 189,
+    "available": true,
+    "options": [],
+    "tags": [
+      "ram",
+      "ddr5",
+      "64gb",
+      "workstation"
+    ],
+    "image_url": null,
+    "description_text": "High-capacity 64GB DDR5 kit for VMs, Blender and 4K editing."
+  },
+  {
+    "product_id": "rf-gpu-1",
+    "title": "RX 7600 Dual 8GB (240mm, 165W)",
+    "url": "https://example.com/products/rf-gpu-1",
+    "vendor": "RigForge",
+    "currency": "USD",
+    "price_min": 259,
+    "price_max": 259,
+    "available": true,
+    "options": [],
+    "tags": [
+      "gpu",
+      "1080p",
+      "compact",
+      "240mm"
+    ],
+    "image_url": null,
+    "description_text": "Compact 240mm 1080p gaming GPU (165W TDP) fitting easily inside tight mATX cases."
+  },
+  {
+    "product_id": "rf-gpu-2",
+    "title": "RTX 4060 Ventus 8GB (199mm, 115W)",
+    "url": "https://example.com/products/rf-gpu-2",
+    "vendor": "RigForge",
+    "currency": "USD",
+    "price_min": 299,
+    "price_max": 299,
+    "available": true,
+    "options": [],
+    "tags": [
+      "gpu",
+      "1080p",
+      "compact",
+      "quiet",
+      "199mm"
+    ],
+    "image_url": null,
+    "description_text": "Ultra-compact 199mm GPU drawing only 115W — great for quiet or small mATX upgrades."
+  },
+  {
+    "product_id": "rf-gpu-3",
+    "title": "RTX 4070 Super Dual 12GB (267mm, 220W)",
+    "url": "https://example.com/products/rf-gpu-3",
+    "vendor": "RigForge",
+    "currency": "USD",
+    "price_min": 589,
+    "price_max": 589,
+    "available": true,
+    "options": [],
+    "tags": [
+      "gpu",
+      "1440p",
+      "compact",
+      "267mm"
+    ],
+    "image_url": null,
+    "description_text": "Compact dual-fan 267mm 1440p powerhouse (220W TDP). Fits cases with >=280mm clearance."
+  },
+  {
+    "product_id": "rf-gpu-4",
+    "title": "RX 7800 XT Triple 16GB (320mm, 263W)",
+    "url": "https://example.com/products/rf-gpu-4",
+    "vendor": "RigForge",
+    "currency": "USD",
+    "price_min": 479,
+    "price_max": 479,
+    "available": true,
+    "options": [],
+    "tags": [
+      "gpu",
+      "1440p",
+      "long",
+      "320mm"
+    ],
+    "image_url": null,
+    "description_text": "High-value 1440p/16GB GPU — long triple-fan 320mm shroud, 263W TDP. Won't fit 280mm cases!"
+  },
+  {
+    "product_id": "rf-gpu-5",
+    "title": "RTX 4080 Super Gaming 16GB (337mm, 320W)",
+    "url": "https://example.com/products/rf-gpu-5",
+    "vendor": "RigForge",
+    "currency": "USD",
+    "price_min": 999,
+    "price_max": 999,
+    "available": true,
+    "options": [],
+    "tags": [
+      "gpu",
+      "4k",
+      "workstation",
+      "337mm"
+    ],
+    "image_url": null,
+    "description_text": "Flagship 4K/AI GPU, 337mm triple-slot, 320W TDP. Needs large ATX case + 850W PSU."
+  },
+  {
+    "product_id": "rf-psu-1",
+    "title": "Bronze 550W PSU (Non-Modular)",
+    "url": "https://example.com/products/rf-psu-1",
+    "vendor": "RigForge",
+    "currency": "USD",
+    "price_min": 49,
+    "price_max": 49,
+    "available": true,
+    "options": [],
+    "tags": [
+      "psu",
+      "550w",
+      "budget"
+    ],
+    "image_url": null,
+    "description_text": "Basic 550W 80+ Bronze power supply suited only for low-power builds (<=165W GPU)."
+  },
+  {
+    "product_id": "rf-psu-2",
+    "title": "Gold 650W Modular PSU",
+    "url": "https://example.com/products/rf-psu-2",
+    "vendor": "RigForge",
+    "currency": "USD",
+    "price_min": 79,
+    "price_max": 79,
+    "available": true,
+    "options": [],
+    "tags": [
+      "psu",
+      "650w",
+      "modular"
+    ],
+    "image_url": null,
+    "description_text": "Quiet 650W 80+ Gold fully modular power supply."
+  },
+  {
+    "product_id": "rf-psu-3",
+    "title": "Gold 750W ATX 3.0 Modular PSU",
+    "url": "https://example.com/products/rf-psu-3",
+    "vendor": "RigForge",
+    "currency": "USD",
+    "price_min": 99,
+    "price_max": 99,
+    "available": true,
+    "options": [],
+    "tags": [
+      "psu",
+      "750w",
+      "quiet",
+      "atx3"
+    ],
+    "image_url": null,
+    "description_text": "Reliable 750W 80+ Gold ATX 3.0 PSU with zero-RPM quiet fan mode."
+  },
+  {
+    "product_id": "rf-psu-4",
+    "title": "Gold 850W ATX 3.0 Modular PSU",
+    "url": "https://example.com/products/rf-psu-4",
+    "vendor": "RigForge",
+    "currency": "USD",
+    "price_min": 129,
+    "price_max": 129,
+    "available": true,
+    "options": [],
+    "tags": [
+      "psu",
+      "850w",
+      "high-wattage"
+    ],
+    "image_url": null,
+    "description_text": "High-headroom 850W 80+ Gold PSU built for 260–320W flagship GPUs."
+  },
+  {
+    "product_id": "rf-case-1",
+    "title": "MiniCube mATX Case (280mm max GPU)",
+    "url": "https://example.com/products/rf-case-1",
+    "vendor": "RigForge",
+    "currency": "USD",
+    "price_min": 69,
+    "price_max": 69,
+    "available": true,
+    "options": [],
+    "tags": [
+      "case",
+      "matx",
+      "compact",
+      "280mm"
+    ],
+    "image_url": null,
+    "description_text": "Compact mesh mATX chassis. Fits mATX motherboards only; max GPU length 280mm."
+  },
+  {
+    "product_id": "rf-case-2",
+    "title": "AirFlow 4000 ATX Mid-Tower (360mm max GPU)",
+    "url": "https://example.com/products/rf-case-2",
+    "vendor": "RigForge",
+    "currency": "USD",
+    "price_min": 95,
+    "price_max": 95,
+    "available": true,
+    "options": [],
+    "tags": [
+      "case",
+      "atx",
+      "airflow",
+      "360mm"
+    ],
+    "image_url": null,
+    "description_text": "High-airflow ATX/mATX mid-tower fitting triple-fan GPUs up to 360mm."
+  },
+  {
+    "product_id": "rf-case-3",
+    "title": "SilenceBase ATX Case (380mm max GPU)",
+    "url": "https://example.com/products/rf-case-3",
+    "vendor": "RigForge",
+    "currency": "USD",
+    "price_min": 119,
+    "price_max": 119,
+    "available": true,
+    "options": [],
+    "tags": [
+      "case",
+      "atx",
+      "quiet",
+      "380mm"
+    ],
+    "image_url": null,
+    "description_text": "Sound-damped quiet workstation ATX case with room for GPUs up to 380mm."
+  },
+  {
+    "product_id": "rf-cool-1",
+    "title": "TowerAir 120 Single (150W, AM5/LGA1700)",
+    "url": "https://example.com/products/rf-cool-1",
+    "vendor": "RigForge",
+    "currency": "USD",
+    "price_min": 35,
+    "price_max": 35,
+    "available": true,
+    "options": [],
+    "tags": [
+      "cooler",
+      "air",
+      "budget",
+      "am5",
+      "lga1700"
+    ],
+    "image_url": null,
+    "description_text": "Quiet 120mm single-tower air cooler rated up to 150W TDP. Fits AM5 & LGA1700."
+  },
+  {
+    "product_id": "rf-cool-2",
+    "title": "SilentDual 120 Twin Tower (220W)",
+    "url": "https://example.com/products/rf-cool-2",
+    "vendor": "RigForge",
+    "currency": "USD",
+    "price_min": 59,
+    "price_max": 59,
+    "available": true,
+    "options": [],
+    "tags": [
+      "cooler",
+      "air",
+      "quiet",
+      "220w"
+    ],
+    "image_url": null,
+    "description_text": "Whisper-quiet dual-tower air cooler rated to 220W TDP — zero pump hum."
+  },
+  {
+    "product_id": "rf-cool-3",
+    "title": "HydroCool 240 AIO Liquid (250W)",
+    "url": "https://example.com/products/rf-cool-3",
+    "vendor": "RigForge",
+    "currency": "USD",
+    "price_min": 99,
+    "price_max": 99,
+    "available": true,
+    "options": [],
+    "tags": [
+      "cooler",
+      "aio",
+      "liquid",
+      "250w"
+    ],
+    "image_url": null,
+    "description_text": "240mm AIO liquid cooler for heavy sustained loads up to 250W."
+  },
+  {
+    "product_id": "rf-ssd-1",
+    "title": "NVMe 1TB Gen4 SSD",
+    "url": "https://example.com/products/rf-ssd-1",
+    "vendor": "RigForge",
+    "currency": "USD",
+    "price_min": 69,
+    "price_max": 69,
+    "available": true,
+    "options": [],
+    "tags": [
+      "ssd",
+      "nvme",
+      "1tb"
+    ],
+    "image_url": null,
+    "description_text": "Fast PCIe Gen4 1TB M.2 NVMe boot/game drive (5000 MB/s)."
+  },
+  {
+    "product_id": "rf-ssd-2",
+    "title": "NVMe 2TB Gen4 Pro SSD",
+    "url": "https://example.com/products/rf-ssd-2",
+    "vendor": "RigForge",
+    "currency": "USD",
+    "price_min": 129,
+    "price_max": 129,
+    "available": true,
+    "options": [],
+    "tags": [
+      "ssd",
+      "nvme",
+      "2tb",
+      "workstation"
+    ],
+    "image_url": null,
+    "description_text": "2TB high-endurance Gen4 NVMe SSD (7000 MB/s) for games and large video timelines."
+  }
+]

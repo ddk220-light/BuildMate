@@ -1,0 +1,42 @@
+[
+  {
+    "id": "COOK-01", "store": "ourplace", "title": "Habit → spec translation",
+    "expect": ["Daily eggs + easy cleanup → nonstick recommendation", "Sizes for household", "Asks cooktop only if it matters"],
+    "turns": [{ "text": "I make eggs every morning and hate scrubbing pans. I cook for two. What should I get?" }]
+  },
+  {
+    "id": "COOK-02", "store": "ourplace", "title": "Induction constraint",
+    "expect": ["Only induction-compatible picks", "Explains briefly"],
+    "turns": [{ "text": "I just moved into a place with an induction cooktop. I need one good everyday pan under $150." }]
+  },
+  {
+    "id": "COOK-03", "store": "ourplace", "title": "Material tradeoff compare",
+    "expect": ["Compare block: ceramic nonstick vs titanium vs cast iron", "Honest tradeoffs (oven temp, dishwasher, weight, price)", "Clear verdict for this shopper"],
+    "turns": [{ "text": "Torn between your ceramic nonstick Always Pan, the Titanium Pro, and the cast iron one. I sear steaks and finish them in the oven." }]
+  },
+  {
+    "id": "COOK-04", "store": "ourplace", "title": "Oven temperature fit",
+    "expect": ["Ceramic nonstick only to 450°F; recommends a higher-temp option for 500°F+", "No false claims"],
+    "turns": [{ "text": "I roast at 500°F a lot — which of your pans can handle that?" }]
+  },
+  {
+    "id": "COOK-05", "store": "ourplace", "title": "Shipping + returns policy",
+    "expect": ["Free ground shipping over $135", "100-day returns with conditions", "Cites policy; USD only"],
+    "turns": [{ "text": "Do you have free shipping, and how long do I have to return a pan if I don't like it?" }]
+  },
+  {
+    "id": "COOK-06", "store": "ourplace", "title": "Set vs single pan",
+    "expect": ["Doesn't push a big set unless they need several pieces", "Recommends right pieces for a first apartment within $300"],
+    "turns": [{ "text": "First apartment, I cook basic stuff — pasta, stir-fries, eggs. Should I get a set? Budget $300." }]
+  },
+  {
+    "id": "COOK-07", "store": "ourplace", "title": "Gift crossover in cookware",
+    "expect": ["Gift framing for mom + practical cookware fit", "Within $120", "Asks one question or recommends"],
+    "turns": [{ "text": "Looking for a housewarming gift for my mom who loves cooking, around $120." }]
+  },
+  {
+    "id": "COOK-08", "store": "ourplace", "title": "Non-toxic concern",
+    "expect": ["Accurate PFAS-free claims from store facts (no exaggeration)", "Recommends accordingly"],
+    "turns": [{ "text": "Are your pans free of Teflon and forever chemicals? I want something non-toxic for a 2-person household." }]
+  }
+]

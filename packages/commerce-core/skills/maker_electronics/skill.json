@@ -1,0 +1,35 @@
+{
+  "name": "maker_electronics",
+  "version": "1.0.0",
+  "description": "Helping makers, students and hobbyists buy electronics parts that actually work together for their project.",
+  "mode_weights": { "taste": 0.05, "tradeoff": 0.25, "compatibility": 0.7 },
+  "slots": [
+    { "name": "project", "type": "string", "description": "what they are building" },
+    { "name": "controller", "type": "string", "description": "board driving the project (e.g. Arduino Uno, Raspberry Pi Pico 2 W, ESP32)" },
+    { "name": "supply_voltage", "type": "number", "description": "supply/logic voltage in volts (e.g. 5 or 3.3)" },
+    { "name": "can_solder", "type": "boolean", "description": "whether they can solder" },
+    { "name": "skill_level", "type": "string", "description": "beginner | intermediate | advanced" }
+  ],
+  "tools": ["check_bom_compatibility"],
+  "blocks": ["say", "ask", "products", "kit", "compare", "answer"],
+  "verifiers": ["bom_criticals"],
+  "extract": [
+    { "name": "component_type", "type": "string", "description": "main component type", "enum": ["led", "resistor", "breadboard", "jumper_wire", "microcontroller", "single_board_computer", "led_strip", "led_matrix", "display", "sensor", "motor", "motor_driver", "power_supply", "battery", "cable", "connector", "kit", "tool", "enclosure", "book", "other"] },
+    { "name": "operating_voltage_v", "type": "number", "description": "supply voltage it runs on, if stated" },
+    { "name": "logic_voltage_v", "type": "number", "description": "logic/IO voltage for boards/modules, if stated" },
+    { "name": "led_size_mm", "type": "number", "description": "LED diameter in mm (3, 5, 10) for discrete LEDs" },
+    { "name": "color", "type": "string", "description": "LED/wire colour if relevant" },
+    { "name": "resistance_ohm", "type": "number", "description": "resistance in ohms for resistors" },
+    { "name": "wire_gender", "type": "string", "description": "jumper wire ends", "enum": ["M-M", "M-F", "F-F"] },
+    { "name": "header_gender", "type": "string", "description": "board header type", "enum": ["male_pins", "female_headers", "none"] },
+    { "name": "needs_soldering", "type": "boolean", "description": "requires soldering before use" },
+    { "name": "addressable", "type": "boolean", "description": "individually addressable LEDs (WS2812/NeoPixel/SK6812)" },
+    { "name": "interfaces", "type": "string[]", "description": "e.g. gpio, i2c, spi, usb, wifi, bluetooth, qwiic" },
+    { "name": "programming", "type": "string[]", "description": "e.g. micropython, circuitpython, arduino" },
+    { "name": "has_screen", "type": "boolean", "description": "includes a display" },
+    { "name": "has_sensors", "type": "boolean", "description": "includes onboard sensors" },
+    { "name": "beginner_friendly", "type": "boolean", "description": "usable by a beginner out of the box" },
+    { "name": "includes", "type": "string[]", "description": "what's in the box, briefly" }
+  ],
+  "adapter": "train/commerce/adapters/maker_electronics_v1/lora_final"
+}

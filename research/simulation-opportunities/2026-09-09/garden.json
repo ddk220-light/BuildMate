@@ -1,0 +1,553 @@
+{
+  "domain": "garden",
+  "summary": "Recommend testing greenhouse bench layout purchasing first, followed by nursery irrigation-window/controller planning and installer pressure/flow zoning. These are operational B2B opportunities, not merely business-funded consumer shopping widgets. Exactly ten proposals; twelve opened primary/first-party sources. Scores are analyst judgments, not demand evidence. No willingness-to-pay interviews or simulations were conducted.",
+  "sources": [
+    {
+      "id": "G-S01",
+      "title": "EPANET",
+      "publisher": "US Environmental Protection Agency",
+      "url": "https://www.epa.gov/water-research/epanet",
+      "published_or_updated": "2025-09-15",
+      "accessed": "2026-09-09",
+      "claim_supported": "Public-domain hydraulic engine; pressure, flow, tanks, pumps, emitters, friction and minor losses.",
+      "access_notes": "Opened official page; no installation or engine run. Public-domain status explicit."
+    },
+    {
+      "id": "G-S02",
+      "title": "Dripline specifications",
+      "publisher": "Rain Bird",
+      "url": "https://www.rainbird.com/professionals/specifier/dripline",
+      "published_or_updated": null,
+      "accessed": "2026-09-09",
+      "claim_supported": "Product-specific pressure ranges, emitter flows, spacing, coil sizes, dimensions and filtration.",
+      "access_notes": "Opened full product listing. Some unit transcriptions conflict (e.g. PCD spacing); select exact SKU and confirm datasheet. No catalog reuse license established."
+    },
+    {
+      "id": "G-S03",
+      "title": "Design Tools",
+      "publisher": "Rain Bird",
+      "url": "https://www.rainbird.com/designtools",
+      "published_or_updated": null,
+      "accessed": "2026-09-09",
+      "claim_supported": "Existing design service, drip selection and point-source emitter calculators; vendor-supported product selection.",
+      "access_notes": "Opened official page. Linked calculator internals not tested; commercial reuse rights not established."
+    },
+    {
+      "id": "G-S04",
+      "title": "The Firm Yield of Rainwater Harvesting in Texas",
+      "publisher": "Texas State University, Meadows Center",
+      "url": "https://www.meadowscenter.txst.edu/research/water-conservation/rainwater-firm-yield.html",
+      "published_or_updated": null,
+      "accessed": "2026-09-09",
+      "claim_supported": "RAINFAL compares catchment, storage and daily demand over historical rainfall; original spreadsheet tools and independently maintained web implementation.",
+      "access_notes": "Opened current project page; reports dated September 2025 and July 2026 linked. Texas data cannot stand in for California. Spreadsheet reuse license not established."
+    },
+    {
+      "id": "G-S05",
+      "title": "ESP-LXD Controller Manual",
+      "publisher": "Rain Bird",
+      "url": "https://www.rainbird.com/sites/default/files/media/documents/2018-02/man_ESP-LXD.pdf",
+      "published_or_updated": null,
+      "accessed": "2026-09-09",
+      "claim_supported": "Water windows, cycle/soak, concurrent stations and flow management are concrete controller constraints; schedules can overrun.",
+      "access_notes": "Opened and read relevant manual text, printed pages 52, 56-58. URL folder is not a verified publication date. No live device access."
+    },
+    {
+      "id": "G-S06",
+      "title": "Soil & Mulch Calculator",
+      "publisher": "gardenUP",
+      "url": "https://www.gardenup.com/tools/soil-mulch-calculator",
+      "published_or_updated": null,
+      "accessed": "2026-09-09",
+      "claim_supported": "Existing calculator combines area, existing/target depth and product bag volume into quantity to buy.",
+      "access_notes": "Opened first-party tool page; displayed product specification and bag result. No pricing API or reuse permission verified."
+    },
+    {
+      "id": "G-S07",
+      "title": "Increasing Production Space in Greenhouses",
+      "publisher": "UMass Extension",
+      "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/increasing-production-space-in-greenhouses",
+      "published_or_updated": null,
+      "accessed": "2026-09-09",
+      "claim_supported": "Fixed, peninsular, movable bench and tray arrangements trade access and handling against usable space.",
+      "access_notes": "Opened official article after initial fetch error. Historical illustrative wages/prices deliberately excluded. No code compliance or commercial reuse license established."
+    },
+    {
+      "id": "G-S08",
+      "title": "Ventilation for Greenhouses",
+      "publisher": "UMass Extension",
+      "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/ventilation-for-greenhouses",
+      "published_or_updated": null,
+      "accessed": "2026-09-09",
+      "claim_supported": "Nominal fan-volume sizing, louver area and layout constraints; seasonal rates and outside conditions matter.",
+      "access_notes": "Opened and read fan sizing/location sections. Rule-of-thumb design guidance is not a temperature or CFD validation."
+    },
+    {
+      "id": "G-S09",
+      "title": "Manual for Virtual Grower 3.0",
+      "publisher": "USDA Agricultural Research Service",
+      "url": "https://www.ars.usda.gov/ARSUserFiles/50820500/software/309/Manual%20for%20Virtual%20Grower%203_0.pdf",
+      "published_or_updated": "2011 (version-era; document date not separately verified)",
+      "accessed": "2026-09-09",
+      "claim_supported": "Existing greenhouse heating/cost simulator; area-times-U-times-temperature heat loss; user fuels/materials; stated curtain-model limitations.",
+      "access_notes": "Opened 47-page manual and relevant appendices. Dated benchmark, not evidence of modern platform support or a code redistribution license."
+    },
+    {
+      "id": "G-S10",
+      "title": "General Solar Position Calculations",
+      "publisher": "NOAA Global Monitoring Laboratory",
+      "url": "https://www.gml.noaa.gov/grad/solcalc/solareqns.PDF",
+      "published_or_updated": null,
+      "accessed": "2026-09-09",
+      "claim_supported": "Documented equations for solar declination, equation of time, solar zenith and azimuth.",
+      "access_notes": "Opened two-page official equations PDF; proposed independent implementation, not a hosted API dependency."
+    },
+    {
+      "id": "G-S11",
+      "title": "Solar Calculation Details",
+      "publisher": "NOAA Global Monitoring Laboratory",
+      "url": "https://www.gml.noaa.gov/grad/solcalc/calcdetails.html",
+      "published_or_updated": null,
+      "accessed": "2026-09-09",
+      "claim_supported": "Solar calculator limitations, atmospheric variation and notice that calculator is no longer maintained.",
+      "access_notes": "Opened official page. Equations/reference access is verified; no promise of hosted-service support or commercial reuse terms."
+    },
+    {
+      "id": "G-S12",
+      "title": "SunGro Soil to Pots Conversion Tables",
+      "publisher": "Elfe Plastik / McConkey Grower Products; data attributed to Sun Gro",
+      "url": "https://mcconkeyco.com/blogs/container-resource/7981527-sungro-soil-to-pots-conversion-tables",
+      "published_or_updated": "2013-05-28",
+      "accessed": "2026-09-09",
+      "claim_supported": "Supplier pot/bag/bale conversion precedent; conversions depend on container manufacturer and handling.",
+      "access_notes": "Opened live first-party supplier page. Dated guide, not current SKU truth; manufacturer 2021 PDF initially indexed but returned 404 on refetch, so not relied upon. Table republication rights unknown."
+    }
+  ],
+  "ideas": [
+    {
+      "id": "GARDEN-01",
+      "title": "Installer pipe-and-zone purchase comparison",
+      "goal": "Choose pipe size and zone splits that meet specified outlet pressure before quoting a small landscape installation.",
+      "buyer": "Irrigation installer or landscape contractor estimator.",
+      "payer": "Contractor owner / estimating budget; distributor embedding is a separate unvalidated channel.",
+      "buying_trigger": "New bid, long lateral, added beds, or an underperforming installation.",
+      "setup_burden": "Medium-high: measured pressure under flow, route lengths, elevations and exact pipe IDs; a static gauge reading alone is insufficient.",
+      "inputs": [
+        "Annotated site sketch or job notes",
+        "Measured supply pressure/flow points",
+        "Pipe internal diameters, lengths and fittings",
+        "Outlet specifications and target minimum pressure",
+        "Valve/pipe quotes"
+      ],
+      "engine": "EPANET steady-state hydraulic runs using Darcy-Weisbach or Hazen-Williams, minor losses, elevation and product-specific outlet curves; enumerate proposed pipe sizes and zone assignments. Fixed-demand emitters only inside verified pressure-compensation range.",
+      "visual": "Animate active zones on a pipe map; color outlet pressure and show how splitting a zone changes the limiting endpoint, run time and quoted BOM.",
+      "decision_changed": "Buy larger mainline, add valve/zone, or retain the existing configuration; avoid treating inadequate source flow as a pump-only problem.",
+      "agent_role": "Turn installer shorthand, supplier sheets and a homeowner goal into nodes, links, units and constraints in one editable scenario; ask only for missing consequential measurements.",
+      "uncertainty": "Supply conditions and unmeasured restrictions dominate error; no transient surge, installation certification, water-quality prediction or plant response.",
+      "data_access": "EPA explicitly permits public-domain EPANET copying/distribution. Customer measurements and quoted prices are practical inputs; manufacturer catalog redistribution rights and SKU consistency still need confirmation.",
+      "competition": "EPANET already visualizes hydraulics; Rain Bird provides design services and calculators. Faster preparation and intelligible alternative bids are hypotheses, not proven whitespace.",
+      "mvp": "One source and a small tree-shaped ornamental drip system; compare two pipe sizes and two zone splits.",
+      "validation": "Reproduce one installed system's measured endpoint pressures/flows and compare an expert's quote decision before and after seeing alternatives.",
+      "source_ids": [
+        "G-S01",
+        "G-S02",
+        "G-S03"
+      ],
+      "scores": {
+        "decision_value": 5,
+        "fidelity": 4,
+        "data": 4,
+        "visual": 5,
+        "scope": 3,
+        "commercial": 4,
+        "trust": 4
+      },
+      "gate": "conditional",
+      "gate_reason": "Proceed with measured supply and exact components; missing pressure-under-flow data prevents a credible purchase verdict.",
+      "confidence": "medium",
+      "weighted_score": 85,
+      "operational_type": "direct B2B"
+    },
+    {
+      "id": "GARDEN-02",
+      "title": "Dripline roll, emitter and fittings order planner",
+      "goal": "Convert an approved planting-bed layout into a fitting-compatible, low-waste order.",
+      "buyer": "Landscape installer or hands-on gardener.",
+      "payer": "Contractor purchasing budget; garden retailer widget payer is speculative.",
+      "buying_trigger": "Ordering irrigation materials for several beds.",
+      "setup_burden": "Low-medium: bed dimensions, chosen emitter/row spacing, exact approved product family and stock on hand.",
+      "inputs": [
+        "Pasted installation tutorial",
+        "Bed polygons and feed points",
+        "User-selected row/emitter spacing",
+        "Exact coil lengths and fitting compatibility",
+        "Stock and supplier quote"
+      ],
+      "engine": "Generate parallel rows clipped to bed polygons; count emitters with explicit start/end offsets, sum nominal flow, apply SKU length/pressure constraints, then integer cutting-stock allocation of runs to coils plus graph-degree fitting counts.",
+      "visual": "Drag feed direction or row spacing and watch lines re-route, rolls get cut, offcuts accumulate and missing fittings appear.",
+      "decision_changed": "Which coil lengths, emission rates, fittings and regulator/filter kit to order, with price and waste shown.",
+      "agent_role": "Extract tutorial steps and catalog units into row rules, component dependencies and order quantities; preserve horticultural spacing as a user-approved input.",
+      "uncertainty": "Layout coverage is not wetting-front, soil moisture or plant sufficiency. Do not infer compatibility from nominal diameter or use nominal emitter flow below its rated pressure.",
+      "data_access": "Rain Bird publishes concrete SKU specifications. User quotes avoid a price feed; a curated licensed catalog is future work, and contradictory unit entries require confirmation.",
+      "competition": "Rain Bird's drip product selection and point-source emitter tools already address parts selection. Multi-bed cut plans and a shared conversational scenario are the proposed distinction.",
+      "mvp": "Three rectangular beds, one manufacturer family, two coil lengths and one approved spacing.",
+      "validation": "Compare the generated shopping list and offcuts with a completed installer takeoff.",
+      "source_ids": [
+        "G-S02",
+        "G-S03"
+      ],
+      "scores": {
+        "decision_value": 4,
+        "fidelity": 5,
+        "data": 4,
+        "visual": 4,
+        "scope": 4,
+        "commercial": 3,
+        "trust": 4
+      },
+      "gate": "pass",
+      "gate_reason": "Strong bounded quantity model once geometry and product choices are supplied.",
+      "confidence": "high",
+      "weighted_score": 82,
+      "operational_type": "mixed direct B2B and consumer"
+    },
+    {
+      "id": "GARDEN-03",
+      "title": "Ornamental irrigation tank autonomy and refill planning",
+      "goal": "Choose rainwater storage capacity against an explicit irrigation demand and rainfall trace.",
+      "buyer": "Small ornamental nursery owner, rainwater installer or gardener.",
+      "payer": "Nursery capital budget or homeowner; installer may pay for quoting use.",
+      "buying_trigger": "Buying a tank or comparing an additional tank against scheduled supplemental supply.",
+      "setup_burden": "Medium: usable tank volume, roof area, initial inventory, collection-loss assumption and measured daily irrigation demand; a local rainfall CSV is needed for historical replay.",
+      "inputs": [
+        "Roof/tank quote and dimensions",
+        "Daily rainfall trace or stated dry spell",
+        "Measured irrigation withdrawals",
+        "Collection efficiency and initial fill",
+        "Supplemental refill schedule/cost"
+      ],
+      "engine": "Daily mass balance with captured inflow, explicit inflow-before-withdrawal convention, capacity clipping, overflow and unmet withdrawals; report minimum storage and deficit days per fixed trace.",
+      "visual": "Animate roof inflow, tank level, overflow and garden withdrawals; scrub dry days and compare tank footprints alongside deficit timelines.",
+      "decision_changed": "Whether a larger tank meaningfully reduces supplemental-water demand in the tested conditions.",
+      "agent_role": "Turn 'cover the nursery for this dry spell' and tank brochures into demand, capacity, dimensions and an inspectable weather scenario.",
+      "uncertainty": "Historical replay is not future drought reliability. Demand is supplied, not biologically predicted; no potable-water, structural or permit determination.",
+      "data_access": "RAINFAL provides public Texas spreadsheet precedent; licensing for embedded reuse is unverified. California needs customer/local traces, not Texas data; independent mass balance avoids code reuse.",
+      "competition": "RAINFAL already offers historical design comparisons and a linked independently maintained web application. A nursery demand profile and quote/footprint workflow are the proposed niche.",
+      "mvp": "One roof, one ornamental irrigation profile and three quoted tank capacities over a supplied trace.",
+      "validation": "Reconcile every day's inventory against a hand calculation and a logged barrel/tank drawdown.",
+      "source_ids": [
+        "G-S04"
+      ],
+      "scores": {
+        "decision_value": 4,
+        "fidelity": 5,
+        "data": 4,
+        "visual": 5,
+        "scope": 4,
+        "commercial": 2,
+        "trust": 4
+      },
+      "gate": "conditional",
+      "gate_reason": "Credible as scenario arithmetic; local trace quality and weak demonstrated software payer limit first-market confidence.",
+      "confidence": "medium",
+      "weighted_score": 83,
+      "operational_type": "mixed direct B2B and consumer"
+    },
+    {
+      "id": "GARDEN-04",
+      "title": "Nursery watering-window and controller capacity planner",
+      "goal": "Fit approved irrigation cycles within the available operating window before adding controller or supply capacity.",
+      "buyer": "Small nursery operations manager or landscape maintenance lead.",
+      "payer": "Nursery owner / irrigation operations budget.",
+      "buying_trigger": "Adding a growing block, shorter available hours, or recurring unfinished programs.",
+      "setup_burden": "Medium: station runtimes, cycle/soak rules, measured station flow, allowed hours and controller concurrency; no full digital twin required.",
+      "inputs": [
+        "Text watering schedule or controller notes",
+        "Approved runtimes and soak intervals",
+        "Zone flow and shared supply limit",
+        "Allowed hours and manual watering reservations",
+        "Candidate controller concurrency and quote"
+      ],
+      "engine": "Deterministic discrete-event scheduling with fixed cycle durations, soak release times, supply-flow capacity, station concurrency and precedence; enumerate small schedule alternatives and show unfinished cycles. User priorities break ties.",
+      "visual": "Play a Gantt timeline with active zone map and flow-capacity ribbon; drag a time window or add a zone and see the spillover.",
+      "decision_changed": "Reschedule existing zones, purchase more capable control, or investigate supply expansion; distinguish a scheduling bottleneck from insufficient total water capacity.",
+      "agent_role": "Translate conflicting handwritten programs and equipment manuals into typed station jobs and controller constraints, shared by chat and direct timeline edits.",
+      "uncertainty": "Approved watering dose remains an input. A generic schedule must not claim exact proprietary controller behavior or predict infiltration, runoff elimination, growth or water savings.",
+      "data_access": "Customer logs are modest inputs; Rain Bird manual documents actual window/concurrency/cycle constraints. No controller API required, no remote control, and manual redistribution rights are unverified.",
+      "competition": "ESP-LXD already has water windows, Cycle+Soak, SimulStations and flow management. The hypothesis is valuable pre-purchase explanation and planning for simpler systems.",
+      "mvp": "One nursery block, up to twelve stations, a fixed daily window and two controller-capability scenarios.",
+      "validation": "Replay one completed irrigation day against controller timestamps and ask the operator to identify why an added block does or does not fit.",
+      "source_ids": [
+        "G-S05",
+        "G-S01"
+      ],
+      "scores": {
+        "decision_value": 5,
+        "fidelity": 5,
+        "data": 4,
+        "visual": 4,
+        "scope": 4,
+        "commercial": 4,
+        "trust": 4
+      },
+      "gate": "pass",
+      "gate_reason": "High decision value with existing customer data if framed as a schedule planner rather than autonomous agronomy.",
+      "confidence": "medium",
+      "weighted_score": 88,
+      "operational_type": "direct B2B"
+    },
+    {
+      "id": "GARDEN-05",
+      "title": "Landscape mulch order and staging comparison",
+      "goal": "Choose bagged versus bulk mulch and delivery splits for a multi-bed installation.",
+      "buyer": "Landscape crew estimator or property gardener.",
+      "payer": "Landscape contractor job budget or homeowner.",
+      "buying_trigger": "Quoting and ordering a seasonal mulch job.",
+      "setup_burden": "Low: measured areas, chosen depth, current depth, supplier prices/minimums and a staging footprint.",
+      "inputs": [
+        "Walkthrough notes and bed sketch",
+        "Measured bed areas and desired additional depth",
+        "Bag sizes and bulk delivery increments",
+        "Delivered quotes, minimum orders and existing stock",
+        "Staging capacity"
+      ],
+      "engine": "Polygon area times added depth; convert units and round bag or bulk order increments; enumerate order mixes under staging limits and quoted delivery fees. Any settling allowance is user-set.",
+      "visual": "Extrude the added mulch volume on each bed; allocate bags or bulk piles across delivery stages and show uncovered area and leftovers.",
+      "decision_changed": "Bagged versus bulk purchase, order amount, delivery count and whether excess material can be staged.",
+      "agent_role": "Turn 'top these beds up before Friday' and mixed-unit supplier quotes into a common volume/cost scenario, separating existing depth from depth to add.",
+      "uncertainty": "Does not choose agronomic depth or predict weeds/moisture; irregular ground and compaction remain measurement assumptions.",
+      "data_access": "Customer measurements and quotes are enough; product photos/copy and gardenUP code are not reused, and retailer feed rights remain unverified.",
+      "competition": "gardenUP already shows product-specific bag quantities from area/depth. Multi-bed staging and competing delivered quotes must add enough value to justify use.",
+      "mvp": "One job with four beds, two supplier quotes and a maximum staging volume.",
+      "validation": "Reconcile the selected order with a manual quantity takeoff and actual unopened bags left after the job.",
+      "source_ids": [
+        "G-S06"
+      ],
+      "scores": {
+        "decision_value": 3,
+        "fidelity": 5,
+        "data": 5,
+        "visual": 3,
+        "scope": 5,
+        "commercial": 2,
+        "trust": 5
+      },
+      "gate": "pass",
+      "gate_reason": "Easy, trustworthy prototype but likely a feature within contractor quoting rather than a standalone business.",
+      "confidence": "high",
+      "weighted_score": 80,
+      "operational_type": "mixed direct B2B and consumer"
+    },
+    {
+      "id": "GARDEN-06",
+      "title": "Greenhouse fixed-versus-rolling bench purchase planner",
+      "goal": "Choose a bench system that fits the actual greenhouse and expected handling/access workflow.",
+      "buyer": "Small nursery owner or greenhouse production manager.",
+      "payer": "Owner / greenhouse equipment capital budget.",
+      "buying_trigger": "Retrofitting a bay or comparing bench-system quotes before expansion.",
+      "setup_burden": "Medium: measured bay, doors/posts, cart dimensions, bench specifications, container spacing and required access; no crop model needed.",
+      "inputs": [
+        "Rough bay sketch and access requirements",
+        "Measured obstructions and clearances",
+        "Fixed/rolling bench quotes and travel limits",
+        "User-chosen pot/tray spacing",
+        "Cart dimensions and handling route"
+      ],
+      "engine": "Constrained 2D rectangle packing and collision detection; calculate usable bench area and container positions; simulate permitted lateral bench motion and route reachability in each access state.",
+      "visual": "Switch fixed/peninsular/rolling layouts, slide an aisle open and move a cart along accessible routes; display container slots gained and inaccessible areas.",
+      "decision_changed": "Whether rolling benches buy usable capacity without defeating the operator's access requirements, and which dimensions to order.",
+      "agent_role": "Convert 'fit these trays but keep this door and cart route usable' plus vendor dimensions into placements, exclusion zones and access-state constraints.",
+      "uncertainty": "Container slots are not saleable output or biological spacing recommendations. User/qualified designer supplies required aisle and load constraints; tool does not certify structure, egress or accessibility.",
+      "data_access": "Customer dimensions and quotes are realistic. UMass describes arrangements and tradeoffs; do not reuse diagrams or old illustrative costs without permission. No paid CAD/API dependency needed for MVP.",
+      "competition": "UMass layout guidance and vendor-designed bench/tray systems are established substitutes; no specialist conversational competitor verified in this bounded pass.",
+      "mvp": "One rectangular greenhouse bay, one cart, two fixed layouts and one specified rolling-bench system.",
+      "validation": "Tape out the chosen layout and simulate accessing every bench before purchase; compare layout preparation and the chosen quote with the grower's original plan.",
+      "source_ids": [
+        "G-S07"
+      ],
+      "scores": {
+        "decision_value": 5,
+        "fidelity": 5,
+        "data": 4,
+        "visual": 5,
+        "scope": 4,
+        "commercial": 3,
+        "trust": 4
+      },
+      "gate": "pass",
+      "gate_reason": "Best visual/physical decision fit with affordable input collection; software willingness to pay remains unproven.",
+      "confidence": "medium",
+      "weighted_score": 89,
+      "operational_type": "direct B2B"
+    },
+    {
+      "id": "GARDEN-07",
+      "title": "Greenhouse fan-and-inlet package capacity comparison",
+      "goal": "Compare fan/inlet packages against a declared nominal ventilation target.",
+      "buyer": "Small greenhouse grower or greenhouse equipment installer.",
+      "payer": "Greenhouse owner / equipment budget.",
+      "buying_trigger": "Summer-operation expansion or replacing undersized ventilation equipment.",
+      "setup_burden": "Medium-high: geometry is easy; verified fan curves at expected pressure and inlet free area require supplier documents.",
+      "inputs": [
+        "Greenhouse dimensions and operating season",
+        "Declared air-exchange target",
+        "Fan curves, watts and quote",
+        "Louver free area and pressure loss",
+        "Placement and available wall openings"
+      ],
+      "engine": "Nominal required airflow equals reference volume times exchange rate; interpolate verified fan curves at stated operating pressure, sum parallel fan capacity only under an explicit equal-pressure assumption, and compare inlet area/pressure constraints.",
+      "visual": "Animate labeled schematic air paths and stage fans on/off; capacity bars show the pressure-dependent margin and louver bottleneck. No simulated thermal plume.",
+      "decision_changed": "Buy one or several fans, enlarge inlet area, or request a different package.",
+      "agent_role": "Turn a ventilation guide and competing quotes into comparable volume, airflow, pressure and power fields with a single set of target assumptions.",
+      "uncertainty": "Nominal air exchange cannot guarantee indoor temperature or plant comfort. Wind, leakage, insect screens and installation affect operating point; no CFD or electrical design.",
+      "data_access": "UMass supplies sizing guidance; customer supplier curves need permission for embedding. No verified current fan-catalog API. Missing curves prevent performance comparison.",
+      "competition": "UMass sizing rules and supplier ventilation-system design already support this choice. The opportunity is exposing mismatched specifications across quotes.",
+      "mvp": "One small bay, two fan packages and two inlet sizes at one declared static-pressure scenario.",
+      "validation": "Compare calculated operating airflow with a supplier-engineered selection and a measured installed airflow.",
+      "source_ids": [
+        "G-S08"
+      ],
+      "scores": {
+        "decision_value": 4,
+        "fidelity": 3,
+        "data": 3,
+        "visual": 3,
+        "scope": 4,
+        "commercial": 3,
+        "trust": 3
+      },
+      "gate": "conditional",
+      "gate_reason": "Useful specification comparator only with curves and explicit pressure assumptions; temperature prediction is outside scope.",
+      "confidence": "medium",
+      "weighted_score": 66,
+      "operational_type": "direct B2B"
+    },
+    {
+      "id": "GARDEN-08",
+      "title": "Greenhouse covering retrofit and heating-load comparison",
+      "goal": "Compare covering materials before a greenhouse re-covering purchase using explicit cold-weather scenarios.",
+      "buyer": "Small greenhouse operator.",
+      "payer": "Owner / maintenance and energy budget.",
+      "buying_trigger": "Film replacement or quote for double covering versus existing material.",
+      "setup_burden": "Medium-high: surface geometry and quotes are easy; actual U-values, leakage and heater efficiency are less certain.",
+      "inputs": [
+        "Bay shape and covering quotes",
+        "Supplier U-values and projected service period",
+        "User-set indoor/outdoor temperature trace",
+        "Measured or assumed infiltration",
+        "Fuel price and heater efficiency"
+      ],
+      "engine": "Nighttime steady-state heat loss Q=sum(U*A*deltaT)+rho*cp*infiltration_volume_rate*deltaT; integrate a specified time trace and divide by stated efficiency/fuel heat content for cost. Independent limited model benchmarked to USDA documentation.",
+      "visual": "Change covering sections on a greenhouse schematic and watch heat-loss contributions and scenario fuel cost change over a cold-night timeline.",
+      "decision_changed": "Whether the modeled fuel-cost difference is large enough to influence the covering quote choice.",
+      "agent_role": "Extract mixed-unit material sheets and past energy-bill notes into geometry, U-values, efficiency and price assumptions; show which uncertainty reverses the choice.",
+      "uncertainty": "No crop viability, growth, annual savings guarantee, payback forecast or heater installation sizing. Solar gain, latent effects, thermal storage and unknown leakage limit accuracy.",
+      "data_access": "USDA manual documents equations and an existing simulator; no reusable source-code license established. Use current user/supplier material values, not old defaults as catalog truth.",
+      "competition": "USDA Virtual Grower already models greenhouse materials and heating costs with charts. Simplified quote intake is a narrow differentiation hypothesis.",
+      "mvp": "Compare two film quotes over one supplied cold-night temperature trace with low/base/high leakage assumptions.",
+      "validation": "Compare both calculations with the USDA documented example and meter a comparable night before trusting monetary differences.",
+      "source_ids": [
+        "G-S09"
+      ],
+      "scores": {
+        "decision_value": 4,
+        "fidelity": 3,
+        "data": 3,
+        "visual": 4,
+        "scope": 3,
+        "commercial": 3,
+        "trust": 3
+      },
+      "gate": "conditional",
+      "gate_reason": "Potentially consequential but uncertain thermal inputs and an existing simulator make this a later candidate.",
+      "confidence": "medium",
+      "weighted_score": 67,
+      "operational_type": "direct B2B"
+    },
+    {
+      "id": "GARDEN-09",
+      "title": "Garden shade-screen placement and seasonal footprint planner",
+      "goal": "Choose shade-screen dimensions and placement to cover specified beds at specified times.",
+      "buyer": "Garden designer, nursery operator or gardener.",
+      "payer": "Landscape design job budget, nursery capital budget or homeowner.",
+      "buying_trigger": "Ordering shade cloth/screen or relocating benches under an existing structure.",
+      "setup_burden": "Medium-high: latitude, true-north orientation, dimensions and heights of beds/screens/major obstructions must be measured.",
+      "inputs": [
+        "Goal such as shade this bench after 2 pm",
+        "Site latitude and date/time range",
+        "North orientation and obstruction geometry",
+        "Screen dimensions, height and manufacturer shade rating",
+        "Candidate screen quotes"
+      ],
+      "engine": "Documented NOAA solar-position equations plus deterministic ray-plane intersection and polygon shadow union; aggregate direct-sun visibility across specified time steps. Shade rating is a product label, not a crop-light model.",
+      "visual": "Scrub a seasonal sun path and animate projected shade polygons over beds; move the screen and show the portion/time of target area covered.",
+      "decision_changed": "Which screen size/position or bench relocation achieves the specified geometric shade goal.",
+      "agent_role": "Convert informal timing goals, sketches and product dimensions into a coordinate system, time interval and target-area constraints.",
+      "uncertainty": "No plant growth, temperature, diffuse-light/PAR/DLI, fabric aging, wind-load or structural prediction. Nearby trees cannot be modeled as known future shapes.",
+      "data_access": "NOAA publishes equations; calculator maintenance has stopped. Implement and validate equations locally; no aerial-image license or hosted API assumed.",
+      "competition": "NOAA already provides solar geometry calculations; this proposal adds garden-specific footprint/quote comparison. Commercial garden-shade competitor coverage remains incomplete.",
+      "mvp": "One rectangular screen, three rectangular beds and a measured wall; compare two dates and one afternoon interval.",
+      "validation": "Compare predicted shadow edges with measured photographs at known dates/times and surveyed reference dimensions.",
+      "source_ids": [
+        "G-S10",
+        "G-S11"
+      ],
+      "scores": {
+        "decision_value": 3,
+        "fidelity": 4,
+        "data": 4,
+        "visual": 5,
+        "scope": 3,
+        "commercial": 2,
+        "trust": 3
+      },
+      "gate": "conditional",
+      "gate_reason": "Visually strong but geometry collection is onerous and buyers may confuse shade with plant performance.",
+      "confidence": "medium",
+      "weighted_score": 71,
+      "operational_type": "mixed direct B2B and consumer"
+    },
+    {
+      "id": "GARDEN-10",
+      "title": "Nursery potting-batch media and container order planner",
+      "goal": "Choose bags/bales and container orders for a scheduled potting batch without over-ordering.",
+      "buyer": "Nursery propagation/potting lead.",
+      "payer": "Owner / growing-supplies purchasing budget.",
+      "buying_trigger": "Receiving liners or changing container size before a potting run.",
+      "setup_burden": "Low-medium: planned counts, actual container fill measurement or a small calibrated trial, inventory and supplier pack quantities.",
+      "inputs": [
+        "Pasted potting plan and supplier quote",
+        "Counts by container SKU",
+        "Measured media used per filled container",
+        "Bale expansion/fill calibration",
+        "On-hand stock, packs/pallets and delivery dates"
+      ],
+      "engine": "Sum count times calibrated fill volume; calculate package integer quantities and inventory consumption over a fixed job sequence; enumerate feasible bag/bale/pack orders under quoted minimums and storage constraints.",
+      "visual": "Animate batches consuming media and empty pots; show which batch runs short and the leftover pallet/bale footprint as order quantities change.",
+      "decision_changed": "Bagged versus compressed-bale order, container pack count and whether deliveries must be split before the potting run.",
+      "agent_role": "Normalize potting shorthand, trade container names and mixed package units into typed batch, container and inventory records; surface nominal versus measured fill-volume ambiguity.",
+      "uncertainty": "Package compression and operator filling affect conversion; no substrate suitability, nutrient recommendation or growth prediction. Supplier table values are starting references only.",
+      "data_access": "McConkey republishes Sun Gro conversion guidance and explicitly notes handling/manufacturer variation. It is dated; direct customer trial and current quote are preferable. No table redistribution permission established.",
+      "competition": "Supplier soil-to-pots charts already solve simple quantities. Sequenced shortages, changing container mixes and purchase-pack constraints are the proposed addition.",
+      "mvp": "One potting day, three container SKUs, one media formulation and two package formats.",
+      "validation": "Measure media consumption for a small trial batch, then compare predicted requirement and leftovers with a full day's inventory.",
+      "source_ids": [
+        "G-S12"
+      ],
+      "scores": {
+        "decision_value": 4,
+        "fidelity": 5,
+        "data": 4,
+        "visual": 3,
+        "scope": 5,
+        "commercial": 3,
+        "trust": 5
+      },
+      "gate": "pass",
+      "gate_reason": "Reliable operational arithmetic with low setup burden after fill calibration, but visual advantage and standalone payer are weaker.",
+      "confidence": "high",
+      "weighted_score": 83,
+      "operational_type": "direct B2B"
+    }
+  ]
+}

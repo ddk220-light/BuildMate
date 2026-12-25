@@ -1,0 +1,506 @@
+{
+  "id": "phones",
+  "title": "Phones: quote-based ownership and fit simulator",
+  "summary": "Conditional go for a small U.S. phone ownership-cost, storage and compatibility spike using verified regional specifications and manually supplied dated offers. Automating a comprehensive live catalog remains gated by Best Buy credentials, eBay approvals, reuse rights and customer-specific carrier terms. Research checked 2026-09-10; no accounts, authenticated API calls, purchases or bulk collection.",
+  "catalog_routes": [
+    {
+      "name": "Best Buy Products and Buying Options",
+      "url": "https://bestbuyapis.github.io/api-documentation/",
+      "access": "Public documentation; API requires a developer key. User has no usable key.",
+      "fields": [
+        "SKU",
+        "UPC",
+        "modelNumber",
+        "product variations",
+        "technical details",
+        "availability",
+        "priceUpdateDate",
+        "contract pricing",
+        "open-box condition"
+      ],
+      "limitations": "Field population and full phone/promotion coverage untested. Checkout restrictions may conceal final prices. Terms allow caching for at most 72 hours for display response and require attribution; persistent content reuse needs appropriate rights.",
+      "status": "conditional_key_missing"
+    },
+    {
+      "name": "eBay Browse listings",
+      "url": "https://developer.ebay.com/api-docs/buy/api-browse.html",
+      "access": "Developer credentials and application OAuth token; sandbox availability differs from partner production approval/contracts.",
+      "fields": [
+        "item ID",
+        "GTIN/category/aspects",
+        "price",
+        "condition",
+        "shipping",
+        "seller",
+        "returns",
+        "availability"
+      ],
+      "limitations": "Seller listings require exact-variant verification; not a complete manufacturer catalog. Default Browse quotas documented separately. License prohibits training algorithms/ML on eBay Content. No approved key or live retrieval demonstrated.",
+      "status": "conditional_credentials_and_approval"
+    },
+    {
+      "name": "OEM reference catalog: Apple, Google, Samsung",
+      "url": "https://support.apple.com/en-us/108044",
+      "access": "Public specifications/comparators; Samsung dated MSRP PDF downloadable.",
+      "fields": [
+        "regional model identifier",
+        "storage",
+        "SIM/network features",
+        "support policy",
+        "manufacturer part number",
+        "UPC",
+        "reference MSRP"
+      ],
+      "limitations": "No public retail feed or bulk reuse permission established. OEM marketing names cannot identify regional SKU alone. Samsung price sheet is not current consumer checkout pricing; Apple capture contained price placeholders.",
+      "status": "manual_seed_ready_automation_unverified"
+    },
+    {
+      "name": "Carrier offer and commitment record",
+      "url": "https://www.verizon.com/support/device-payment-faqs/",
+      "access": "Public policy pages plus user-provided dated quote and eligibility confirmation.",
+      "fields": [
+        "device price",
+        "installments",
+        "monthly credits",
+        "required plan",
+        "trade-in allocation",
+        "fees",
+        "exit rules",
+        "eligibility"
+      ],
+      "limitations": "Actual account/line/IMEI eligibility not known; no universal open quote API established. Confirm each promotion independently.",
+      "status": "manual_quote_required"
+    },
+    {
+      "name": "EPREL EU smartphone enrichment",
+      "url": "https://eprel.ec.europa.eu/screen/requestpublicapikey",
+      "access": "Individual product fiche successfully opened without credentials. API search requires separately issued key; official indexed request requires signed/sealed declaration.",
+      "fields": [
+        "model identifier",
+        "registration ID",
+        "market dates",
+        "endurance",
+        "battery cycles",
+        "repairability",
+        "durability",
+        "repair links"
+      ],
+      "limitations": "Direct request page was a JavaScript shell. No key, endpoint test or bulk coverage verified. API terms permit comparison services subject to attribution, freshness and other conditions. EU data cannot be assigned to U.S. variant without evidence.",
+      "status": "public_fiche_verified_api_conditional"
+    },
+    {
+      "name": "Measured camera evidence",
+      "url": "https://www.dxomark.com/dxomark-smartphone-camera-protocol-v6/",
+      "access": "Public methodology and linked published results; no licensed bulk dataset or public API verified.",
+      "fields": [
+        "protocol version",
+        "tested device",
+        "measured camera attributes",
+        "test conditions"
+      ],
+      "limitations": "Use matched protocol/results only after rights and coverage checks. Specifications do not produce photo quality or image predictions.",
+      "status": "deferred_from_spike"
+    }
+  ],
+  "reference_examples": [
+    {
+      "name": "Apple iPhone comparison",
+      "url": "https://www.apple.com/iphone/compare/",
+      "usable_for": "Compare technical dimensions and identify an existing buying workflow.",
+      "limits": "Captured prices were unresolved tokens; no reliable offer feed or reproduction license inferred."
+    },
+    {
+      "name": "Google Pixel comparator",
+      "url": "https://store.google.com/magazine/compare_pixel?hl=en-US",
+      "usable_for": "Structured side-by-side attributes and feature-qualified comparisons.",
+      "limits": "OEM scope only; capabilities do not establish measured comparative performance."
+    },
+    {
+      "name": "Samsung Galaxy comparator",
+      "url": "https://www.samsung.com/us/smartphones/galaxy-s26/compare/",
+      "usable_for": "Attribute comparison with explicit storage and testing footnotes.",
+      "limits": "Availability varies by carrier/region; marketing endurance tests differ from individual use."
+    },
+    {
+      "name": "Best Buy API request examples",
+      "url": "https://bestbuyapis.github.io/api-documentation/",
+      "usable_for": "Field selection, filtering, pagination and sample integration shape.",
+      "limits": "Documented examples only; no key-backed execution in this research."
+    },
+    {
+      "name": "eBay phone search examples",
+      "url": "https://developer.ebay.com/api-docs/buy/api-browse.html",
+      "usable_for": "Phone/category filtering followed by item-detail retrieval and refresh.",
+      "limits": "Listing results do not prove universal SKU coverage; API compatibility methods concern vehicles, not phone activation."
+    },
+    {
+      "name": "EPREL FP5 completed product fiche",
+      "url": "https://eprel.ec.europa.eu/fiches/smartphonestablets20231669/Fiche_2378858_EN.pdf",
+      "usable_for": "Example structured record with registration, market dates and repair information.",
+      "limits": "One EU model; public record can persist after market end. Not a recommended U.S. offer."
+    },
+    {
+      "name": "Carrier credit workflows",
+      "url": "https://www.t-mobile.com/support/new-to-tmobile/promotional-cards-credits-and-rebates",
+      "usable_for": "Translate exact quote's credit timing and trade-in rules into a schedule.",
+      "limits": "FAQ cannot determine whether an individual qualifies."
+    }
+  ],
+  "rag_resources": [
+    {
+      "name": "OEM identification and specification pages",
+      "url": "https://support.google.com/pixelphone/answer/7158570?hl=en",
+      "structure": "Model/region/topic chunks with source sections, retrieval date and applicable support-clock start.",
+      "reuse_notes": "Brief attributed evidence first; unrestricted scraping, redistribution and training rights not established."
+    },
+    {
+      "name": "Retail API references",
+      "url": "https://bestbuyapis.github.io/api-documentation/",
+      "structure": "Endpoint/field/pagination examples separated from volatile product content.",
+      "reuse_notes": "Documentation aids integration; API licensing and retention apply separately to fetched content."
+    },
+    {
+      "name": "Carrier policy evidence",
+      "url": "https://www.verizon.com/support/device-payment-faqs/",
+      "structure": "Policy clauses linked to dated quote, plan, promotion ID and effective/retrieval dates.",
+      "reuse_notes": "Summarize and cite. Store user-authorized quote inputs separately from public page text."
+    },
+    {
+      "name": "EPREL data and schema",
+      "url": "https://ec.europa.eu/assets/move-ener/eprel/EPREL%20Public/Public%20API%20Term%20and%20Conditions/API_TERMS_AND_CONDITIONS_EN.pdf",
+      "structure": "Registration-keyed structured parameters plus exact fiche/model mapping and source attribution.",
+      "reuse_notes": "API permits value-added comparison tools; maintain attribution and freshness. No raw-data resale; access still requires key."
+    },
+    {
+      "name": "Camera protocol",
+      "url": "https://www.dxomark.com/dxomark-smartphone-camera-protocol-v6/",
+      "structure": "Test-version and method metadata, with individual licensed results if later obtained.",
+      "reuse_notes": "Methodology can explain evidence limits; score dataset reuse not verified. No training."
+    }
+  ],
+  "scenarios": [
+    {
+      "opener": "Is the free carrier phone cheaper than buying unlocked?",
+      "inputs": {
+        "illustrative_not_current_offer": true,
+        "unlocked_device": 720,
+        "existing_plan_monthly": 30,
+        "financed_device": 720,
+        "carrier_plan_monthly": 55,
+        "credit_monthly": 20,
+        "credit_months": 36,
+        "taxes_fees": "Equal and excluded only for illustration; use supplied checkout amounts in real case.",
+        "trade_in": "None in illustration; actual quote required.",
+        "horizons_months": [
+          12,
+          24,
+          36
+        ],
+        "exit_month": "Editable"
+      },
+      "visual": "Cumulative spend and monthly credit/remaining-balance timeline; break-even service premium.",
+      "decision": "At 36 months, unlocked costs $1,800 and carrier costs $1,980: buy unlocked and save $180. Full credits offset at most $20/month additional service cost before other charges.",
+      "limits": "No live quote or eligibility established. Early exit settles remaining device principal and forfeits credits according to actual agreement."
+    },
+    {
+      "opener": "Which storage size should I buy for six months travelling?",
+      "inputs": {
+        "illustrative_not_current_offer": true,
+        "current_retained_gb": 180,
+        "measured_weekly_growth_gb": 4,
+        "weeks": 26,
+        "reserve_gb": 20,
+        "usable_capacity_gb": [
+          230,
+          470
+        ],
+        "nominal_variants_gb": [
+          256,
+          512
+        ],
+        "additional_inputs": [
+          "exact prices",
+          "offload options",
+          "cloud cost",
+          "SIM/roaming confirmation"
+        ]
+      },
+      "visual": "Storage fill versus usable capacity, plus storage premium/offload cost.",
+      "decision": "304 GB required including reserve: buy the eligible 512 GB variant if no offloading is allowed.",
+      "limits": "Usable capacities and growth are example inputs to confirm. Cloud quota is not local disk; no camera-quality inference."
+    },
+    {
+      "opener": "Can a refurbished phone cover my next four years?",
+      "inputs": {
+        "illustrative_not_current_offer": true,
+        "required_supported_months": 48,
+        "refurbished": {
+          "price": 420,
+          "remaining_support_months": 30
+        },
+        "new": {
+          "price": 650,
+          "remaining_support_months": 60
+        },
+        "additional_inputs": [
+          "exact regional model",
+          "carrier confirmation",
+          "battery health",
+          "replacement quote",
+          "condition",
+          "return terms",
+          "warranty"
+        ]
+      },
+      "visual": "Cost comparison with support cutoff and optional repair event.",
+      "decision": "Buy the $650 new candidate when 48 supported months is a hard requirement; the cheaper candidate fails that requirement.",
+      "limits": "Support clocks require verified vendor dates. Future repair incidence, resale and battery deterioration remain explicit assumptions; no EU-to-U.S. transfer without matching evidence."
+    }
+  ],
+  "spike": {
+    "scope": "Six exact U.S. variants, two storage tiers, four manual offers and one carrier-credit schedule; one reviewable ownership/fit screen.",
+    "inputs": [
+      "LLM-proposed editable typed requirements",
+      "verified model/region IDs",
+      "dated quotes with terms and expiry",
+      "confirmed eligibility or unknown",
+      "usable storage and measured growth",
+      "retention horizon and exit month",
+      "existing plan baseline",
+      "taxes/fees from quote",
+      "optional repair/resale scenarios"
+    ],
+    "engine": "Versioned deterministic monthly cashflow: upfront + paid installments + settled balance on exit + service + taxes/fees/accessories/subscriptions - credits actually earned - separately identified proceeds. Avoid principal/trade-in double counting. Compute full and baseline-incremental spend, break-even premium/exit point, storage fill and explicit eligibility constraints.",
+    "validation": "Hand-check the three illustrative cases and reconcile the actual carrier schedule. Confirm identical versioned inputs reproduce totals. Unknown compatibility remains unknown. No live model training or measured-performance prediction.",
+    "first_blocker": "A complete current quote with plan, credit, trade-in and eligibility conditions. Best Buy key is the first retailer automation gate; eBay production approval and EPREL key/mapping are independent."
+  },
+  "readiness": {
+    "catalog": "conditional",
+    "simulation": "ready",
+    "rag": "conditional",
+    "overall": "conditional",
+    "reason": "Manual exact-quote simulation is feasible now. Public specs and example records do not establish a licensed complete live-offer catalog; performance evidence and customer eligibility remain separate."
+  },
+  "sources": [
+    {
+      "id": "P01",
+      "title": "Best Buy APIs",
+      "publisher": "Best Buy",
+      "url": "https://developers.bestbuy.com/apis",
+      "accessed": "2026-09-10",
+      "status": "opened_public",
+      "claim_supported": "Retail catalog and availability route.",
+      "access_notes": "Catalog descriptions read; no authenticated response or coverage test."
+    },
+    {
+      "id": "P02",
+      "title": "Best Buy Developer API Documentation",
+      "publisher": "Best Buy",
+      "url": "https://bestbuyapis.github.io/api-documentation/",
+      "accessed": "2026-09-10",
+      "status": "opened_public",
+      "claim_supported": "Product identifiers, contract fields, pagination and sample queries.",
+      "access_notes": "Documentation read; placeholders require user's unavailable API key."
+    },
+    {
+      "id": "P03",
+      "title": "Terms and Conditions",
+      "publisher": "Best Buy",
+      "url": "https://developer.bestbuy.com/legal",
+      "accessed": "2026-09-10",
+      "status": "opened_public",
+      "claim_supported": "API key, attribution and 72-hour cache restriction.",
+      "access_notes": "Current served agreement dated 2021-02-23; not permission for permanent corpus."
+    },
+    {
+      "id": "P04",
+      "title": "Browse API",
+      "publisher": "eBay",
+      "url": "https://developer.ebay.com/api-docs/buy/api-browse.html",
+      "accessed": "2026-09-10",
+      "status": "opened_public",
+      "claim_supported": "Listing search, details, refresh and worked examples.",
+      "access_notes": "Reference only; no sandbox or live listing call."
+    },
+    {
+      "id": "P05",
+      "title": "Browse API overview",
+      "publisher": "eBay",
+      "url": "https://www.developer.ebay.com/develop/api/buy/browse_api",
+      "accessed": "2026-09-10",
+      "status": "opened_public",
+      "claim_supported": "Application token using client-credentials grant.",
+      "access_notes": "Developer credentials not obtained."
+    },
+    {
+      "id": "P06",
+      "title": "Buy APIs Requirements",
+      "publisher": "eBay",
+      "url": "https://developer.ebay.com/api-docs/buy/buy-requirements.html",
+      "accessed": "2026-09-10",
+      "status": "opened_public",
+      "claim_supported": "Sandbox versus partner production approval and contracts.",
+      "access_notes": "Production approval expressly not guaranteed; no application submitted."
+    },
+    {
+      "id": "P07",
+      "title": "API Call Limits",
+      "publisher": "eBay",
+      "url": "https://developer.ebay.com/develop/get-started/api-call-limits",
+      "accessed": "2026-09-10",
+      "status": "opened_public",
+      "claim_supported": "Browse default quotas and additional Buy API license.",
+      "access_notes": "Current table read; no quota entitlement established for this user."
+    },
+    {
+      "id": "P08",
+      "title": "API License Agreement",
+      "publisher": "eBay",
+      "url": "https://developer.ebay.com/join/api-license-agreement",
+      "accessed": "2026-09-10",
+      "status": "opened_public",
+      "claim_supported": "Restrictions on content reuse and ML training.",
+      "access_notes": "Current served agreement read; no redistribution or training authorization inferred."
+    },
+    {
+      "id": "P09",
+      "title": "Compare iPhone models",
+      "publisher": "Apple",
+      "url": "https://www.apple.com/iphone/compare/",
+      "accessed": "2026-09-10",
+      "status": "opened_public_partial",
+      "claim_supported": "Reference comparison interface; price extraction limitation.",
+      "access_notes": "Specs readable; captured page includes unresolved price template tokens."
+    },
+    {
+      "id": "P10",
+      "title": "Identify your iPhone model",
+      "publisher": "Apple",
+      "url": "https://support.apple.com/en-us/108044",
+      "accessed": "2026-09-10",
+      "status": "opened_public",
+      "claim_supported": "Regional model identifiers and capacities.",
+      "access_notes": "Directly confirms iPhone 17 A3258 versus A3520; not offer inventory."
+    },
+    {
+      "id": "P11",
+      "title": "Pixel phone hardware tech specs",
+      "publisher": "Google",
+      "url": "https://support.google.com/pixelphone/answer/7158570?hl=en",
+      "accessed": "2026-09-10",
+      "status": "opened_public",
+      "claim_supported": "Regional specifications and update-duration footnotes.",
+      "access_notes": "Structured model tables; support clocks require model-specific start date."
+    },
+    {
+      "id": "P12",
+      "title": "Compare Google Pixel 11 Phones: Specs, Cameras, & Screens",
+      "publisher": "Google",
+      "url": "https://store.google.com/magazine/compare_pixel?hl=en-US",
+      "accessed": "2026-09-10",
+      "status": "opened_public",
+      "claim_supported": "OEM comparator and technical feature tables.",
+      "access_notes": "Public reference; no catalog export/API license established."
+    },
+    {
+      "id": "P13",
+      "title": "Samsung HHP MSRP Price List - Effective March 2026",
+      "publisher": "Samsung",
+      "url": "https://image-us.samsung.com/SamsungUS/business/solutions/industries/government/msrp-price-sheets/04072026/Samsung_HHP_MSRP_Price_File_%28March_2026%29.pdf",
+      "accessed": "2026-09-10",
+      "status": "opened_public_pdf",
+      "claim_supported": "Downloadable manufacturer part numbers, UPCs, storage and MSRP.",
+      "access_notes": "Two-page business/government-hosted sheet; dated MSRP, not current consumer offer."
+    },
+    {
+      "id": "P14",
+      "title": "Compare Samsung Galaxy S26+ vs Galaxy S25+",
+      "publisher": "Samsung",
+      "url": "https://www.samsung.com/us/smartphones/galaxy-s26/compare/",
+      "accessed": "2026-09-10",
+      "status": "opened_public",
+      "claim_supported": "Comparator, storage and battery-test qualifications.",
+      "access_notes": "Consumer reference; no open catalog API demonstrated."
+    },
+    {
+      "id": "P15",
+      "title": "Device payment agreement FAQs",
+      "publisher": "Verizon",
+      "url": "https://www.verizon.com/support/device-payment-faqs/",
+      "accessed": "2026-09-10",
+      "status": "opened_public",
+      "claim_supported": "36 installments; payoff stops promotional credits.",
+      "access_notes": "Current policy read; customer-specific agreement must supply final terms."
+    },
+    {
+      "id": "P16",
+      "title": "Promotional cards, credits, and rebates",
+      "publisher": "T-Mobile",
+      "url": "https://www.t-mobile.com/support/new-to-tmobile/promotional-cards-credits-and-rebates",
+      "accessed": "2026-09-10",
+      "status": "opened_public",
+      "claim_supported": "Credit eligibility, cancellation and trade-in allocation.",
+      "access_notes": "Current FAQ read; no customer eligibility or offer approved."
+    },
+    {
+      "id": "P17",
+      "title": "Bring your own mobile device (BYOD) FAQs",
+      "publisher": "Verizon",
+      "url": "https://www.verizon.com/support/bring-your-own-device-faqs/",
+      "accessed": "2026-09-10",
+      "status": "opened_public",
+      "claim_supported": "Unlocked compatible device and IMEI requirements.",
+      "access_notes": "Public instructions only; no IMEI submitted."
+    },
+    {
+      "id": "P18",
+      "title": "Smartphones and tablets",
+      "publisher": "European Commission",
+      "url": "https://energy-efficient-products.ec.europa.eu/product-list/smartphones-and-tablets_en",
+      "accessed": "2026-09-10",
+      "status": "opened_public",
+      "claim_supported": "EU labeling scope and standardized endurance/repairability fields.",
+      "access_notes": "Rules applying from 2025-06-20; supplier-declared regulated tests, not U.S. catalog."
+    },
+    {
+      "id": "P19",
+      "title": "EPREL Public API key request",
+      "publisher": "European Commission",
+      "url": "https://eprel.ec.europa.eu/screen/requestpublicapikey",
+      "accessed": "2026-09-10",
+      "status": "search_index_only_js_shell",
+      "claim_supported": "Key required; signed/sealed declaration application.",
+      "access_notes": "Official search index readable; direct open returned empty JavaScript shell; form not submitted."
+    },
+    {
+      "id": "P20",
+      "title": "EPREL API Terms and Conditions",
+      "publisher": "European Commission",
+      "url": "https://ec.europa.eu/assets/move-ener/eprel/EPREL%20Public/Public%20API%20Term%20and%20Conditions/API_TERMS_AND_CONDITIONS_EN.pdf",
+      "accessed": "2026-09-10",
+      "status": "opened_public_pdf",
+      "claim_supported": "Comparison-tool reuse, attribution and data freshness conditions.",
+      "access_notes": "Six-page terms effective 2024-06-03; API key supplied separately."
+    },
+    {
+      "id": "P21",
+      "title": "Product Information Sheet: Fairphone 5 5G, FP5",
+      "publisher": "European Commission / Fairphone",
+      "url": "https://eprel.ec.europa.eu/fiches/smartphonestablets20231669/Fiche_2378858_EN.pdf",
+      "accessed": "2026-09-10",
+      "status": "opened_public_pdf",
+      "claim_supported": "Public fiche with model, endurance, repair and market-date fields.",
+      "access_notes": "Two-page fiche opened without key; registration 2378858, EU market end 2026-02-09."
+    },
+    {
+      "id": "P22",
+      "title": "DXOMARK launches smartphone camera protocol v6",
+      "publisher": "DXOMARK",
+      "url": "https://www.dxomark.com/dxomark-smartphone-camera-protocol-v6/",
+      "accessed": "2026-09-10",
+      "status": "opened_public",
+      "claim_supported": "Measured camera comparisons require identified test protocol.",
+      "access_notes": "Methodology read; no licensed score dataset or API verified."
+    }
+  ]
+}

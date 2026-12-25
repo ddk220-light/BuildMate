@@ -1,0 +1,370 @@
+[
+  {
+    "name": "openrouter",
+    "url": "https://openrouter.ai/api/v1/models?offset=0&limit=5",
+    "accessed": "2026-09-10T22:19:12.369864+00:00",
+    "status": 200,
+    "rows_received": 5,
+    "total_count": 437,
+    "next_page": "/api/v1/models?offset=5&limit=5",
+    "sample_rows": [
+      {
+        "id": "inclusionai/ling-3.0-flash-vl:free",
+        "name": "inclusionAI: Ling 3.0 Flash VL (free)",
+        "context_length": 262144,
+        "architecture": {
+          "modality": "text+image+video->text",
+          "input_modalities": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output_modalities": [
+            "text"
+          ],
+          "tokenizer": "Other",
+          "instruct_type": null
+        },
+        "pricing": {
+          "prompt": "0",
+          "completion": "0"
+        },
+        "supported_parameters": [
+          "frequency_penalty",
+          "include_reasoning",
+          "logprobs",
+          "max_tokens",
+          "presence_penalty",
+          "reasoning",
+          "repetition_penalty",
+          "seed",
+          "stop",
+          "temperature",
+          "tool_choice",
+          "tools",
+          "top_k",
+          "top_logprobs",
+          "top_p"
+        ],
+        "expiration_date": null
+      },
+      {
+        "id": "deepseek/deepseek-v4.1-flash",
+        "name": "DeepSeek: DeepSeek V4.1 Flash",
+        "context_length": 1048576,
+        "architecture": {
+          "modality": "text+image->text",
+          "input_modalities": [
+            "text",
+            "image"
+          ],
+          "output_modalities": [
+            "text"
+          ],
+          "tokenizer": "DeepSeek",
+          "instruct_type": null
+        },
+        "pricing": {
+          "prompt": "0.00000015",
+          "completion": "0.0000006",
+          "input_cache_read": "0.000000003",
+          "overrides": [
+            {
+              "utc_days": [
+                "saturday",
+                "sunday"
+              ],
+              "prompt": "0.00000015",
+              "completion": "0.0000006",
+              "input_cache_read": "0.000000003"
+            },
+            {
+              "utc_days": [
+                "monday",
+                "tuesday",
+                "wednesday",
+                "thursday",
+                "friday"
+              ],
+              "utc_start": 0,
+              "utc_end": 100,
+              "prompt": "0.00000015",
+              "completion": "0.0000006",
+              "input_cache_read": "0.000000003"
+            },
+            {
+              "utc_days": [
+                "monday",
+                "tuesday",
+                "wednesday",
+                "thursday",
+                "friday"
+              ],
+              "utc_start": 100,
+              "utc_end": 400,
+              "prompt": "0.0000003",
+              "completion": "0.0000012",
+              "input_cache_read": "0.000000006"
+            },
+            {
+              "utc_days": [
+                "monday",
+                "tuesday",
+                "wednesday",
+                "thursday",
+                "friday"
+              ],
+              "utc_start": 400,
+              "utc_end": 600,
+              "prompt": "0.00000015",
+              "completion": "0.0000006",
+              "input_cache_read": "0.000000003"
+            },
+            {
+              "utc_days": [
+                "monday",
+                "tuesday",
+                "wednesday",
+                "thursday",
+                "friday"
+              ],
+              "utc_start": 600,
+              "utc_end": 1000,
+              "prompt": "0.0000003",
+              "completion": "0.0000012",
+              "input_cache_read": "0.000000006"
+            },
+            {
+              "utc_days": [
+                "monday",
+                "tuesday",
+                "wednesday",
+                "thursday",
+                "friday"
+              ],
+              "utc_start": 1000,
+              "utc_end": 0,
+              "prompt": "0.00000015",
+              "completion": "0.0000006",
+              "input_cache_read": "0.000000003"
+            }
+          ]
+        },
+        "supported_parameters": [
+          "frequency_penalty",
+          "include_reasoning",
+          "logit_bias",
+          "logprobs",
+          "max_tokens",
+          "min_p",
+          "presence_penalty",
+          "reasoning",
+          "reasoning_effort",
+          "repetition_penalty",
+          "response_format",
+          "seed",
+          "stop",
+          "structured_outputs",
+          "temperature",
+          "tool_choice",
+          "tools",
+          "top_k",
+          "top_logprobs",
+          "top_p"
+        ],
+        "expiration_date": null
+      },
+      {
+        "id": "inception/mercury-2.5",
+        "name": "Inception: Mercury 2.5",
+        "context_length": 260000,
+        "architecture": {
+          "modality": "text->text",
+          "input_modalities": [
+            "text"
+          ],
+          "output_modalities": [
+            "text"
+          ],
+          "tokenizer": "Other",
+          "instruct_type": null
+        },
+        "pricing": {
+          "prompt": "0.00000004",
+          "completion": "0.00000015",
+          "input_cache_read": "0.000000004"
+        },
+        "supported_parameters": [
+          "include_reasoning",
+          "max_tokens",
+          "reasoning",
+          "reasoning_effort",
+          "response_format",
+          "stop",
+          "structured_outputs",
+          "temperature",
+          "tool_choice",
+          "tools"
+        ],
+        "expiration_date": null
+      },
+      {
+        "id": "nex-agi/nex-n2.5-mini:free",
+        "name": "Nex AGI: Nex-N2.5-Mini (free)",
+        "context_length": 262144,
+        "architecture": {
+          "modality": "text+image->text",
+          "input_modalities": [
+            "text",
+            "image"
+          ],
+          "output_modalities": [
+            "text"
+          ],
+          "tokenizer": "Qwen3",
+          "instruct_type": null
+        },
+        "pricing": {
+          "prompt": "0",
+          "completion": "0"
+        },
+        "supported_parameters": [
+          "include_reasoning",
+          "logprobs",
+          "max_tokens",
+          "reasoning",
+          "reasoning_effort",
+          "response_format",
+          "structured_outputs",
+          "temperature",
+          "tool_choice",
+          "tools",
+          "top_k",
+          "top_logprobs",
+          "top_p"
+        ],
+        "expiration_date": null
+      },
+      {
+        "id": "nex-agi/nex-n2.5-pro:free",
+        "name": "Nex AGI: Nex-N2.5-Pro (free)",
+        "context_length": 262144,
+        "architecture": {
+          "modality": "text+image->text",
+          "input_modalities": [
+            "text",
+            "image"
+          ],
+          "output_modalities": [
+            "text"
+          ],
+          "tokenizer": "Qwen3",
+          "instruct_type": null
+        },
+        "pricing": {
+          "prompt": "0",
+          "completion": "0"
+        },
+        "supported_parameters": [
+          "include_reasoning",
+          "logprobs",
+          "max_tokens",
+          "reasoning",
+          "reasoning_effort",
+          "response_format",
+          "structured_outputs",
+          "temperature",
+          "tool_choice",
+          "tools",
+          "top_k",
+          "top_logprobs",
+          "top_p"
+        ],
+        "expiration_date": null
+      }
+    ],
+    "scope": "One unauthenticated GET; selected factual fields from five rows retained. No inference, full pagination, performance, license or completeness test."
+  },
+  {
+    "name": "azure-retail",
+    "url": "https://prices.azure.com/api/retail/prices?$filter=serviceName%20eq%20%27Virtual%20Machines%27",
+    "accessed": "2026-09-10T22:19:12.741436+00:00",
+    "status": 200,
+    "rows_received": 1000,
+    "total_count": null,
+    "next_page": "https://prices.azure.com:443/api/retail/prices?$filter=serviceName%20eq%20%27Virtual%20Machines%27&$skip=1000",
+    "sample_rows": [
+      {
+        "currencyCode": "USD",
+        "retailPrice": 0.547888,
+        "unitPrice": 0.547888,
+        "armRegionName": "southindia",
+        "effectiveStartDate": "2026-09-01T00:00:00Z",
+        "meterName": "D14/DS14 Spot",
+        "skuId": "DZH318Z0BPVW/00QZ",
+        "productName": "Virtual Machines D Series Windows",
+        "skuName": "D14 Spot",
+        "unitOfMeasure": "1 Hour",
+        "type": "Consumption",
+        "armSkuName": "Standard_D14"
+      },
+      {
+        "currencyCode": "USD",
+        "retailPrice": 0.398038,
+        "unitPrice": 0.398038,
+        "armRegionName": "southindia",
+        "effectiveStartDate": "2026-09-01T00:00:00Z",
+        "meterName": "D14/DS14 Spot",
+        "skuId": "DZH318Z0BPVW/00QZ",
+        "productName": "Virtual Machines D Series Windows",
+        "skuName": "D14 Spot",
+        "unitOfMeasure": "1 Hour",
+        "type": "DevTestConsumption",
+        "armSkuName": "Standard_D14"
+      },
+      {
+        "currencyCode": "USD",
+        "retailPrice": 0.291,
+        "unitPrice": 0.291,
+        "armRegionName": "brazilsouth",
+        "effectiveStartDate": "2025-11-01T00:00:00Z",
+        "meterName": "D4as v7",
+        "skuId": "DZH318Z0TBJJ/00NL",
+        "productName": "Virtual Machines Dasv7 Series",
+        "skuName": "D4as v7",
+        "unitOfMeasure": "1 Hour",
+        "type": "Consumption",
+        "armSkuName": "Standard_D4as_v7"
+      },
+      {
+        "currencyCode": "USD",
+        "retailPrice": 1505.0,
+        "unitPrice": 1505.0,
+        "armRegionName": "brazilsouth",
+        "effectiveStartDate": "2025-11-01T00:00:00Z",
+        "meterName": "D4as v7",
+        "skuId": "DZH318Z0TBJJ/0394",
+        "productName": "Virtual Machines Dasv7 Series",
+        "skuName": "D4as v7",
+        "unitOfMeasure": "1 Hour",
+        "type": "Reservation",
+        "armSkuName": "Standard_D4as_v7"
+      },
+      {
+        "currencyCode": "USD",
+        "retailPrice": 2908.0,
+        "unitPrice": 2908.0,
+        "armRegionName": "brazilsouth",
+        "effectiveStartDate": "2025-11-01T00:00:00Z",
+        "meterName": "D4as v7",
+        "skuId": "DZH318Z0TBJJ/0393",
+        "productName": "Virtual Machines Dasv7 Series",
+        "skuName": "D4as v7",
+        "unitOfMeasure": "1 Hour",
+        "type": "Reservation",
+        "armSkuName": "Standard_D4as_v7"
+      }
+    ],
+    "scope": "One unauthenticated GET; selected factual fields from five rows retained. No inference, full pagination, performance, license or completeness test."
+  }
+]

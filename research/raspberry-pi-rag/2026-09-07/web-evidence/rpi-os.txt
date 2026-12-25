@@ -1,0 +1,435 @@
+Web research extraction (partial page), captured 2026-09-07. This is not a complete HTML snapshot.
+Raspberry Pi OS - Raspberry Pi Documentation (https://www.raspberrypi.com/documentation/computers/os.html)
+ [wordlim: 200] Crawled: today; Content type: text/html; Source: open({"ref_id":"https://www.raspberrypi.com/documentation/computers/os.html","lineno":23}); Total lines: 716
+L0: [Input]
+L1: 
+L2: We use some essential cookies to make our website work.
+L3: 
+L4: We use optional cookies, as detailed in our  , to remember your settings and understand how you use our website.
+L5: 
+L6: [Button: Accept optional cookies ] [Button: Reject optional cookies ]
+L7: 
+L8: [Input]
+L9: 
+L10:   *  L11:   *  L12: 
+L13:   *  L14:   *  L15:   *  L16:   *  L17:   *  L18:   *  L19:   *  L20: ##  L21: 
+L22: or Ask a question Ask
+L23: # Raspberry Pi OS
+L24: 
+L25: Raspberry Pi OS is the official operating system (OS) for Raspberry Pi computers and is free. We recommend Raspberry Pi OS for most Raspberry Pi use cases.
+L26: Raspberry Pi OS is based on the Debian Linux distribution and supports over 69,000 Debian packages. Raspberry Pi follows a staggered version of the  . Releases happen roughly once every two years. The latest version of Raspberry Pi OS is based on  . The previous version was based on  .
+L27: ## OS installation
+L28: 
+L29: Edit this  L30: 
+L31: Raspberry Pi OS is installed using Raspberry Pi Imager, available for Windows, Mac, and Linux. For instructions, see  . You can also download a disk image (ready-to-use file) of Raspberry Pi OS directly from  and then write it to an SD card to start using your Raspberry Pi.
+L32: If you’re running a previous version of Raspberry Pi OS and want to use the latest major version, don’t perform an in-place update (updating the current system without reinstalling). Instead, start again by installing a new image of Raspberry Pi OS. For instructions, see  .
+L33: 
+L34: Warning  | Back up any important files from your old OS that you don’t want to lose. Installing a new OS overwrites everything on the SD card.
+L35: ### Editions
+L36: 
+L37: Raspberry Pi OS comes in three editions:
+L38: 
+L39:   * Raspberry Pi OS (desktop with basic software) is the recommended edition offered in Raspberry Pi Imager. It provides a graphical desktop environment and includes applications such as Chromium and Firefox web browsers, VLC media player, and the Thonny Python environment.
+L40:   * Raspberry Pi OS Full (desktop with basic software and recommended applications), provides the same graphical desktop environment and applications as the default Raspberry Pi OS edition, but also includes the LibreOffice suite, KiCad, a Scratch programming environment, and many other applications.
+L41:   * Raspberry Pi OS Lite (a command-line-only version without a graphical desktop). This edition is useful for headless servers, embedded systems, or older Raspberry Pi models, such as the original Raspberry Pi, Raspberry Pi 2, and Raspberry Pi Zero.
+L42: ### Architecture
+L43: 
+L44: Raspberry Pi OS is available in both 64-bit and 32-bit versions. Choose the version that best matches your Raspberry Pi device’s hardware:
+L45: 
+L46:   * The 64-bit version is designed for newer Raspberry Pi models that have 64-bit processors, like Raspberry Pi 3, 4, and 5. It can run both 64-bit and 32-bit software, but can also handle more memory (RAM) and is faster for tasks that require more computing power.
+L47:   * The 32-bit version is designed for older Raspberry Pi models that have 32-bit processors, like the original Raspberry Pi, Raspberry Pi 2, and Raspberry Pi Zero. It uses less memory and might be more compatible with older software and hardware.
+L48: ## Manage software and firmware updates
+L49: 
+L50: Edit this  L51: 
+L52: There are two ways to update your current operating system:
+L53: 
+L54:   * APT-based. We recommend this for most users. Use it to update the software, kernel, and stable firmware of your current Raspberry Pi OS installation. For instructions, see  .
+L55:   * `rpi-update`. Use this for experimental or pre-release kernel and firmware testing, development, or specific bug fixes. For instructions, see  .
+L56: 
+L57: Normal firmware updates are included in APT updates (`raspi-firmware` package); `rpi-update` is only appropriate for developers and testers, or when you’re specifically instructed by Raspberry Pi engineers to use it.
+L58: If, instead of updating your current operating system, you want to upgrade from a previous version of Raspberry Pi OS to a new version (for example, from Bookworm to Trixie), reinstall the operating system from a new image. For instructions, see  .
+L59: ### Update your current Raspberry Pi software
+L60: 
+L61: Keep the software on your Raspberry Pi up to date. This helps to keep your Raspberry Pi secure from  and ensures that you get the latest bug fixes. It also updates your Linux kernel and firmware.
+L62: The following instructions describe how to keep your current installation of Raspberry Pi OS up to date within the same major version of the operating system you’re running (for example, Trixie). They don’t upgrade your Raspberry Pi OS to a new major release (for example, from Bookworm to Trixie). For instructions on upgrading your OS, see  .
+L63: We recommend using APT to keep your Raspberry Pi software up to date. You can also use APT to find a specific package or tool, inspect a package’s metadata, install a specific package, and uninstall a specific package. For instructions, see  .
+L64: 
+L65: To use APT to update your current Raspberry Pi software with the latest fixes, Linux kernel, and firmware, run the following commands regularly:
+L66:   1. Update your package list. APT maintains a list of available software sources in `/etc/apt/sources.list` and `/etc/apt/sources.list.d/`; run the following command to refresh your list of available software packages:
+L67: 
+L68:     `$ sudo apt update`
+L69:   2. Update your installed packages to their latest versions. Now that you have a list of what new versions are available, run the following command to download and install the updates. Because Raspberry Pi OS changes package dependencies more often that Debian, we recommend that you use `full-upgrade` instead of the standard `upgrade`:
+L70: 
+L71:     `$ sudo apt full-upgrade`
+L72: Before continuing with the update, check that you have enough free disk space. If `sudo apt full-upgrade` says that it needs extra space to complete the update, you can check that your system has at least that much free space available using `df -h`. You can then clean up downloaded files to make more space as described in  .
+L73: ### Update pre-release firmware
+L74: 
+L75: `rpi-update` is a command-line tool used to install experimental or pre-release firmware on a Raspberry Pi. On the Rasberry Pi 4 and 5, it also updates the EEPROM bootloader.
+L76: 
+L77: `rpi-update` downloads the latest pre-release version of the Linux kernel, its matching modules, device tree files, and the latest version of the VideoCore firmware. It then installs these files into an existing Raspberry Pi OS install.
+L78: Warning  | Pre-release firmware isn’t guaranteed to work and can introduce instability, rendering your system unreliable or unbootable.
+L79: 
+L80: All source data used by `rpi-update` comes from the  , which contains a subset of data from the official  .
+L81: `rpi-update` is intended for use by developers and engineers for testing, development, and specific bug fixes. In most cases, you don’t need to use `rpi-update`, and you should only do so if recommended by a Raspberry Pi engineer; for routine updates, we strongly recommend using APT instead, as described in  .
+L82: 
+L83:   1. Make a backup of your system.
+L84: 
+L85:   2. Run the following command to initiate the update:
+L86: 
+L87:     `$ sudo rpi-update`
+L88:   3. Reboot your Raspberry Pi for the changes to take effect:
+L89: 
+L90:     `$ sudo reboot`
+L91: 
+L92: For more information, see  .
+L93: ### Downgrade firmware to the last stable release
+L94: 
+L95: If updating to the latest pre-release firmware causes issues, you can revert to the last stable firmware and then reboot for the downgrade to take effect:
+L96: 
+L97:     `$ sudo apt update
+L98:     $ sudo apt install --reinstall raspi-firmware
+L99:     $ sudo reboot`
+L100: 
+L101: This reinstalls the officially supported firmware from Raspberry Pi OS, restoring system stability.
+L102: ### Manage software packages
+L103: 
+L104: From the Terminal, APT is the default package manager used to install, update, and remove software within the Raspberry Pi OS you’re currently running. You control it using Terminal commands like `apt-cache` and `apt install`.
+L105: 
+L106: From the Desktop, you can use the Preferences > Add / Remove Software tool to manage software using the graphical interface.
+L107: #### Search for software
+L108: 
+L109: To find a specific package or tool, use `apt-cache search` followed by a keyword. This returns a list of packages with names and descriptions that include the keyword. For example, to show all packages related to `raspi`:
+L110: 
+L111:     `$ apt-cache search raspi`
+L112: #### View package details
+L113: 
+L114: To view detailed information about a package, use `apt-cache show` followed by a package name. This displays information such as package version, size, and dependencies. For example, to view more detailed information about the `raspi-config` package:
+L115: 
+L116:     `$ apt-cache show raspi-config`
+L117: #### Install a package
+L118: 
+L119: To install a specific package on your Raspberry Pi, use `sudo apt install` followed by the package name:
+L120: 
+L121:     `$ sudo apt install <package-name>`
+L122: This returns the amount of disk space that the package needs and you’re asked to confirm the installation. To confirm the installation, enter `Y` followed by Enter or Return on your keyboard. To skip the confirmation prompt and automatically answer 'yes' at the time that you install the package, add `-y` to the command:
+L123: 
+L124:     `$ sudo apt install -y <package-name>`
+L125: #### Uninstall a package
+L126: 
+L127: To uninstall a specific package on your Raspberry Pi, use `sudo apt remove` followed by the package name:
+L128: 
+L129:     `$ sudo apt remove <package-name>`
+L130: This returns the amount of disk space that removing the package gives you and you’re asked to confirm the removal of the package. To confirm the removal, enter `Y` followed by Enter or Return on your keyboard to confirm the installation. To skip the confirmation prompt and automatically answer 'yes' at the time that you uninstall the package, add `-y` to the command:
+L131: 
+L132:     `$ sudo apt remove -y <package-name>`
+L133: To completely remove all traces of the package, including configuration files, use `purge` instead of `remove`:
+L134: 
+L135:     `$ sudo apt purge <package-name>`
+L136: #### Check disk space
+L137: 
+L138: Before installing or updating software on your Raspberry Pi, check the available storage using the following command:
+L139: 
+L140:     `$ df -h`
+L141: #### Clean up files
+L142: 
+L143: APT stores downloaded packages (`.deb` files) in `/var/cache/apt/archives`. During installation, APT downloads these packages and then copies files from these packages to the correct installation locations. Depending on the software you’ve installed, package files can take up a lot of disk space. Use the following command to delete old downloaded package files:
+L144: 
+L145:     `$ sudo apt clean`
+L146: ### Upgrade to a new major version
+L147: 
+L148: Rather than an in-place upgrade on your existing boot media, we strongly recommend that you use a clean install to upgrade the OS version on your Raspberry Pi, like moving from Bookworm to Trixie. This involves using Raspberry Pi Imager to flash a new OS image onto new boot media.
+L149: 
+L150: The following instructions require:
+L151: 
+L152:   * A new storage device for your boot media (typically a microSD card), and a way to connect it to a computer (for example, a USB card reader).
+L153:   * A computer to write a new OS image to your new boot media, and to store and move data between boot media.
+L154: 
+L155: The following instructions assume that you’re using a microSD card as your new boot media and Raspberry Pi Imager to install a new OS image onto that boot media. If you’re using a different type of storage for your boot media, modify the steps below as appropriate.
+L156: 
+L157:   1. Create a backup of your current boot media.
+L158: Warning  | This step permanently deletes all files on the storage device you choose to use. Back them up before continuing.
+L159: 
+L160:   1. Prepare a new storage device with the new OS. On a new storage device, install a new OS image with the latest Raspberry Pi OS version. For instructions, see  .
+L161: 
+L162:   2. Copy your existing files and configurations. Use a storage device to copy important files from your Raspberry Pi.
+L163:   3. Insert the new boot media into your Raspberry Pi. Insert the storage device containing the new OS into your Raspberry Pi.
+L164: 
+L165:   4. Boot your Raspberry Pi. Connect your Raspberry Pi to power and power it on.
+L166: ### Convert Raspberry Pi OS Lite into Raspberry Pi OS Desktop
+L167: 
+L168: You can use APT to add the packages that turn the Lite version into the Desktop version.
+L169: 
+L170:   1. Install your preferred desktop windowing system.
+L171: 
+L172:      * To install Wayland (recommended), run:
+L173: 
+L174:         `$ sudo apt install rpd-wayland-core`
+L175: 
+L176:      * To install X, run:
+L177: 
+L178:         `$ sudo apt install rpd-x-core`
+L179:   2. Install the Raspberry Pi theme and Control Centre.
+L180: 
+L181:     `$ sudo apt install rpd-theme
+L182:     $ sudo apt install rpd-preferences`
+L183: 
+L184:   3. Add the applications.
+L185: 
+L186:     `$ sudo apt install rpd-applications
+L187:     $ sudo apt install rpd-utilities
+L188:     $ sudo apt install rpd-developer
+L189:     $ sudo apt install rpd-graphics`
+L190: 
+L191:   4. Add the extra features for your chosen windowing system, such as screenshot and remote desktop capabilities.
+L192:      * For Wayland, run:
+L193: 
+L194:         `$ sudo apt install rpd-wayland-extras`
+L195: 
+L196:      * For X, run:
+L197: 
+L198:         `$ sudo apt install rpd-x-extras`
+L199: 
+L200:   5. Restart your Raspberry Pi to enter the desktop environment.
+L201: 
+L202:     `$ sudo reboot`
+L203: 
+L204: You now have all the packages that comprise Raspberry Pi OS Desktop.
+L205: If you want to return to the Lite version of Raspberry Pi OS, you can remove these packages. Alternatively, to have the Lite experience without removing the desktop packages you’ve installed, follow the instructions in  to set your Raspberry Pi to boot to the command line.
+L206: 
+L207: You can also install the recommended applications included in Raspberry Pi OS Full by going to your Raspberry Pi main menu and selecting Preferences > Recommended Software.
+L208: ## Play audio and video
+L209: 
+L210: Edit this  L211: 
+L212: Raspberry Pi OS comes with  pre-installed. You can use VLC to play video and audio files. VLC uses hardware acceleration in Raspberry Pi OS, and supports many popular audio and video file formats.
+L213: 
+L214: ### VLC media player
+L215: #### VLC GUI
+L216: 
+L217: To play an audio or video file from Raspberry Pi Desktop, double-click on a file in the file manager. This automatically launches VLC to play the file. Alternatively, from the Sound & Video menu, launch VLC Media Player. Then, from the Media menu, select Open File…​ and navigate to the file you want to play.
+L218: By default, Raspberry Pi OS sends audio to your monitor over HDMI. To output audio to a different interface, such as the headphone jack or USB speakers, right-click on the speaker icon in the system tray and select an option.
+L219: #### `vlc` CLI
+L220: 
+L221: You can also launch VLC from the command line. For the examples below, we used a short clip from Big Buck Bunny. To download this clip from Raspberry Pi, run the following command:
+L222: 
+L223:     `$ wget --trust-server-names http://rpltd.co/big-buck-bunny`
+L224: 
+L225: To play the clip in VLC from the command line, run the following command:
+L226: 
+L227:     `$ vlc big-buck-bunny-1080p.mp4`
+L228: To prevent the VLC GUI staying open after your file has finished playing, add the `--play-and-exit` flag:
+L229: 
+L230:     `$ vlc --play-and-exit big-buck-bunny-1080p.mp4`
+L231: 
+L232: To play a video in fullscreen mode (which can result in smoother playback in some circumstances), add the `--fullscreen` flag:
+L233: 
+L234:     `$ vlc --play-and-exit --fullscreen big-buck-bunny-1080p.mp4`
+L235: #### Use `cvlc` to play media without a GUI
+L236: 
+L237: If you use `cvlc` instead of `vlc` with any of these commands, then the VLC GUI won’t be shown:
+L238: 
+L239:     `$ cvlc --play-and-exit big-buck-bunny-1080p.mp4`
+L240: ### Play audio and video on Raspberry Pi OS Lite
+L241: 
+L242: Unlike the full version of Raspberry Pi OS, VLC doesn’t come pre-installed on Raspberry Pi OS Lite. To play video and audio on Raspberry Pi OS Lite with VLC, install the required packages for playback without a desktop:
+L243: 
+L244:     `$ sudo apt install --no-install-recommends vlc-bin vlc-plugin-base`
+L245: For the examples below, we used a short audio clip. To download this clip from Raspberry Pi, run the following command:
+L246: 
+L247:     `$ wget --trust-server-names http://rpltd.co/startup-music`
+L248: 
+L249: To play the clip in VLC from the command line, run the following command:
+L250: 
+L251:     `$ cvlc --play-and-exit computer-startup-music.mp3`
+L252: ### Specify an audio output device
+L253: 
+L254: To force audio output to a particular device, pass the `alsa` value to the the `-A` option to use  audio output, and the `--alsa-audio-device` option to specify an audio output device:
+L255: 
+L256:     `$ cvlc --play-and-exit -A alsa --alsa-audio-device <alsa-device> computer-startup-music.mp3`
+L257: 
+L258: Replace the `<alsa-device>` placeholder with one of the following options:
+L259: ALSA device  | Description
+L260: --- | ---
+L261: `sysdefault:CARD=Headphones`  | The headphone jack on Raspberry Pi 4 and earlier models
+L262: `sysdefault:CARD=vc4hdmi`  | The HDMI output on devices with a single HDMI port (Zero models, CM4S, Compute Modules prior to CM4, and Flagship models prior to Raspberry Pi 4)
+L263: `sysdefault:CARD=vc4hdmi0`  | The HDMI0 output on Flagship models since Raspberry Pi 4B, Compute Modules since CM4, and Keyboard models
+L264: `sysdefault:CARD=vc4hdmi1`  | The HDMI1 output on Flagship models since Raspberry Pi 4B, Compute Modules since CM4, and Keyboard models
+L265: Tip  | Use the following command to get a list of all ALSA devices on your Raspberry Pi:
+L266: 
+L267:     `$ aplay -L | grep sysdefault`
+L268: ### Specify a video output device
+L269: 
+L270: To force the video output to a particular device, use the `--drm-vout-display` option to specify a video output device:
+L271: 
+L272:     `$ cvlc --play-and-exit --drm-vout-display <drm-device> big-buck-bunny-1080p.mp4`
+L273: 
+L274: Replace the `<drm-device>` placeholder with one of the following options:
+L275: DRM device  | Description
+L276: --- | ---
+L277: `HDMI-A-1`  | The HDMI output on a Raspberry Pi Zero, or Raspberry Pi Model 1, 2 or 3; or the HDMI0 output on a Raspberry Pi 4, 5, or 400
+L278: `HDMI-A-2`  | The HDMI1 output on Flagship models since Raspberry Pi 4B, Compute Modules since CM4 (including CM4S), and Keyboard models
+L279: `DSI-1`  | The Raspberry Pi Touch Display or Raspberry Pi Touch Display 2
+L280: `DSI-2`  | The second DSI output for models with multiple DSI ports (Flagship models since Raspberry Pi 5, and Compute Module models since CM5)
+L281: Tip  | Use the following command to get a list of all DRM devices on your Raspberry Pi.
+L282: Note using `kmsprint` without parameters only queries the first card found. Therefore this might not list all attached displays on Raspberry Pi 5 and later models. See  L283: 
+L284:     `$ kmsprint | grep Connector`
+L285: ### Specify both audio and video output devices
+L286: 
+L287: You can combine audio and video output options. For example, to direct video output to the touchscreen, and audio output to the headphone jack, use the following combination of the commands above:
+L288: 
+L289:     `$ cvlc --play-and-exit --fullscreen --drm-vout-display DSI-1 -A alsa --alsa-audio-device sysdefault:CARD=Headphones your_video.mp4`
+L290: ### Improve stream playback performance
+L291: 
+L292: If you have a raw H.264 stream, like those captured from a Raspberry Pi Camera Module, you can improve playback performance in VLC by wrapping the stream inside a container format such as MP4. You can use `ffmpeg` to convert stream content into a container file. For example, the following command converts a stream named `video.h264` to a MP4 container named `video.mp4` at 30fps:
+L293: 
+L294:     `$ ffmpeg -r 30 -i video.h264 -c:v copy video.mp4`
+L295: ## Utilities
+L296: 
+L297: Edit this  L298: 
+L299: There are several useful command-line utilities pre-installed in Raspberry Pi OS.
+L300: ### `kmsprint`
+L301: 
+L302: The `kmsprint` tool can be used to list the display-modes supported by the monitors attached to the Raspberry Pi.
+L303: 
+L304: Use `kmsprint` to see the state of all displays connected to the Raspberry Pi, and `kmsprint -m` to list the display modes supported by each display.
+L305: 
+L306: On Raspberry Pi 5 and later, display interfaces (such as HDMI, DSI, DPI, and VEC) are exposed across multiple separate DRM cards (/dev/dri/cardX), rather than on a single unified card as on Raspberry Pi 4 and earlier.
+L307: To query a specific interface on Raspberry Pi 5, you might need to specify the device node using the `--device` (or `-d`) option:
+L308: 
+L309:     `$ kmsprint --device=/dev/dri/card1`
+L310: 
+L311: Card numbers are assigned dynamically at boot and can change between restarts depending on the attached hardware.
+L312: ### `vclog`
+L313: 
+L314: `vclog` displays log messages from the VideoCore GPU from Linux running on the Arm. It needs to be run as root.
+L315: 
+L316: `sudo vclog --msg` prints out the message log, whilst `sudo vclog --assert` prints out the assertion log.
+L317: ### `vcgencmd`
+L318: 
+L319: The `vcgencmd` tool is used to output information from the VideoCore GPU on the Raspberry Pi. You can find source code for the `vcgencmd` utility  .
+L320: 
+L321: To get a list of all commands supported by `vcgencmd`, use `vcgencmd commands`. Some useful commands and their required parameters are listed below.
+L322: #### `vcos`
+L323: 
+L324: The `vcos` command has two useful sub-commands:
+L325: 
+L326:   * `version` displays the build date and version of the firmware on the VideoCore
+L327: 
+L328:   * `log status` displays the error log status of the various VideoCore firmware areas
+L329: 
+L330: #### `version`
+L331: 
+L332: Displays the build date and version of the VideoCore firmware.
+L333: #### `get_throttled`
+L334: 
+L335: Returns the throttled state of the system. This is a bit pattern. A bit being set indicates the following meanings:
+L336: Bit  | Hexadecimal value  | Meaning
+L337: --- | --- | ---
+L338: 0  | `0x1`  | Undervoltage detected
+L339: 1  | `0x2`  | Arm frequency capped
+L340: 2  | `0x4`  | Currently throttled
+L341: 3  | `0x8`  | Soft temperature limit active
+L342: 16  | `0x10000`  | Undervoltage has occurred
+L343: 17  | `0x20000`  | Arm frequency capping has occurred
+L344: 18  | `0x40000`  | Throttling has occurred
+L345: 19  | `0x80000`  | Soft temperature limit has occurred
+L346: #### `measure_temp`
+L347: 
+L348: Returns the temperature of the SoC as measured by its internal temperature sensor. On Raspberry Pi 4, `measure_temp pmic` returns the temperature of the PMIC.
+L349: #### `measure_clock [clock]`
+L350: 
+L351: This returns the current frequency of the specified clock. Accepts the following clock values:
+L352: 
+L353: clock  | Description
+L354: --- | ---
+L355: `arm`  | Arm core(s)
+L356: `core`  | GPU core
+L357: `h264`  | H.264 block
+L358: `isp`  | Image Sensor Pipeline
+L359: `v3d`  | 3D block
+L360: `uart`  | UART
+L361: `pwm`  | PWM block (analogue audio output)
+L362: `emmc`  | SD card interface
+L363: `pixel`  | Pixel valves
+L364: `vec`  | Analogue video encoder
+L365: `hdmi`  | HDMI
+L366: `dpi`  | Display Parallel Interface
+L367: 
+L368: For example, `vcgencmd measure_clock arm`
+L369: #### `measure_volts [block]`
+L370: 
+L371: Displays the current voltages used by the specific block. Accepts the following block values:
+L372: 
+L373: block  | Description
+L374: --- | ---
+L375: `core`  | VC4 core voltage
+L376: `sdram_c`  | SDRAM Core Voltage
+L377: `sdram_i`  | SDRAM I/O voltage
+L378: `sdram_p`  | SDRAM Phy Voltage
+L379: 
+L380: #### `otp_dump`
+L381: 
+L382: Displays the content of the OTP (one-time programmable) memory inside the SoC. These are 32-bit values, indexed from 8 to 64. See the  for more details.
+L383: #### `get_config [configuration item|int|str]`
+L384: 
+L385: Displays the value of the configuration setting specified: alternatively, specify either `int` (integer) or `str` (string) to see all configuration items of the given type. For example, the following command returns the total memory on the device in megabytes:
+L386: 
+L387:     `$ vcgencmd get_config total_mem`
+L388: #### `get_mem type`
+L389: Reports on the amount of memory addressable by the Arm and the GPU. To show the amount of Arm-addressable memory, use `vcgencmd get_mem arm`; to show the amount of GPU-addressable memory, use `vcgencmd get_mem gpu`. On devices with more than 1 GB of memory, the `arm` parameter will always return 1 GB minus the `gpu` memory value, since the GPU firmware is only aware of the first 1 GB of memory.
+L390: To get an accurate report of the total memory on the device, see the `total_mem` configuration item and the  section above.
+L391: ##### `codec_enabled [type]`
+L392: 
+L393: Reports whether the specified codec type is enabled. Possible options for type are AGIF, FLAC, H263, H264, MJPA, MJPB, MJPG, MPG2, MPG4, MVC0, PCM, THRA, VORB, VP6, VP8, WMV9, WVC1. Because the H.265 HW block on the Raspberry Pi 4 and later device families isn’t part of the VideoCore GPU, its status isn’t accessed by this command.
+L394: 
+L395: ##### `mem_oom`
+L396: 
+L397: Displays statistics on any OOM (out of memory) events occurring in the VideoCore memory space.
+L398: ##### `mem_reloc_stats`
+L399: 
+L400: Displays statistics from the relocatable memory allocator on the VideoCore.
+L401: 
+L402: ##### `read_ring_osc`
+L403: 
+L404: Returns the current speed, voltage and temperature of the ring oscillator.
+L405: 
+L406: ## Accessibility options
+L407: 
+L408: Edit this  L409: ### Visual aids
+L410: 
+L411: Users of Raspberry Pi OS with visual impairments can find helpful tools in the Recommended Software menu.
+L412: 
+L413: We offer  to ease navigation of Raspberry Pi Desktop, and a screen magnifier to increase the readability of UI and screen elements. You can also configure the size of UI elements from Control Centre.
+L414: #### Orca screen reader
+L415: 
+L416: You can install Orca screen reader from the Recommended Software section of the main Raspberry Pi menu. Alternatively, press Ctrl + Alt + Space to automatically install Orca.
+L417: 
+L418: When booting Raspberry Pi OS for the first time after installing a new image, an automatic spoken reminder plays after 30 seconds. This reminder provides instructions on how to install Orca.
+L419: #### Screen magnifier
+L420: 
+L421: To magnify your screen, press Ctrl + Alt + M. This increases the size of the displayed desktop and, as a result, only a portion of it is now visible on screen. Move your mouse cursor around to view different parts of the magnified desktop. To turn off screen magnification, press Ctrl + Alt + M.
+L422: #### Enlarge UI elements
+L423: 
+L424: To enlarge the UI elements for easier viewing, select Preferences > Control Centre, then go to the Defaults tab. On this tab, you can choose to Set Defaults for different sizes of screen. The larger the screen that you select Set Defaults for, the larger the UI text, icons, and other elements appear.
+L425: ## Use Python on a Raspberry Pi
+L426: 
+L427: Edit this  L428: 
+L429: Raspberry Pi OS comes with Python 3 pre-installed. Interfering with the system Python installation can cause problems for your operating system. When you install third-party Python libraries, always use the correct package-management tools.
+L430: 
+L431: On Linux, you can install `python` dependencies in two ways:
+L432: 
+L433:   * use `apt` to install pre-configured system packages
+L434:   * use `pip` to install libraries using Python’s dependency manager in a virtual environment
+L435: 
+L436: Important  | From Raspberry Pi OS Bookworm onwards, you can only use `pip` to install into a Python Virtual Environment (`venv`). This change was introduced by the Python community, not by Raspberry Pi: for more information, see  .
+L437: ### Install Python packages using `apt`
+L438: 
+L439: Packages installed through `apt` are packaged specifically for Raspberry Pi OS. These packages usually come pre-compiled, so they install faster. Because `apt` manages dependencies for all packages, installing with this method includes all of the sub-dependencies needed to run the package. And `apt` ensures that you don’t break other packages if you uninstall.
+L440: For instance, to install the Python 3 library that supports the Raspberry Pi  , run the following command:
+L441: 
+L442:     `$ sudo apt install python3-build-hat`
+L443: 
+L444: To find Python packages distributed with `apt`,  . In most cases, Python packages use the prefix `python-` or `python3-`: for instance, you can find the `numpy` package under the name `python3-numpy`.
+L445: ### Install Python libraries using `pip`
+L446: #### Bookworm changes to `pip` installation
+L447: 
+

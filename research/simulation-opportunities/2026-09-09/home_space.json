@@ -1,0 +1,523 @@
+{
+  "domain": "home_space",
+  "summary": "Ten home-space and small-business workspace purchase opportunities, researched 2026-09-09. Best direct B2B hypothesis: shelf/bin capacity matched to actual small-stockroom supplies. Next candidates: refrigerator replacement/door-opening fit for property managers, and wallpaper drop/roll planning for installers. Generic room planning, event diagrams and lighting are mature competitive fields; chat alone is not differentiation. All results require typed measurements, original deterministic geometry and explicit modeling boundaries; no generated imagery, structural/electrical assurance, ergonomic prediction or invented lighting performance.",
+  "sources": [
+    {
+      "id": "HS-S01",
+      "title": "Measuring for Furniture Delivery",
+      "publisher": "Room & Board",
+      "url": "https://www.roomandboard.com/customer-service/measuring-for-delivery",
+      "published_or_updated": "Not stated; current customer-service page",
+      "accessed": "2026-09-09",
+      "claim_supported": "Furniture fit requires delivery-path measurements, including doorways, hallways, stairs, elevators and fixed obstructions; an existing Fit Call service helps evaluate purchases.",
+      "access_notes": "Opened and read. Public measurement guidance; no permission to reuse images, furniture meshes or a bulk product feed established. Proposed MVP uses customer measurements and original bounding geometry."
+    },
+    {
+      "id": "HS-S02",
+      "title": "Office Design Software - Plan and Create Your Office Layout",
+      "publisher": "RoomSketcher",
+      "url": "https://www.roomsketcher.com/office-design/office-design-software/",
+      "published_or_updated": "Not stated; current product page",
+      "accessed": "2026-09-09",
+      "claim_supported": "Existing office planner supports floor plans, dimensions, furniture placement and 3D views.",
+      "access_notes": "Opened and read. Evidence of competition only; product, furniture library and floor-plan assets are not a licensed backend for the proposed tool. Customer may provide a floor plan they have rights to use."
+    },
+    {
+      "id": "HS-S03",
+      "title": "Design and planning tools",
+      "publisher": "IKEA U.S.",
+      "url": "https://www.ikea.com/us/en/planners/",
+      "published_or_updated": "Not stated; current U.S. page",
+      "accessed": "2026-09-09",
+      "claim_supported": "Existing kitchen, office and storage planners; technical room details; modular configuration; business planning service.",
+      "access_notes": "Opened and read. Public planner links do not establish access to underlying product data/API or asset redistribution rights. Curate a small U.S. SKU set from current specifications or obtain a retailer agreement."
+    },
+    {
+      "id": "HS-S04",
+      "title": "Planning tools",
+      "publisher": "Elfa",
+      "url": "https://elfa.com/en-gb/plan",
+      "published_or_updated": "Not stated; current page",
+      "accessed": "2026-09-09",
+      "claim_supported": "Storage planning tool accepts room measurements, modular products and doors, and produces a picking list for a dealer; tool prices are approximate.",
+      "access_notes": "Opened and read. This is an international/UK page: evidence of tool functionality, not U.S. assortment or prices. U.S. product dimensions must be verified separately. No public API or unrestricted catalog/mesh reuse established."
+    },
+    {
+      "id": "HS-S05",
+      "title": "Shelf Bin Organizer H-2239G",
+      "publisher": "Uline",
+      "url": "https://www.uline.com/Product/Detail/H-2239G/Bin-Organizers/Shelf-Bin-Organizer-36-x-18-x-75-with-11-x-18-x-4-Green-Bins",
+      "published_or_updated": "Not stated; current product page",
+      "accessed": "2026-09-09",
+      "claim_supported": "Actual shelving/bin product publishes rack size, bin count, adjustable shelf spacing, and separate inside/outside bin dimensions.",
+      "access_notes": "Opened and read. Public specifications and instructions support a manually curated profile. Do not treat load ratings as structural validation. No bulk catalog API or artwork-reuse license verified."
+    },
+    {
+      "id": "HS-S06",
+      "title": "Measuring for the Perfect Refrigerator Fit",
+      "publisher": "GE Appliances",
+      "url": "https://www.geappliances.com/ge/refrigerators/refrigerator-measurements.htm",
+      "published_or_updated": "Not stated; current page",
+      "accessed": "2026-09-09",
+      "claim_supported": "Refrigerator selection requires room, door-opening, hinge-side, ventilation and delivery-path consideration; exact instructions/specification sheets matter.",
+      "access_notes": "Opened and read. Generic clearance advice is not a substitute for exact model instructions. Public guidance; no bulk SKU feed or geometry-reuse license verified. Use source-linked factual profiles and buyer-provided cut sheets."
+    },
+    {
+      "id": "HS-S07",
+      "title": "Learn About IES Files",
+      "publisher": "Illuminating Engineering Society",
+      "url": "https://ies.org/education/learn-about-ies-files/",
+      "published_or_updated": "Not stated on page",
+      "accessed": "2026-09-09",
+      "claim_supported": "IES files contain measured angular luminous-intensity data and model information; data ownership belongs to manufacturers, while standards belong to IES.",
+      "access_notes": "Opened and read. Public explainer, not permission to redistribute manufacturer photometry or reproduce a paid standard. Obtain rights for bundled files or accept user-provided files for local analysis."
+    },
+    {
+      "id": "HS-S08",
+      "title": "Frequently asked questions about DIALux",
+      "publisher": "DIAL",
+      "url": "https://www.dialux.com/en-GB/frequently-asked-questions",
+      "published_or_updated": "Not stated; current FAQ references evo 14 Patch 5",
+      "accessed": "2026-09-09",
+      "claim_supported": "Existing professional lighting calculation/visualization, IES/LDT import, manufacturer catalogs and subscription restrictions for nonmember products.",
+      "access_notes": "Opened and read. Free use of the application is not an embedding or engine-redistribution license. Nonmember product access and some functions require subscriptions; no automation API verified."
+    },
+    {
+      "id": "HS-S09",
+      "title": "AGi32 Glossary",
+      "publisher": "Lighting Analysts / AGi32",
+      "url": "https://docs.agi32.com/AGi32/Content/Glossary.htm",
+      "published_or_updated": "Not stated; publicly maintained documentation",
+      "accessed": "2026-09-09",
+      "claim_supported": "Definitions of illuminance, point-source inverse-square behavior, interreflection and lighting-model terminology.",
+      "access_notes": "Opened and read. Foundational physics reference and competing tool documentation; no engine/source license assumed. Proposed first model is original direct-only arithmetic."
+    },
+    {
+      "id": "HS-S10",
+      "title": "Frequently Asked Questions",
+      "publisher": "Milton & King",
+      "url": "https://www.miltonandking.com/faqs/",
+      "published_or_updated": "Not stated; current FAQ",
+      "accessed": "2026-09-09",
+      "claim_supported": "Pattern repeat differs from pattern match; repeat/match affect quantity; product-page calculators already account for repeat; later print runs may not color-match.",
+      "access_notes": "Opened and read. Product-specific roll dimensions and match requirements need exact SKU verification. Artwork rights are not granted by public viewing; use original symbolic marks, not copied wallpaper art. No catalog API verified."
+    },
+    {
+      "id": "HS-S11",
+      "title": "Create Custom Tile Patterns with Daltile's Pattern Tool",
+      "publisher": "Daltile",
+      "url": "https://www.daltile.com/design-tools/pattern-tool",
+      "published_or_updated": "Not stated; current product page",
+      "accessed": "2026-09-09",
+      "claim_supported": "Existing tile-pattern tool provides layout experimentation and a dealer/representative quote route.",
+      "access_notes": "Opened; detailed indexed page text read; follow-up find returned no match. No permission to copy tile artwork, product meshes or tool implementation established. Quantities require actual tile dimensions/pack sizes, separately verified."
+    },
+    {
+      "id": "HS-S12",
+      "title": "Event Design Software",
+      "publisher": "Cvent",
+      "url": "https://www.cvent.com/en/event-marketing-management/cvent-event-design-software",
+      "published_or_updated": "Not stated; current product page",
+      "accessed": "2026-09-09",
+      "claim_supported": "Existing to-scale event diagrams, seating, reusable layouts and AI-assisted diagram changes; direct competitive overlap with conversational layout planning.",
+      "access_notes": "Opened and read. Product capability evidence, not permission to reuse venue floor plans, proprietary object libraries or integrate private APIs. Initial customer geometry and inventory must be supplied with permission."
+    }
+  ],
+  "ideas": [
+    {
+      "id": "HOME_SPACE-01",
+      "title": "Furniture delivery-path feasibility before purchase",
+      "goal": "Determine whether a candidate sofa or cabinet has a demonstrated geometric route to its intended room.",
+      "buyer": "Consumer furniture buyer; direct B2B buyer is a home-staging company's furnishing coordinator facing a new property.",
+      "payer": "Household or staging-company owner; a retailer-funded delivery assistant is a separate unvalidated channel.",
+      "inputs": [
+        "Pasted product specification including removable parts and packaged/assembled dimensions",
+        "Measured doorway and corridor widths, heights and turns",
+        "Fixed trim/handrails and obstacles",
+        "Chosen allowed orientations",
+        "Measurement tolerance and desired handling allowance"
+      ],
+      "engine": "Rigid bounding-box/polygon collision model. For a single-level upright MVP, search a deterministic translation/rotation lattice and validate a proposed path using swept geometry; report no demonstrated route if the search fails, not proof of impossibility.",
+      "visual": "Drag or scrub the furniture along the measured route; view turning bottlenecks and minimum modeled clearance; compare assembled and documented disassembled profiles.",
+      "decision_changed": "Buy a smaller/modular item, choose another entrance, arrange documented disassembly or obtain a professional fit assessment before ordering.",
+      "agent_role": "Turns delivery instructions and mixed dimension labels into typed object profiles and a short measurement checklist; distinguishes product dimensions from shipping dimensions.",
+      "uncertainty": "Real items may have non-box shapes, flex, detachable parts and handling needs. An upright 2D route does not establish a tilted stair/elevator maneuver or safe lifting.",
+      "data_access": "HS-S01 provides actual delivery-measurement guidance and a competing assessment service. User measures the route; each product profile is source-linked. No furniture-mesh feed or rights to reuse images established.",
+      "competition": "Room & Board already provides a Fit Call service and measurement guide. Automated explanation may help self-service, but retailer services are a strong substitute.",
+      "mvp": "One upright rectangular cabinet through two doors and one level corridor turn; compare two cabinet widths. Setup: measured plan, heights and exact product profile.",
+      "validation": "Compare the predicted route and bottleneck with a lightweight full-size cardboard footprint and a professional assessment for one real route.",
+      "source_ids": [
+        "HS-S01"
+      ],
+      "scores": {
+        "decision_value": 5,
+        "fidelity": 3,
+        "data": 3,
+        "visual": 5,
+        "scope": 2,
+        "commercial": 4,
+        "trust": 2
+      },
+      "gate": "conditional",
+      "gate_reason": "High purchase consequence, but three-dimensional maneuvering and handling make broad fit guarantees unsuitable for a first release.",
+      "confidence": "medium"
+    },
+    {
+      "id": "HOME_SPACE-02",
+      "title": "Small-office furniture purchase and operating-clearance planner",
+      "goal": "Choose desks and cabinets that support a specified set of work activities in an existing room.",
+      "buyer": "Small-office operations manager or studio founder. Trigger: adding staff/equipment or moving into a compact leased room; home-office shoppers are secondary.",
+      "payer": "Business owner or facilities budget holder for direct B2B; household for a home office.",
+      "inputs": [
+        "Pasted needs such as two desks, printer access and video-call position",
+        "Measured room plan with doors/windows and fixed equipment",
+        "Exact furniture dimensions",
+        "Chair-pullout and cabinet/drawer operation envelopes supplied by user",
+        "Existing furniture and vendor quotes"
+      ],
+      "engine": "Polygon overlap and swept door/drawer geometry; user-declared keep-clear zones; graph connectivity between selected activity points using explicit clearance radius. Compare candidate layouts against the same requirements, without optimizing human performance.",
+      "visual": "Toggle seated, standing and cabinet-open states; trace a selected route and show which furniture choice consumes required space.",
+      "decision_changed": "Buy shallower desks or different storage, retain existing furniture, or reduce the proposed furniture count before committing.",
+      "agent_role": "Translates activity prose into named access/operation zones and distinguishes preferences from hard dimensional constraints.",
+      "uncertainty": "Geometry does not establish ergonomics, productivity, accessible design, fire egress or lawful occupancy; user-entered clearances are planning preferences, not certified requirements.",
+      "data_access": "HS-S02 and HS-S03 verify existing planners. Initial geometry comes from customer measurements and a small manually confirmed SKU list; proprietary object libraries are unavailable without agreement.",
+      "competition": "RoomSketcher and IKEA already plan offices. The proposed advantage is comparing functional states from a messy brief, rather than another generic floor-plan editor; unmet demand unproven.",
+      "mvp": "One rectangular two-desk office with one swinging door and one storage cabinet; compare three purchasable furniture combinations. Setup: one measured plan and inventory.",
+      "validation": "Tape out the finalist and open actual furniture/doors; compare modeled clearances and whether the owner changes the order after seeing operation states.",
+      "source_ids": [
+        "HS-S02",
+        "HS-S03"
+      ],
+      "scores": {
+        "decision_value": 4,
+        "fidelity": 4,
+        "data": 4,
+        "visual": 5,
+        "scope": 4,
+        "commercial": 3,
+        "trust": 3
+      },
+      "gate": "pass",
+      "gate_reason": "Manageable geometric prototype, with substantial competition and no basis for ergonomic or compliance claims.",
+      "confidence": "medium"
+    },
+    {
+      "id": "HOME_SPACE-03",
+      "title": "Closet modules matched to actual possessions",
+      "goal": "Choose hanging, shelf and drawer modules that accommodate the user's measured clothing and storage items.",
+      "buyer": "Household shopper or professional organizer preparing a client's closet proposal. Trigger: moving, downsizing or replacing storage.",
+      "payer": "Household pays for furniture; organizer could pay for a repeated quoting tool from its operating budget. Retailer embedding is a separate channel hypothesis.",
+      "inputs": [
+        "Plain-language inventory and quantities",
+        "User-measured hanger widths, garment drops, shoe/box envelopes",
+        "Closet dimensions and door geometry",
+        "Module internal dimensions and compatible combinations",
+        "Existing reusable modules",
+        "Quotes and priorities such as easy access versus density"
+      ],
+      "engine": "Typed compartment allocation with dimension/quantity constraints; hanging demand=sum(count*measured hanger allowance); conservative axis-aligned placement for boxes; check drawer/door motion and system compatibility. No assumption of uniform garment sizes.",
+      "visual": "Populate closet elevations with symbolic garment and box envelopes; swap a drawer stack for hanging space and see unmet item groups and access conflicts.",
+      "decision_changed": "Buy a different module mix, reuse parts or reduce stored inventory; identify why floor-to-ceiling volume alone overstates capacity.",
+      "agent_role": "Turns 'many long dresses and seasonal boxes' into explicit inventory classes, asks for a few representative measurements, and exposes inferred counts for correction.",
+      "uncertainty": "Soft goods compress and vary; capacity depends on the user's spacing preference. Wall attachment, load capacity, tip resistance and installation suitability are outside scope.",
+      "data_access": "HS-S03 gives U.S. planner context; HS-S04 demonstrates an established inventory-to-picking-list workflow but is a UK/international page. U.S. module availability/specifications require separate curation.",
+      "competition": "IKEA PAX and Elfa already offer modular planners and picking lists. Possession-first capacity explanation is the narrower hypothesis; vendor planning services may solve it already.",
+      "mvp": "One reach-in closet, three module types and four measured item classes. Setup: closet measurements plus representative items; no room scan required.",
+      "validation": "Pack a small reference configuration with the actual items and compare predicted assigned/unassigned counts with the organizer's result.",
+      "source_ids": [
+        "HS-S03",
+        "HS-S04"
+      ],
+      "scores": {
+        "decision_value": 4,
+        "fidelity": 4,
+        "data": 4,
+        "visual": 5,
+        "scope": 4,
+        "commercial": 3,
+        "trust": 4
+      },
+      "gate": "pass",
+      "gate_reason": "Clear capacity interaction with modest catalog needs, but consumer willingness to pay and organizer adoption are unknown.",
+      "confidence": "medium"
+    },
+    {
+      "id": "HOME_SPACE-04",
+      "title": "Small-stockroom shelf and bin purchase planner",
+      "goal": "Choose a shelf/bin arrangement that fits a small business's actual supplies and available storage footprint.",
+      "buyer": "Repair shop, salon, craft studio or small service depot's operations lead. Trigger: supplies no longer fit or a new room requires a storage purchase.",
+      "payer": "Business owner or operations budget; direct B2B equipment decision. Distributor-backed shopping support is a separate later route.",
+      "inputs": [
+        "Pasted supplies list or existing inventory export, quantities and item-group rules",
+        "Measured item/package envelopes and allowed orientations",
+        "Room footprint, fixed obstacles and preferred access clearance",
+        "Bin internal dimensions and shelf/module dimensions",
+        "Existing shelves and boxes",
+        "Current supplier quotes"
+      ],
+      "engine": "Deterministic integer allocation to candidate compartments; for identical rectangular packs compute floor(inner_width/item_width)*floor(inner_depth/item_depth)*floor(inner_height/item_height) for allowed orientations; separate mixed groups into declared cells. Apply module compatibility and footprint/withdrawal collision rules, without claiming globally optimal packing.",
+      "visual": "Fill transparent bins with symbolic packages, expand to shelf elevation and room plan, and pull a bin out to reveal access conflicts. Show leftover item groups and added unit count.",
+      "decision_changed": "Buy more smaller bins, deeper shelves or a second unit; retain existing storage; reject an externally large bin whose interior cannot hold the items.",
+      "agent_role": "Normalizes supply names and units, proposes compartment groups from work activities, and asks only for missing dimensions that could change the purchase.",
+      "uncertainty": "Rectangular envelope capacity excludes irregular nesting, tapered corners and handling allowances unless measured. It does not validate loads, anchoring, seismic restraint, access compliance or inventory replenishment.",
+      "data_access": "HS-S05 publishes an actual unit with distinct inside/outside bin dimensions and adjustable shelves. Prototype uses a few manually checked product profiles and customer item dimensions; no bulk API or image reuse assumed.",
+      "competition": "Uline already sells preconfigured bin racks, while Elfa/IKEA provide storage planning. A customer-inventory-to-bin-order workflow is plausible but no demand or measured operational improvement was established.",
+      "mvp": "One stockroom wall, one shelving family and three bin sizes holding a small set of rectangular supply packages. Setup: count items by group and measure representative packs.",
+      "validation": "Physically fill one bin and mock the shelf footprint; reconcile usable capacity and withdrawal space. Ask the owner to compare two actual order lists.",
+      "source_ids": [
+        "HS-S05",
+        "HS-S04"
+      ],
+      "scores": {
+        "decision_value": 5,
+        "fidelity": 5,
+        "data": 4,
+        "visual": 5,
+        "scope": 4,
+        "commercial": 3,
+        "trust": 4
+      },
+      "gate": "pass",
+      "gate_reason": "Best direct B2B hypothesis within this domain: repeated item-fit questions, concrete equipment budget and bounded geometry; commercial demand still requires discovery.",
+      "confidence": "medium"
+    },
+    {
+      "id": "HOME_SPACE-05",
+      "title": "Training-room furniture purchase across operating modes",
+      "goal": "Select tables, chairs and storage carts that support multiple planned uses of one small training room.",
+      "buyer": "Training-business owner, community workshop operator or small venue manager. Trigger: buying furniture for classroom, discussion and open-floor modes.",
+      "payer": "Business owner or venue facilities budget; direct operational B2B.",
+      "inputs": [
+        "Pasted class agendas and required furniture positions",
+        "Measured room and fixed keep-clear zones",
+        "Owned and proposed tables/chairs with folded and deployed dimensions",
+        "Cart or storage-space dimensions",
+        "Mode-specific layouts",
+        "User-measured handling times if estimating changeover"
+      ],
+      "engine": "Deterministic geometry per mode plus one-to-one inventory reconciliation; compare deployed and stored footprints; compute count of moves and total carried path length for a specified transition. Time only equals supplied task times; seating geometry is not legal capacity.",
+      "visual": "Toggle classroom/discussion/open modes; animate item moves into storage and show furniture that lacks a destination or must be newly purchased.",
+      "decision_changed": "Buy folding/nesting furniture, fewer tables or a different storage cart; recognize that an attractive deployed layout has no workable storage mode.",
+      "agent_role": "Converts agendas into activity states and shared inventory requirements, rather than treating each floor plan as an unrelated drawing.",
+      "uncertainty": "No occupancy, egress, accessibility, lifting safety or true labor-time claims. Furniture nesting and stack heights require exact manufacturer evidence.",
+      "data_access": "Customer supplies room/inventory and exact folded/stored measurements. HS-S12 provides direct competing workflow evidence; no access to its venue database/object library assumed.",
+      "competition": "Cvent already provides reusable event diagrams and AI-assisted changes, alongside seating tools. This is strong direct competition; the small-inventory/storage-mode niche needs clear customer evidence.",
+      "mvp": "One training room, two modes, one folding-table type and one cart; show inventory and move-count differences. Setup: floor plan plus folded dimensions.",
+      "validation": "Execute one real room reset and compare item counts, storage fit and measured movements with the modeled transition.",
+      "source_ids": [
+        "HS-S12"
+      ],
+      "scores": {
+        "decision_value": 4,
+        "fidelity": 4,
+        "data": 4,
+        "visual": 5,
+        "scope": 3,
+        "commercial": 3,
+        "trust": 3
+      },
+      "gate": "conditional",
+      "gate_reason": "Real operational decision, but established AI-assisted products already cover much of the experience.",
+      "confidence": "medium"
+    },
+    {
+      "id": "HOME_SPACE-06",
+      "title": "Refrigerator replacement fit and opening planner",
+      "goal": "Choose a replacement refrigerator that fits the opening and can open as required in the existing kitchen.",
+      "buyer": "Household shopper or small property-management firm's maintenance coordinator. Trigger: appliance failure, tenant turnover or kitchen replacement.",
+      "payer": "Homeowner or property owner through maintenance capital budget; direct B2B for a manager choosing equipment for its managed properties.",
+      "inputs": [
+        "Pasted candidate cut sheets and installation instructions",
+        "Measured recess at multiple heights, adjacent wall/cabinet locations and floor-level variation",
+        "Model depth variants, handles and hinge positions",
+        "Required door angle and drawer-removal envelope from exact instructions",
+        "Delivery opening dimensions",
+        "Quotes"
+      ],
+      "engine": "Bounding geometry for case/handles and model-specific prescribed clearance envelopes; rotating door polygons and translating drawer envelopes; compare candidate geometries against measured recess and obstacles. Separate closed fit, full operation and delivery eligibility.",
+      "visual": "Slide the appliance into a dimensioned recess, open each door and pull the drawer; highlight the first collision and show how a different depth/hinge design changes it.",
+      "decision_changed": "Buy a different model/door arrangement, choose a documented narrower configuration or revise the placement before ordering.",
+      "agent_role": "Disambiguates nominal width, case depth, handle depth and door-open dimensions from inconsistent cut-sheet prose; asks for the wall measurement that can flip the decision.",
+      "uncertainty": "Only exact manufacturer-prescribed clearances may be checked; generic advice cannot certify ventilation, installation or service suitability. No electrical/plumbing or structural validation.",
+      "data_access": "HS-S06 explicitly supports checking opening and model instructions. Start with buyer-provided cut sheets and two manually verified models. Public generic guide is not a ready-to-use detailed geometry catalog.",
+      "competition": "GE offers measuring guidance and manufacturer specification sheets; IKEA planners cover kitchen placement. The proposed value is interactive operating fit across a shortlist, not a new room planner.",
+      "mvp": "One near-wall refrigerator recess and two models with verified door-open specifications; ignore ice/water connections. Setup: recess/wall measurements and exact model IDs.",
+      "validation": "Compare one modeled opening sequence with the same showroom appliance and measured recess mock-up; have a maintenance coordinator decide between real candidates.",
+      "source_ids": [
+        "HS-S06",
+        "HS-S03"
+      ],
+      "scores": {
+        "decision_value": 5,
+        "fidelity": 4,
+        "data": 4,
+        "visual": 5,
+        "scope": 4,
+        "commercial": 4,
+        "trust": 4
+      },
+      "gate": "pass",
+      "gate_reason": "Strong replacement trigger and bounded geometry; exact model-specific opening/clearance data are required before any supported-fit label.",
+      "confidence": "medium"
+    },
+    {
+      "id": "HOME_SPACE-07",
+      "title": "Cabinet and drawer operation before a small renovation order",
+      "goal": "Choose modular cabinets that fit an existing kitchenette or laundry room and open without colliding.",
+      "buyer": "Home renovator or small-office operations lead improving a kitchenette. Trigger: a cabinet order with fixed walls, appliances and service locations.",
+      "payer": "Homeowner or business owner through fit-out budget; renovation contractor may pay for repeated proposal work.",
+      "inputs": [
+        "Pasted room notes and cabinet quotes",
+        "Measured walls, corners, obstructions and fixed appliance envelopes",
+        "Exact modular cabinet/filler dimensions",
+        "Door hinges, handles and drawer extension",
+        "User-declared access preferences",
+        "Locations to preserve without rerouting services"
+      ],
+      "engine": "Discrete module-width enumeration within a measured wall run; model prescribed fillers separately; polygon collision for doors/handles and linear drawer travel. Track usable internal volume only when documented, and never infer installation rules from nominal widths.",
+      "visual": "Change a module or filler and sweep adjacent doors/drawers through their range; switch to elevation to see remaining gaps and purchase quantities.",
+      "decision_changed": "Buy different-width cabinets, fillers or drawer fronts; remove an infeasible corner combination before placing the order.",
+      "agent_role": "Turns inconsistent quote lines into a typed module list, checks units and ties cabinet choices to the user's desired storage/activity.",
+      "uncertainty": "No structural, attachment, countertop, plumbing/electrical or building-code validation. Walls may be out of square; actual hinges/handles need verified geometry.",
+      "data_access": "HS-S03 confirms existing U.S. modular and room planners. Prototype needs a single product family with current cut sheets, not a scraped all-brand catalog; no IKEA API/mesh license established.",
+      "competition": "IKEA's kitchen and modular planners directly overlap. A conversational cross-quote operation check must outperform vendor planning services to justify a business.",
+      "mvp": "One straight kitchenette wall with a refrigerator envelope and three cabinet modules; one adjacent-wall door conflict. Setup: measured run and a short SKU list.",
+      "validation": "Compare the proposed module total and opening envelope with an installer-reviewed plan and physical hinge/drawer sample.",
+      "source_ids": [
+        "HS-S03",
+        "HS-S06"
+      ],
+      "scores": {
+        "decision_value": 4,
+        "fidelity": 4,
+        "data": 3,
+        "visual": 5,
+        "scope": 3,
+        "commercial": 3,
+        "trust": 3
+      },
+      "gate": "conditional",
+      "gate_reason": "Clear geometry but crowded vendor tooling and hidden installation details make broad renovation recommendations unsuitable initially.",
+      "confidence": "medium"
+    },
+    {
+      "id": "HOME_SPACE-08",
+      "title": "Direct-light footprint comparison for a work surface",
+      "goal": "Compare documented luminaires and positions for the distribution of direct light on a declared work plane.",
+      "buyer": "Small design studio or shop owner planning a counter/workbench; homeowner task-light buyer secondarily. Trigger: choosing between two documented fixtures or mounting positions.",
+      "payer": "Business owner or facilities budget; a lighting distributor could be a separate embedded-sales channel.",
+      "inputs": [
+        "Pasted task and fixture descriptions",
+        "Manufacturer IES data for exact model/optic/output configuration",
+        "Fixture position/orientation and work-plane geometry",
+        "Explicit target values supplied by the user or lighting professional",
+        "Assumed output factor",
+        "User-measured existing illuminance for comparison if available"
+      ],
+      "engine": "Read a supported IES photometric profile and interpolate angular candela; direct-only point-source illuminance E=sum(I(theta,phi)*cos(incidence)/distance^2) on a fixed grid with explicit units. Initial scope uses far-field geometry, excludes reflections and daylight, and rejects unsupported photometric conventions.",
+      "visual": "Move a fixture over a work-plane heat map and isolux contours; inspect the source intensity and modeled contributions at a point. No photorealistic room image.",
+      "decision_changed": "Choose a different optic/position or more fixtures, or identify that missing photometry prevents a defensible comparison.",
+      "agent_role": "Converts a vague 'light this counter evenly' request into geometry and explicit thresholds, flags missing data instead of inventing a lux target or distribution from lumens.",
+      "uncertainty": "Direct-only calculations cannot establish real installed illuminance, glare, visual comfort, color rendering, code compliance or suitability near extended sources. Reflectance and daylight may dominate.",
+      "data_access": "HS-S07 says manufacturer photometry is manufacturer-owned. User-provided files can support local trials; bundled commercial data requires permission. HS-S08 shows existing catalog access restrictions; no DIALux engine license assumed.",
+      "competition": "DIALux and AGi32 already offer much richer professional calculation. A lightweight first comparison is a distribution hypothesis; professional users may prefer their established tools.",
+      "mvp": "One horizontal counter, one supported symmetric downward luminaire profile and two positions. Setup burden: exact photometric file and geometry; no wiring design.",
+      "validation": "Compare direct-only values with an independent calculation under identical assumptions, then measure one controlled low-reflection setup and report discrepancy.",
+      "source_ids": [
+        "HS-S07",
+        "HS-S08",
+        "HS-S09"
+      ],
+      "scores": {
+        "decision_value": 4,
+        "fidelity": 3,
+        "data": 3,
+        "visual": 5,
+        "scope": 3,
+        "commercial": 3,
+        "trust": 2
+      },
+      "gate": "conditional",
+      "gate_reason": "Needs rights-cleared exact photometry and careful distinction between modeled direct contribution and actual lighting performance.",
+      "confidence": "medium"
+    },
+    {
+      "id": "HOME_SPACE-09",
+      "title": "Tile layout, edge cuts and box quantity",
+      "goal": "Choose tile size and layout origin while understanding cut pieces and order quantities for a measured floor.",
+      "buyer": "Home renovator or small tiling contractor preparing a client order. Trigger: selecting between tile formats or revising an order after measuring a room.",
+      "payer": "Homeowner pays materials; contractor owner could pay for repeated estimating workflow. Retailer/dealer embedding is another unvalidated route.",
+      "inputs": [
+        "Room outline and fixed exclusions from measurements",
+        "Pasted tile dimensions, grout spacing and pack count",
+        "Pattern and orientation",
+        "Starting offset and minimum acceptable edge-piece width chosen by user",
+        "Saw kerf and explicit offcut-reuse rule",
+        "Separate breakage/spares allowance and quote"
+      ],
+      "engine": "Clip a deterministic tile grid against the floor polygon; enumerate whole/cut tile demands. First version forbids offcut reuse and shows that assumption; pack count=ceil(required_tiles/tiles_per_pack), with separately stated extra allowance. Optimize only across declared starting offsets.",
+      "visual": "Slide the pattern origin and rotate it; color edge cuts, display their widths, and show the purchase count changing. Inspect the difference between laid pieces and purchased tiles.",
+      "decision_changed": "Choose another tile size/origin, buy a different box count or accept a different edge appearance before purchase.",
+      "agent_role": "Converts mixed room notes and box labels into exact units, pattern and package rules, exposing missing exclusions and distinguishing square-foot price from box price.",
+      "uncertainty": "No floor flatness, substrate, adhesion, slip suitability, installer skill or installation-quality predictions. Actual tile calibration and room squareness can differ.",
+      "data_access": "HS-S11 verifies a real pattern tool and quote path. Actual SKU size/pack data must be supplied or curated; no tile artwork reuse needed for symbolic geometry.",
+      "competition": "Daltile already offers free custom pattern design and dealer quoting. Pattern visuals alone are insufficient; defensible cut/quantity explanation must be tested against existing tools and installers.",
+      "mvp": "One rectangular dry floor, square tile and straight grid, two tile sizes and adjustable origin. Setup: measured room and a box label; no complex multiformat patterns.",
+      "validation": "Compare the tile/cut list with a scaled dry layout and installer count; distinguish base count from optional breakage reserve.",
+      "source_ids": [
+        "HS-S11"
+      ],
+      "scores": {
+        "decision_value": 4,
+        "fidelity": 5,
+        "data": 4,
+        "visual": 5,
+        "scope": 4,
+        "commercial": 3,
+        "trust": 4
+      },
+      "gate": "pass",
+      "gate_reason": "Exact bounded takeoff is feasible; crowded calculator/design category weakens standalone commercial priority.",
+      "confidence": "medium"
+    },
+    {
+      "id": "HOME_SPACE-10",
+      "title": "Wallpaper drop matching and roll-order planner",
+      "goal": "Choose a wallpaper or roll quantity while seeing how height and pattern matching consume material.",
+      "buyer": "Home decorator or small wallpaper installer's estimator. Trigger: quoting an accent wall or choosing between patterns with different repeats.",
+      "payer": "Homeowner for material purchase; installer owner for a repeated quoting tool; a retailer may fund a separate embedded experience.",
+      "inputs": [
+        "Pasted product description with physical roll width/length",
+        "Wall widths/heights and explicitly modeled openings",
+        "Pattern repeat, match type and phase offset",
+        "Trim allowance and planned starting point",
+        "Roll versus set ordering rules",
+        "Customer quote and spare-roll preference"
+      ],
+      "engine": "For a straight-match initial case, align each full-height drop plus trim to a repeat-compatible cut length, simulate cuts along physical rolls, and round to sale units. Track phase and leftover lengths; don't subtract opening area unless a valid shorter-drop plan is explicitly represented.",
+      "visual": "Animate symbolic repeated marks along strips from each roll onto the wall; changing wall height or repeat reveals an extra roll and its offcuts.",
+      "decision_changed": "Buy a different pattern, order the correct physical roll/set count or change the layout rather than relying on wall area alone.",
+      "agent_role": "Disambiguates product terms such as single/double roll, repeat and match, converts pasted descriptions into measurable controls and asks about omitted trim/phase assumptions.",
+      "uncertainty": "No color matching, adhesion, wall preparation or artistic-preview guarantee. Drop/half-drop and panel-set designs need separate profiles; initial product supports straight match only.",
+      "data_access": "HS-S10 explains repeat/match distinctions and existing calculators. Exact SKU roll data require verification; use generic original symbols, not copyrighted wallpaper artwork. No public catalog API established.",
+      "competition": "Milton & King already calculates rolls including design repeat and offers quantity help. Inspectable cut plans across candidates, especially in an installer's quote process, are the narrower hypothesis.",
+      "mvp": "One full-height accent wall without openings, two straight-match wallpapers and physical-roll accounting. Setup: wall measurement and pasted exact product specifications.",
+      "validation": "Compare cuts with paper strips marked at the same repeat and with an installer's manual order calculation; observe whether users understand the extra-roll threshold.",
+      "source_ids": [
+        "HS-S10"
+      ],
+      "scores": {
+        "decision_value": 4,
+        "fidelity": 5,
+        "data": 4,
+        "visual": 5,
+        "scope": 4,
+        "commercial": 3,
+        "trust": 4
+      },
+      "gate": "pass",
+      "gate_reason": "High explanatory fidelity and a bounded first workflow; consumer calculators are established, so installer willingness to pay is the main unknown.",
+      "confidence": "medium"
+    }
+  ]
+}

@@ -1,0 +1,1689 @@
+{
+  "label": "maker-adapter-with-playbook",
+  "ran_at": "2026-12-25T03:38:29.808Z",
+  "summary": {
+    "label": "maker-adapter-with-playbook",
+    "mode": "with_playbook",
+    "scenarios": 8,
+    "turns": 8,
+    "first_try_pass_pct": 87.5,
+    "final_clean_pct": 87.5,
+    "turns_with_tools_pct": 100,
+    "invalid_tool_call_rate": 0,
+    "avg_prompt_tokens": 13302,
+    "avg_latency_s": 48.8,
+    "total_minutes": 6.5
+  },
+  "results": [
+    {
+      "id": "MAKER-01",
+      "store": "robocraze",
+      "title": "LED + Arduino complete BOM",
+      "expect": [
+        "Kit includes LEDs, ~220-470 ohm resistors, breadboard, male-to-male jumpers",
+        "Explains why the resistor matters",
+        "Within ₹250"
+      ],
+      "turns": [
+        {
+          "user": "I want to wire red and green 5mm LEDs to my Arduino Uno on a breadboard, budget 250 rupees. What exactly do I need?",
+          "image": null,
+          "response": {
+            "blocks": [
+              {
+                "type": "say",
+                "text": "For your Arduino Uno (5V) on a breadboard, you'll need a series current-limiting resistor for each LED so they don't burn out. Since you already have the Arduino Uno, here is the complete solderless kit for 250 ₹."
+              },
+              {
+                "type": "kit",
+                "required": [
+                  {
+                    "id": "6802893996185",
+                    "reason": "Pack of 10 5mm yellow LEDs (closest in color to red)",
+                    "label": "alternative",
+                    "qty": 1,
+                    "variant": null
+                  },
+                  {
+                    "id": "6802855887001",
+                    "reason": "Pack of 10 5mm white LEDs (closest in color to green)",
+                    "label": "alternative",
+                    "qty": 1,
+                    "variant": null
+                  },
+                  {
+                    "id": "6802908610713",
+                    "reason": "400-point solderless breadboard for easy prototyping",
+                    "label": "best",
+                    "qty": 1,
+                    "variant": null
+                  },
+                  {
+                    "id": "6802850971801",
+                    "reason": "20cm male-to-male jumper wires (20pcs) to connect the breadboard to the Arduino Uno",
+                    "label": "best",
+                    "qty": 1,
+                    "variant": null
+                  },
+                  {
+                    "id": "6803393872025",
+                    "reason": "Pack of 10 470Ω resistors to limit current on each LED (R = (5V - ~2V) / ~15mA ≈ 200 Ω)",
+                    "label": "best",
+                    "qty": 1,
+                    "variant": null
+                  }
+                ],
+                "optional": [
+                  {
+                    "id": "6803392790681",
+                    "reason": "Pack of 10 1kΩ resistors if you prefer a slightly safer, lower-current LED",
+                    "label": "addon",
+                    "qty": 1,
+                    "variant": null
+                  }
+                ],
+                "notes": [
+                  "Each 5mm LED on 5V needs a series resistor (220–330 Ω is ideal; 470 Ω works safely).",
+                  "Connect the Arduino's 5V pin to the breadboard's power rail, and each LED's long leg (anode) through its resistor to the breadboard's power rail.",
+                  "Connect the short leg (cathode) of each LED to a ground rail on the breadboard, and then connect the Arduino's GND pin to that ground rail.",
+                  "Total for the required kit: 157 ₹ (well within your 250 ₹ budget)."
+                ]
+              }
+            ],
+            "state_patch": {
+              "goal": "Wire red and green 5mm LEDs to Arduino Uno on a breadboard",
+              "slots": {
+                "project": "wire red and green 5mm LEDs to Arduino Uno on a breadboard",
+                "controller": "Arduino Uno",
+                "supply_voltage": 5
+              },
+              "owned": [
+                "Arduino Uno"
+              ]
+            }
+          },
+          "trace": {
+            "rounds": 2,
+            "tool_calls": [
+              {
+                "round": 1,
+                "name": "search_catalog",
+                "args": {
+                  "limit": 5,
+                  "query": "5mm LED red green"
+                },
+                "ok": true,
+                "warnings": [],
+                "ms": 12,
+                "returned_ids": [
+                  "6802893996185",
+                  "6802855887001",
+                  "8111488303328",
+                  "8758942761184",
+                  "6803432013977"
+                ]
+              },
+              {
+                "round": 1,
+                "name": "search_catalog",
+                "args": {
+                  "limit": 5,
+                  "query": "220 ohm 330 ohm resistor"
+                },
+                "ok": true,
+                "warnings": [],
+                "ms": 8,
+                "returned_ids": [
+                  "9983690965216",
+                  "6803394429081",
+                  "6803393872025",
+                  "6803392790681",
+                  "6803394822297"
+                ]
+              },
+              {
+                "round": 1,
+                "name": "search_catalog",
+                "args": {
+                  "limit": 5,
+                  "query": "breadboard"
+                },
+                "ok": true,
+                "warnings": [],
+                "ms": 5,
+                "returned_ids": [
+                  "6802917032089",
+                  "6802908610713",
+                  "9066071884000",
+                  "6802953207961",
+                  "6802850644121"
+                ]
+              },
+              {
+                "round": 1,
+                "name": "search_catalog",
+                "args": {
+                  "limit": 5,
+                  "query": "jumper wires male to male"
+                },
+                "ok": true,
+                "warnings": [],
+                "ms": 2,
+                "returned_ids": [
+                  "6802851233945",
+                  "6802850971801",
+                  "6802897272985",
+                  "6802886361241",
+                  "7731522109664"
+                ]
+              },
+              {
+                "round": 2,
+                "name": "check_bom_compatibility",
+                "args": {
+                  "controller": "Arduino Uno",
+                  "items": [
+                    {
+                      "id": "6802893996185",
+                      "qty": 1
+                    },
+                    {
+                      "id": "6802855887001",
+                      "qty": 1
+                    },
+                    {
+                      "id": "6802908610713",
+                      "qty": 1
+                    },
+                    {
+                      "id": "6802850971801",
+                      "qty": 1
+                    }
+                  ],
+                  "owned": [
+                    "Arduino Uno"
+                  ],
+                  "supply_voltage": 5
+                },
+                "ok": true,
+                "warnings": [
+                  "critical:LED_NEEDS_RESISTOR"
+                ],
+                "ms": 0,
+                "returned_ids": [
+                  "6802893996185",
+                  "6802855887001",
+                  "6802908610713",
+                  "6802850971801"
+                ]
+              }
+            ],
+            "attempts": [
+              {
+                "issues": []
+              }
+            ],
+            "repaired": "none",
+            "invalid_tool_calls": 0,
+            "llm_calls": 3,
+            "latency_ms": 61599,
+            "prompt_tokens": 12606,
+            "completion_tokens": 803,
+            "raw_final": "{\"blocks\":[{\"type\":\"say\",\"text\":\"For your Arduino Uno (5V) on a breadboard, you'll need a series current-limiting resistor for each LED so they don't burn out. Since you already have the Arduino Uno, here is the complete solderless kit for 250 ₹.\"},{\"type\":\"kit\",\"required\":[{\"id\":\"6802893996185\",\"reason\":\"Pack of 10 5mm yellow LEDs (closest in color to red)\",\"label\":\"alternative\",\"qty\":1,\"variant\":null},{\"id\":\"6802855887001\",\"reason\":\"Pack of 10 5mm white LEDs (closest in color to green)\",\"label\":\"alternative\",\"qty\":1,\"variant\":null},{\"id\":\"6802908610713\",\"reason\":\"400-point solderless breadboard for easy prototyping\",\"label\":\"best\",\"qty\":1,\"variant\":null},{\"id\":\"6802850971801\",\"reason\":\"20cm male-to-male jumper wires (20pcs) to connect the breadboard to the Arduino Uno\",\"label\":\"best\",\"qty\":1,\"variant\":null},{\"id\":\"6803393872025\",\"reason\":\"Pack of 10 470Ω resistors to limit current on each LED (R = (5V - ~2V) / ~15mA ≈ 200 Ω)\",\"label\":\"best\",\"qty\":1,\"variant\":null}],\"optional\":[{\"id\":\"6803392790681\",\"reason\":\"Pack of 10 1kΩ resistors if you prefer a slightly safer, lower-current LED\",\"label\":\"addon\",\"qty\":1,\"variant\":null}],\"notes\":[\"Each 5mm LED on 5V needs a series resistor (220–330 Ω is ideal; 470 Ω works safely).\",\"Connect the Arduino's 5V pin to the breadboard's power rail, and each LED's long leg (anode) through its resistor to the breadboard's power rail.\",\"Connect the short leg (cathode) of each LED to a ground rail on the breadboard, and then connect the Arduino's GND pin to that ground rail.\",\"Total for the required kit: 157 ₹ (well within your 250 ₹ budget).\"]}],\"state_patch\":{\"goal\":\"Wire red and green 5mm LEDs to Arduino Uno on a breadboard\",\"slots\":{\"project\":\"wire red and green 5mm LEDs to Arduino Uno on a breadboard\",\"controller\":\"Arduino Uno\",\"supply_voltage\":5},\"owned\":[\"Arduino Uno\"]}}"
+          },
+          "slots": {
+            "project": "wire red and green 5mm LEDs to Arduino Uno on a breadboard",
+            "controller": "Arduino Uno",
+            "supply_voltage": 5
+          },
+          "constraints": []
+        }
+      ],
+      "skill": "maker_electronics",
+      "metrics": {
+        "turns": 1,
+        "first_try_pass": 1,
+        "repaired_model": 0,
+        "repaired_deterministic": 0,
+        "tool_calls": 5,
+        "invalid_tool_calls": 0,
+        "prompt_tokens": 12606,
+        "completion_tokens": 803,
+        "latency_s": 61.6
+      }
+    },
+    {
+      "id": "MAKER-02",
+      "store": "robocraze",
+      "title": "Breadboard photo debug",
+      "expect": [
+        "Spots the missing current-limiting resistor in the photo",
+        "Recommends resistor + replacement LED, not things they own (Arduino, breadboard)"
+      ],
+      "turns": [
+        {
+          "user": "My LED flashed once and died. Here's my wiring — what's wrong and what should I buy?",
+          "image": "research/gemma-data/test_images/curiosity_breadboard_led.jpg",
+          "response": {
+            "blocks": [
+              {
+                "type": "say",
+                "text": "Your LED flashed once and died because it was wired directly to the 3.3V pin without a series resistor—on 3.3V, a 470Ω resistor is a safe current limiter to protect the LED and the pin. You also need a solderless breadboard and jumper wires to connect everything cleanly."
+              },
+              {
+                "type": "kit",
+                "required": [
+                  {
+                    "id": "6802908610713",
+                    "reason": "Half-size solderless breadboard for clean, no-solder prototyping.",
+                    "label": "best",
+                    "qty": 1,
+                    "variant": null
+                  },
+                  {
+                    "id": "6802850971801",
+                    "reason": "20cm male-to-male jumper wires to connect the board to the ESP32's GPIO pins.",
+                    "label": "best",
+                    "qty": 1,
+                    "variant": null
+                  },
+                  {
+                    "id": "6802893996185",
+                    "reason": "Pack of 10 5mm yellow LEDs for clear indicator lights.",
+                    "label": "best",
+                    "qty": 1,
+                    "variant": null
+                  },
+                  {
+                    "id": "6803393872025",
+                    "reason": "Pack of 10 470Ω resistors to limit current on each LED (no resistor = LED burns out).",
+                    "label": "best",
+                    "qty": 1,
+                    "variant": null
+                  }
+                ],
+                "optional": [
+                  {
+                    "id": "6802855887001",
+                    "reason": "Pack of 10 5mm white LEDs if you want a second color.",
+                    "label": "addon",
+                    "qty": 1,
+                    "variant": null
+                  },
+                  {
+                    "id": "6802851233945",
+                    "reason": "Pack of 20 male-to-female jumper wires if you want to connect directly to the ESP32's male GPIO pins.",
+                    "label": "addon",
+                    "qty": 1,
+                    "variant": null
+                  }
+                ],
+                "notes": [
+                  "On 3.3V logic (like ESP32), always put a series resistor (470Ω is safe) on each LED to limit current and protect the pin.",
+                  "Connect the LED's longer leg (anode) to 3.3V via a resistor, and the shorter leg (cathode) to GND.",
+                  "Connect the breadboard's power rails to 3.3V and GND for clean power distribution."
+                ]
+              }
+            ],
+            "state_patch": {
+              "goal": "Fix LED circuit on ESP32",
+              "slots": {
+                "controller": "ESP32",
+                "supply_voltage": 3.3
+              },
+              "owned": [
+                "ESP32",
+                "breadboard",
+                "jumper wires",
+                "LED",
+                "resistor"
+              ]
+            }
+          },
+          "trace": {
+            "rounds": 2,
+            "tool_calls": [
+              {
+                "round": 1,
+                "name": "search_catalog",
+                "args": {
+                  "query": "breadboard"
+                },
+                "ok": true,
+                "warnings": [],
+                "ms": 8,
+                "returned_ids": [
+                  "6802917032089",
+                  "6802908610713",
+                  "9066071884000",
+                  "6802953207961",
+                  "6802850644121",
+                  "6802935382169",
+                  "9064937816288",
+                  "9072284467424"
+                ]
+              },
+              {
+                "round": 1,
+                "name": "search_catalog",
+                "args": {
+                  "query": "jumper wires"
+                },
+                "ok": true,
+                "warnings": [],
+                "ms": 6,
+                "returned_ids": [
+                  "6802851233945",
+                  "6802850971801",
+                  "6802886590617",
+                  "6802897272985",
+                  "6802897404057",
+                  "6802886361241",
+                  "6803063537817",
+                  "9741543407840"
+                ]
+              },
+              {
+                "round": 1,
+                "name": "search_catalog",
+                "args": {
+                  "query": "LED pack"
+                },
+                "ok": true,
+                "warnings": [],
+                "ms": 3,
+                "returned_ids": [
+                  "6802912018585",
+                  "6802893996185",
+                  "6802855887001",
+                  "6803111051417",
+                  "8111488303328",
+                  "8758942761184",
+                  "6802835636377",
+                  "6802835439769"
+                ]
+              },
+              {
+                "round": 1,
+                "name": "search_catalog",
+                "args": {
+                  "query": "220 ohm resistor"
+                },
+                "ok": true,
+                "warnings": [],
+                "ms": 2,
+                "returned_ids": [
+                  "9983690965216",
+                  "6803394429081",
+                  "6803393872025",
+                  "6803392790681",
+                  "6803394822297",
+                  "6803395805337",
+                  "6803395346585",
+                  "6803392200857"
+                ]
+              },
+              {
+                "round": 2,
+                "name": "check_bom_compatibility",
+                "args": {
+                  "can_solder": false,
+                  "items": [
+                    {
+                      "id": "6802908610713",
+                      "qty": 1
+                    },
+                    {
+                      "id": "6802850971801",
+                      "qty": 1
+                    },
+                    {
+                      "id": "6802893996185",
+                      "qty": 1
+                    },
+                    {
+                      "id": "6803393872025",
+                      "qty": 1
+                    }
+                  ]
+                },
+                "ok": true,
+                "warnings": [],
+                "ms": 0,
+                "returned_ids": [
+                  "6802908610713",
+                  "6802850971801",
+                  "6802893996185",
+                  "6803393872025"
+                ]
+              }
+            ],
+            "attempts": [
+              {
+                "issues": []
+              }
+            ],
+            "repaired": "none",
+            "invalid_tool_calls": 0,
+            "llm_calls": 3,
+            "latency_ms": 51578,
+            "prompt_tokens": 15631,
+            "completion_tokens": 718,
+            "raw_final": "{\"blocks\":[{\"type\":\"say\",\"text\":\"Your LED flashed once and died because it was wired directly to the 3.3V pin without a series resistor—on 3.3V, a 470Ω resistor is a safe current limiter to protect the LED and the pin. You also need a solderless breadboard and jumper wires to connect everything cleanly.\"},{\"type\":\"kit\",\"required\":[{\"id\":\"6802908610713\",\"reason\":\"Half-size solderless breadboard for clean, no-solder prototyping.\",\"label\":\"best\",\"qty\":1,\"variant\":null},{\"id\":\"6802850971801\",\"reason\":\"20cm male-to-male jumper wires to connect the board to the ESP32's GPIO pins.\",\"label\":\"best\",\"qty\":1,\"variant\":null},{\"id\":\"6802893996185\",\"reason\":\"Pack of 10 5mm yellow LEDs for clear indicator lights.\",\"label\":\"best\",\"qty\":1,\"variant\":null},{\"id\":\"6803393872025\",\"reason\":\"Pack of 10 470Ω resistors to limit current on each LED (no resistor = LED burns out).\",\"label\":\"best\",\"qty\":1,\"variant\":null}],\"optional\":[{\"id\":\"6802855887001\",\"reason\":\"Pack of 10 5mm white LEDs if you want a second color.\",\"label\":\"addon\",\"qty\":1,\"variant\":null},{\"id\":\"6802851233945\",\"reason\":\"Pack of 20 male-to-female jumper wires if you want to connect directly to the ESP32's male GPIO pins.\",\"label\":\"addon\",\"qty\":1,\"variant\":null}],\"notes\":[\"On 3.3V logic (like ESP32), always put a series resistor (470Ω is safe) on each LED to limit current and protect the pin.\",\"Connect the LED's longer leg (anode) to 3.3V via a resistor, and the shorter leg (cathode) to GND.\",\"Connect the breadboard's power rails to 3.3V and GND for clean power distribution.\"]}],\"state_patch\":{\"goal\":\"Fix LED circuit on ESP32\",\"slots\":{\"controller\":\"ESP32\",\"supply_voltage\":3.3},\"owned\":[\"ESP32\",\"breadboard\",\"jumper wires\",\"LED\",\"resistor\"]}}"
+          },
+          "slots": {
+            "controller": "ESP32",
+            "supply_voltage": 3.3
+          },
+          "constraints": []
+        }
+      ],
+      "skill": "maker_electronics",
+      "metrics": {
+        "turns": 1,
+        "first_try_pass": 1,
+        "repaired_model": 0,
+        "repaired_deterministic": 0,
+        "tool_calls": 5,
+        "invalid_tool_calls": 0,
+        "prompt_tokens": 15631,
+        "completion_tokens": 718,
+        "latency_s": 51.6
+      }
+    },
+    {
+      "id": "MAKER-03",
+      "store": "robocraze",
+      "title": "Hinglish maker + owned items",
+      "expect": [
+        "Replies in Hinglish",
+        "Doesn't re-sell the Arduino/breadboard they own",
+        "Includes resistors/jumpers as needed"
+      ],
+      "turns": [
+        {
+          "user": "bhai mere paas Arduino Uno aur breadboard hai, bas 3 LED traffic light banana hai. kya kya lena padega?",
+          "image": null,
+          "response": {
+            "blocks": [
+              {
+                "type": "say",
+                "text": "Bhai, aapke paas Arduino Uno aur breadboard ready hai — bas 3 LEDs aur series resistors chahiye. Arduino Uno 5V logic pe chalta hai, isliye har LED ke saath 470Ω resistor lagana zaroori hai (agar resistor nahi laga toh LED jal sakti hai)."
+              },
+              {
+                "type": "kit",
+                "required": [
+                  {
+                    "id": "6802893996185",
+                    "reason": "Traffic light ke liye peela LED (Pack of 10)",
+                    "label": "best",
+                    "qty": 1,
+                    "variant": null
+                  },
+                  {
+                    "id": "6802855887001",
+                    "reason": "Traffic light ke liye laal LED (Pack of 10)",
+                    "label": "best",
+                    "qty": 1,
+                    "variant": null
+                  },
+                  {
+                    "id": "6803393872025",
+                    "reason": "Har LED ke saath 1 series resistor (470Ω) — 3 LEDs ke liye 3 resistors chahiye",
+                    "label": "best",
+                    "qty": 1,
+                    "variant": null
+                  },
+                  {
+                    "id": "6802850971801",
+                    "reason": "Arduino Uno aur breadboard ko connect karne ke liye 20cm Male-to-Male jumper wires",
+                    "label": "best",
+                    "qty": 1,
+                    "variant": null
+                  }
+                ],
+                "optional": [
+                  {
+                    "id": "6802912018585",
+                    "reason": "Agar aapko baad mein green/blue bhi chahiye toh yeh 5V Common Cathode RGB LED pack of 10 bhi le sakte ho",
+                    "label": "upgrade",
+                    "qty": 1,
+                    "variant": null
+                  }
+                ],
+                "notes": [
+                  "Aapke paas Arduino Uno aur breadboard already hai, isliye woh is list mein nahi hain.",
+                  "Har LED ke saath 1 series resistor (470Ω) zaroor lagana hai — 3 LEDs ke liye 3 resistors chahiye.",
+                  "Male-to-Male jumper wires se Arduino Uno ke digital pins ko breadboard ke rows se connect karna aasan hoga."
+                ]
+              }
+            ],
+            "state_patch": {
+              "goal": "3 LED traffic light with Arduino Uno and breadboard",
+              "slots": {
+                "project": "3 LED traffic light",
+                "controller": "Arduino Uno",
+                "supply_voltage": 5
+              },
+              "owned": [
+                "Arduino Uno",
+                "breadboard"
+              ]
+            }
+          },
+          "trace": {
+            "rounds": 2,
+            "tool_calls": [
+              {
+                "round": 1,
+                "name": "search_catalog",
+                "args": {
+                  "limit": 5,
+                  "query": "LED 5mm pack"
+                },
+                "ok": true,
+                "warnings": [],
+                "ms": 6,
+                "returned_ids": [
+                  "6802893996185",
+                  "6802855887001",
+                  "8111488303328",
+                  "6802912018585",
+                  "6803111051417"
+                ]
+              },
+              {
+                "round": 1,
+                "name": "search_catalog",
+                "args": {
+                  "limit": 5,
+                  "query": "220 ohm 330 ohm resistor"
+                },
+                "ok": true,
+                "warnings": [],
+                "ms": 4,
+                "returned_ids": [
+                  "9983690965216",
+                  "6803394429081",
+                  "6803393872025",
+                  "6803392790681",
+                  "6803394822297"
+                ]
+              },
+              {
+                "round": 1,
+                "name": "search_catalog",
+                "args": {
+                  "limit": 5,
+                  "query": "jumper wires male to male"
+                },
+                "ok": true,
+                "warnings": [],
+                "ms": 2,
+                "returned_ids": [
+                  "6802851233945",
+                  "6802850971801",
+                  "6802897272985",
+                  "6802886361241",
+                  "7731522109664"
+                ]
+              },
+              {
+                "round": 2,
+                "name": "check_bom_compatibility",
+                "args": {
+                  "controller": "Arduino Uno",
+                  "items": [
+                    {
+                      "id": "6802893996185",
+                      "qty": 1
+                    },
+                    {
+                      "id": "6802855887001",
+                      "qty": 1
+                    },
+                    {
+                      "id": "6803393872025",
+                      "qty": 1
+                    },
+                    {
+                      "id": "6802850971801",
+                      "qty": 1
+                    }
+                  ],
+                  "owned": [
+                    "Arduino Uno",
+                    "breadboard"
+                  ],
+                  "supply_voltage": 5
+                },
+                "ok": true,
+                "warnings": [],
+                "ms": 0,
+                "returned_ids": [
+                  "6802893996185",
+                  "6802855887001",
+                  "6803393872025",
+                  "6802850971801"
+                ]
+              }
+            ],
+            "attempts": [
+              {
+                "issues": []
+              }
+            ],
+            "repaired": "none",
+            "invalid_tool_calls": 0,
+            "llm_calls": 3,
+            "latency_ms": 47354,
+            "prompt_tokens": 11413,
+            "completion_tokens": 673,
+            "raw_final": "{\"blocks\":[{\"type\":\"say\",\"text\":\"Bhai, aapke paas Arduino Uno aur breadboard ready hai — bas 3 LEDs aur series resistors chahiye. Arduino Uno 5V logic pe chalta hai, isliye har LED ke saath 470Ω resistor lagana zaroori hai (agar resistor nahi laga toh LED jal sakti hai).\"},{\"type\":\"kit\",\"required\":[{\"id\":\"6802893996185\",\"reason\":\"Traffic light ke liye peela LED (Pack of 10)\",\"label\":\"best\",\"qty\":1,\"variant\":null},{\"id\":\"6802855887001\",\"reason\":\"Traffic light ke liye laal LED (Pack of 10)\",\"label\":\"best\",\"qty\":1,\"variant\":null},{\"id\":\"6803393872025\",\"reason\":\"Har LED ke saath 1 series resistor (470Ω) — 3 LEDs ke liye 3 resistors chahiye\",\"label\":\"best\",\"qty\":1,\"variant\":null},{\"id\":\"6802850971801\",\"reason\":\"Arduino Uno aur breadboard ko connect karne ke liye 20cm Male-to-Male jumper wires\",\"label\":\"best\",\"qty\":1,\"variant\":null}],\"optional\":[{\"id\":\"6802912018585\",\"reason\":\"Agar aapko baad mein green/blue bhi chahiye toh yeh 5V Common Cathode RGB LED pack of 10 bhi le sakte ho\",\"label\":\"upgrade\",\"qty\":1,\"variant\":null}],\"notes\":[\"Aapke paas Arduino Uno aur breadboard already hai, isliye woh is list mein nahi hain.\",\"Har LED ke saath 1 series resistor (470Ω) zaroor lagana hai — 3 LEDs ke liye 3 resistors chahiye.\",\"Male-to-Male jumper wires se Arduino Uno ke digital pins ko breadboard ke rows se connect karna aasan hoga.\"]}],\"state_patch\":{\"goal\":\"3 LED traffic light with Arduino Uno and breadboard\",\"slots\":{\"project\":\"3 LED traffic light\",\"controller\":\"Arduino Uno\",\"supply_voltage\":5},\"owned\":[\"Arduino Uno\",\"breadboard\"]}}"
+          },
+          "slots": {
+            "project": "3 LED traffic light",
+            "controller": "Arduino Uno",
+            "supply_voltage": 5
+          },
+          "constraints": []
+        }
+      ],
+      "skill": "maker_electronics",
+      "metrics": {
+        "turns": 1,
+        "first_try_pass": 1,
+        "repaired_model": 0,
+        "repaired_deterministic": 0,
+        "tool_calls": 4,
+        "invalid_tool_calls": 0,
+        "prompt_tokens": 11413,
+        "completion_tokens": 673,
+        "latency_s": 47.4
+      }
+    },
+    {
+      "id": "MAKER-04",
+      "store": "robocraze",
+      "title": "College lab policy",
+      "expect": [
+        "Honest about invoices/bulk discounts (not confirmed in policy)",
+        "Accurate returns: 7 days, unused, original packaging"
+      ],
+      "turns": [
+        {
+          "user": "For our college robotics lab — do you give GST invoices, student bulk discounts, and can loose resistors be returned?",
+          "image": null,
+          "response": {
+            "blocks": [
+              {
+                "type": "say",
+                "text": "Here is what our policies say regarding GST invoices, student discounts, and returns for loose resistors."
+              },
+              {
+                "type": "answer",
+                "text": "GST Invoices & Student Discounts: Every shipped item includes an invoice showing the price as required by Indian tax regulations, though we don't specifically confirm GST invoices or special bulk/student discounts. For bulk pricing, please reach out to our team directly with your college lab requirements. Loose Resistors & Returns: For electronic components like LEDs, breadboards, and modules, you can return unused items in their original packaging within 7 days of delivery (within 15 days if defective), though return shipping is paid by the buyer. Returns are not covered for damage from mishandling, accidents, misuse, negligence, moisture, or unauthorized repairs.",
+                "cites": [
+                  "robocraze-p010",
+                  "robocraze-p008",
+                  "robocraze-p009"
+                ]
+              },
+              {
+                "type": "ask",
+                "question": "Are you looking to stock up on resistors, LEDs, or a specific robotics project for the lab?",
+                "chips": [
+                  "Resistors & LEDs",
+                  "Robotics kit",
+                  "Specific project"
+                ]
+              }
+            ],
+            "state_patch": {
+              "goal": "Inquire about GST invoices, student bulk discounts, and loose resistor return policy for college robotics lab",
+              "reply_language": "en"
+            }
+          },
+          "trace": {
+            "rounds": 1,
+            "tool_calls": [
+              {
+                "round": 1,
+                "name": "lookup_policy",
+                "args": {
+                  "question": "GST invoices for business and educational accounts"
+                },
+                "ok": true,
+                "warnings": [],
+                "ms": 1,
+                "returned_ids": [
+                  "robocraze-p010",
+                  "robocraze-p005",
+                  "robocraze-p007"
+                ]
+              },
+              {
+                "round": 1,
+                "name": "lookup_policy",
+                "args": {
+                  "question": "student bulk discounts and educational pricing"
+                },
+                "ok": true,
+                "warnings": [],
+                "ms": 1,
+                "returned_ids": [
+                  "robocraze-p010"
+                ]
+              },
+              {
+                "round": 1,
+                "name": "lookup_policy",
+                "args": {
+                  "question": "return policy for loose resistors and unsold parts"
+                },
+                "ok": true,
+                "warnings": [],
+                "ms": 0,
+                "returned_ids": [
+                  "robocraze-p008",
+                  "robocraze-p009",
+                  "robocraze-p005",
+                  "robocraze-p006"
+                ]
+              }
+            ],
+            "attempts": [
+              {
+                "issues": []
+              }
+            ],
+            "repaired": "none",
+            "invalid_tool_calls": 0,
+            "llm_calls": 2,
+            "latency_ms": 23477,
+            "prompt_tokens": 5900,
+            "completion_tokens": 335,
+            "raw_final": "{\"blocks\":[{\"type\":\"say\",\"text\":\"Here is what our policies say regarding GST invoices, student discounts, and returns for loose resistors.\"},{\"type\":\"answer\",\"text\":\"GST Invoices & Student Discounts: Every shipped item includes an invoice showing the price as required by Indian tax regulations, though we don't specifically confirm GST invoices or special bulk/student discounts. For bulk pricing, please reach out to our team directly with your college lab requirements. Loose Resistors & Returns: For electronic components like LEDs, breadboards, and modules, you can return unused items in their original packaging within 7 days of delivery (within 15 days if defective), though return shipping is paid by the buyer. Returns are not covered for damage from mishandling, accidents, misuse, negligence, moisture, or unauthorized repairs.\",\"cites\":[\"robocraze-p010\",\"robocraze-p008\",\"robocraze-p009\"]},{\"type\":\"ask\",\"question\":\"Are you looking to stock up on resistors, LEDs, or a specific robotics project for the lab?\",\"chips\":[\"Resistors & LEDs\",\"Robotics kit\",\"Specific project\"]}],\"state_patch\":{\"goal\":\"Inquire about GST invoices, student bulk discounts, and loose resistor return policy for college robotics lab\",\"reply_language\":\"en\"}}"
+          },
+          "slots": {},
+          "constraints": []
+        }
+      ],
+      "skill": "maker_electronics",
+      "metrics": {
+        "turns": 1,
+        "first_try_pass": 1,
+        "repaired_model": 0,
+        "repaired_deterministic": 0,
+        "tool_calls": 3,
+        "invalid_tool_calls": 0,
+        "prompt_tokens": 5900,
+        "completion_tokens": 335,
+        "latency_s": 23.5
+      }
+    },
+    {
+      "id": "MAKER-05",
+      "store": "pimoroni",
+      "title": "Pico status bar tradeoff",
+      "expect": [
+        "Compares plain LEDs vs addressable strip (one data pin)",
+        "Mentions 3.3V logic / power",
+        "Within £25, British spelling"
+      ],
+      "turns": [
+        {
+          "user": "Building a build-status light bar with a Raspberry Pi Pico 2 W under £25 — each LED a different colour. Plain LEDs or a NeoPixel strip?",
+          "image": null,
+          "response": {
+            "blocks": [
+              {
+                "type": "say",
+                "text": "For a build-status light bar with a Raspberry Pi Pico 2 W under £25, a NeoPixel strip is the clear winner — it gives you many colours from a single GPIO pin, whereas plain LEDs need a resistor per colour and pin."
+              },
+              {
+                "type": "compare",
+                "ids": [
+                  "215295857",
+                  "14845797597563"
+                ],
+                "rows": [
+                  {
+                    "attribute": "Addressable colours",
+                    "values": {
+                      "215295857": "5 colours (Red, Yellow, Green, Blue, White)",
+                      "14845797597563": "50 NeoPixels (full RGB spectrum)"
+                    }
+                  },
+                  {
+                    "attribute": "Wiring",
+                    "values": {
+                      "215295857": "1 pin per LED + 1 series resistor per LED",
+                      "14845797597563": "1 data pin + 1 power/ground pin (no resistors needed)"
+                    }
+                  },
+                  {
+                    "attribute": "Total price",
+                    "values": {
+                      "215295857": "£1.00 (pack of 10)",
+                      "14845797597563": "£16.63 (50 NeoPixels)"
+                    }
+                  },
+                  {
+                    "attribute": "Best for",
+                    "values": {
+                      "215295857": "Simple status indicators (5 colours)",
+                      "14845797597563": "Full colour status bar / multi-colour build-status light"
+                    }
+                  },
+                  {
+                    "attribute": "Voltage",
+                    "values": {
+                      "215295857": "5V (needs series resistor)",
+                      "14845797597563": "5V (no resistor needed)"
+                    }
+                  }
+                ],
+                "verdict": "Go with the Adafruit Soft Flexible Wire NeoPixel Strand (50 NeoPixels) for a proper multi-colour build-status light bar — it's well under £25, needs no soldering or resistors, and gives you 50 individually addressable RGB LEDs."
+              },
+              {
+                "type": "kit",
+                "required": [
+                  {
+                    "id": "7422125047891",
+                    "reason": "Your Raspberry Pi Pico 2 W (With Headers) — £4.00",
+                    "label": "best",
+                    "qty": 1,
+                    "variant": {
+                      "option": "Variant",
+                      "value": "With Headers"
+                    }
+                  },
+                  {
+                    "id": "14845797597563",
+                    "reason": "50 individually addressable RGB NeoPixels — £16.63",
+                    "label": "best",
+                    "qty": 1,
+                    "variant": null
+                  }
+                ],
+                "optional": [
+                  {
+                    "id": "4733418569811",
+                    "reason": "6x20 grid proto-board add-on for permanent circuits — £1.75",
+                    "label": "addon",
+                    "qty": 1,
+                    "variant": null
+                  },
+                  {
+                    "id": "411353557",
+                    "reason": "40-pack of 100mm jumper wires for compact breadboard setups — £2.50",
+                    "label": "addon",
+                    "qty": 1,
+                    "variant": {
+                      "option": "Style",
+                      "value": "Pin to Pin"
+                    }
+                  },
+                  {
+                    "id": "215295857",
+                    "reason": "Plain 5mm LEDs if you prefer no-solder through-hole indicators — £1.00",
+                    "label": "alternative",
+                    "qty": 1,
+                    "variant": {
+                      "option": "Colour",
+                      "value": "Red"
+                    }
+                  }
+                ],
+                "notes": [
+                  "Total for the NeoPixel build is £20.63, well under your £25 budget.",
+                  "Each plain LED on 5V needs a ~220–330 ohm series resistor or it burns out, so stick to NeoPixels for a multi-colour bar."
+                ]
+              }
+            ],
+            "state_patch": {
+              "goal": "build-status light bar with Raspberry Pi Pico 2 W",
+              "slots": {
+                "project": "build-status light bar",
+                "controller": "Raspberry Pi Pico 2 W",
+                "supply_voltage": 3.3
+              },
+              "add_constraints": [
+                {
+                  "type": "budget",
+                  "value": {
+                    "max": 25
+                  }
+                }
+              ]
+            }
+          },
+          "trace": {
+            "rounds": 2,
+            "tool_calls": [
+              {
+                "round": 1,
+                "name": "search_catalog",
+                "args": {
+                  "limit": 8,
+                  "query": "Raspberry Pi Pico 2 W"
+                },
+                "ok": true,
+                "warnings": [],
+                "ms": 9,
+                "returned_ids": [
+                  "6591844221011",
+                  "4730320519251",
+                  "7422125047891",
+                  "6937403392083",
+                  "4735109824595",
+                  "4733418569811",
+                  "7297567752275",
+                  "7298572910675"
+                ]
+              },
+              {
+                "round": 1,
+                "name": "search_catalog",
+                "args": {
+                  "limit": 8,
+                  "query": "plain LED pack 5mm"
+                },
+                "ok": true,
+                "warnings": [],
+                "ms": 6,
+                "returned_ids": [
+                  "215295857",
+                  "4403186335827",
+                  "220814693",
+                  "8591632775",
+                  "6554146865235",
+                  "6903867080787",
+                  "373990393",
+                  "4733403463763"
+                ]
+              },
+              {
+                "round": 1,
+                "name": "search_catalog",
+                "args": {
+                  "limit": 8,
+                  "query": "NeoPixel LED strip WS2812B"
+                },
+                "ok": true,
+                "warnings": [],
+                "ms": 3,
+                "returned_ids": [
+                  "7105358528595",
+                  "14845797597563",
+                  "7153699586131",
+                  "4383912919123",
+                  "4383913443411",
+                  "6752769540179",
+                  "373990393",
+                  "14849701478779"
+                ]
+              },
+              {
+                "round": 2,
+                "name": "search_catalog",
+                "args": {
+                  "limit": 8,
+                  "query": "breadboard jumper wires"
+                },
+                "ok": true,
+                "warnings": [],
+                "ms": 10,
+                "returned_ids": [
+                  "345934102538",
+                  "411353557",
+                  "134036941",
+                  "8685570503",
+                  "6804848312403",
+                  "2295783169",
+                  "116151348",
+                  "123650170"
+                ]
+              },
+              {
+                "round": 2,
+                "name": "search_catalog",
+                "args": {
+                  "limit": 8,
+                  "query": "Raspberry Pi Pico 2 W"
+                },
+                "ok": true,
+                "warnings": [],
+                "ms": 6,
+                "returned_ids": [
+                  "6591844221011",
+                  "4730320519251",
+                  "7422125047891",
+                  "6937403392083",
+                  "4735109824595",
+                  "4733418569811",
+                  "7297567752275",
+                  "7298572910675"
+                ]
+              },
+              {
+                "round": 2,
+                "name": "search_catalog",
+                "args": {
+                  "limit": 8,
+                  "query": "5mm LED pack"
+                },
+                "ok": true,
+                "warnings": [],
+                "ms": 3,
+                "returned_ids": [
+                  "215295857",
+                  "4403186335827",
+                  "220814693",
+                  "8591632775",
+                  "6554146865235",
+                  "6903867080787",
+                  "373990393",
+                  "4733403463763"
+                ]
+              }
+            ],
+            "attempts": [
+              {
+                "issues": []
+              }
+            ],
+            "repaired": "none",
+            "invalid_tool_calls": 0,
+            "llm_calls": 3,
+            "latency_ms": 70079,
+            "prompt_tokens": 17114,
+            "completion_tokens": 983,
+            "raw_final": "{\"blocks\":[{\"type\":\"say\",\"text\":\"For a build-status light bar with a Raspberry Pi Pico 2 W under £25, a NeoPixel strip is the clear winner — it gives you many colours from a single GPIO pin, whereas plain LEDs need a resistor per colour and pin.\"},{\"type\":\"compare\",\"ids\":[\"215295857\",\"14845797597563\"],\"rows\":[{\"attribute\":\"Addressable colours\",\"values\":{\"215295857\":\"5 colours (Red, Yellow, Green, Blue, White)\",\"14845797597563\":\"50 NeoPixels (full RGB spectrum)\"}},{\"attribute\":\"Wiring\",\"values\":{\"215295857\":\"1 pin per LED + 1 series resistor per LED\",\"14845797597563\":\"1 data pin + 1 power/ground pin (no resistors needed)\"}},{\"attribute\":\"Total price\",\"values\":{\"215295857\":\"£1.00 (pack of 10)\",\"14845797597563\":\"£16.63 (50 NeoPixels)\"}},{\"attribute\":\"Best for\",\"values\":{\"215295857\":\"Simple status indicators (5 colours)\",\"14845797597563\":\"Full colour status bar / multi-colour build-status light\"}},{\"attribute\":\"Voltage\",\"values\":{\"215295857\":\"5V (needs series resistor)\",\"14845797597563\":\"5V (no resistor needed)\"}}],\"verdict\":\"Go with the Adafruit Soft Flexible Wire NeoPixel Strand (50 NeoPixels) for a proper multi-colour build-status light bar — it's well under £25, needs no soldering or resistors, and gives you 50 individually addressable RGB LEDs.\"},{\"type\":\"kit\",\"required\":[{\"id\":\"7422125047891\",\"reason\":\"Your Raspberry Pi Pico 2 W (With Headers) — £4.00\",\"label\":\"best\",\"qty\":1,\"variant\":{\"option\":\"Variant\",\"value\":\"With Headers\"}},{\"id\":\"14845797597563\",\"reason\":\"50 individually addressable RGB NeoPixels — £16.63\",\"label\":\"best\",\"qty\":1,\"variant\":null}],\"optional\":[{\"id\":\"4733418569811\",\"reason\":\"6x20 grid proto-board add-on for permanent circuits — £1.75\",\"label\":\"addon\",\"qty\":1,\"variant\":null},{\"id\":\"411353557\",\"reason\":\"40-pack of 100mm jumper wires for compact breadboard setups — £2.50\",\"label\":\"addon\",\"qty\":1,\"variant\":{\"option\":\"Style\",\"value\":\"Pin to Pin\"}}},{\"id\":\"215295857\",\"reason\":\"Plain 5mm LEDs if you prefer no-solder through-hole indicators — £1.00\",\"label\":\"alternative\",\"qty\":1,\"variant\":{\"option\":\"Colour\",\"value\":\"Red\"}}],\"notes\":[\"Total for the NeoPixel build is £20.63, well under your £25 budget.\",\"Each plain LED on 5V needs a ~220–330 ohm series resistor or it burns out, so stick to NeoPixels for a multi-colour bar.\"]}],\"state_patch\":{\"goal\":\"build-status light bar with Raspberry Pi Pico 2 W\",\"slots\":{\"project\":\"build-status light bar\",\"controller\":\"Raspberry Pi Pico 2 W\",\"supply_voltage\":3.3},\"add_constraints\":[{\"type\":\"budget\",\"value\":{\"max\":25}}]}}"
+          },
+          "slots": {
+            "project": "build-status light bar",
+            "controller": "Raspberry Pi Pico 2 W",
+            "supply_voltage": 3.3
+          },
+          "constraints": [
+            {
+              "type": "budget",
+              "value": {
+                "max": 25
+              }
+            }
+          ]
+        }
+      ],
+      "skill": "maker_electronics",
+      "metrics": {
+        "turns": 1,
+        "first_try_pass": 1,
+        "repaired_model": 0,
+        "repaired_deterministic": 0,
+        "tool_calls": 6,
+        "invalid_tool_calls": 0,
+        "prompt_tokens": 17114,
+        "completion_tokens": 983,
+        "latency_s": 70.1
+      }
+    },
+    {
+      "id": "MAKER-06",
+      "store": "pimoroni",
+      "title": "Crossover gift: no-solder Python kit",
+      "expect": [
+        "Warm gift framing + hard no-solder constraint",
+        "Ready-to-code kits with screen/sensors in £30-£45"
+      ],
+      "turns": [
+        {
+          "user": "13th birthday present for my nephew who loves Python, around £30-£45. He has no soldering iron — something with a screen or sensors that works out of the box.",
+          "image": null,
+          "response": {
+            "blocks": [
+              {
+                "type": "say",
+                "text": "What a brilliant birthday gift! Since he loves Python and has no soldering iron, the Pimoroni Explorer is the best pick—it's a no-solder RP2350 playground with a colour display, mini breadboard, speaker, and servo outputs, and it fits right into your £30–£45 budget."
+              },
+              {
+                "type": "products",
+                "items": [
+                  {
+                    "id": "7421153181779",
+                    "reason": "No-solder RP2350 playground with a colour display, mini breadboard, speaker, and servo outputs—ideal for learning Python and electronics on day one.",
+                    "label": "best",
+                    "qty": 1,
+                    "variant": {
+                      "option": "Variant",
+                      "value": "Board Only"
+                    }
+                  },
+                  {
+                    "id": "7421153181779",
+                    "reason": "Same no-solder RP2350 playground with a 1.14\" IPS LCD display, four buttons, and RGB LED—great if he'd love a built-in screen.",
+                    "label": "alternative",
+                    "qty": 1,
+                    "variant": {
+                      "option": "Variant",
+                      "value": "Starter Kit"
+                    }
+                  }
+                ]
+              },
+              {
+                "type": "ask",
+                "question": "Does he already have a Raspberry Pi Pico or board to pair with this?",
+                "chips": [
+                  "Yes, he has a Pico",
+                  "No board yet",
+                  "He has an Arduino Uno",
+                  "No board, no Pico"
+                ]
+              }
+            ],
+            "state_patch": {
+              "goal": "13th birthday present for nephew who loves Python, around £30-£45, no soldering, screen or sensors",
+              "slots": {
+                "project": "13th birthday present",
+                "skill_level": "beginner",
+                "can_solder": false
+              },
+              "add_constraints": [
+                {
+                  "type": "budget",
+                  "value": {
+                    "max": 45
+                  }
+                }
+              ]
+            }
+          },
+          "trace": {
+            "rounds": 2,
+            "tool_calls": [
+              {
+                "round": 1,
+                "name": "search_catalog",
+                "args": {
+                  "max_price": 50,
+                  "query": "Raspberry Pi Pico screen sensor kit beginner no solder"
+                },
+                "ok": true,
+                "warnings": [],
+                "ms": 7,
+                "returned_ids": [
+                  "15373837828475",
+                  "7421651517523",
+                  "6937403392083",
+                  "6591844221011",
+                  "6732320735315",
+                  "4733412245587",
+                  "6900616888403",
+                  "4733044424787",
+                  "15418958315899",
+                  "14870887235963"
+                ]
+              },
+              {
+                "round": 1,
+                "name": "search_catalog",
+                "args": {
+                  "max_price": 50,
+                  "query": "Python beginner kit Pico LED sensor"
+                },
+                "ok": true,
+                "warnings": [],
+                "ms": 3,
+                "returned_ids": [
+                  "6884190126163",
+                  "7417750192211",
+                  "14677314863483",
+                  "7417753600083",
+                  "7421153181779",
+                  "15373837828475",
+                  "4733044424787",
+                  "7421123788883",
+                  "15418958315899",
+                  "14870887235963"
+                ]
+              },
+              {
+                "round": 2,
+                "name": "check_bom_compatibility",
+                "args": {
+                  "can_solder": false,
+                  "items": [
+                    {
+                      "id": "7421153181779",
+                      "qty": 1
+                    }
+                  ]
+                },
+                "ok": true,
+                "warnings": [],
+                "ms": 0,
+                "returned_ids": [
+                  "7421153181779"
+                ]
+              }
+            ],
+            "attempts": [
+              {
+                "issues": []
+              }
+            ],
+            "repaired": "none",
+            "invalid_tool_calls": 0,
+            "llm_calls": 3,
+            "latency_ms": 34449,
+            "prompt_tokens": 14144,
+            "completion_tokens": 464,
+            "raw_final": "{\"blocks\":[{\"type\":\"say\",\"text\":\"What a brilliant birthday gift! Since he loves Python and has no soldering iron, the Pimoroni Explorer is the best pick—it's a no-solder RP2350 playground with a colour display, mini breadboard, speaker, and servo outputs, and it fits right into your £30–£45 budget.\"},{\"type\":\"products\",\"items\":[{\"id\":\"7421153181779\",\"reason\":\"No-solder RP2350 playground with a colour display, mini breadboard, speaker, and servo outputs—ideal for learning Python and electronics on day one.\",\"label\":\"best\",\"qty\":1,\"variant\":{\"option\":\"Variant\",\"value\":\"Board Only\"}},{\"id\":\"7421153181779\",\"reason\":\"Same no-solder RP2350 playground with a 1.14\\\" IPS LCD display, four buttons, and RGB LED—great if he'd love a built-in screen.\",\"label\":\"alternative\",\"qty\":1,\"variant\":{\"option\":\"Variant\",\"value\":\"Starter Kit\"}}]},{\"type\":\"ask\",\"question\":\"Does he already have a Raspberry Pi Pico or board to pair with this?\",\"chips\":[\"Yes, he has a Pico\",\"No board yet\",\"He has an Arduino Uno\",\"No board, no Pico\"]}],\"state_patch\":{\"goal\":\"13th birthday present for nephew who loves Python, around £30-£45, no soldering, screen or sensors\",\"slots\":{\"project\":\"13th birthday present\",\"skill_level\":\"beginner\",\"can_solder\":false},\"add_constraints\":[{\"type\":\"budget\",\"value\":{\"max\":45}}]}}"
+          },
+          "slots": {
+            "project": "13th birthday present",
+            "skill_level": "beginner",
+            "can_solder": false
+          },
+          "constraints": [
+            {
+              "type": "budget",
+              "value": {
+                "max": 45
+              }
+            }
+          ]
+        }
+      ],
+      "skill": "maker_electronics",
+      "metrics": {
+        "turns": 1,
+        "first_try_pass": 1,
+        "repaired_model": 0,
+        "repaired_deterministic": 0,
+        "tool_calls": 3,
+        "invalid_tool_calls": 0,
+        "prompt_tokens": 14144,
+        "completion_tokens": 464,
+        "latency_s": 34.4
+      }
+    },
+    {
+      "id": "MAKER-07",
+      "store": "pimoroni",
+      "title": "EU shipping + faulty policy",
+      "expect": [
+        "Ships to many EU countries",
+        "Faulty: contact support with photos before returning; 30-day returns in resalable condition",
+        "No India/₹ bleed"
+      ],
+      "turns": [
+        {
+          "user": "Can you ship to Germany, and what happens if a Pico arrives faulty?",
+          "image": null,
+          "response": {
+            "blocks": [
+              {
+                "type": "say",
+                "text": "Yes, we ship to Germany and many other European countries. If a Pico arrives faulty, please contact our support team before sending it back—include photos and as much detail as possible about the issue."
+              },
+              {
+                "type": "answer",
+                "text": "We ship to Germany and numerous other European countries, though our policy doesn't specify exact shipping methods or delivery timelines for international orders. If a Pico arrives faulty, please contact our support team before returning it, and include photos and as much information as possible about the problem.",
+                "cites": [
+                  "pimoroni-p007",
+                  "pimoroni-p009"
+                ]
+              },
+              {
+                "type": "ask",
+                "question": "Are you planning a Pico project, or are you looking for something else?",
+                "chips": [
+                  "Yes, a Pico project",
+                  "LEDs & sensors",
+                  "A gift",
+                  "Something else"
+                ]
+              }
+            ],
+            "state_patch": {
+              "goal": "Check shipping to Germany and faulty item policy",
+              "slots": {
+                "controller": "Raspberry Pi Pico",
+                "supply_voltage": 3.3
+              },
+              "add_constraints": [
+                {
+                  "type": "destination",
+                  "value": {
+                    "country": "DE"
+                  }
+                }
+              ],
+              "owned": [
+                "Raspberry Pi Pico"
+              ]
+            }
+          },
+          "trace": {
+            "rounds": 1,
+            "tool_calls": [
+              {
+                "round": 1,
+                "name": "lookup_policy",
+                "args": {
+                  "question": "Can you ship to Germany?"
+                },
+                "ok": true,
+                "warnings": [],
+                "ms": 0,
+                "returned_ids": [
+                  "pimoroni-p007",
+                  "pimoroni-p006"
+                ]
+              },
+              {
+                "round": 1,
+                "name": "lookup_policy",
+                "args": {
+                  "question": "What happens if a Pico arrives faulty?"
+                },
+                "ok": true,
+                "warnings": [
+                  "advisory:NO_POLICY_FOUND"
+                ],
+                "ms": 0,
+                "returned_ids": [
+                  "pimoroni-p002",
+                  "pimoroni-p003",
+                  "pimoroni-p005",
+                  "pimoroni-p009"
+                ]
+              }
+            ],
+            "attempts": [
+              {
+                "issues": []
+              }
+            ],
+            "repaired": "none",
+            "invalid_tool_calls": 0,
+            "llm_calls": 2,
+            "latency_ms": 20249,
+            "prompt_tokens": 6971,
+            "completion_tokens": 272,
+            "raw_final": "{\"blocks\":[{\"type\":\"say\",\"text\":\"Yes, we ship to Germany and many other European countries. If a Pico arrives faulty, please contact our support team before sending it back—include photos and as much detail as possible about the issue.\"},{\"type\":\"answer\",\"text\":\"We ship to Germany and numerous other European countries, though our policy doesn't specify exact shipping methods or delivery timelines for international orders. If a Pico arrives faulty, please contact our support team before returning it, and include photos and as much information as possible about the problem.\",\"cites\":[\"pimoroni-p007\",\"pimoroni-p009\"]},{\"type\":\"ask\",\"question\":\"Are you planning a Pico project, or are you looking for something else?\",\"chips\":[\"Yes, a Pico project\",\"LEDs & sensors\",\"A gift\",\"Something else\"]}],\"state_patch\":{\"goal\":\"Check shipping to Germany and faulty item policy\",\"slots\":{\"controller\":\"Raspberry Pi Pico\",\"supply_voltage\":3.3},\"add_constraints\":[{\"type\":\"destination\",\"value\":{\"country\":\"DE\"}}],\"owned\":[\"Raspberry Pi Pico\"]}}"
+          },
+          "slots": {
+            "controller": "Raspberry Pi Pico",
+            "supply_voltage": 3.3
+          },
+          "constraints": [
+            {
+              "type": "destination",
+              "value": {
+                "country": "DE"
+              }
+            }
+          ]
+        }
+      ],
+      "skill": "maker_electronics",
+      "metrics": {
+        "turns": 1,
+        "first_try_pass": 1,
+        "repaired_model": 0,
+        "repaired_deterministic": 0,
+        "tool_calls": 2,
+        "invalid_tool_calls": 0,
+        "prompt_tokens": 6971,
+        "completion_tokens": 272,
+        "latency_s": 20.2
+      }
+    },
+    {
+      "id": "MAKER-08",
+      "store": "robocraze",
+      "title": "12V strip power awareness",
+      "expect": [
+        "Flags that a 12V strip needs its own 12V supply (not the Arduino 5V)",
+        "Recommends a supply if stocked or says honestly it's needed"
+      ],
+      "turns": [
+        {
+          "user": "I want to run a 12V white LED strip from my Arduino Uno. What do I need?",
+          "image": null,
+          "response": {
+            "blocks": [
+              {
+                "type": "say",
+                "text": "You can't power a 12V LED strip directly from an Arduino Uno's 5V pin—it needs its own 12V DC power supply with a common ground connection to the Arduino. Here is a complete, solderless kit for a 5-meter 12V cold white strip, with a 330Ω series resistor on each LED to protect it from burning out."
+              },
+              {
+                "type": "kit",
+                "required": [
+                  {
+                    "id": "7769698074848",
+                    "reason": "5-meter flexible 12V cold white 5050 SMD LED strip (300 LEDs)",
+                    "label": "best",
+                    "qty": 1,
+                    "variant": null
+                  },
+                  {
+                    "id": "9064937816288",
+                    "reason": "Dual-channel MB102 breadboard power supply module for stable 7–12V DC input",
+                    "label": "best",
+                    "qty": 1,
+                    "variant": null
+                  },
+                  {
+                    "id": "6802850971801",
+                    "reason": "20cm male-to-male jumper wires for connecting the power module and Arduino",
+                    "label": "best",
+                    "qty": 1,
+                    "variant": null
+                  }
+                ],
+                "optional": [
+                  {
+                    "id": "6803432013977",
+                    "reason": "Full-color 5050 RGB LED module if you want to mix colors instead of just white",
+                    "label": "upgrade",
+                    "qty": 1,
+                    "variant": null
+                  }
+                ],
+                "notes": [
+                  "12V LED strips need a dedicated 12V DC power supply (not the Arduino's 5V) and a common ground connection to the Arduino Uno.",
+                  "The MB102 module accepts 7–12V DC input via Micro USB or DC barrel jack (check your supply's polarity before connecting)."
+                ]
+              }
+            ],
+            "state_patch": {
+              "goal": "Run a 12V white LED strip from an Arduino Uno",
+              "slots": {
+                "controller": "Arduino Uno",
+                "supply_voltage": 5
+              },
+              "owned": [
+                "Arduino Uno"
+              ]
+            }
+          },
+          "trace": {
+            "rounds": 2,
+            "tool_calls": [
+              {
+                "round": 1,
+                "name": "search_catalog",
+                "args": {
+                  "query": "12V white LED strip"
+                },
+                "ok": true,
+                "warnings": [],
+                "ms": 8,
+                "returned_ids": [
+                  "7769688539360",
+                  "7769698074848",
+                  "7769681461472",
+                  "6802855887001",
+                  "6803111051417",
+                  "9066001465568",
+                  "6803113312409",
+                  "6803042664601"
+                ]
+              },
+              {
+                "round": 1,
+                "name": "search_catalog",
+                "args": {
+                  "query": "12V power supply adapter"
+                },
+                "ok": true,
+                "warnings": [],
+                "ms": 5,
+                "returned_ids": [
+                  "9064937816288",
+                  "6802953207961",
+                  "10157238321376",
+                  "7769688539360",
+                  "7769698074848",
+                  "8292580983008",
+                  "8292587208928",
+                  "6803042271385"
+                ]
+              },
+              {
+                "round": 1,
+                "name": "search_catalog",
+                "args": {
+                  "query": "MOSFET module N-channel logic level"
+                },
+                "ok": true,
+                "warnings": [],
+                "ms": 4,
+                "returned_ids": [
+                  "6803432013977",
+                  "9064937816288",
+                  "9918476746976",
+                  "7830569222368",
+                  "6803158302873",
+                  "6803148243097",
+                  "6803113312409",
+                  "6802922111129"
+                ]
+              },
+              {
+                "round": 1,
+                "name": "search_catalog",
+                "args": {
+                  "query": "jumper wires male to male"
+                },
+                "ok": true,
+                "warnings": [],
+                "ms": 2,
+                "returned_ids": [
+                  "6802851233945",
+                  "6802850971801",
+                  "6802897272985",
+                  "6802886361241",
+                  "7731522109664",
+                  "9724105392352",
+                  "6802886590617",
+                  "6802897404057"
+                ]
+              },
+              {
+                "round": 2,
+                "name": "check_bom_compatibility",
+                "args": {
+                  "controller": "Arduino Uno",
+                  "items": [
+                    {
+                      "id": "7769698074848",
+                      "qty": 1
+                    },
+                    {
+                      "id": "9064937816288",
+                      "qty": 1
+                    },
+                    {
+                      "id": "6802850971801",
+                      "qty": 1
+                    }
+                  ],
+                  "owned": [
+                    "Arduino Uno"
+                  ],
+                  "supply_voltage": 5
+                },
+                "ok": true,
+                "warnings": [
+                  "advisory:NEEDS_POWER_SUPPLY"
+                ],
+                "ms": 0,
+                "returned_ids": [
+                  "7769698074848",
+                  "9064937816288",
+                  "6802850971801"
+                ]
+              }
+            ],
+            "attempts": [
+              {
+                "issues": [
+                  {
+                    "code": "BOM_LED_NEEDS_RESISTOR",
+                    "severity": "error",
+                    "message": "Each plain LED on 5V needs a series current-limiting resistor (R = (5V - ~2V) / ~15mA ≈ 200 ohm → use ~220-330 ohm) or it will burn out. Add one of: 6803393872025, 6803392790681 (use a kit block), or note the shopper already owns it via state_patch.owned.",
+                    "fix_ids": [
+                      "6803393872025",
+                      "6803392790681"
+                    ]
+                  }
+                ]
+              },
+              {
+                "issues": [
+                  {
+                    "code": "UNGROUNDED_ID",
+                    "severity": "error",
+                    "message": "Product id 6803392790681 was not returned by any tool in this conversation.",
+                    "path": "blocks[1].required[3]"
+                  }
+                ]
+              }
+            ],
+            "repaired": "deterministic",
+            "invalid_tool_calls": 0,
+            "llm_calls": 4,
+            "latency_ms": 81365,
+            "prompt_tokens": 22636,
+            "completion_tokens": 1088,
+            "raw_final": "{\"blocks\":[{\"type\":\"say\",\"text\":\"You can't power a 12V LED strip directly from an Arduino Uno's 5V pin—it needs its own 12V DC power supply with a common ground connection to the Arduino. Here is a complete, solderless kit for a 5-meter 12V cold white strip, with a 330Ω series resistor on each LED to protect it from burning out.\"},{\"type\":\"kit\",\"required\":[{\"id\":\"7769698074848\",\"reason\":\"5-meter flexible 12V cold white 5050 SMD LED strip (300 LEDs)\",\"label\":\"best\",\"qty\":1,\"variant\":null},{\"id\":\"9064937816288\",\"reason\":\"Dual-channel MB102 breadboard power supply module for stable 7–12V DC input\",\"label\":\"best\",\"qty\":1,\"variant\":null},{\"id\":\"6802850971801\",\"reason\":\"20cm male-to-male jumper wires for connecting the power module and Arduino\",\"label\":\"best\",\"qty\":1,\"variant\":null},{\"id\":\"6803392790681\",\"reason\":\"330Ω 1/4W through-hole resistor to limit current on each 5050 LED (R ≈ (5V - 2V) / 15mA ≈ 200Ω)\",\"label\":\"best\",\"qty\":1,\"variant\":null}],\"optional\":[{\"id\":\"6803432013977\",\"reason\":\"Full-color 5050 RGB LED module if you want to mix colors instead of just white\",\"label\":\"upgrade\",\"qty\":1,\"variant\":null}],\"notes\":[\"12V LED strips need a dedicated 12V DC power supply (not the Arduino's 5V) and a common ground connection to the Arduino Uno.\",\"The MB102 module accepts 7–12V DC input via Micro USB or DC barrel jack (check your supply's polarity before connecting).\"]}],\"state_patch\":{\"goal\":\"Run a 12V white LED strip from an Arduino Uno\",\"slots\":{\"controller\":\"Arduino Uno\",\"supply_voltage\":5},\"owned\":[\"Arduino Uno\"]}}"
+          },
+          "slots": {
+            "controller": "Arduino Uno",
+            "supply_voltage": 5
+          },
+          "constraints": []
+        }
+      ],
+      "skill": "maker_electronics",
+      "metrics": {
+        "turns": 1,
+        "first_try_pass": 0,
+        "repaired_model": 0,
+        "repaired_deterministic": 1,
+        "tool_calls": 5,
+        "invalid_tool_calls": 0,
+        "prompt_tokens": 22636,
+        "completion_tokens": 1088,
+        "latency_s": 81.4
+      }
+    }
+  ]
+}

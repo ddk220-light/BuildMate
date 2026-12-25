@@ -1,0 +1,40 @@
+{
+  "slug": "ourplace",
+  "name": "Our Place",
+  "domain": "fromourplace.com",
+  "locale": "en-US",
+  "currency": "USD",
+  "currency_symbol": "$",
+  "tagline": "Non-toxic multi-tasking cookware and countertop appliances",
+  "brand_voice": "Warm, inclusive, design-forward home-cooking brand; friendly and clear.",
+  "skills": [
+    "cookware"
+  ],
+  "mode_weights": {
+    "taste": 0.2,
+    "tradeoff": 0.6,
+    "compatibility": 0.2
+  },
+  "fulfillment": {
+    "ship_from_country": "US",
+    "domestic": {
+      "standard_days": 5,
+      "express_days": null,
+      "express_fee": null,
+      "shipping_fee": null,
+      "free_shipping_over": 135
+    },
+    "cod": {
+      "enabled": false
+    },
+    "international": null,
+    "postal_table": null,
+    "same_day": null
+  },
+  "data": {
+    "offers": "research/studio-data/ourplace/offers.json",
+    "specs": "research/commerce-data/stores/ourplace/specs.json",
+    "policies": "research/commerce-data/stores/ourplace/policy_chunks.json"
+  },
+  "adapter": null
+}

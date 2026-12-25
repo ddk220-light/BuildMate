@@ -1,0 +1,127 @@
+# Adafruit STEMMA Soil Sensor - I2C Capacitive Moisture Sensor
+
+## Python & CircuitPython Test
+
+It's easy to use the seesaw soil sensor with Python or CircuitPython and the&nbsp;[Adafruit CircuitPython seesaw](https://github.com/adafruit/Adafruit_CircuitPython_seesaw) module.&nbsp; This module allows you to easily write Python code that reads the moisure/temperature from the sensor.
+
+You can use this sensor with any CircuitPython microcontroller board or with a computer that has GPIO and Python [thanks to Adafruit\_Blinka, our CircuitPython-for-Python compatibility library](https://learn.adafruit.com/circuitpython-on-raspberrypi-linux).
+
+# CircuitPython Microcontroller Wiring
+
+First wire up the soil sensor to your board exactly as shown on the previous pages for Arduino. Here's an example of wiring a Feather M0 to the sensor with I2C:
+
+![](https://cdn-learn.adafruit.com/assets/assets/000/066/341/medium800/adafruit_products_soilfeather.png?1542828961)
+
+- **Board 3V** &nbsp;to&nbsp; **sensor VIN**
+- **Board GND** &nbsp;to&nbsp; **sensor GND**
+- **Board SCL** &nbsp;to&nbsp; **sensor SCL**
+- **Board SDA** &nbsp;to&nbsp; **sensor SDA**
+
+# Python Computer Wiring
+
+Since there's _dozens_ of Linux computers/boards you can use we will show wiring for Raspberry Pi. For other platforms, [please visit the guide for CircuitPython on Linux to see whether your platform is supported](https://learn.adafruit.com/circuitpython-on-raspberrypi-linux).&nbsp;
+
+Here's the Raspberry Pi wired with I2C:
+
+- **Pi 3V3** to&nbsp; **sensor VIN**
+- **Pi GND** to&nbsp; **sensor GND**
+- **Pi SCL&nbsp;** to&nbsp; **sensor SCL**
+- **Pi SDA** to&nbsp; **sensor SDA**
+
+![adafruit_products_RasPi_STEMMA_Soil_Sensor_bb.jpg](https://cdn-learn.adafruit.com/assets/assets/000/069/570/medium640/adafruit_products_RasPi_STEMMA_Soil_Sensor_bb.jpg?1547763873)
+
+# CircuitPython Installation of seesaw Library
+
+You'll need to install the&nbsp;[Adafruit CircuitPython seesaw](https://github.com/adafruit/Adafruit_CircuitPython_seesaw) library on your CircuitPython board.
+
+First make sure you are running the&nbsp;[latest version of Adafruit CircuitPython](https://github.com/adafruit/circuitpython/releases)&nbsp;for your board.
+
+Next you'll need to install the necessary libraries to use the hardware. They can be downloaded via the [Adafruit's CircuitPython library bundle](https://circuitpython.org/libraries).&nbsp; Be sure to read the [CircuitPython Welcome guide](https://learn.adafruit.com/welcome-to-circuitpython/circuitpython-libraries) for information on working with and installing libraries.
+
+Before continuing make sure your board's **lib** folder has:
+
+- **adafruit\_seesaw.mpy**
+- **adafruit\_bus\_device**
+
+Next&nbsp;[connect to the board's serial REPL&nbsp;](https://learn.adafruit.com/micropython-basics-how-to-load-micropython-on-a-board/serial-terminal)so you are at the CircuitPython&nbsp; **\>\>\>** &nbsp;prompt.
+
+# Python Installation of seesaw Library
+
+You'll need to install the Adafruit\_Blinka library that provides the CircuitPython support in Python. This may also require enabling I2C on your platform and verifying you are running Python 3. [Since each platform is a little different, and Linux changes often, please visit the CircuitPython on Linux guide to get your computer ready](https://learn.adafruit.com/circuitpython-on-raspberrypi-linux)!
+
+Once that's done, from your command line run the following command:
+
+- `pip3 install adafruit-circuitpython-seesaw`
+
+If your default Python is version 3 you may need to run 'pip' instead. Just make sure you aren't trying to use CircuitPython on Python 2.x, it isn't supported!
+
+# CircuitPython & Python Usage
+
+This example sketch shows connecting to the sensor and reading temperature and moisture/capacitive measurement
+
+https://github.com/adafruit/Adafruit_CircuitPython_seesaw/blob/main/examples/seesaw_soil_simpletest.py
+
+![](https://cdn-learn.adafruit.com/assets/assets/000/066/096/medium800/adafruit_products_image.png?1542404977)
+
+Try touching the body of the sensor to make the 'moisture' measurement go up. In soil, you'll see this range from about 300 to 500, but make sure to test it by placing in a pot of soil and looking at the serial console to get an idea of what the range is. Note that it does depend on how packed/loose the soil is!
+
+The temperature reading is only on the chip itself. It's not terribly precise but it is within a few degrees. Good for getting a basic sense of how the temperature is moving around the house
+
+- [Previous Page](https://learn.adafruit.com/adafruit-stemma-soil-sensor-i2c-capacitive-moisture-sensor/arduino-test.md)
+- [Next Page](https://learn.adafruit.com/adafruit-stemma-soil-sensor-i2c-capacitive-moisture-sensor/wippersnapper-test.md)
+
+## Primary Products
+
+### Adafruit STEMMA Soil Sensor - I2C Capacitive Moisture Sensor
+
+[Adafruit STEMMA Soil Sensor - I2C Capacitive Moisture Sensor](https://www.adafruit.com/product/4026)
+Most low cost soil sensors are _resistive_ style, where there's two prongs and the sensor measures the conductivity between the two. These work OK at first, but eventually start to oxidize because of the exposed metal. Even if they're gold plated! The resistivity measurement...
+
+In Stock
+[Buy Now](https://www.adafruit.com/product/4026)
+[Related Guides to the Product](https://learn.adafruit.com/products/4026/guides)
+
+## Guide Products
+
+### JST PH 2mm 4-Pin to Female Socket Cable - I2C STEMMA Cable
+
+[JST PH 2mm 4-Pin to Female Socket Cable - I2C STEMMA Cable](https://www.adafruit.com/product/3950)
+This cable will let you turn a JST PH 4-pin cable port into 4 individual wires with high-quality 0.1" female sockets on the end. We're carrying these to match up with any of our boards with 'STEMMA' connectors on them such as the <a...></a...>
+
+In Stock
+[Buy Now](https://www.adafruit.com/product/3950)
+[Related Guides to the Product](https://learn.adafruit.com/products/3950/guides)
+### JST PH 2mm 4-Pin to Male Header Cable - I2C STEMMA Cable - 200mm
+
+[JST PH 2mm 4-Pin to Male Header Cable - I2C STEMMA Cable - 200mm](https://www.adafruit.com/product/3955)
+This cable will let you turn a JST PH 4-pin cable port into 4 individual wires with high-quality 0.1" male header plugs on the end. We're carrying these to match up with any of our boards with 'STEMMA' connectors on them such as the&nbsp;<a...></a...>
+
+In Stock
+[Buy Now](https://www.adafruit.com/product/3955)
+[Related Guides to the Product](https://learn.adafruit.com/products/3955/guides)
+### 4-pin JST PH to JST SH Cable - STEMMA to QT / Qwiic
+
+[4-pin JST PH to JST SH Cable - STEMMA to QT / Qwiic](https://www.adafruit.com/product/4424)
+Are you a maker in the midst of&nbsp;a [**STEMMA**](https://learn.adafruit.com/introducing-adafruit-stemma-qt/what-is-stemma) dilemma? This 200mm long 4-wire cable is a fantastic chimera-cable fitted with **STEMMA QT / Sparkfun Qwiic JST SH** on one end,...
+
+In Stock
+[Buy Now](https://www.adafruit.com/product/4424)
+[Related Guides to the Product](https://learn.adafruit.com/products/4424/guides)
+
+## Related Guides
+
+- [PyPortal IoT Plant Monitor with Google Cloud IoT Core and CircuitPython](https://learn.adafruit.com/pyportal-iot-plant-monitor-with-google-cloud-iot-core-and-circuitpython.md)
+- [MLX90640 Thermal Camera with Image Recording](https://learn.adafruit.com/mlx90640-thermal-image-recording.md)
+- [Severance Portable Macrodata Refinement Terminal](https://learn.adafruit.com/portable-macrodata-refinement-terminal.md)
+- [PyPortal IoT Weather Station](https://learn.adafruit.com/pyportal-iot-weather-station.md)
+- [Melting Picture Frame for PyPortal IoT images](https://learn.adafruit.com/pyportal-art-display.md)
+- [No-Code IoT Soil Sensor](https://learn.adafruit.com/soil-node.md)
+- [PyPortal IoT Plant Monitor with AWS IoT and CircuitPython](https://learn.adafruit.com/pyportal-iot-plant-monitor-with-aws-iot-and-circuitpython.md)
+- [Adafruit STEMMA & STEMMA QT](https://learn.adafruit.com/introducing-adafruit-stemma-qt.md)
+- [PyPortal Pet Planter with Adafruit IO](https://learn.adafruit.com/pyportal-pet-planter-with-adafruit-io.md)
+- [Trellis M4 Audio Filter Visualizer](https://learn.adafruit.com/trellis-m4-audio-visualizer-and-filter.md)
+- [NeoTrellis Feather Case Assembly](https://learn.adafruit.com/neotrellis-feather-case-assembly.md)
+- [Classic MIDI Synth Control with Trellis M4](https://learn.adafruit.com/classic-midi-synth-control-with-trellis-m4.md)
+- [Monster M4sk Is Watching You](https://learn.adafruit.com/monster-m4sk-is-watching-you.md)
+- [Discord and Slack Connected Smart Plant with Adafruit IO Actions](https://learn.adafruit.com/discord-and-slack-connected-smart-plant-with-adafruit-io-triggers.md)
+- [IoT Power Outlet with CircuitPython and Adafruit IO](https://learn.adafruit.com/adafruit-io-a-c-power-relay.md)

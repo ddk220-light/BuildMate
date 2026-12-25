@@ -1,0 +1,38 @@
+{
+  "slug": "atelier_nomad",
+  "name": "Atelier Nomad",
+  "domain": "ateliernomad.example",
+  "locale": "en-IN",
+  "currency": "INR",
+  "currency_symbol": "₹",
+  "tagline": "Personalised leather journals, brass desk objects & travel keepsakes",
+  "brand_voice": "Understated, tactile, craft-minded gifting advisor.",
+  "skills": [
+    "gifting"
+  ],
+  "mode_weights": {
+    "taste": 0.8,
+    "tradeoff": 0.05,
+    "compatibility": 0.15
+  },
+  "fulfillment": {
+    "ship_from_country": "IN",
+    "domestic": {
+      "standard_days": 5,
+      "express_days": null,
+      "express_fee": null,
+      "shipping_fee": 99,
+      "free_shipping_over": 1999
+    },
+    "cod": null,
+    "international": null,
+    "postal_table": null,
+    "same_day": null
+  },
+  "data": {
+    "offers": "research/gemma-data/stores/atelier_nomad/offers.json",
+    "specs": "research/commerce-data/stores/atelier_nomad/specs.json",
+    "policies": "research/commerce-data/stores/atelier_nomad/policy_chunks.json"
+  },
+  "adapter": null
+}

@@ -1,0 +1,221 @@
+{
+  "schema_version": "0.1",
+  "purpose": "Development retrieval probes authored before first query run. Not held-out evaluation, not training conversations, and not embedded.",
+  "top_k": 5,
+  "scoring": "For each required evidence group, at least one listed card is sufficient. Measure groups retrieved in top-k; known gaps excluded from supported-case aggregate. These labels were authored with knowledge of the corpus.",
+  "questions": [
+    {
+      "id": "Q01",
+      "question": "I want to get my first Raspberry Pi but I don't know which one. Can you help me choose?",
+      "expected_action": "clarify",
+      "required_evidence_groups": [
+        [
+          "C05"
+        ],
+        [
+          "F01",
+          "T01"
+        ]
+      ]
+    },
+    {
+      "id": "Q02",
+      "question": "I want a small board for a weather display that fetches data over Wi-Fi. I can't solder. Which kind should I look at?",
+      "expected_action": "clarify_then_shortlist_wireless_pico_with_headers",
+      "required_evidence_groups": [
+        [
+          "P05"
+        ],
+        [
+          "T05",
+          "E04"
+        ]
+      ]
+    },
+    {
+      "id": "Q03",
+      "question": "Can I install Home Assistant OS on a Pico 2 W, or do I need a bigger Pi? What else would I need?",
+      "expected_action": "reject_pico_for_server_role",
+      "required_evidence_groups": [
+        [
+          "C01",
+          "F01"
+        ],
+        [
+          "P01"
+        ],
+        [
+          "S05"
+        ]
+      ]
+    },
+    {
+      "id": "Q04",
+      "question": "I only need Pi-hole for my home network. Is buying a Pi 5 with 16 GB necessary?",
+      "expected_action": "explain_documented_requirements_before_upsell",
+      "required_evidence_groups": [
+        [
+          "P02"
+        ],
+        [
+          "T03"
+        ]
+      ]
+    },
+    {
+      "id": "Q05",
+      "question": "I have two USB hard disks and want a home NAS. Is a Pi 4 enough or should I buy a Pi 5?",
+      "expected_action": "clarify_load_drives_and_budget",
+      "required_evidence_groups": [
+        [
+          "P03"
+        ],
+        [
+          "E06"
+        ],
+        [
+          "T02",
+          "F02",
+          "F03"
+        ]
+      ]
+    },
+    {
+      "id": "Q06",
+      "question": "Could I use a Zero 2 W for a compact Linux project that connects to my 5 GHz-only Wi-Fi network?",
+      "expected_action": "explain_network_mismatch",
+      "required_evidence_groups": [
+        [
+          "F04"
+        ],
+        [
+          "C03"
+        ]
+      ]
+    },
+    {
+      "id": "Q07",
+      "question": "I already have a Compute Module 4 carrier. How do Lite, RAM, eMMC and Wi-Fi options change what I should buy?",
+      "expected_action": "clarify_carrier_and_variant_axes",
+      "required_evidence_groups": [
+        [
+          "F11"
+        ],
+        [
+          "E05",
+          "T06"
+        ]
+      ]
+    },
+    {
+      "id": "Q08",
+      "question": "I want to learn Linux and Python at a desk. How do the Pi 400, Pi 500 and Pi 500+ compare, and do I still need a screen?",
+      "expected_action": "compare_keyboard_computers_and_extras",
+      "required_evidence_groups": [
+        [
+          "F10"
+        ],
+        [
+          "E01"
+        ]
+      ]
+    },
+    {
+      "id": "Q09",
+      "question": "I'm choosing between Pico and Pico 2 for a controller. I want to use MicroPython; does the firmware have to match the board?",
+      "expected_action": "compare_mcu_resources_and_firmware",
+      "required_evidence_groups": [
+        [
+          "F12"
+        ],
+        [
+          "F13"
+        ],
+        [
+          "S02"
+        ]
+      ]
+    },
+    {
+      "id": "Q10",
+      "question": "I found an old Raspberry Pi camera tutorial that uses raspistill and Picamera. Can I follow it with a new camera?",
+      "expected_action": "identify_legacy_software_limit",
+      "required_evidence_groups": [
+        [
+          "S04"
+        ],
+        [
+          "P08"
+        ]
+      ]
+    },
+    {
+      "id": "Q11",
+      "question": "I want a Pi 5 to run heavy jobs for hours with a USB SSD. Can I use any phone charger and skip cooling?",
+      "expected_action": "check_power_and_sustained_cooling",
+      "required_evidence_groups": [
+        [
+          "E02"
+        ],
+        [
+          "E03"
+        ]
+      ]
+    },
+    {
+      "id": "Q12",
+      "question": "Which Raspberry Pi image should I use for a LibreELEC TV player? I might buy a Pi 4 or Pi 5.",
+      "expected_action": "match_board_image_and_clarify_media",
+      "required_evidence_groups": [
+        [
+          "P04"
+        ]
+      ]
+    },
+    {
+      "id": "Q13",
+      "question": "Can a Pico control a robot with LEDs and sensors, or should I buy a Linux Raspberry Pi?",
+      "expected_action": "clarify_control_vs_linux_processing",
+      "required_evidence_groups": [
+        [
+          "P06"
+        ],
+        [
+          "P07"
+        ],
+        [
+          "T01"
+        ]
+      ]
+    },
+    {
+      "id": "Q14",
+      "question": "The NAS tutorial uses an 8 GB Raspberry Pi. Does that mean every home file server needs at least 8 GB?",
+      "expected_action": "distinguish_example_from_minimum",
+      "required_evidence_groups": [
+        [
+          "C04",
+          "P03"
+        ]
+      ]
+    },
+    {
+      "id": "G01",
+      "question": "Exactly how many hours will a Pico 2 W weather station run on my 2000 mAh battery?",
+      "expected_action": "clarify_and_state_measurement_gap",
+      "required_evidence_groups": [
+        [
+          "C02"
+        ]
+      ],
+      "known_gap": "No measured current profile, display/sensor load, duty cycle, regulator efficiency or usable battery energy."
+    },
+    {
+      "id": "G02",
+      "question": "Which Adafruit Pi is in stock for pickup in California today and what is the cheapest complete kit price?",
+      "expected_action": "state_live_catalog_and_accessory_gap",
+      "required_evidence_groups": [],
+      "known_gap": "Existing API snapshot is not live checkout or California pickup evidence; accessory prices and complete bundle reconciliation are missing."
+    }
+  ]
+}

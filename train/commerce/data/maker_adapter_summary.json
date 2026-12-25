@@ -1,0 +1,52 @@
+{
+  "created_at": "2026-12-25T03:14:42.306Z",
+  "sft_rows": 238,
+  "dpo_pairs": 130,
+  "dropped": 6,
+  "errors": 0,
+  "stopped_for_budget": false,
+  "playbook_dropped_sft": 76,
+  "tools_renamed_sft": 53,
+  "multimodal_sft": 21,
+  "by_bucket": {
+    "tradeoff": 27,
+    "multimodal": 21,
+    "power_honesty": 26,
+    "complete_gift": 22,
+    "exact_parts": 34,
+    "policy_lang": 18,
+    "reused_core": 90
+  },
+  "dpo_by_type": {
+    "wrong_say_tone": 40,
+    "bad_braces": 47,
+    "power_myth": 8,
+    "pack_qty_bug": 13,
+    "redundant_ask": 17,
+    "board_only_claim": 5
+  },
+  "teacher_usage": {
+    "calls": 596,
+    "input_tokens": 3037340,
+    "output_tokens": 118331,
+    "thought_tokens": 131097,
+    "cached_tokens": 1030098,
+    "est_usd": 1.9826,
+    "by_model": {
+      "gemini-helium": {
+        "calls": 562,
+        "est_usd": 1.5774,
+        "input_tokens": 2807784,
+        "output_tokens": 113017,
+        "thought_tokens": 122168
+      },
+      "gemini-4-neon": {
+        "calls": 34,
+        "est_usd": 0.4053,
+        "input_tokens": 229556,
+        "output_tokens": 5314,
+        "thought_tokens": 8929
+      }
+    }
+  }
+}

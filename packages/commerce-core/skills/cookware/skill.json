@@ -1,0 +1,29 @@
+{
+  "name": "cookware",
+  "version": "1.0.0",
+  "description": "Helping home cooks choose pans, pots and sets that fit how they cook, their cooktop and their care preferences.",
+  "mode_weights": { "taste": 0.2, "tradeoff": 0.6, "compatibility": 0.2 },
+  "slots": [
+    { "name": "cooktop", "type": "string", "description": "induction | gas | electric_coil | ceramic_glass" },
+    { "name": "cooking_style", "type": "string", "description": "what they cook most (e.g. eggs daily, searing steak, sauces, big-batch)" },
+    { "name": "priorities", "type": "string[]", "description": "e.g. easy_clean, nonstick, durability, lightweight, oven_use, non_toxic" },
+    { "name": "household_size", "type": "number", "description": "people they usually cook for" }
+  ],
+  "tools": ["check_cookware_fit"],
+  "blocks": ["say", "ask", "products", "compare", "kit", "answer"],
+  "verifiers": ["cooktop_fit"],
+  "extract": [
+    { "name": "product_type", "type": "string", "description": "type", "enum": ["skillet", "frying_pan", "saucepan", "saute_pan", "stockpot", "dutch_oven", "wok", "griddle", "roasting_pan", "bakeware", "cookware_set", "knife", "knife_set", "utensil", "lid", "accessory", "other"] },
+    { "name": "material", "type": "string", "description": "main cooking-surface material", "enum": ["stainless_clad", "carbon_steel", "cast_iron", "enameled_cast_iron", "ceramic_nonstick", "ptfe_nonstick", "copper", "aluminum", "steel_blade", "wood", "silicone", "other"] },
+    { "name": "nonstick", "type": "boolean", "description": "has a nonstick coating" },
+    { "name": "induction_compatible", "type": "boolean", "description": "works on induction" },
+    { "name": "oven_safe_max_f", "type": "number", "description": "max oven temperature in °F" },
+    { "name": "dishwasher_safe", "type": "boolean", "description": "dishwasher safe" },
+    { "name": "diameter_in", "type": "number", "description": "diameter in inches for pans" },
+    { "name": "capacity_qt", "type": "number", "description": "capacity in quarts for pots" },
+    { "name": "piece_count", "type": "number", "description": "number of pieces for sets" },
+    { "name": "includes_lid", "type": "boolean", "description": "lid included" },
+    { "name": "care", "type": "string", "description": "short care note (e.g. season regularly, hand wash)" }
+  ],
+  "adapter": null
+}

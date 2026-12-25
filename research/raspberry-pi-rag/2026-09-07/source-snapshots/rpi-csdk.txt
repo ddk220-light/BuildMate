@@ -1,0 +1,679 @@
+The C/C++ SDK - Raspberry Pi Documentation
+We use some essential cookies to make our website work.
+We use optional cookies, as detailed in our cookie policy, to remember your
+settings and understand how you use our website.
+Accept optional cookies
+Reject optional cookies
+Raspberry Pi
+For industry
+For home
+Hardware
+Software
+Documentation
+News
+Forums
+Foundation
+Contact
+Documentation
+or
+Ask a question
+Ask
+Computers
+Getting started
+Hardware prerequisites
+Networking
+Set up your Raspberry Pi
+Install an OS onto boot media
+Configuration
+Shutdown options
+Troubleshooting
+Next steps
+Raspberry Pi OS
+OS installation
+Manage software and firmware updates
+Play audio and video
+Utilities
+Accessibility options
+Use Python on a Raspberry Pi
+Use GPIO from Python
+Configuration
+Configuration methods
+Audio and visual output
+Networking
+Wireless connection
+System and localisation
+User access and management
+Remote access
+Hardware communication
+Performance
+LED behaviour
+Boot behaviour
+Firmware
+External storage
+Further reference
+config.txt
+What is config.txt?
+autoboot.txt
+Common options
+Onboard analogue audio (3.5 mm jack)
+HDMI audio
+Boot Options
+GPIO control
+Overclocking options
+Conditional filters
+Memory options
+Licence key and codec options
+Video options
+Camera settings
+The Linux kernel
+Introduction
+Update
+Build the kernel
+Configure the kernel
+Patch the kernel
+Kernel headers
+Contribute
+Remote access
+Introduction to remote access
+Find the IP address of your Raspberry Pi
+Access a remote terminal with SSH
+Screen share with VNC
+Remote access with Raspberry Pi Connect
+Share files with SCP
+Synchronise folders between computers with rsync
+Network File System (NFS)
+Samba (SMB/CIFS)
+Set up an Apache web server
+Network boot your Raspberry Pi
+Network boot using IPv6
+Camera software
+rpicam-apps
+Stream video over a network with rpicam-apps
+rpicam-apps options reference
+Post-processing with rpicam-apps
+Advanced rpicam-apps
+Use a USB webcam
+V4L2 drivers
+Unicam
+Troubleshooting
+Getting help
+AI software
+Hardware prerequisites
+Software prerequisites
+Run vision AI models on Raspberry Pi 5
+Run LLMs on Raspberry Pi 5 (AI HAT+ 2 only)
+Raspberry Pi computer hardware
+Introduction
+Schematics and mechanical drawings
+Product compliance and safety
+Frequency management and thermal control
+Raspberry Pi boot EEPROM
+Boot diagnostics
+Raspberry Pi boot modes
+USB boot modes
+USB mass storage boot
+Network booting
+GPIO boot mode
+NVMe SSD boot
+HTTP boot
+Boot sequence
+EEPROM boot flow
+Raspberry Pi bootloader configuration
+Display Parallel Interface (DPI)
+GPIO and the 40-pin header
+GPIO pads control
+Industrial use of the Raspberry Pi
+OTP register and bit definitions
+Raspberry Pi connector for PCIe
+Power button
+Power supply
+Real Time Clock (RTC)
+Serial peripheral interface (SPI)
+Universal Serial Bus (USB)
+Raspberry Pi revision codes
+Keyboard computers
+Features
+Keyboard computer kits
+Getting started
+Raspberry Pi 500+ mechanical keys
+Raspberry Pi 500+ customisation
+Advanced software settings
+Compute Module hardware
+Compute Modules
+IO Boards
+CM5 and CM5IO accessories
+Flash an image to a Compute Module
+Compute Module EEPROM bootloader
+Wire peripherals
+Attach a Camera Module
+Attach a Touch Display LCD panel
+Specifications
+Processors
+BCM2835
+BCM2836
+BCM2837
+BCM2837B0
+BCM2711
+BCM2712
+RP3A0
+I/O controllers
+RP1 overview
+Peripheral interfaces
+Internal features
+Multimedia and audio components
+RP1 naming
+Software sources
+Finding software sources in Raspberry Pi OS
+Our GitHub organisations
+List of categorised sources
+Legacy config.txt options
+Legacy options
+Legacy boot options
+Legacy overclocking options
+Legacy conditional filters
+Legacy memory options
+Legacy video options
+Raspberry Pi 4 HDMI pipeline
+Legacy Miscellaneous Options
+Accessories
+SD Cards
+About
+Specifications
+SSDs
+About
+Specifications
+SSD Kit
+About
+Install
+M.2 HAT+
+About
+Features
+Prepare your Raspberry Pi
+Install the M.2 HAT+
+Install the M.2 HAT+ Compact
+Start your Raspberry Pi
+Boot from NVMe
+Enable PCIe Gen 3
+Schematics
+Product brief
+Touch Display
+Raspberry Pi Touch Display
+Compatibility
+Autodetection
+Specifications
+Connect to a Raspberry Pi device
+Troubleshooting
+On-screen keyboard
+Disable display
+Disable touchscreen
+Change display orientation
+Change display brightness
+Customise touchscreen settings
+Touch Display 2
+Raspberry Pi Touch Display 2
+Compatibility
+Autodetection
+Specifications
+Connect to a Raspberry Pi device
+Troubleshooting
+On-screen keyboard
+Change display orientation
+Change display brightness
+Customise touchscreen settings
+Monitor
+Raspberry Pi Monitor
+Camera
+About the Camera Modules
+Install a Raspberry Pi camera
+Camera Module 2
+Camera Module 3
+Global Shutter Camera
+High Quality Camera
+Recommended Lenses
+Synchronous Captures
+External Trigger on the Global Shutter Camera
+IR Filter
+Hardware specifications
+Advanced information
+AI Camera
+About
+Getting started
+Run example applications
+Under the hood
+Model deployment
+Keyboard and mouse
+Getting Started with your Keyboard
+Getting Started with your Mouse
+Connecting it all Together
+USB accessories
+USB 3 Hub
+Flash Drive
+Build HAT
+About
+Prepare your Build HAT
+Use the Build HAT from Python
+Use the Build HAT from .NET
+Further Resources
+Device Compatibility
+Mechanical Drawings
+Sense HAT
+About
+Features
+Install
+Calibrate
+Getting started
+Troubleshooting
+AI Kit
+Hardware
+Step 1. Mount an Active Cooler (recommended)
+Step 2. Mount the M.2 HAT+
+Next steps: Run AI models
+AI HATs
+How it works
+Models
+Performance (TOPS) variants
+Physical specifications
+Hardware assembly
+Next steps: Run AI models
+Raspberry Pi Audio
+Overview
+Configuration
+Getting started
+Hardware information
+Updating your firmware
+TV HAT
+About
+About DVB-T
+Install
+Mechanical Drawing
+Compute Module 5 Programming Jig
+Specifications
+Set up the jig
+Program a Compute Module 5
+View the manufacturing database
+Update the jig
+Replace pogo pins
+LED behaviour
+Troubleshooting
+Safety warnings
+Bumper
+About
+Assembly instructions
+Microcontrollers
+Microcontroller chips
+Microcontroller overview
+RP2040
+RP2350
+USB identifiers
+Radio modules
+RM2 key features
+Technical specifications
+Compliance
+Pico microcontroller boards
+Raspberry Pi Pico
+Raspberry Pi Pico 2
+Wireless models
+Board layouts
+Debug connector (SWD)
+Software utilities
+Raspberry Pi Debug Probe
+About the Debug Probe
+Getting started
+Install tools
+Starting a Debug Session
+Serial connections
+RTT connections
+Updating the firmware on the Debug Probe
+Schematics
+MicroPython
+What is MicroPython?
+Drag-and-Drop MicroPython
+Where can I find documentation?
+Which hardware am I running on?
+The C/C++ SDK
+SDK Setup
+Raspberry Pi Pico C/C++ SDK
+Your First Binaries
+Quick-start your own project
+Services
+Raspberry Pi ID
+Create a Raspberry Pi ID
+Enable Two-factor authentication
+Raspberry Pi Connect
+Introduction
+Get started
+Access your device in Connect
+Remotely update your devices
+Enable remote shell at all times
+Disable the animated icon
+Manage devices
+Update
+Disconnect a device from Connect
+Uninstall
+Troubleshooting
+Security
+Raspberry Pi Connect for Organisations
+Introduction
+Create an organisation
+Manage users
+Link a Raspberry Pi device with an organisation
+Transfer a device
+Tag devices
+Search and filter devices
+Deploy remote updates
+Set up your subscription
+View the audit log
+Change organisation settings
+Management API
+Bulk provisioning
+Bookshelf
+Introduction
+Become a contributor (Raspberry Pi OS Trixie and later)
+Download titles
+Security
+Security overview
+Security architecture
+Secure Boot Provisioner
+Operational security
+Firewall using UFW
+Security architecture
+Secure boot chain of trust
+Disk encryption boot flow
+Software components in Raspberry Pi OS
+Secure Boot Provisioner
+Secure boot provisioning
+Prerequisites
+Provisioning process
+Provisioning pipeline
+Troubleshooting
+Operational security
+Secure user accounts
+Update Raspberry Pi OS
+Use a firewall
+Improve SSH security
+Block suspicious activity with Fail2Ban
+Firewalls using UFW
+Uncomplicated Firewall (UFW)
+UFW commands
+Install and enable UFW
+Use allow and deny rules
+Advanced UFW rules
+Rule management
+Pico C SDK
+Introduction
+Raspberry Pi Pico SDK
+Hardware APIs
+hardware_adc
+hardware_base
+hardware_boot_lock
+hardware_claim
+hardware_clocks
+hardware_divider
+hardware_dcp RP2350
+hardware_dma
+hardware_exception
+hardware_flash
+hardware_gpio
+hardware_hazard3 RP2350
+hardware_i2c
+hardware_interp
+hardware_irq
+hardware_pio
+hardware_pll
+hardware_powman RP2350
+hardware_psram RP2350
+hardware_pwm
+hardware_rcp RP2350
+hardware_resets
+hardware_riscv RP2350
+hardware_riscv_platform_timer RP2350
+hardware_rosc
+hardware_rtc RP2040
+hardware_spi
+hardware_sha256 RP2350
+hardware_sync
+hardware_ticks
+hardware_timer
+hardware_uart
+hardware_vreg
+hardware_watchdog
+hardware_xip_cache
+hardware_xosc
+High Level APIs
+pico_aon_timer
+pico_async_context
+pico_bootsel_via_double_reset
+pico_fix
+pico_flash
+pico_i2c_slave
+pico_low_power
+pico_multicore
+pico_rand
+pico_sha256 RP2350
+pico_status_led
+pico_stdlib
+pico_sync
+pico_time
+pico_unique_id
+pico_usb_reset
+pico_util
+Third-party Libraries
+tinyusb_device
+tinyusb_host
+pico_mbedtls
+Networking Libraries
+pico_btstack
+pico_lwip
+pico_cyw43_driver
+pico_cyw43_arch
+Runtime Infrastructure
+boot_stage2
+pico_atomic
+pico_base
+pico_binary_info
+pico_bootrom
+pico_bit_ops
+pico_cxx_options
+pico_clib_interface
+pico_crt0
+pico_divider
+pico_double
+pico_float
+pico_int64_ops
+pico_malloc
+pico_mem_ops
+pico_platform
+pico_printf
+pico_runtime
+pico_runtime_init
+pico_stdio
+pico_standard_binary_info
+pico_standard_link
+pico_thread_local
+External API Headers
+boot_picobin_headers
+boot_picoboot_headers
+boot_uf2_headers
+pico_usb_reset_interface_headers
+Product Information Portal
+Tutorials
+Forums
+The C/C++ SDK
+SDK Setup
+Edit this on GitHub
+To get going with the C/C++ SDK, read our getting started documentation, which describes how to set up VS Code with the Raspberry Pi Pico extension and create a simple project. The supported operating systems can be found in the extension readme.
+However, if you intend to develop for Pico on a 32-bit Raspberry Pi OS or Raspberry Pi OS Lite, our VS Code extension is not supported on these operating systems. Instead, you can set up the C/C++ toolchain quickly by running our setup script from the command line.
+Make sure the Raspberry Pi OS on your Raspberry Pi is up to date before running the setup script.
+Download and run the setup script by running the following commands:
+Copy to Clipboard
+wget https://raw.githubusercontent.com/raspberrypi/pico-setup/master/pico_setup.sh
+chmod +x pico_setup.sh
+./pico_setup.sh
+For more information and instructions for testing your set up, see the pico-setup README.
+Raspberry Pi Pico C/C++ SDK
+Edit this on GitHub
+Our official C SDK can be used from the command line, or from popular integrated development environments like Visual Studio Code and CLion. To get started, download our C/C++ SDK and examples, and take a look at our getting started documentation. Or for a quick setup see the next section.
+You can find documentation around the C/C++ SDK at:
+Raspberry Pi Pico C/C++ SDK API documentation
+Getting started with Raspberry Pi Pico-series
+Wi-Fi and Bluetooth connectivity on Pico W-series devices
+Raspberry Pi Pico-series C/C++ SDK
+The pico-examples repository
+SDK source code is open source and available in the pico-sdk Github repository.
+Note
+To build applications with the C/C++ SDK for a board other than the Raspberry Pi Pico, pass -DPICO_BOARD=boardname to CMake, where boardname is the name of your board. For example:
+To build an application for the Adafruit Feather RP2040, pass -DPICO_BOARD=adafruit_feather_rp2040.
+To build an application for Pico W, pass -DPICO_BOARD=pico_w (in addition to -DWIFI_SSID="Your Network" -DWIFI_PASSWORD="Your Password", if you want to connect to a wireless network).
+For more information, see the boards/ directory in the Raspberry Pi Pico SDK and the forums.
+Your First Binaries
+Edit this on GitHub
+Blink an LED
+The first program anyone writes when using a new microcontroller is to blink an LED on and off. The Raspberry Pi Pico boards come with a single LED on-board. The LED is connected to GP25 on the board’s microcontroller for Pico and Pico 2, and WL_GPIO0 on the Infineon 43439 wireless chip for Pico W and Pico 2 W.
+Your browser does not support the video tag.
+You can blink this on and off by,
+Download the Blink UF2 file. This file supports all Pico variants.
+Push and hold the BOOTSEL button and plug your Pico into the USB port of your Raspberry Pi or other computer.
+It mounts as a Mass Storage Device called RPI-RP2 (Pico) or RP2350 (Pico 2).
+Drag and drop the Blink UF2 binary onto the RPI-RP2 volume. Pico reboots.
+If it works, the on-board LED blinks.
+You can see the code for writing your own blink program on Github.
+Say "Hello World"
+The next program anyone writes is to say 'Hello World' over a USB serial connection.
+Your browser does not support the video tag.
+Download the 'Hello World' UF2.
+Push and hold the BOOTSEL button and plug your Pico into the USB port of your Raspberry Pi or other computer.
+It mounts as a Mass Storage Device called RPI-RP2 (Pico) or RP2350 (Pico 2).
+Drag and drop the 'Hello World' UF2 binary onto the mounted volume. Pico reboots.
+Open a Terminal window and type:
+Copy to Clipboard
+$ sudo apt install minicom
+$ minicom -b 115200 -o -D /dev/ttyACM0
+'Hello, world!' is printed to the Terminal.
+You can see the code for writing your own hello_world program on Github
+Quick-start your own project
+Edit this on GitHub
+Note
+The following instructions are terse, and Linux-based only. For detailed steps, instructions for other platforms, and just in general, we recommend you see the Getting started with Raspberry Pi Pico and Raspberry Pi Pico C/C++ SDK books.
+Install CMake (at least version 3.13), and GCC cross compiler
+Copy to Clipboard
+$ sudo apt install cmake gcc-arm-none-eabi libnewlib-arm-none-eabi libstdc++-arm-none-eabi-newlib
+Set up your project to point to use the Raspberry Pi Pico SDK by cloning the SDK locally:
+Copy to Clipboard
+$ git clone https://github.com/raspberrypi/pico-sdk.git
+Copy external/pico_sdk_import.cmake from the SDK into your project directory
+Set PICO_SDK_PATH to the SDK location in your environment, or pass it (-DPICO_SDK_PATH=) to cmake later.
+Setup a CMakeLists.txt like:
+Copy to Clipboard
+cmake_minimum_required(VERSION 3.13)
+# initialise the SDK based on PICO_SDK_PATH
+# note: this must happen before project()
+include(pico_sdk_import.cmake)
+project(my_project)
+# initialise the Raspberry Pi Pico SDK
+pico_sdk_init()
+# rest of your project
+Go ahead and write your code, see pico-examples or the Raspberry Pi Pico C/C++ SDK book for more information on how to go about that.
+About the simplest you can do is a single source file (for example, hello_world.c)
+Copy to Clipboard
+#include <stdio.h>
+#include "pico/stdlib.h"
+int main() {
+setup_default_uart();
+printf("Hello, world!\n");
+return 0;
+}
+and add the following to your CMakeLists.txt:
+Copy to Clipboard
+add_executable(hello_world
+hello_world.c
+)
+# Add pico_stdlib library which aggregates commonly used features
+target_link_libraries(hello_world pico_stdlib)
+# create map/bin/hex/uf2 file in addition to ELF.
+pico_add_extra_outputs(hello_world)
+Note
+This example uses the default UART for stdout; if you want to use the default USB see the hello-usb example.
+Setup a CMake build directory. For example, if not using an IDE:
+Copy to Clipboard
+$ mkdir build
+$ cd build
+$ cmake ..
+When building for a board other than the Raspberry Pi Pico, pass -DPICO_BOARD=board_name to the cmake command above, for example, cmake -DPICO_BOARD=pico_w .. to configure the SDK and build options accordingly for that particular board.
+Doing so sets up various compiler defines (for example, default pin numbers for UART and other hardware) and in certain cases also enables the use of additional libraries (for example, wireless support when building for PICO_BOARD=pico_w) which cannot be built without a board which provides the requisite functionality.
+For a list of boards defined in the SDK itself, look in this directory which has a header for each named board.
+Make your target from the build directory you created.
+Copy to Clipboard
+$ make hello_world
+You now have hello_world.elf to load by using a debugger, or hello_world.uf2 that can be installed and run on your Raspberry Pi Pico through drag and drop.
+On this page
+You can view and edit the Raspberry Pi documentation source on Github. Please read our usage and contributions policy before you make a Pull Request.
+Raspberry Pi documentation is copyright © 2012-2026 Raspberry Pi Ltd and is licensed under a Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA) licence.
+Some content originates from the eLinux wiki, and is licensed under a Creative Commons Attribution-ShareAlike 3.0 Unported licence.
+The terms HDMI, HDMI High-Definition Multimedia Interface, HDMI trade dress and the HDMI Logos are trademarks or registered trademarks of HDMI Licensing Administrator, Inc
+Follow us
+Sign up to newsletter
+X
+Threads
+TikTok
+YouTube
+Instagram
+LinkedIn
+Facebook
+About Raspberry Pi
+News
+Investor relations
+Contact us
+Trademark
+About us
+Our Approved Resellers
+Jobs
+Accessibility
+Sustainability
+Modern slavery statement
+Site use terms and conditions
+Acceptable use
+Cookies
+Licensing
+Terms and conditions of sale
+Privacy
+Security
+Verify our bank details
+For home
+Raspberry Pi for home
+Tutorials
+For industry
+Raspberry Pi for industry
+Product compliance
+Industry updates
+Thin clients
+Raspberry Pi in space
+Powered by Raspberry Pi
+Design partners
+Success stories
+Hardware
+Computers and microcontrollers
+Cameras and displays
+Add-on boards
+Power supplies and cables
+Cases
+Peripherals
+Software
+Raspberry Pi Connect
+Raspberry Pi Desktop
+Raspberry Pi Imager
+Raspberry Pi OS
+Documentation
+All categories
+Product information portal
+Software sources
+Community
+Forums
+Events
+Raspberry Pi Store
+Store information
+Raspberry Pi Press
+About Raspberry Pi Press
+Raspberry Pi Official Magazine
+Books
+Write for us
+Contact Raspberry Pi Press

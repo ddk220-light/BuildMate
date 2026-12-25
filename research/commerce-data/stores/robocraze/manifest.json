@@ -1,0 +1,38 @@
+{
+  "slug": "robocraze",
+  "name": "Robocraze",
+  "domain": "robocraze.com",
+  "locale": "en-IN",
+  "currency": "INR",
+  "currency_symbol": "₹",
+  "tagline": "Electronics components, Arduino & Raspberry Pi kits for makers and students",
+  "brand_voice": "Knowledgeable, practical maker-store tech advisor; precise and friendly.",
+  "skills": [
+    "maker_electronics"
+  ],
+  "mode_weights": {
+    "taste": 0.05,
+    "tradeoff": 0.25,
+    "compatibility": 0.7
+  },
+  "fulfillment": {
+    "ship_from_country": "IN",
+    "domestic": {
+      "standard_days": 5,
+      "express_days": null,
+      "express_fee": null,
+      "shipping_fee": null,
+      "free_shipping_over": null
+    },
+    "cod": null,
+    "international": null,
+    "postal_table": null,
+    "same_day": null
+  },
+  "data": {
+    "offers": "research/studio-data/robocraze/offers.json",
+    "specs": "research/commerce-data/stores/robocraze/specs.json",
+    "policies": "research/commerce-data/stores/robocraze/policy_chunks.json"
+  },
+  "adapter": null
+}

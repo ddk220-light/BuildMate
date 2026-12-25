@@ -1,0 +1,505 @@
+{
+  "domain": "mobility",
+  "summary": "Prioritize an outdoor rental operator's purchase-versus-sub-rental plan for confirmed, compatible camping kits. Depot charger-count planning is higher-value but requires measured energy and provider-confirmed power inputs. Tent/pad package geometry is the simplest visual adjacent entry. Ten opportunities use explicit schedules, geometry, rules or cost arithmetic; no range, weather, load safety or rider-performance predictions. Scores are analyst judgments under the shared weights, not customer evidence.",
+  "sources": [
+    {
+      "id": "MOB-S01",
+      "title": "Electric Vehicles for Fleets",
+      "publisher": "U.S. Department of Energy, Alternative Fuels Data Center",
+      "url": "https://afdc.energy.gov/vehicles/electric-fleets",
+      "published_or_updated": "Not stated",
+      "accessed": "2026-09-09",
+      "claim_supported": "Charging decisions depend on vehicle compatibility, dwell times, electricity-use/time requirements, network and ownership options, and utility coordination.",
+      "access_notes": "Opened and read relevant planning sections; public guidance, not a fleet performance dataset or electrical design. No reuse license reviewed."
+    },
+    {
+      "id": "MOB-S02",
+      "title": "Tools",
+      "publisher": "U.S. Department of Energy, Alternative Fuels Data Center",
+      "url": "https://afdc.energy.gov/tools",
+      "published_or_updated": "Not stated",
+      "accessed": "2026-09-09",
+      "claim_supported": "AFLEET and other official transportation tools provide existing cost-comparison and fleet-analysis precedents.",
+      "access_notes": "Opened source directory. AFLEET landing was also opened but its client-rendered calculation internals were not inspectable; no claim of audited model code or license."
+    },
+    {
+      "id": "MOB-S03",
+      "title": "Find the Right Fit – Check Product Compatibility for Your Vehicle",
+      "publisher": "Thule",
+      "url": "https://www.thule.com/en-us/buyers-guide-info",
+      "published_or_updated": "Not stated",
+      "accessed": "2026-09-09",
+      "claim_supported": "Thule offers vehicle/roof-rack-based product compatibility selection, including roof bike racks and roof boxes.",
+      "access_notes": "U.S. guide opened. No public bulk fit API or commercial reuse agreement verified; individual purchase fit must remain exact and source-backed."
+    },
+    {
+      "id": "MOB-S04",
+      "title": "Features",
+      "publisher": "Booqable",
+      "url": "https://booqable.com/features/",
+      "published_or_updated": "Not stated",
+      "accessed": "2026-09-09",
+      "claim_supported": "Rental software already provides product variations, component-dependent bundles, buffer time, availability, downtime and temporary sub-rental stock.",
+      "access_notes": "Opened inventory sections. Customer-authorized files are possible MVP inputs; API entitlements/export availability for a particular customer were not audited."
+    },
+    {
+      "id": "MOB-S05",
+      "title": "The Right Rival Gearing For You",
+      "publisher": "SRAM",
+      "url": "https://www.sram.com/en/life/stories/the-right-rival-gearing-for-you",
+      "published_or_updated": "Not stated",
+      "accessed": "2026-09-09",
+      "claim_supported": "Manufacturer publishes gearing options and points to its gearing calculator.",
+      "access_notes": "Opened and read. Page is precedent, not permission to copy a calculator or apply its compatibility claims to other generations."
+    },
+    {
+      "id": "MOB-S06",
+      "title": "Make the most of your efforts.",
+      "publisher": "SRAM",
+      "url": "https://www.sram.com/en/learn/force-axs-welcome-guide/make-the-most-of-your-efforts",
+      "published_or_updated": "Not stated",
+      "accessed": "2026-09-09",
+      "claim_supported": "AXS Web interprets recorded gear use; component compatibility depends on the derailleur, chain and cassette combination.",
+      "access_notes": "Opened gearing sections. Linked compatibility map was not audited; implementation needs exact model-code records and authorized ride data."
+    },
+    {
+      "id": "MOB-S07",
+      "title": "Alternative Fuel Stations API",
+      "publisher": "National Laboratory of the Rockies, Developer Network",
+      "url": "https://developer.nlr.gov/docs/transportation/alt-fuel-stations-v1/",
+      "published_or_updated": "Not stated",
+      "accessed": "2026-09-09",
+      "claim_supported": "Documents station queries, nearby-route search, EV port data and last-updated endpoints.",
+      "access_notes": "Current official endpoint documentation opened; it reports former developer.nrel.gov domain retirement on May 29, 2026. Dataset terms, attribution, API quotas and redistribution still require review; no station availability guarantee."
+    },
+    {
+      "id": "MOB-S08",
+      "title": "Cargo Van Rental",
+      "publisher": "U-Haul",
+      "url": "https://www.uhaul.com/Truck-Rentals/Cargo-Van/",
+      "published_or_updated": "Not stated",
+      "accessed": "2026-09-09",
+      "claim_supported": "Publishes interior and rear-door dimensions and weight information but explicitly says actual rental models and measurements vary.",
+      "access_notes": "Opened full relevant specifications. Reference class is approximate; actual assigned van, labels and operator-approved load limits must replace website assumptions. No reusable model geometry or license verified."
+    },
+    {
+      "id": "MOB-S09",
+      "title": "Flying With Sports Equipment",
+      "publisher": "Delta Air Lines",
+      "url": "https://www.delta.com/us/en/baggage/special-items/sporting-equipment?staticurl=t",
+      "published_or_updated": "Not stated",
+      "accessed": "2026-09-09",
+      "claim_supported": "Bicycle acceptance and fees depend on equipment, packaging, size/weight, cabin/region and operating-carrier exceptions.",
+      "access_notes": "Opened bicycle and general policy sections; policy snapshot only, not a booking quote or acceptance commitment. No machine-readable policy license/API verified."
+    },
+    {
+      "id": "MOB-S10",
+      "title": "Hubba Hubba NX 2-Person Backpacking Tent",
+      "publisher": "MSR / Cascade Designs",
+      "url": "https://cascadedesigns.com/en-eu/products/hubba-hubba-nx-2-person-backpacking-tent",
+      "published_or_updated": "Not stated",
+      "accessed": "2026-09-09",
+      "claim_supported": "Exact SKU 06204 page gives floor dimensions, peak height and packed size; nominal person capacity alone is not a geometric layout.",
+      "access_notes": "Opened and read specs. EU storefront is evidence of available dimension fields, not U.S. availability or identical future SKU; no full interior mesh or bulk-reuse license supplied."
+    },
+    {
+      "id": "MOB-S11",
+      "title": "Thule Motion 3 L, model 639701",
+      "publisher": "Thule",
+      "url": "https://www.thule.com/en-ie/cargo-carrier/car-top-carrier/thule-motion-3-l-_-639701",
+      "published_or_updated": "Not stated",
+      "accessed": "2026-09-09",
+      "claim_supported": "Publishes separate internal/external dimensions, height above crossbar, item weight and accessory compatibility fields.",
+      "access_notes": "Opened and read specs. Ireland SKU is evidence of input types; do not transfer prices, availability or limits to U.S. variants. Maximum internal dimensions do not define a full usable solid; no CAD/reuse license verified."
+    },
+    {
+      "id": "MOB-S12",
+      "title": "API Documentation",
+      "publisher": "A Better Routeplanner / Iternio",
+      "url": "https://web.abetterrouteplanner.com/resources/api",
+      "published_or_updated": "Not stated",
+      "accessed": "2026-09-09",
+      "claim_supported": "Existing vehicle-aware EV planning API includes energy and charging models; planning has variable setup/per-plan pricing, and telemetry/history access uses authorization and sometimes vendor contact.",
+      "access_notes": "Opened API page. Public documentation is not free planning access; no API invoked, credentials requested or models copied. Contract and permitted result storage need verification."
+    }
+  ],
+  "ideas": [
+    {
+      "id": "MOB-01",
+      "title": "Depot charger-count and parking-window purchase planner",
+      "goal": "Choose a quoted charger configuration that can replenish a small returning fleet within declared parking windows.",
+      "buyer": "Fleet or facilities manager at a small shuttle, rental-car or field-service operator, triggered by the first EV acquisition or another depot vehicle.",
+      "payer": "Direct B2B: owner/CFO controls vehicle and infrastructure capital; an EV installer could buy a proposal-planning seat, which is a separate channel.",
+      "inputs": [
+        "Vehicle arrival/departure records for a supplied week; approved connector/vehicle combinations",
+        "Meter-side energy needed per vehicle from observed charging sessions, or an explicitly labeled requirement scenario",
+        "Observed accepted-power profiles and provider-confirmed maximums; no use of charger nameplate as achieved rate",
+        "Installer/utility-confirmed available site power by time; charger quotes, port sharing rules and manual vehicle-move windows"
+      ],
+      "engine": "Deterministic time-indexed schedule: each vehicle can occupy one compatible port only while present; sum of assigned grid kW stays within supplied site and shared-charger limits; integrate kW × interval hours to meet meter-side energy requirements. Enumerate small quoted port-count options with fixed tie-breaking; show unmet kWh and required moves. No route-energy or electrochemical model.",
+      "visual": "Drag vehicle dwell bars beside charger lanes; a synchronized site-power plot exposes the first missed departure and the effect of another port or a changed parking window.",
+      "decision_changed": "Whether more ports, different power sharing or different parking operations resolve the specified replenishment requirement.",
+      "agent_role": "Turn route sheets, charger quotes and installer notes into editable dwell windows, energy requirements, connector edges and power constraints; ask about source conflicts.",
+      "uncertainty": "Observed charging power is conditional on vehicle state and environment. A feasible supplied week is not a guarantee for future duty. Electrical installation and site capacity are external verified inputs.",
+      "data_access": "Customer charging/dispatch records can seed a local model; authorized exports and exact charger settings must be supplied. AFDC provides planning precedent but no customer trace. No utility tariff or telemetry integration assumed.",
+      "competition": "AFDC lists EVI-X infrastructure modeling tools; managed charging/provider proposals are adjacent substitutes. Proposed advantage is inspectable small-fleet quote comparison from messy records, unvalidated with buyers.",
+      "mvp": "One depot, one vehicle family, three quoted charger configurations and one representative week; manual import of session rows plus one installer-reviewed constraints sheet. Setup is material if charging records do not exist.",
+      "validation": "Replay one measured week and compare delivered meter kWh, port occupancy and departure deficits with logs; then have the fleet manager explain whether a quote choice changed.",
+      "source_ids": [
+        "MOB-S01",
+        "MOB-S02"
+      ],
+      "scores": {
+        "decision_value": 5,
+        "fidelity": 4,
+        "data": 4,
+        "visual": 5,
+        "scope": 3,
+        "commercial": 4,
+        "trust": 4
+      },
+      "gate": "conditional",
+      "gate_reason": "Requires measured or clearly declared energy/power profiles and provider-confirmed electrical constraints; cannot substitute a nameplate-only overnight-charge promise.",
+      "confidence": "medium"
+    },
+    {
+      "id": "MOB-02",
+      "title": "Small-fleet EV replacement quote and ownership-cost comparison",
+      "goal": "Compare a specific EV acquisition with keeping or replacing a conventional fleet vehicle using the operator's own duty and quotes.",
+      "buyer": "Owner or fleet buyer at a small service business replacing an aging passenger vehicle or van; trigger is a purchase/lease quote and a known annual workload.",
+      "payer": "Direct B2B owner/CFO pays from fleet planning or capital budgeting; a dealer-funded comparison is a separate B2B2C route.",
+      "inputs": [
+        "Existing mileage, fuel invoices and maintenance ledger; EV measured grid energy per comparable duty unit or explicit scenario",
+        "Purchase/lease terms, down payment, fees, mileage caps, insurance quotes and charging infrastructure allocation",
+        "User-selected ownership horizon, energy price paths, maintenance/resale assumptions and discount rate",
+        "Only confirmed applicable incentive amounts and dates, otherwise zero/unknown"
+      ],
+      "engine": "Deterministic dated cash-flow ledger and discounted cash-flow comparison: fixed acquisition/lease charges plus duty × energy use × price, maintenance, fees and infrastructure, minus declared resale. Keep cash flow and discounted cost separate; sweep utilization and price assumptions. No default claims about battery degradation, tax eligibility or resale.",
+      "visual": "Linked cumulative-cost curves and threshold sliders show which assumption flips the quoted choice; clicking a cost reveals its invoice or quote.",
+      "decision_changed": "Which acquisition costs less under declared utilization and whether the answer depends on unsupported resale or maintenance assumptions.",
+      "agent_role": "Normalize quotes that mix upfront, monthly, per-mile and excluded fees; connect them to the customer's duty units and flag incompatible comparison horizons.",
+      "uncertainty": "Future costs, duty mix and resale are scenarios. Equivalent vehicle capability and charging feasibility must be separately established. California tariffs/incentives require actual current customer terms.",
+      "data_access": "Local user-provided bills and quotes are realistic; AFDC links AFLEET and vehicle-cost tools. Their default datasets, calculation code and reuse licenses were not audited.",
+      "competition": "AFLEET and AFDC Vehicle Cost Calculator already cover ownership-cost comparisons. Opportunity is quote reconciliation and auditable assumption discussion, not novel TCO arithmetic.",
+      "mvp": "One business comparing two written purchase offers against keeping one vehicle; manual ledger import and owner confirmation of remaining assumptions.",
+      "validation": "Reconstruct the business's last complete vehicle-year from invoices, then compare candidate cash-flow totals with an independent accountant-reviewed worksheet.",
+      "source_ids": [
+        "MOB-S01",
+        "MOB-S02"
+      ],
+      "scores": {
+        "decision_value": 4,
+        "fidelity": 5,
+        "data": 4,
+        "visual": 3,
+        "scope": 4,
+        "commercial": 3,
+        "trust": 4
+      },
+      "gate": "pass",
+      "gate_reason": "Defensible as cash-flow scenarios with customer-confirmed inputs and no automatic tax/incentive advice; commercial differentiation remains weak.",
+      "confidence": "medium"
+    },
+    {
+      "id": "MOB-03",
+      "title": "EV rental itinerary and charging-stop scenario audit",
+      "goal": "Decide whether a quoted EV rental and declared stop schedule suit a planned itinerary under specified consumption and charging traces.",
+      "buyer": "EV renter or tour operator selecting a rental class before a multi-stop trip, especially with fixed appointment or accommodation windows.",
+      "payer": "Consumer initially; direct B2B tour operator is plausible for repeated itineraries. Rental provider funding a customer widget is B2B2C and separately unvalidated.",
+      "inputs": [
+        "User-supplied route legs with distances and travel-time scenarios; dated stop availability windows",
+        "Vehicle-specific usable-energy and consumption trace supplied by owner/provider, starting energy and user-chosen reserve",
+        "Observed charge-energy-versus-duration traces for compatible equipment; quoted charging prices",
+        "Station snapshot, confirmed connector/adaptor access and explicit outage/wait scenarios"
+      ],
+      "engine": "Energy inventory E_next = E_current - declared leg energy + integrated charging trace; chronological stop-window checks over a fixed route. Compare supplied vehicle/stop choices without optimizing an inferred road network. Unsupported leg or charge behavior remains unknown.",
+      "visual": "Time-distance strip with energy bands, charging blocks and switchable 'this stop unavailable' scenarios; no prediction of live traffic or charger queues.",
+      "decision_changed": "Whether to choose another rental class, reserve a charging stop, change an appointment or keep a conventional vehicle under the supplied scenario.",
+      "agent_role": "Turn itinerary prose and rental restrictions into ordered legs, deadline controls and equipment dependencies; identify the missing trace that prevents comparison.",
+      "uncertainty": "No guaranteed range, travel time, weather or charging availability. A station record is not an operational reservation, and historic energy traces are conditional.",
+      "data_access": "NLR documents station/nearby-route APIs; terms and quotas need review. ABRP planning is a commercial integration with variable setup/per-plan pricing; telemetry requires authorization. MVP uses supplied files and station snapshots.",
+      "competition": "ABRP already offers vehicle-aware planning and commercial APIs. Strong incumbent and difficult model/data economics leave little evidence of an independent broad route-planner opening.",
+      "mvp": "One tour operator, one repeated itinerary, two provider-supplied vehicle traces and manually verified stops; setup is high without existing route and charging records.",
+      "validation": "Replay a completed trip using the recorded leg energy and charge sessions to reconcile the energy ledger, then ask the operator if any booking decision changes.",
+      "source_ids": [
+        "MOB-S07",
+        "MOB-S12"
+      ],
+      "scores": {
+        "decision_value": 4,
+        "fidelity": 3,
+        "data": 3,
+        "visual": 4,
+        "scope": 2,
+        "commercial": 2,
+        "trust": 2
+      },
+      "gate": "defer",
+      "gate_reason": "Reliable traces and commercial access are significant dependencies, and ABRP already addresses the central planning task.",
+      "confidence": "low"
+    },
+    {
+      "id": "MOB-04",
+      "title": "Exact vehicle–roof rack–bike purchase dependency audit",
+      "goal": "Identify missing manufacturer-confirmed fit components before quoting a roof-mounted bicycle transport package.",
+      "buyer": "Bike-shop salesperson or consumer comparing a transport package after buying a different bicycle or vehicle.",
+      "payer": "Retail shop accessory-sales budget could fund a quoting tool; customer-facing retailer widget is B2B2C. Consumer one-off willingness to pay is uncertain.",
+      "inputs": [
+        "Exact vehicle year/body/roof configuration and current crossbar/foot/fit-kit identifiers",
+        "Exact bicycle wheel/tire/frame or axle details requested by the chosen rack instructions, plus measured bicycle and rack weights",
+        "Manufacturer-approved vehicle/rack/carrier combinations and separately documented applicable limits",
+        "Written accessory prices and customer-required number of bikes"
+      ],
+      "engine": "Versioned compatibility graph and explicit checklist of allowed combinations; separate mass ledgers for each documented subsystem limit. Never collapse dissimilar roof, bar and carrier ratings into one universal minimum or infer approval from total weight alone.",
+      "visual": "Exploded dependency diagram highlights a missing fit kit or unverified bike interface; separate labeled weight bars show only supplied rating checks.",
+      "decision_changed": "Which package needs an additional adapter, lacks supported fit evidence or must be referred to a fitter before purchase.",
+      "agent_role": "Extract exact identifiers and exclusions from product descriptions and quotes, then propose editable compatibility edges with source links.",
+      "uncertainty": "Does not establish safe mounting, handling, clearance or dynamic load behavior. Passing a listed weight comparison is insufficient to certify the system.",
+      "data_access": "Thule's U.S. fit guide is public and exact-vehicle based. Bulk fit data, commercial reuse rights and complete model-specific limit records were not verified; a dealer-supplied approved catalog is necessary.",
+      "competition": "Thule already has product compatibility selection. A multi-quote explanation layer might help a dealer, but broad cross-brand fit is expensive and unproven.",
+      "mvp": "One dealer and one supported roof-rack product family; dealer supplies approved combinations and reviews every quote. Setup is high until the narrow catalog is confirmed.",
+      "validation": "Compare ten historical dealer-approved combinations and known rejected combinations against the source graph, then measure whether missing quote parts are caught.",
+      "source_ids": [
+        "MOB-S03"
+      ],
+      "scores": {
+        "decision_value": 4,
+        "fidelity": 3,
+        "data": 2,
+        "visual": 4,
+        "scope": 2,
+        "commercial": 3,
+        "trust": 2
+      },
+      "gate": "defer",
+      "gate_reason": "Fit-data rights and precise physical limits are unresolved, with substantial risk of overstating a checklist as transport safety advice.",
+      "confidence": "low"
+    },
+    {
+      "id": "MOB-05",
+      "title": "Roof-box packing and garage-clearance purchase comparison",
+      "goal": "Choose a cargo-box package that accommodates specific measured gear and declared stationary clearance constraints.",
+      "buyer": "Family buyer or roof-box rental operator comparing sizes before a ski/camping booking or purchasing another rental box.",
+      "payer": "Consumer or direct B2B rental owner purchasing fleet stock; an accessory retailer could separately fund an embedded shopping aid.",
+      "inputs": [
+        "Measured rigid gear envelopes and weights; permitted packing orientations",
+        "Exact box variant, measured usable shape, closure obstructions and manufacturer-published internal/external fields",
+        "Actual parked vehicle/rack height and measured garage opening or hatch sweep, with user-entered clearance allowance",
+        "Source-confirmed mounting compatibility and separate vehicle/bar/box limits, hardware weights and quotes"
+      ],
+      "engine": "Conservative rigid-body containment against measured usable geometry, fixed-orientation packing search and stationary clearance subtraction. Separate source-scoped mass budget checks include relevant hardware; no driving load, aerodynamic, impact or restraint model.",
+      "visual": "Drag gear silhouettes into a measured box outline; side view compares parked height and hatch sweep; residual gap is labeled by measurement provenance.",
+      "decision_changed": "Whether a larger box, shorter gear package or another storage approach is needed before buying.",
+      "agent_role": "Distinguish internal versus external product dimensions and adapters from marketing text, then expose missing taper/closure geometry instead of filling it in.",
+      "uncertainty": "Maximum length/width/height do not describe a rectangular usable volume. Physical closure, mounting approval and stationary fit require actual measurements; no safe transit claim.",
+      "data_access": "Thule Motion 3 L Ireland SKU publishes relevant dimension and compatibility fields, not a licensed complete CAD solid. U.S. SKU verification and measured templates are required; no scraping or CAD rights assumed.",
+      "competition": "Thule offers a fit selector and box/accessory bundles. Proposed differentiation is the customer's actual gear and clearance comparison; demand remains untested.",
+      "mvp": "One rental operator measures two existing boxes and one customer gear set; begin with loose packing outside the vehicle and confirmed mounting combinations.",
+      "validation": "Compare the diagram with a physical pack-and-close test and stationary measured clearances; never use the experiment to certify road loading.",
+      "source_ids": [
+        "MOB-S03",
+        "MOB-S11"
+      ],
+      "scores": {
+        "decision_value": 4,
+        "fidelity": 3,
+        "data": 3,
+        "visual": 5,
+        "scope": 3,
+        "commercial": 3,
+        "trust": 2
+      },
+      "gate": "conditional",
+      "gate_reason": "Requires measured usable geometry and separate manufacturer/installer approval; dimension-only catalog previews are insufficient.",
+      "confidence": "medium"
+    },
+    {
+      "id": "MOB-06",
+      "title": "Outdoor outfitter's van-size and equipment-kit packing choice",
+      "goal": "Select a quoted rental van and equipment package that can be physically packed for a confirmed outdoor booking.",
+      "buyer": "Small camping outfitter, mobile bicycle-service operator or event guide deciding which vehicle class to rent for a dated trip.",
+      "payer": "Direct B2B operations owner pays from transport rental and equipment budgets; vehicle-rental provider could be a distribution partner.",
+      "inputs": [
+        "Measured gear-case dimensions, weights, allowed orientations, stackability and unloading order",
+        "Actual assigned van's door apertures, wheel arches, usable interior and fixed fittings, plus measured clearances",
+        "Provider-confirmed available payload after occupants/fittings and applicable limits from actual vehicle labels",
+        "Trip dates, rental quotes and explicit number-of-trip options; no assumed fuel economy"
+      ],
+      "engine": "Deterministic orthogonal packing with forbidden regions and declared stack constraints, plus aperture checks for allowed orientations. Sum cargo mass against the provider-supplied remaining payload; compare quoted rental and trip-count costs. A feasible static packing layout is distinct from a verified insertion path or secured driving load.",
+      "visual": "Editable top/side packing views, door silhouettes and an unload-order timeline reveal why another vehicle size or fewer rigid cases changes the choice.",
+      "decision_changed": "Whether to rent a larger van, change case sizes or separate the equipment across declared trips.",
+      "agent_role": "Normalize equipment lists, rental descriptions and booking notes into measured objects, quote controls and unloading constraints; distinguish generic class specifications from confirmed assigned-vehicle data.",
+      "uncertainty": "U-Haul says rental dimensions and models vary. Axle loads, restraint, dynamic handling and safe loading are outside this purchasing model; operator approval is separate.",
+      "data_access": "Public van specifications provide a rough screening reference only. MVP uses operator measurements and local quotes; no full fleet geometry/API or catalog reuse rights verified.",
+      "competition": "U-Haul's cargo-van sizing guidance is an existing purchasing aid; manual tape measurement and trial packing are strong substitutes. Proposed value is repeated operator-specific gear templates.",
+      "mvp": "One outfitter measures one available van and ten recurring gear cases, then compares the current booking with a larger provider-confirmed option. Measurement setup is moderate and reusable.",
+      "validation": "Perform a stationary trial pack with actual cases and compare door-fit and placement results; reconcile weight ledger with a scale and provider-supplied allowance.",
+      "source_ids": [
+        "MOB-S08"
+      ],
+      "scores": {
+        "decision_value": 4,
+        "fidelity": 4,
+        "data": 3,
+        "visual": 5,
+        "scope": 4,
+        "commercial": 3,
+        "trust": 3
+      },
+      "gate": "conditional",
+      "gate_reason": "Only actual vehicle measurements and provider-confirmed payload can support the proposed packing decision; no transport safety inference.",
+      "confidence": "medium"
+    },
+    {
+      "id": "MOB-07",
+      "title": "Tent-and-sleeping-pad package geometry for outdoor rentals",
+      "goal": "Choose a tent/pad package that fits the booking's actual sleeping equipment within measured usable floor space.",
+      "buyer": "Camping rental outfitter or guided-trip operator choosing tent and pad purchases after a booking requests wider pads or a different group composition.",
+      "payer": "Direct B2B outfitter owner pays from rental inventory capital; a consumer version could be retailer-funded B2B2C.",
+      "inputs": [
+        "Exact tent SKU/year, measured floor polygon and usable cross-sections at pad height",
+        "Inflated pad outlines/thicknesses and sleeping-bag or gear clearance chosen by the customer",
+        "Booking pad count, door/access preferences and existing inventory",
+        "Supplier quotes, packed dimensions and item weights; no inferred thermal or weather rating"
+      ],
+      "engine": "Two-dimensional polygon containment and collision tests with explicit clearance offsets, plus optional measured height cross-sections and packed-weight sums. Enumerate permitted pad orientations. Label 'floor fit only' when wall geometry is missing; do not model occupant comfort or protection.",
+      "visual": "Drag actual pad shapes into tent floor plans and switch to supplied cross-sections; width and clearance controls show which purchase removes overlap.",
+      "decision_changed": "Whether wider pads require a different tent model, another tent or a revised rental kit.",
+      "agent_role": "Convert vague requests such as 'two wide pads and space for bags' plus inconsistent dimension labels into editable item outlines and explicit clearance preferences.",
+      "uncertainty": "Nominal person count and peak height do not establish usable sleeping volume. Pitch, fabric deformation and item inflation affect actual dimensions; no climate suitability, comfort or biological predictions.",
+      "data_access": "MSR's opened exact-SKU page demonstrates floor, peak-height and packed-size fields, but supplies no full interior mesh. EU listing is not proof of U.S. variant equivalence; outfitter-owned measurements avoid a bulk catalog dependency.",
+      "competition": "Manufacturer dimension tables and an in-store pitch are established substitutes. Booqable handles stock/bundles, but geometric package explanation is a separate hypothesis, not a verified missing competitor feature.",
+      "mvp": "One outfitter, three owned tent models and two actual pad widths, measured once. A booking clerk compares two purchase quotes using one upcoming group request.",
+      "validation": "Pitch each candidate, inflate the actual pads and compare overlap/clearance with the diagram; test whether the clerk changes the proposed kit before purchasing.",
+      "source_ids": [
+        "MOB-S10",
+        "MOB-S04"
+      ],
+      "scores": {
+        "decision_value": 4,
+        "fidelity": 4,
+        "data": 4,
+        "visual": 5,
+        "scope": 4,
+        "commercial": 3,
+        "trust": 4
+      },
+      "gate": "pass",
+      "gate_reason": "A measured floor-and-pad comparison is inexpensive and verifiable within a narrow owned inventory; avoid any promise about comfort or weather.",
+      "confidence": "medium"
+    },
+    {
+      "id": "MOB-08",
+      "title": "Outdoor rental kit purchase-versus-sub-rental planner",
+      "goal": "Buy or temporarily rent the specific compatible camping-kit components needed for confirmed upcoming bookings.",
+      "buyer": "Independent outdoor rental owner or university outdoor-program equipment manager before a seasonal supplier order or acceptance of a large group booking.",
+      "payer": "Direct B2B owner/program budget holder pays from equipment purchasing and rental operations; software vendor partnership is a later distribution option.",
+      "inputs": [
+        "Customer-owned confirmed booking list with start/end, party requirements and quoted rental revenue if needed",
+        "On-hand tents, pad sizes and required accessories; operator-approved substitutions and measured fit compatibility",
+        "Cleaning/inspection downtime and pickup/return buffers specified by staff",
+        "Purchase and temporary sub-rental quotes, supplier lead times, transport fees, capital budget and planned purchase arrival dates"
+      ],
+      "engine": "Deterministic interval allocation of compatible kit components to bookings. Binary component assignment and integer purchase/sub-rental quantities minimize supplied cost while satisfying stock, arrival-date, downtime and bundle constraints. Use a small enumerated candidate set with fixed tie-breaking; report no feasible allocation rather than inventing substitutions. No demand forecast.",
+      "visual": "Booking timeline expands into tent/pad/accessory lanes; click a shortage to compare buying an extra compatible component with temporary sub-rental and reveal which bookings it unlocks.",
+      "decision_changed": "Whether to buy whole kits, buy only the scarce compatible component, sub-rent for an overlap or decline a specific unsupported booking.",
+      "agent_role": "Read informal booking emails and inconsistent supplier quotes into confirmed date intervals, kit requirements, acceptable substitutions and line-item costs; staff approve the scenario before calculation.",
+      "uncertainty": "Confirmed demand can change; future utilization and resale remain explicit scenarios. Turnaround is a staff-supplied allowance, not a service-time prediction; no automated customer commitments.",
+      "data_access": "Manual customer-owned booking and inventory files plus quotes are sufficient for the first workflow. Booqable demonstrates relevant rental data concepts, but account exports/API access and allowed integrations need confirmation. Avoid copying proprietary customer records without authorization.",
+      "competition": "Booqable already supports variations, bundles, buffers, downtime and temporary stock. A standalone availability calendar has little opening; the hypothesis is a quote-to-capital-purchase comparison spanning alternate compatible kits.",
+      "mvp": "One store, one month of confirmed camping bookings, ten kit components and two supplier/sub-rental offers. Owner supplies one inventory sheet and approves substitutions; setup is moderate with no live integration.",
+      "validation": "Replay a completed peak period against actual allocations and shortages; then have the owner compare an upcoming purchase order with the lowest-cost feasible supplied scenario and document any decision change.",
+      "source_ids": [
+        "MOB-S04",
+        "MOB-S10"
+      ],
+      "scores": {
+        "decision_value": 5,
+        "fidelity": 5,
+        "data": 4,
+        "visual": 5,
+        "scope": 4,
+        "commercial": 3,
+        "trust": 5
+      },
+      "gate": "pass",
+      "gate_reason": "Confirmed booking intervals, owned inventory and concrete quotes make a bounded purchase decision reproducible; buyer willingness and distinction from rental software require validation.",
+      "confidence": "medium"
+    },
+    {
+      "id": "MOB-09",
+      "title": "Bicycle gearing upgrade comparison from measured ride cadence",
+      "goal": "Compare compatible chainring/cassette purchases by cadence ranges and gear spacing at user-declared speeds.",
+      "buyer": "Cyclist requesting easier gearing or a bike-shop service adviser preparing an upgrade quote after a ride or drivetrain wear assessment.",
+      "payer": "Consumer equipment budget; bike-shop service-sales software budget is a plausible quoting channel, not demonstrated standalone SaaS demand.",
+      "inputs": [
+        "Exact drivetrain model codes and technician-confirmed compatible candidate component sets",
+        "Front/rear tooth counts and measured wheel rollout circumference",
+        "User-provided speed/cadence observations or chosen target-speed and cadence bands",
+        "Component and installation quotes, including necessary chain/derailleur changes"
+      ],
+      "engine": "Gear ratio = front teeth / rear teeth; distance per crank revolution = wheel circumference × ratio; speed = distance × cadence with explicit unit conversion. Compare adjacent ratio percentage jumps and time spent within a chosen cadence band on a fixed speed trace. No power, slope, fatigue or fitness prediction.",
+      "visual": "Gear ladder and linked speed/cadence plot show range, overlap and larger shifts as the user toggles quoted component sets.",
+      "decision_changed": "Whether a cassette-only change meets the chosen cadence bands or an additional compatible chainring/derailleur purchase is required.",
+      "agent_role": "Translate complaints and service quotes into desired cadence controls, exact part identifiers and source-confirmed dependency costs; explain why similar 'speed-count' names do not prove mechanical compatibility.",
+      "uncertainty": "No promise of climbing ability, injury prevention or achievable speed. Historical speed traces are an external scenario; changing gears may change actual rider behavior.",
+      "data_access": "SRAM publishes options and directs users to compatibility maps; AXS Web shows recorded gear usage. Customer-exported traces and shop-approved component records are realistic; unrestricted AXS data access, cross-brand catalogs and reuse licenses were not established.",
+      "competition": "SRAM's gearing calculator and AXS Web already support gearing choices and ride analysis. Remaining opportunity is clear, complete shop quotes across the customer's approved options; differentiation is limited.",
+      "mvp": "One shop-supported drivetrain family and two upgrade quotes; manually enter tooth counts and measured rollout, optionally import one customer trace. Technician confirms compatibility before scenario comparison.",
+      "validation": "Check distance per crank revolution on a bicycle stand and compare calculated cadence at supplied speeds with a calibrated ride trace; have adviser verify all required purchase parts.",
+      "source_ids": [
+        "MOB-S05",
+        "MOB-S06"
+      ],
+      "scores": {
+        "decision_value": 4,
+        "fidelity": 5,
+        "data": 4,
+        "visual": 4,
+        "scope": 4,
+        "commercial": 2,
+        "trust": 4
+      },
+      "gate": "pass",
+      "gate_reason": "The arithmetic is defensible and lightweight; market strength is limited by existing calculators and the need for exact compatibility verification.",
+      "confidence": "medium"
+    },
+    {
+      "id": "MOB-10",
+      "title": "Cycling-tour bike-case and baggage purchase comparison",
+      "goal": "Choose a bike-case rental/purchase and packing plan using a specific flight's supplied baggage terms.",
+      "buyer": "Cycling-tour organizer or traveler deciding whether to buy/rent a protective case, alter packing or rent a bicycle at the destination.",
+      "payer": "Direct B2B tour operator pays from trip operations when handling repeated group travel; consumer pays for one-off equipment choices. Airline/retailer widget funding is a separate hypothesis.",
+      "inputs": [
+        "Operating carrier for every leg, travel dates, cabin/status and written baggage estimate or ticket terms",
+        "Measured packed case external length/width/height, tare and contents weight",
+        "Case price/rental quote, existing baggage count and destination-bike rental offer",
+        "Manufacturer-confirmed case/bike fit and carrier packaging requirements; no battery-powered bicycles in first MVP"
+      ],
+      "engine": "Versioned carrier-policy decision tree plus dimension sum L+W+H, total mass and customer-quoted fee arithmetic. Evaluate every supplied flight leg and separate missing carrier confirmation from known cost; compare buy/rent/travel-without-bike scenarios.",
+      "visual": "Packing weight waterfall and per-leg policy cards show the threshold crossed by another item; trip-count slider compares repeated case rental with purchase under fixed quotes.",
+      "decision_changed": "Whether a different case or packing plan avoids a quoted overweight charge, or destination rental is preferable for the supplied itinerary.",
+      "agent_role": "Convert ticket details, carrier prose and inconsistent case-size labels into editable flight rules and packed dimensions; retain exceptions and quote dates.",
+      "uncertainty": "No guaranteed baggage acceptance, damage protection, flight space or future fee. Case geometry cannot certify bicycle protection; ticket-specific and operating-carrier exceptions need verification.",
+      "data_access": "Delta's official current policy supplies a public rule precedent but not every customer's fee quote. MVP uses customer-provided itinerary/estimate and measured cases; no airline API, policy reuse license or case CAD rights verified.",
+      "competition": "Delta already supplies sports-equipment policy and a baggage-estimate link. The proposed difference is a tour operator's case/packing purchase comparison across its supplied legs, not an airline fee calculator alone.",
+      "mvp": "One tour operator, non-motorized bicycles, one Delta-operated itinerary and two physically measured cases; manual entry of written baggage estimates and separate operating-carrier exceptions.",
+      "validation": "Compare the computed size/weight thresholds and fee inputs with written airline estimates, then reconcile a completed trip's receipts without treating one acceptance as future assurance.",
+      "source_ids": [
+        "MOB-S09"
+      ],
+      "scores": {
+        "decision_value": 4,
+        "fidelity": 4,
+        "data": 3,
+        "visual": 4,
+        "scope": 4,
+        "commercial": 3,
+        "trust": 3
+      },
+      "gate": "conditional",
+      "gate_reason": "Useful only with dated itinerary-specific terms and actual packed measurements; policy churn and flight exceptions weaken autonomous consumer advice.",
+      "confidence": "medium"
+    }
+  ]
+}

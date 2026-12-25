@@ -1,0 +1,82 @@
+{
+  "reviewer": "Codex, same author; not independent or human review",
+  "reviewed_on": "2026-09-09",
+  "scope": "18 variants / 54 choice presentations",
+  "findings": [
+    {
+      "scope": "JT03-A / JT03-S",
+      "issue": "The initial question assumed WipperSnapper although the opener only mentioned Pico W.",
+      "change": "Added labeled pasted, paraphrased requirements grounded in J-S08."
+    },
+    {
+      "scope": "All nine groups",
+      "issue": "The clarification rationale was generic.",
+      "change": "Recorded the specific uncertainty and why it changes the shortlist."
+    },
+    {
+      "scope": "JT04-S",
+      "issue": "The embedded option assumed access to programming equipment.",
+      "change": "Made it conditional on a computer and suitable data cable."
+    },
+    {
+      "scope": "JT09-A",
+      "issue": "The 8 GB suggestion could imply unlimited future growth.",
+      "change": "Added continued measurement and separated capacity from future workload fit."
+    },
+    {
+      "scope": "Research provenance",
+      "issue": "J-K12 cited technical documentation for our catalog date and choice policy.",
+      "change": "Removed that card; provenance and policy stay outside the technical index."
+    },
+    {
+      "scope": "J-S04",
+      "issue": "Planned full capture returned 403 and no text.",
+      "change": "Preserved the failed request; changed coverage to focused notes, not a full capture."
+    }
+  ],
+  "group_checks": [
+    {
+      "group_id": "JT01",
+      "result": "Both branches distinguish Linux and embedded applications; Pico can run embedded applications."
+    },
+    {
+      "group_id": "JT02",
+      "result": "No-solder branch uses fitted headers; bare-board alternatives flag assembly."
+    },
+    {
+      "group_id": "JT03",
+      "result": "Only W-family options preserve the tutorial; cloud and restock conditions are visible."
+    },
+    {
+      "group_id": "JT04",
+      "result": "Learning routes include setup and library differences, with no learner-outcome claims."
+    },
+    {
+      "group_id": "JT05",
+      "result": "Course approval comes only from fictional user context; skipped branch invents no approval."
+    },
+    {
+      "group_id": "JT06",
+      "result": "Board price excludes equipment and checkout charges; fitted headers honor no-solder constraints."
+    },
+    {
+      "group_id": "JT07",
+      "result": "Linux and mandatory Ethernet filter the answered choices; no throughput guarantee."
+    },
+    {
+      "group_id": "JT08",
+      "result": "Exact model matching differs from migration; no unconditional drop-in compatibility."
+    },
+    {
+      "group_id": "JT09",
+      "result": "3 GB is a user-supplied measurement, not a benchmark; extra RAM is not automatic speed."
+    }
+  ],
+  "status": "improved_reference_drafts_human_review_pending",
+  "limits": [
+    "No answer model, board or workload tested.",
+    "No live retailer availability or checkout total verified.",
+    "Development pairs are not a held-out evaluation.",
+    "All nine openers merit clarification; direct-answer and rejected-shortlist coverage is future work."
+  ]
+}

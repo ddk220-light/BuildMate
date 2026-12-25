@@ -1,0 +1,51 @@
+{
+  "slug": "pimoroni",
+  "name": "Pimoroni",
+  "domain": "shop.pimoroni.com",
+  "locale": "en-GB",
+  "currency": "GBP",
+  "currency_symbol": "£",
+  "tagline": "Raspberry Pi, Pico, LEDs and maker kits from Sheffield",
+  "brand_voice": "Playful, enthusiastic, maker-to-maker British voice; clear and accurate.",
+  "skills": [
+    "maker_electronics",
+    "gifting"
+  ],
+  "mode_weights": {
+    "taste": 0.15,
+    "tradeoff": 0.3,
+    "compatibility": 0.55
+  },
+  "fulfillment": {
+    "ship_from_country": "GB",
+    "domestic": {
+      "standard_days": 3,
+      "express_days": 1,
+      "express_fee": null,
+      "shipping_fee": null,
+      "free_shipping_over": null
+    },
+    "cod": {
+      "enabled": false
+    },
+    "international": {
+      "allowed": true,
+      "countries": [
+        "*"
+      ],
+      "blocked_flags": [
+        "lithium_battery"
+      ],
+      "days": null,
+      "note": "Ships to the US, Canada, Australia, New Zealand and many European countries; platform carrier rule: standalone lithium batteries can't go by international air."
+    },
+    "postal_table": null,
+    "same_day": null
+  },
+  "data": {
+    "offers": "research/studio-data/pimoroni/offers.json",
+    "specs": "research/commerce-data/stores/pimoroni/specs.json",
+    "policies": "research/commerce-data/stores/pimoroni/policy_chunks.json"
+  },
+  "adapter": null
+}

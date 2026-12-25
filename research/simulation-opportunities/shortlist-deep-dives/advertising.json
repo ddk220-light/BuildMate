@@ -1,0 +1,474 @@
+{
+  "id": "advertising",
+  "title": "Advertising budget, channel, and package selection",
+  "summary": "Conditional overall; ready for a CSV-first local spike that compares all-in budgets, package and asset coverage, historical replay, and contribution break-even. Useful performance data is advertiser-specific and authenticated. Generic channel averages cannot support future ROAS or causal allocation claims. Research date: 2026-09-10; U.S.-first.",
+  "catalog_routes": [
+    {
+      "name": "Google public advertising solutions",
+      "url": "https://business.google.com/us/ad-solutions/",
+      "access": "Public product pages; manually curate a small versioned capability catalog.",
+      "fields": [
+        "campaign_type",
+        "objective",
+        "inventory",
+        "creative_requirements",
+        "source_url",
+        "verified_date"
+      ],
+      "limitations": "No auction-price catalog or guaranteed reach/performance. Review before recommendations; no published refresh SLA or bulk-reuse rights established.",
+      "status": "public_opened"
+    },
+    {
+      "name": "Google Ads account reporting",
+      "url": "https://developers.google.com/google-ads/api/docs/conversions/reporting",
+      "access": "OAuth with advertiser permission and approved Google Cloud-project access level. No account connected.",
+      "fields": [
+        "campaign_id",
+        "date",
+        "conversion_action",
+        "conversions",
+        "conversions_value",
+        "conversions_by_conversion_date",
+        "cost"
+      ],
+      "limitations": "Preserve conversion configuration and reporting date basis; attributed values are not necessarily store revenue or incremental revenue. Quotas depend on project and service.",
+      "status": "documentation_opened_api_not_called"
+    },
+    {
+      "name": "Google Keyword Planning",
+      "url": "https://developers.google.com/google-ads/api/docs/keyword-planning/overview",
+      "access": "Advertiser-authenticated; Basic/Standard and applicable permissible use needed. Explorer excludes KeywordPlanIdeaService and other planning services.",
+      "fields": [
+        "keyword",
+        "location",
+        "language",
+        "forecast_period",
+        "bid",
+        "impressions",
+        "clicks",
+        "average_cpc",
+        "cost"
+      ],
+      "limitations": "Planning specially rate-limited; monthly historical refresh. Account/campaign context matters. Forecast is vendor estimate, not guaranteed performance. September 9, 2026 developer-token sunset moved access to Cloud projects.",
+      "status": "documentation_opened_api_not_called"
+    },
+    {
+      "name": "Meta public educational taxonomy",
+      "url": "https://www.facebookblueprint.com/student/path/211544-ads-manager-objectives",
+      "access": "Public course outline; product/format-page access varied.",
+      "fields": [
+        "objective_topic",
+        "lesson_name",
+        "duration",
+        "publisher",
+        "source_url"
+      ],
+      "limitations": "Outline is not a complete placement catalog. Meta Reels product page redirected to login. All Rights Reserved; full lesson reuse not established.",
+      "status": "outline_opened"
+    },
+    {
+      "name": "Meta Marketing API and Insights",
+      "url": "https://www.postman.com/meta/facebook-marketing-api/documentation/0zr4mes/facebook-marketing-api-mapi",
+      "access": "Meta app, user/system-user token, ad-account access and permissions. Meta's collection says Advanced Access ads_read and/or ads_management is needed for other advertisers' accounts.",
+      "fields": [
+        "campaign",
+        "adset",
+        "ad",
+        "spend",
+        "impressions",
+        "clicks",
+        "actions",
+        "action_values",
+        "reach",
+        "action_report_time"
+      ],
+      "limitations": "Select needed read permission. Main developer pages failed to retrieve; exact current App Review/business-verification steps and numerical quotas remain unverified. Preserve attribution settings; do not combine platform credits as deduplicated sales. Public Postman samples are not live account data.",
+      "status": "official_collection_opened_api_not_called"
+    },
+    {
+      "name": "Microsoft Search and Ad Insight",
+      "url": "https://learn.microsoft.com/en-us/advertising/ad-insight-service/getkeywordtrafficestimates?view=bingads-13",
+      "access": "Public product/docs; API requires OAuth consent, advertiser account and developer token. No API call.",
+      "fields": [
+        "bid",
+        "language",
+        "location",
+        "network",
+        "campaign_budget",
+        "average_cpc",
+        "clicks",
+        "ctr",
+        "impressions",
+        "total_cost"
+      ],
+      "limitations": "Chosen as third route for search-led businesses. Estimates are not observed performance. Numeric quotas and refresh SLA not established; developer token grants no extra advertiser permissions.",
+      "status": "documentation_opened_api_not_called"
+    },
+    {
+      "name": "Agency or media-package proposals",
+      "url": null,
+      "access": "User-pasted or uploaded quotes with permission; manually structured.",
+      "fields": [
+        "vendor",
+        "quote_date",
+        "expiry",
+        "setup_fee",
+        "retainer",
+        "media_allowance",
+        "markup_basis",
+        "minimum_term",
+        "creative_deliverables",
+        "channels",
+        "measurement",
+        "cancellation",
+        "eligibility"
+      ],
+      "limitations": "No complete public offer API established. Keep unknown terms unknown. Promotional credits require actual dated offer/eligibility; no vendor price invented.",
+      "status": "obtainable_from_user_not_provided"
+    }
+  ],
+  "reference_examples": [
+    {
+      "name": "Meridian getting-started demo",
+      "url": "https://developers.google.com/meridian/notebook/meridian-getting-started",
+      "usable_for": "Documented simulated geo/week dataset and workflow through modeled reports. Use schema and illustrated outputs for an educational example.",
+      "limits": "Not merchant data; no transferable channel returns. Notebook reviewed, not executed; no training performed."
+    },
+    {
+      "name": "Robyn worked allocation example",
+      "url": "https://facebookexperimental.github.io/Robyn/docs/features/",
+      "usable_for": "Simulated weekly multi-channel inputs, carryover/saturation visual explanation and constrained allocation examples.",
+      "limits": "Statistical assumptions remain; December 2024 documentation contains prototypes. Pin version before using features. No model executed."
+    },
+    {
+      "name": "GeoLift U.S. walkthrough",
+      "url": "https://facebookincubator.github.io/GeoLift/docs/GettingStarted/Walkthrough/",
+      "usable_for": "40-city synthetic case, 90 historical days, market selection and subsequent 15-day Chicago/Portland test. Visualize experimental design.",
+      "limits": "Tutorial CPIC and budget are assumed, not benchmarks. Incrementality requires a credible experiment/counterfactual. Not executed."
+    }
+  ],
+  "rag_resources": [
+    {
+      "name": "Google planning and reporting docs",
+      "url": "https://developers.google.com/google-ads/api/docs/keyword-planning/overview",
+      "structure": "Objective, API/service/version, input units, forecast versus historical metric, eligibility, refresh, citation and verified date.",
+      "reuse_notes": "Developer content declares CC BY 4.0 and samples Apache 2.0 subject to exceptions; preserve attribution. Licenses do not cover customer account records."
+    },
+    {
+      "name": "Meridian data requirements and methodology",
+      "url": "https://developers.google.com/meridian/docs/pre-modeling/collect-data",
+      "structure": "Required columns; time/geo granularity; controls; measurement assumptions; data sufficiency; model output type.",
+      "reuse_notes": "Google developer page license; repository Apache 2.0. Verify specific assets. Treat sample data as synthetic and don't infer merchant performance."
+    },
+    {
+      "name": "Robyn methodology and examples",
+      "url": "https://facebookexperimental.github.io/Robyn/docs/features/",
+      "structure": "Inputs, adstock, saturation, calibration, validation, allocator; pin implementation and documentation versions separately.",
+      "reuse_notes": "Repository is MIT; keep notices and verify individual documentation/asset licensing rather than treating all Meta content as MIT."
+    },
+    {
+      "name": "GeoLift walkthrough",
+      "url": "https://facebookincubator.github.io/GeoLift/docs/GettingStarted/Walkthrough/",
+      "structure": "Pretest data, market selection, power, test duration, outcome/counterfactual and interpretation.",
+      "reuse_notes": "Initially store original concise notes and links. Dataset/code license should be checked at file level before bundling; no bulk copy performed."
+    },
+    {
+      "name": "Meta Blueprint objective lessons",
+      "url": "https://www.facebookblueprint.com/student/path/211544-ads-manager-objectives",
+      "structure": "Business-goal-to-objective and measurement lesson outline.",
+      "reuse_notes": "All Rights Reserved. Index metadata/links; no full lessons, training rights or redistribution rights established."
+    },
+    {
+      "name": "Microsoft Advertising documentation",
+      "url": "https://learn.microsoft.com/en-us/advertising/guides/get-started?view=bingads-13",
+      "structure": "Capability, fields/units, authentication, advertiser permissions and dated source.",
+      "reuse_notes": "Use original notes and links until content reuse rights checked. Readability is distinct from scraping, training and redistribution permission."
+    }
+  ],
+  "scenarios": [
+    {
+      "opener": "My Sacramento HVAC business has $6,000 next month; Google, Microsoft, or an agency bundle?",
+      "inputs": {
+        "illustrative": true,
+        "total_budget_usd": 6000,
+        "fees_usd": 1000,
+        "media_usd": 5000,
+        "contribution_per_job_usd": 250,
+        "qualified_lead_close_rate": 0.2,
+        "available_jobs": 30,
+        "required_user_material": "Dated quotes, qualified-lead definition and historical advertiser export"
+      },
+      "visual": "Budget waterfall, qualified-lead-to-job funnel, capacity line and adjustable close rate.",
+      "decision": "At these assumptions break-even is 24 jobs or 120 leads; media CPL ceiling is $41.67. At 10% close rate 240 leads are needed. Compare package coverage and actual evidence.",
+      "limits": "Hypothetical inputs are not observed prices/rates. No inferred CPL for a new channel and no guaranteed future jobs."
+    },
+    {
+      "opener": "Can our clothing store afford a $20,000 launch across Google and Meta?",
+      "inputs": {
+        "illustrative": true,
+        "total_budget_usd": 20000,
+        "creative_and_fees_usd": 5000,
+        "media_usd": 15000,
+        "net_revenue_per_order_usd": 100,
+        "variable_cost_per_order_usd": 60,
+        "order_capacity": 350,
+        "required_user_material": "Inventory, contribution costs, creative/feed readiness and deduplicated order history"
+      },
+      "visual": "All-in cost stack, break-even curve, inventory ceiling and asset coverage grid.",
+      "decision": "500 orders are required; inventory contribution ceiling is $14,000, leaving a $6,000 gap against the proposed spend. Reduce package/spend or change margin/capacity assumptions.",
+      "limits": "Even selling all inventory is an assumption. Platform-attributed purchases are not interchangeable with deduplicated orders or incremental orders."
+    },
+    {
+      "opener": "Our regional retailer has $100,000; which media package leaves room to learn?",
+      "inputs": {
+        "illustrative": true,
+        "total_budget_usd": 100000,
+        "creative_and_fees_usd": 15000,
+        "measurement_usd": 10000,
+        "media_usd": 75000,
+        "test_within_media_usd": 10000,
+        "required_user_material": "City/week sales, campaign spend, promotions, package floors and any valid prior experiments"
+      },
+      "visual": "Test timeline, media reserve slider, geographic comparison and package measurement-coverage table.",
+      "decision": "Select an affordable, testable allocation and preserve measurement services and media floors.",
+      "limits": "Budget alone cannot establish test power. Causal allocation needs adequate history, experimental design and assumptions. No campaign launched."
+    }
+  ],
+  "spike": {
+    "scope": "One local page for two quote cards, a channel/asset coverage matrix, budget sliders, weekly historical replay and contribution break-even. CSV/manual input first.",
+    "inputs": "Two actual user-approved quotes, advertiser export, contribution costs, capacity, attribution settings; original labeled synthetic fallback for demonstration.",
+    "engine": "Versioned typed inputs reviewed after LLM extraction. Calculate media+fees+creative+measurement, contribution, ceiling break-even conversions, lead thresholds and package feasibility. Separate actuals, fixed-rate arithmetic scenarios and imported vendor/MMM estimates. Freeze external outputs and assumptions.",
+    "validation": "Proportionate smoke check: reconcile one CSV to its source totals, verify three hand-calculated examples, confirm repeated identical input yields identical output. Do not sum cross-platform unique reach or attributed conversions as business totals.",
+    "first_blocker": "Comparable advertiser history and package terms. Live Google planning requires Basic/Standard access and brand verification; Meta external-account onboarding details still need verification. No model training or paid/account connection is needed for the spike."
+  },
+  "readiness": {
+    "catalog": "conditional",
+    "simulation": "ready",
+    "rag": "ready",
+    "overall": "conditional",
+    "reason": "Public capabilities and open worked examples support a narrow local replay/break-even product. Personalized offers/performance need advertiser inputs, and causal future allocation is substantially harder. Existing native planners and Meridian Scenario Planner make generic allocation UI weak differentiation."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Campaign & Advertising Solutions with Powerful Reach",
+      "publisher": "Google Ads",
+      "url": "https://business.google.com/us/ad-solutions/",
+      "accessed": "2026-09-10",
+      "status": "opened",
+      "claim_supported": "Public campaign-type catalog and objectives.",
+      "access_notes": "Redirected with consent query; public body available."
+    },
+    {
+      "id": "S2",
+      "title": "Access levels and permissible use",
+      "publisher": "Google for Developers",
+      "url": "https://developers.google.com/google-ads/api/docs/api-policy/access-levels",
+      "accessed": "2026-09-10",
+      "status": "opened",
+      "claim_supported": "Cloud-project access levels, Explorer planning exclusions and Basic brand-verification prerequisite.",
+      "access_notes": "Read body/table; generated summary contains stale token wording. Test 15,000/day; Explorer production 2,880/day; Basic 15,000/day; service limits still apply."
+    },
+    {
+      "id": "S3",
+      "title": "Keyword Planning",
+      "publisher": "Google for Developers",
+      "url": "https://developers.google.com/google-ads/api/docs/keyword-planning/overview",
+      "accessed": "2026-09-10",
+      "status": "opened",
+      "claim_supported": "Planning functions, special rate limits and monthly historical refresh.",
+      "access_notes": "Public documentation; no API call."
+    },
+    {
+      "id": "S4",
+      "title": "Generate Forecast Metrics",
+      "publisher": "Google for Developers",
+      "url": "https://developers.google.com/google-ads/api/docs/keyword-planning/generate-forecast-metrics",
+      "accessed": "2026-09-10",
+      "status": "opened",
+      "claim_supported": "Campaign forecast fields, inputs, account relevance and Keyword Planner mapping.",
+      "access_notes": "Public code example reviewed; not run."
+    },
+    {
+      "id": "S5",
+      "title": "Conversion reporting",
+      "publisher": "Google for Developers",
+      "url": "https://developers.google.com/google-ads/api/docs/conversions/reporting",
+      "accessed": "2026-09-10",
+      "status": "opened",
+      "claim_supported": "Conversion metric fields and conversion-time variants.",
+      "access_notes": "Public documentation; account values unavailable."
+    },
+    {
+      "id": "S6",
+      "title": "Facebook Marketing API (MAPI) Documentation",
+      "publisher": "Meta, published on Postman",
+      "url": "https://www.postman.com/meta/facebook-marketing-api/documentation/0zr4mes/facebook-marketing-api-mapi",
+      "accessed": "2026-09-10",
+      "status": "opened",
+      "claim_supported": "App/account/token requirements and Standard versus Advanced Access for own versus other accounts.",
+      "access_notes": "Official Meta collection; sample requests are not current account responses. Detailed review workflow not stated here."
+    },
+    {
+      "id": "S7",
+      "title": "Get Ad Insights [L1]",
+      "publisher": "Meta, published on Postman",
+      "url": "https://www.postman.com/meta/facebook-marketing-api/request/u07tack/get-ad-insights-l1",
+      "accessed": "2026-09-10",
+      "status": "opened",
+      "claim_supported": "Spend, impressions, clicks, actions, action_values, reach and report-time example fields.",
+      "access_notes": "Published request only; no send action or credentials."
+    },
+    {
+      "id": "S8",
+      "title": "Microsoft Search ads",
+      "publisher": "Microsoft Advertising",
+      "url": "https://about.ads.microsoft.com/en/solutions/ad-products-formats/search",
+      "accessed": "2026-09-10",
+      "status": "opened",
+      "claim_supported": "Search capability/format catalog and advertiser-controlled bids/budgets.",
+      "access_notes": "Public product page; marketing performance claims not used as benchmarks."
+    },
+    {
+      "id": "S9",
+      "title": "Get Started With the Bing Ads API",
+      "publisher": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/advertising/guides/get-started?view=bingads-13",
+      "accessed": "2026-09-10",
+      "status": "opened",
+      "claim_supported": "OAuth consent, developer token, advertiser account permissions and token scope.",
+      "access_notes": "Authorization banner present, but full cited body readable. No account connection."
+    },
+    {
+      "id": "S10",
+      "title": "GetKeywordTrafficEstimates Service Operation",
+      "publisher": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/advertising/ad-insight-service/getkeywordtrafficestimates?view=bingads-13",
+      "accessed": "2026-09-10",
+      "status": "opened",
+      "claim_supported": "Planning inputs, estimate fields and authentication headers.",
+      "access_notes": "Reference opened; no live estimates requested."
+    },
+    {
+      "id": "S11",
+      "title": "Developer token — September 2026 migration",
+      "publisher": "Google for Developers",
+      "url": "https://developers.google.com/google-ads/api/docs/api-policy/developer-token",
+      "accessed": "2026-09-10",
+      "status": "opened",
+      "claim_supported": "September 9 token sunset, Cloud-project access management and new Basic/Standard brand verification; page license.",
+      "access_notes": "Body updated September 10 contradicts stale autogenerated summary; cited body and corroborating access table."
+    },
+    {
+      "id": "S12",
+      "title": "Introduction to Meridian Demo",
+      "publisher": "Google for Developers",
+      "url": "https://developers.google.com/meridian/notebook/meridian-getting-started",
+      "accessed": "2026-09-10",
+      "status": "opened",
+      "claim_supported": "Simulated CSV schema and worked modeling/reporting workflow.",
+      "access_notes": "Reviewed rendered notebook and source-data link; no execution/training."
+    },
+    {
+      "id": "S13",
+      "title": "Key Features",
+      "publisher": "Meta Robyn",
+      "url": "https://facebookexperimental.github.io/Robyn/docs/features/",
+      "accessed": "2026-09-10",
+      "status": "opened",
+      "claim_supported": "Simulated inputs, transformations and allocator examples.",
+      "access_notes": "Page says December 2024; prototypes and expected 2025 MVP text not treated as shipped 2026 capability."
+    },
+    {
+      "id": "S14",
+      "title": "GeoLift Walkthrough",
+      "publisher": "Meta GeoLift",
+      "url": "https://facebookincubator.github.io/GeoLift/docs/GettingStarted/Walkthrough/",
+      "accessed": "2026-09-10",
+      "status": "opened",
+      "claim_supported": "Simulated 40-city experimental-design and inference workflow.",
+      "access_notes": "Published tutorial values are assumed; no experiment or code executed."
+    },
+    {
+      "id": "S15",
+      "title": "Collect and organize your data",
+      "publisher": "Google for Developers",
+      "url": "https://developers.google.com/meridian/docs/pre-modeling/collect-data",
+      "accessed": "2026-09-10",
+      "status": "opened",
+      "claim_supported": "Time/geo fields, controls and rough two-year geo/three-year national data guidance.",
+      "access_notes": "Guidance is conditional on data adequacy, not a guarantee."
+    },
+    {
+      "id": "S16",
+      "title": "google/meridian",
+      "publisher": "Google Meridian Marketing Mix Modeling Team",
+      "url": "https://github.com/google/meridian",
+      "accessed": "2026-09-10",
+      "status": "opened",
+      "claim_supported": "Open framework, Apache-2.0 license and documentation/demo links.",
+      "access_notes": "Repository README/license identification reviewed; no clone/install."
+    },
+    {
+      "id": "S17",
+      "title": "facebookexperimental/Robyn",
+      "publisher": "Meta Marketing Science",
+      "url": "https://github.com/facebookexperimental/Robyn",
+      "accessed": "2026-09-10",
+      "status": "opened",
+      "claim_supported": "Open MMM framework and MIT repository license.",
+      "access_notes": "README and license identification reviewed; no execution."
+    },
+    {
+      "id": "S18",
+      "title": "Introduction to campaign objectives",
+      "publisher": "Meta Blueprint",
+      "url": "https://www.facebookblueprint.com/student/path/211544-ads-manager-objectives",
+      "accessed": "2026-09-10",
+      "status": "opened_outline",
+      "claim_supported": "Structured objective/measurement lessons and All Rights Reserved notice.",
+      "access_notes": "Public course outline only; no login or full-lesson reuse."
+    },
+    {
+      "id": "S19",
+      "title": "Meridian Scenario Planner (Open Beta)",
+      "publisher": "Google for Developers",
+      "url": "https://developers.google.com/meridian/docs/scenario-planning/meridian-scenario-planner",
+      "accessed": "2026-09-10",
+      "status": "opened",
+      "claim_supported": "Existing interactive budget constraints, optimized allocation and response-curve comparison.",
+      "access_notes": "Documentation updated September 10; app not opened or connected."
+    },
+    {
+      "id": "B1",
+      "title": "Marketing API overview",
+      "publisher": "Meta for Developers",
+      "url": "https://developers.facebook.com/docs/marketing-api/overview/",
+      "accessed": "2026-09-10",
+      "status": "retrieval_failed_429",
+      "claim_supported": "Access-status evidence only.",
+      "access_notes": "Used Meta's official Postman collection as bounded fallback; no bypass attempted."
+    },
+    {
+      "id": "B2",
+      "title": "Business verification",
+      "publisher": "Meta for Developers",
+      "url": "https://developers.facebook.com/docs/development/release/business-verification/",
+      "accessed": "2026-09-10",
+      "status": "retrieval_failed_429",
+      "claim_supported": "Exact current verification workflow remains unresolved.",
+      "access_notes": "No verified approval duration or complete checklist asserted."
+    },
+    {
+      "id": "B3",
+      "title": "Instagram & Facebook Reels ads",
+      "publisher": "Meta for Business",
+      "url": "https://www.facebook.com/business/ads/facebook-instagram-reels-ads",
+      "accessed": "2026-09-10",
+      "status": "login_redirect",
+      "claim_supported": "Public catalog access is incomplete in this retrieval.",
+      "access_notes": "Search surfaced content but opened page redirected; no detailed claims rely on that snippet."
+    }
+  ]
+}
+

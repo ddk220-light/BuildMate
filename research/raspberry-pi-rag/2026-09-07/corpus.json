@@ -1,0 +1,1025 @@
+{
+  "schema_version": "0.1",
+  "created_on": "2026-09-07",
+  "scope": "Choosing a Raspberry Pi or Pico for a project from the Adafruit snapshot.",
+  "authorship": "Agent-authored paraphrases and explicitly separated derived guidance, checked against the linked primary sources. Human review remains pending. Not a training or golden evaluation dataset.",
+  "categories": [
+    {
+      "id": "board_facts",
+      "title": "Board facts and variants"
+    },
+    {
+      "id": "tradeoffs",
+      "title": "Selection trade-offs"
+    },
+    {
+      "id": "reference_projects",
+      "title": "Reference projects"
+    },
+    {
+      "id": "software_compatibility",
+      "title": "Software compatibility"
+    },
+    {
+      "id": "extras_total_cost",
+      "title": "Required extras and total cost"
+    },
+    {
+      "id": "constraints",
+      "title": "Constraints and unsuitable choices"
+    }
+  ],
+  "cards": [
+    {
+      "id": "F01",
+      "category": "board_facts",
+      "title": "Linux computer or Pico microcontroller",
+      "families": [
+        "all"
+      ],
+      "facts": "Pi single-board, Zero, keyboard, and Compute Module families are computers. Pico uses RP2040 or RP2350 microcontrollers, runs flashed firmware, and does not run Linux.",
+      "guidance": "Identify the required runtime before comparing RAM or prices.",
+      "clarifying_question": null,
+      "limitations": null,
+      "sources": [
+        {
+          "source_id": "rpi-start",
+          "section": "Device series"
+        },
+        {
+          "source_id": "rpi-pico-series",
+          "section": "Pico microcontroller boards"
+        }
+      ],
+      "checked_on": "2026-09-07",
+      "review_status": "agent_source_checked_human_review_pending"
+    },
+    {
+      "id": "F02",
+      "category": "board_facts",
+      "title": "Raspberry Pi 5 compute, memory and connections",
+      "families": [
+        "pi5"
+      ],
+      "facts": "Pi 5 has a 2.4 GHz quad-core Cortex-A76 CPU. Manufacturer RAM variants are 1, 2, 4, 8 and 16 GB. Interfaces include Gigabit Ethernet, dual-band Wi-Fi, two USB 3 and two USB 2 ports, dual 4K60 HDMI, two MIPI camera/display connectors, and PCIe 2.0 x1 via an adapter.",
+      "guidance": "Choose the RAM variant separately from the board family; PCIe storage requires additional hardware.",
+      "clarifying_question": null,
+      "limitations": null,
+      "sources": [
+        {
+          "source_id": "rpi-pi5",
+          "section": "Specification"
+        }
+      ],
+      "checked_on": "2026-09-07",
+      "review_status": "agent_source_checked_human_review_pending"
+    },
+    {
+      "id": "F03",
+      "category": "board_facts",
+      "title": "Raspberry Pi 4 memory and connections",
+      "families": [
+        "pi4"
+      ],
+      "facts": "Pi 4 uses a quad-core Cortex-A72 processor and offers 1, 2, 4 or 8 GB RAM. It has dual-band Wi-Fi, Gigabit Ethernet, two USB 3 and two USB 2 ports, two micro-HDMI outputs and a 40-pin GPIO header.",
+      "guidance": "A supported application and a lower total kit cost can justify Pi 4. It is not interchangeable with Pi 5 accessories.",
+      "clarifying_question": null,
+      "limitations": null,
+      "sources": [
+        {
+          "source_id": "rpi-pi4",
+          "section": "Specification"
+        }
+      ],
+      "checked_on": "2026-09-07",
+      "review_status": "agent_source_checked_human_review_pending"
+    },
+    {
+      "id": "F04",
+      "category": "board_facts",
+      "title": "Zero 2 W compact Linux computer",
+      "families": [
+        "zero2w"
+      ],
+      "facts": "Zero 2 W has a 1 GHz quad-core Cortex-A53 CPU, 512 MB RAM, 2.4 GHz Wi-Fi, Bluetooth, microSD, mini-HDMI, micro-USB OTG and CSI camera connection. Its footprint is 65 by 30 mm.",
+      "guidance": "Consider compact Linux projects after checking memory, peripheral and network requirements.",
+      "clarifying_question": null,
+      "limitations": null,
+      "sources": [
+        {
+          "source_id": "rpi-zero2",
+          "section": "Specification"
+        }
+      ],
+      "checked_on": "2026-09-07",
+      "review_status": "agent_source_checked_human_review_pending"
+    },
+    {
+      "id": "F05",
+      "category": "board_facts",
+      "title": "Original Zero and Zero W are different from Zero 2 W",
+      "families": [
+        "zero",
+        "zerow"
+      ],
+      "facts": "Original Zero has a 1 GHz single-core CPU and 512 MB RAM. Zero W adds 2.4 GHz Wi-Fi and Bluetooth. Both use mini-HDMI and micro-USB; the original Zero does not include onboard wireless.",
+      "guidance": "Do not infer wireless support or quad-core performance from the word Zero alone.",
+      "clarifying_question": null,
+      "limitations": null,
+      "sources": [
+        {
+          "source_id": "rpi-zero",
+          "section": "Specification"
+        },
+        {
+          "source_id": "rpi-zerow",
+          "section": "Specification"
+        }
+      ],
+      "checked_on": "2026-09-07",
+      "review_status": "agent_source_checked_human_review_pending"
+    },
+    {
+      "id": "F06",
+      "category": "board_facts",
+      "title": "Pi 3 B+ networking has a USB 2 limit",
+      "families": [
+        "pi3bplus"
+      ],
+      "facts": "Pi 3 B+ has a 1.4 GHz quad-core Cortex-A53 CPU, 1 GB RAM, dual-band Wi-Fi, four USB 2 ports and full-size HDMI. Its Gigabit Ethernet connection runs over USB 2, with manufacturer-stated maximum throughput of 300 Mbps.",
+      "guidance": "Do not promise gigabit file-transfer throughput from the Ethernet label.",
+      "clarifying_question": null,
+      "limitations": null,
+      "sources": [
+        {
+          "source_id": "rpi-pi3bplus",
+          "section": "Specification"
+        }
+      ],
+      "checked_on": "2026-09-07",
+      "review_status": "agent_source_checked_human_review_pending"
+    },
+    {
+      "id": "F07",
+      "category": "board_facts",
+      "title": "Pi 3 B legacy board profile",
+      "families": [
+        "pi3b"
+      ],
+      "facts": "Pi 3 B has a 1.2 GHz quad-core 64-bit CPU, 1 GB RAM, onboard wireless, 100 Base Ethernet, four USB 2 ports and full-size HDMI.",
+      "guidance": "Verify application support before choosing it for a new project or reusing an existing kit.",
+      "clarifying_question": null,
+      "limitations": null,
+      "sources": [
+        {
+          "source_id": "rpi-pi3b",
+          "section": "Specification"
+        }
+      ],
+      "checked_on": "2026-09-07",
+      "review_status": "agent_source_checked_human_review_pending"
+    },
+    {
+      "id": "F08",
+      "category": "board_facts",
+      "title": "Pi 3 A+ compact board profile",
+      "families": [
+        "pi3aplus"
+      ],
+      "facts": "Pi 3 A+ has a 1.4 GHz quad-core Cortex-A53 CPU, 512 MB RAM, dual-band Wi-Fi, one USB 2 port, full-size HDMI, CSI and DSI connections.",
+      "guidance": "Limited memory and USB connectivity matter when comparing it with Pi 3 B+ or Pi 4.",
+      "clarifying_question": null,
+      "limitations": null,
+      "sources": [
+        {
+          "source_id": "rpi-pi3aplus",
+          "section": "Specifications"
+        }
+      ],
+      "checked_on": "2026-09-07",
+      "review_status": "agent_source_checked_human_review_pending"
+    },
+    {
+      "id": "F09",
+      "category": "board_facts",
+      "title": "Pi 1 B+ legacy board profile",
+      "families": [
+        "pi1bplus"
+      ],
+      "facts": "Pi 1 B+ has a BCM2835 processor, 512 MB RAM, four USB 2 ports, a 40-pin GPIO connector and microSD storage.",
+      "guidance": "Treat this as a legacy compatibility choice; check a maintained OS and the project's architecture requirements.",
+      "clarifying_question": null,
+      "limitations": null,
+      "sources": [
+        {
+          "source_id": "rpi-pi1bplus",
+          "section": "Raspberry Pi 1 Model B+"
+        },
+        {
+          "source_id": "rpi-os",
+          "section": "Architecture"
+        }
+      ],
+      "checked_on": "2026-09-07",
+      "review_status": "agent_source_checked_human_review_pending"
+    },
+    {
+      "id": "F10",
+      "category": "board_facts",
+      "title": "Pi 400, 500 and 500+ keyboard computers",
+      "families": [
+        "pi400",
+        "pi500",
+        "pi500plus"
+      ],
+      "facts": "Pi 400 integrates a keyboard with a 1.8 GHz Cortex-A72 computer and 4 GB RAM. Pi 500 uses a 2.4 GHz Cortex-A76 and 8 GB RAM. Pi 500+ has 16 GB RAM, mechanical keys and an included replaceable 256 GB M.2 SSD.",
+      "guidance": "These simplify a desk setup. A monitor and suitable power remain necessary; distinguish computer-only from kit offers.",
+      "clarifying_question": null,
+      "limitations": null,
+      "sources": [
+        {
+          "source_id": "rpi-keyboards",
+          "section": "Features; Hardware prerequisites"
+        }
+      ],
+      "checked_on": "2026-09-07",
+      "review_status": "agent_source_checked_human_review_pending"
+    },
+    {
+      "id": "F11",
+      "category": "board_facts",
+      "title": "Compute Module 4 variant axes",
+      "families": [
+        "cm4"
+      ],
+      "facts": "CM4 uses a quad-core Cortex-A72 CPU. Variants differ independently in RAM (1/2/4/8 GB), eMMC (Lite/8/16/32 GB), and wireless. Lite means no onboard eMMC.",
+      "guidance": "Match all three axes to the retailer SKU and check the carrier-board design.",
+      "clarifying_question": null,
+      "limitations": null,
+      "sources": [
+        {
+          "source_id": "rpi-cm4",
+          "section": "Specification"
+        }
+      ],
+      "checked_on": "2026-09-07",
+      "review_status": "agent_source_checked_human_review_pending"
+    },
+    {
+      "id": "F12",
+      "category": "board_facts",
+      "title": "Pico and Pico W first-generation hardware",
+      "families": [
+        "pico",
+        "picow"
+      ],
+      "facts": "Pico uses RP2040: two Cortex-M0+ cores up to 133 MHz, 264 KB SRAM and 2 MB onboard flash. It exposes analogue inputs and programmable I/O. Pico W/WH add 2.4 GHz Wi-Fi and Bluetooth; plain Pico/H do not.",
+      "guidance": "RAM in KB and flash storage in MB are not comparable to a Linux Pi's GB RAM options.",
+      "clarifying_question": null,
+      "limitations": null,
+      "sources": [
+        {
+          "source_id": "rpi-pico",
+          "section": "Specification"
+        }
+      ],
+      "checked_on": "2026-09-07",
+      "review_status": "agent_source_checked_human_review_pending"
+    },
+    {
+      "id": "F13",
+      "category": "board_facts",
+      "title": "Pico 2 and Pico 2 W hardware",
+      "families": [
+        "pico2",
+        "pico2w"
+      ],
+      "facts": "Pico 2 uses RP2350 with two Cortex-M33 or two Hazard3 RISC-V cores up to 150 MHz, 520 KB SRAM and 4 MB onboard flash. Pico 2 W adds 2.4 GHz Wi-Fi and Bluetooth.",
+      "guidance": "More resources can help embedded firmware; they do not turn Pico 2 into a Linux computer.",
+      "clarifying_question": null,
+      "limitations": null,
+      "sources": [
+        {
+          "source_id": "rpi-pico2",
+          "section": "Specification"
+        },
+        {
+          "source_id": "rpi-pico-series",
+          "section": "Raspberry Pi Pico 2; Key features"
+        }
+      ],
+      "checked_on": "2026-09-07",
+      "review_status": "agent_source_checked_human_review_pending"
+    },
+    {
+      "id": "T01",
+      "category": "tradeoffs",
+      "title": "Choose the runtime before the cheapest board",
+      "families": [
+        "all"
+      ],
+      "facts": "Linux applications and Pico firmware use different execution environments.",
+      "guidance": "For a browser, Linux service or conventional desktop application, shortlist a Linux Pi. For dedicated sensor, LED or controller firmware, consider Pico. A project can use a Pico sensor alongside a Linux server.",
+      "clarifying_question": "Does this need to run a Linux application, or just read sensors and control hardware?",
+      "limitations": null,
+      "sources": [
+        {
+          "source_id": "rpi-pico-series",
+          "section": "Pico microcontroller boards"
+        },
+        {
+          "source_id": "rpi-os",
+          "section": "Editions"
+        }
+      ],
+      "checked_on": "2026-09-07",
+      "review_status": "agent_source_checked_human_review_pending"
+    },
+    {
+      "id": "T02",
+      "category": "tradeoffs",
+      "title": "Pi 4 versus Pi 5 depends on workload and extras",
+      "families": [
+        "pi4",
+        "pi5"
+      ],
+      "facts": "Pi 5 upgrades the CPU and exposes PCIe; Pi 4 already offers Gigabit Ethernet and USB 3. Pi 5's active cooler is designed for sustained heavy loads.",
+      "guidance": "Compare the actual application, existing accessories and complete budget. Do not convert a manufacturer's general speed claim into guaranteed application FPS or NAS throughput.",
+      "clarifying_question": "What software and simultaneous workloads will run, and what accessories do you already own?",
+      "limitations": null,
+      "sources": [
+        {
+          "source_id": "rpi-pi4",
+          "section": "Specification"
+        },
+        {
+          "source_id": "rpi-pi5",
+          "section": "Specification"
+        },
+        {
+          "source_id": "rpi-cooler",
+          "section": "Active Cooler"
+        }
+      ],
+      "checked_on": "2026-09-07",
+      "review_status": "agent_source_checked_human_review_pending"
+    },
+    {
+      "id": "T03",
+      "category": "tradeoffs",
+      "title": "RAM should follow application requirements",
+      "families": [
+        "pi4",
+        "pi5"
+      ],
+      "facts": "Home Assistant's installation guide suggests Pi 4 or Pi 5 with at least 2 GB RAM. Pi-hole documents a 512 MB RAM requirement.",
+      "guidance": "Use each application's documented requirement as a starting point, then consider additional services and headroom. Do not default every customer to the largest RAM option.",
+      "clarifying_question": "Will this run one service or several applications at once?",
+      "limitations": null,
+      "sources": [
+        {
+          "source_id": "home-assistant",
+          "section": "Suggested hardware"
+        },
+        {
+          "source_id": "pihole",
+          "section": "Hardware"
+        }
+      ],
+      "checked_on": "2026-09-07",
+      "review_status": "agent_source_checked_human_review_pending"
+    },
+    {
+      "id": "T04",
+      "category": "tradeoffs",
+      "title": "Compact Linux: space versus memory and ports",
+      "families": [
+        "zero2w",
+        "pi4",
+        "pi5"
+      ],
+      "facts": "Zero 2 W is small but has 512 MB RAM and micro-USB OTG. Pi 4/5 offer more RAM and full-size USB ports.",
+      "guidance": "Zero 2 W is a candidate when compactness matters and the software fits. Multiple USB devices or memory-heavy applications may favor a larger board. Battery endurance needs measurements.",
+      "clarifying_question": "What enclosure size, peripherals, network connection and software must it support?",
+      "limitations": null,
+      "sources": [
+        {
+          "source_id": "rpi-zero2",
+          "section": "Specification"
+        },
+        {
+          "source_id": "rpi-pi4",
+          "section": "Specification"
+        }
+      ],
+      "checked_on": "2026-09-07",
+      "review_status": "agent_source_checked_human_review_pending"
+    },
+    {
+      "id": "T05",
+      "category": "tradeoffs",
+      "title": "Pico wireless and soldered headers are separate choices",
+      "families": [
+        "pico",
+        "picow",
+        "pico2",
+        "pico2w"
+      ],
+      "facts": "W identifies onboard wireless; H/WH or an explicit with-headers variant identifies fitted headers. Loose headers in a retailer package still require soldering.",
+      "guidance": "Select wireless only when needed, and prefer a fitted-header offer when the buyer needs breadboard connections without soldering.",
+      "clarifying_question": "Do you need Wi-Fi, and are you comfortable soldering header pins?",
+      "limitations": null,
+      "sources": [
+        {
+          "source_id": "rpi-pico-series",
+          "section": "Raspberry Pi Pico variants; Raspberry Pi Pico 2 variants"
+        }
+      ],
+      "checked_on": "2026-09-07",
+      "review_status": "agent_source_checked_human_review_pending"
+    },
+    {
+      "id": "T06",
+      "category": "tradeoffs",
+      "title": "Compute Module versus ready-to-use board",
+      "families": [
+        "cm4",
+        "pi4",
+        "pi5"
+      ],
+      "facts": "Compute Modules expose their interfaces through connectors for carrier-board integration. Standard Pi boards already expose common user connectors.",
+      "guidance": "Consider CM4 when integrating into an existing compatible carrier or designing embedded hardware. A low module price alone does not establish a lower complete project cost.",
+      "clarifying_question": "Do you already have a compatible carrier board?",
+      "limitations": null,
+      "sources": [
+        {
+          "source_id": "rpi-cm",
+          "section": "Compute Module hardware"
+        },
+        {
+          "source_id": "rpi-cm4",
+          "section": "Specification"
+        }
+      ],
+      "checked_on": "2026-09-07",
+      "review_status": "agent_source_checked_human_review_pending"
+    },
+    {
+      "id": "P01",
+      "category": "reference_projects",
+      "title": "Home automation server with Home Assistant",
+      "families": [
+        "pi4",
+        "pi5"
+      ],
+      "facts": "The maintainer's installation guide uses Pi 4/5 with at least 2 GB RAM, at least 32 GB microSD storage and appropriate power. Ethernet is required for installation and recommended afterward.",
+      "guidance": "This is an evidence-backed home automation server archetype. Ask about added workloads before choosing more RAM.",
+      "clarifying_question": "Is this just Home Assistant, or also cameras, voice processing or other services?",
+      "limitations": null,
+      "sources": [
+        {
+          "source_id": "home-assistant",
+          "section": "Suggested hardware"
+        }
+      ],
+      "checked_on": "2026-09-07",
+      "review_status": "agent_source_checked_human_review_pending"
+    },
+    {
+      "id": "P02",
+      "category": "reference_projects",
+      "title": "Network DNS filtering with Pi-hole",
+      "families": [
+        "zero2w",
+        "pi3b",
+        "pi3bplus",
+        "pi4",
+        "pi5"
+      ],
+      "facts": "Pi-hole documents 512 MB RAM, 2 GB free storage (4 GB recommended), a maintained supported OS and a stable IP address. Raspberry Pi OS is supported.",
+      "guidance": "For DNS filtering alone, compare inexpensive compatible Linux options and network connectivity; a Pi 5 is not required merely because it is newer.",
+      "clarifying_question": "Can you configure your network's DNS, and will this run anything besides Pi-hole?",
+      "limitations": null,
+      "sources": [
+        {
+          "source_id": "pihole",
+          "section": "Hardware; Supported Operating Systems; IP Addressing"
+        }
+      ],
+      "checked_on": "2026-09-07",
+      "review_status": "agent_source_checked_human_review_pending"
+    },
+    {
+      "id": "P03",
+      "category": "reference_projects",
+      "title": "Home file server or NAS",
+      "families": [
+        "pi4",
+        "pi5"
+      ],
+      "facts": "Raspberry Pi's NAS tutorial demonstrates a Pi 4 8 GB, external USB storage, a powered USB hub, Ethernet and Samba.",
+      "guidance": "The demonstrated 8 GB board is an example, not a published minimum. Ask about drives, concurrent users and transfer targets; include storage and power in the budget.",
+      "clarifying_question": "How many drives and users, and is this simple file sharing or also media processing?",
+      "limitations": null,
+      "sources": [
+        {
+          "source_id": "rpi-nas",
+          "section": "Supplies; Choose the right Raspberry Pi; Choose the right storage; Share drive over your network"
+        }
+      ],
+      "checked_on": "2026-09-07",
+      "review_status": "agent_source_checked_human_review_pending"
+    },
+    {
+      "id": "P04",
+      "category": "reference_projects",
+      "title": "TV media player with LibreELEC",
+      "families": [
+        "pi3b",
+        "pi3bplus",
+        "pi4",
+        "pi5",
+        "pi400",
+        "cm4"
+      ],
+      "facts": "LibreELEC's download page lists separate Pi 5 and Pi 4 images, with Pi 400 and CM4 using the Pi 4 image. Pi 3 uses the listed Pi 2 image.",
+      "guidance": "Check the software image for the selected board. Resolution, codec, audio and streaming-service requirements still need clarification.",
+      "clarifying_question": "Are these local files or a streaming service, and what resolution and codecs do you need?",
+      "limitations": null,
+      "sources": [
+        {
+          "source_id": "libreelec",
+          "section": "Latest Stable Version; Raspberry Pi boards and devices"
+        }
+      ],
+      "checked_on": "2026-09-07",
+      "review_status": "agent_source_checked_human_review_pending"
+    },
+    {
+      "id": "P05",
+      "category": "reference_projects",
+      "title": "Pico wireless weather or information dashboard",
+      "families": [
+        "picow",
+        "pico2w"
+      ],
+      "facts": "The official Pico project collection describes a Pico W weather dashboard using an e-ink display and an online weather API.",
+      "guidance": "A wireless microcontroller can fetch small amounts of information for a display without a Linux desktop. Include the display, service access and firmware support.",
+      "clarifying_question": "Will it read a local sensor or fetch online data, and which display will you use?",
+      "limitations": null,
+      "sources": [
+        {
+          "source_id": "rpi-pico-projects",
+          "section": "Information dashboard; Simple weather dashboard"
+        }
+      ],
+      "checked_on": "2026-09-07",
+      "review_status": "agent_source_checked_human_review_pending"
+    },
+    {
+      "id": "P06",
+      "category": "reference_projects",
+      "title": "Pico LED lighting and sensor-triggered effects",
+      "families": [
+        "pico",
+        "picow",
+        "pico2",
+        "pico2w"
+      ],
+      "facts": "The official project collection includes Pico-controlled addressable LEDs and PIR-triggered stair lighting.",
+      "guidance": "Choose wireless only for remote control or online data. Identify the LED strip, sensor and external power needs before promising a complete kit.",
+      "clarifying_question": "How many LEDs, which sensors, and do you need remote control?",
+      "limitations": null,
+      "sources": [
+        {
+          "source_id": "rpi-pico-projects",
+          "section": "LED lighting; Stair lights"
+        }
+      ],
+      "checked_on": "2026-09-07",
+      "review_status": "agent_source_checked_human_review_pending"
+    },
+    {
+      "id": "P07",
+      "category": "reference_projects",
+      "title": "Pico robotics and wearable controllers",
+      "families": [
+        "pico",
+        "picow",
+        "pico2",
+        "pico2w"
+      ],
+      "facts": "Raspberry Pi's project collection includes robots and wearable controllers using Pico-family hardware.",
+      "guidance": "Use these as project references, not proof that a bare Pico supplies motors, cameras or a battery solution. Determine control, sensing and processing requirements.",
+      "clarifying_question": "Does the robot need simple sensor control, or camera processing and Linux software?",
+      "limitations": null,
+      "sources": [
+        {
+          "source_id": "rpi-pico-projects",
+          "section": "Robots and drones; Wearables"
+        }
+      ],
+      "checked_on": "2026-09-07",
+      "review_status": "agent_source_checked_human_review_pending"
+    },
+    {
+      "id": "P08",
+      "category": "reference_projects",
+      "title": "Linux Pi camera capture project",
+      "families": [
+        "zero2w",
+        "pi3b",
+        "pi3bplus",
+        "pi4",
+        "pi5"
+      ],
+      "facts": "Raspberry Pi provides rpicam applications for still images and video on supported camera modules.",
+      "guidance": "Clarify stills versus recording versus image inference, the camera module, resolution and frame rate. An example capture tool does not establish an AI performance guarantee.",
+      "clarifying_question": "Which camera and capture task do you have in mind?",
+      "limitations": null,
+      "sources": [
+        {
+          "source_id": "rpi-camera",
+          "section": "rpicam-apps"
+        }
+      ],
+      "checked_on": "2026-09-07",
+      "review_status": "agent_source_checked_human_review_pending"
+    },
+    {
+      "id": "S01",
+      "category": "software_compatibility",
+      "title": "Raspberry Pi OS editions and processor architecture",
+      "families": [
+        "linux_pi"
+      ],
+      "facts": "Raspberry Pi OS has desktop, Full and command-line-only Lite editions. It has 32-bit and 64-bit builds; newer 64-bit boards and older 32-bit boards require an appropriate image.",
+      "guidance": "Check the exact application and architecture. Lite is a useful starting point for headless services; do not assume every old image or desktop package works on every board.",
+      "clarifying_question": null,
+      "limitations": null,
+      "sources": [
+        {
+          "source_id": "rpi-os",
+          "section": "Editions; Architecture"
+        }
+      ],
+      "checked_on": "2026-09-07",
+      "review_status": "agent_source_checked_human_review_pending"
+    },
+    {
+      "id": "S02",
+      "category": "software_compatibility",
+      "title": "MicroPython on Pico needs the correct firmware",
+      "families": [
+        "pico",
+        "picow",
+        "pico2",
+        "pico2w"
+      ],
+      "facts": "Official MicroPython instructions provide board-specific UF2 downloads, USB installation and an interactive prompt. MicroPython runs on embedded hardware.",
+      "guidance": "Verify the firmware and needed libraries for the selected Pico variant. Desktop Python familiarity alone does not establish compatibility with a desktop application.",
+      "clarifying_question": null,
+      "limitations": null,
+      "sources": [
+        {
+          "source_id": "rpi-micropython",
+          "section": "What is MicroPython?; Drag-and-Drop MicroPython"
+        }
+      ],
+      "checked_on": "2026-09-07",
+      "review_status": "agent_source_checked_human_review_pending"
+    },
+    {
+      "id": "S03",
+      "category": "software_compatibility",
+      "title": "Pico C/C++ development and board selection",
+      "families": [
+        "pico",
+        "picow",
+        "pico2",
+        "pico2w"
+      ],
+      "facts": "The official C/C++ SDK documents Pico development and selection of a target board through PICO_BOARD; examples and tooling support embedded programs.",
+      "guidance": "Check the chosen board target and required SDK support, especially when porting an existing RP2040 project to RP2350.",
+      "clarifying_question": null,
+      "limitations": null,
+      "sources": [
+        {
+          "source_id": "rpi-csdk",
+          "section": "The C/C++ SDK; Building a project"
+        }
+      ],
+      "checked_on": "2026-09-07",
+      "review_status": "agent_source_checked_human_review_pending"
+    },
+    {
+      "id": "S04",
+      "category": "software_compatibility",
+      "title": "Old camera tutorials may use an unsupported stack",
+      "families": [
+        "linux_pi"
+      ],
+      "facts": "Current camera documentation uses rpicam-apps and libcamera. It identifies raspistill, raspivid and the original Picamera library as the unsupported legacy stack; newer camera modules are not supported there.",
+      "guidance": "Use current camera instructions for a new project, and check old tutorial dependencies before choosing hardware.",
+      "clarifying_question": null,
+      "limitations": null,
+      "sources": [
+        {
+          "source_id": "rpi-camera",
+          "section": "Camera software; rpicam-apps"
+        }
+      ],
+      "checked_on": "2026-09-07",
+      "review_status": "agent_source_checked_human_review_pending"
+    },
+    {
+      "id": "S05",
+      "category": "software_compatibility",
+      "title": "Home Assistant OS image must match the board",
+      "families": [
+        "pi4",
+        "pi5"
+      ],
+      "facts": "The current Home Assistant Raspberry Pi installation guide provides distinct Pi 4 and Pi 5 images and recommends Home Assistant OS for most users.",
+      "guidance": "Do not treat the suggested installation as proof that any Pi or Pico can run that image.",
+      "clarifying_question": null,
+      "limitations": null,
+      "sources": [
+        {
+          "source_id": "home-assistant",
+          "section": "Install Home Assistant Operating System; Downloading the Home Assistant image"
+        }
+      ],
+      "checked_on": "2026-09-07",
+      "review_status": "agent_source_checked_human_review_pending"
+    },
+    {
+      "id": "E01",
+      "category": "extras_total_cost",
+      "title": "Budget for a usable project, not only the board",
+      "families": [
+        "linux_pi"
+      ],
+      "facts": "A Linux Pi setup needs suitable power and boot media. Desktop use adds a display, input devices and cables; headless setup uses another computer and a network.",
+      "guidance": "Ask whether the budget covers the board alone or everything. Subtract accessories already owned. Price extras from retailer offers before claiming an all-in total.",
+      "clarifying_question": "Does your budget include power, storage, cables and a display?",
+      "limitations": null,
+      "sources": [
+        {
+          "source_id": "rpi-start",
+          "section": "Hardware prerequisites; Equipment"
+        }
+      ],
+      "checked_on": "2026-09-07",
+      "review_status": "agent_source_checked_human_review_pending"
+    },
+    {
+      "id": "E02",
+      "category": "extras_total_cost",
+      "title": "Pi 5 power supply and peripheral load",
+      "families": [
+        "pi5"
+      ],
+      "facts": "The official 27 W USB-C supply offers 5.1 V at 5 A and is intended for Pi 5, including higher-power USB peripherals. Its other USB-PD voltage profiles do not describe Pi 5's normal input voltage.",
+      "guidance": "Check the supply's actual 5 V capability and peripheral load. A charger's headline wattage alone is insufficient.",
+      "clarifying_question": "Which power supply and USB devices will you use?",
+      "limitations": null,
+      "sources": [
+        {
+          "source_id": "rpi-power",
+          "section": "Raspberry Pi 27W USB-C Power Supply; Specification"
+        }
+      ],
+      "checked_on": "2026-09-07",
+      "review_status": "agent_source_checked_human_review_pending"
+    },
+    {
+      "id": "E03",
+      "category": "extras_total_cost",
+      "title": "Pi 5 sustained-load cooling",
+      "families": [
+        "pi5"
+      ],
+      "facts": "The Active Cooler is designed for sustained heavy loads on Pi 5 and combines a heatsink with a temperature-controlled fan.",
+      "guidance": "Include a compatible cooling arrangement for sustained compute use and ask about enclosure and fan-noise preferences. Do not assume the same cooler fits Pi 4.",
+      "clarifying_question": null,
+      "limitations": null,
+      "sources": [
+        {
+          "source_id": "rpi-cooler",
+          "section": "Raspberry Pi Active Cooler"
+        }
+      ],
+      "checked_on": "2026-09-07",
+      "review_status": "agent_source_checked_human_review_pending"
+    },
+    {
+      "id": "E04",
+      "category": "extras_total_cost",
+      "title": "Breadboard connections without soldering",
+      "families": [
+        "pico",
+        "picow",
+        "pico2",
+        "pico2w",
+        "zerow",
+        "zero2w"
+      ],
+      "facts": "Pico-family boards are sold with and without fitted headers. Bare Zero 2 W has an unpopulated 40-pin header footprint.",
+      "guidance": "For a solder-free build, select an explicitly presoldered offer. A package containing loose header strips does not meet that requirement.",
+      "clarifying_question": null,
+      "limitations": null,
+      "sources": [
+        {
+          "source_id": "rpi-pico-series",
+          "section": "Variants"
+        },
+        {
+          "source_id": "rpi-zero2",
+          "section": "Specification"
+        }
+      ],
+      "checked_on": "2026-09-07",
+      "review_status": "agent_source_checked_human_review_pending"
+    },
+    {
+      "id": "E05",
+      "category": "extras_total_cost",
+      "title": "Compute Module carrier and boot storage",
+      "families": [
+        "cm4"
+      ],
+      "facts": "Compute Modules require a suitable carrier to expose interfaces. CM4 Lite lacks onboard eMMC; other CM4 variants include eMMC.",
+      "guidance": "Verify the carrier, power, storage and wireless requirements together. Do not recommend a module alone as a complete plug-in desktop computer.",
+      "clarifying_question": null,
+      "limitations": null,
+      "sources": [
+        {
+          "source_id": "rpi-cm",
+          "section": "Compute Module hardware"
+        },
+        {
+          "source_id": "rpi-cm4",
+          "section": "Specification"
+        }
+      ],
+      "checked_on": "2026-09-07",
+      "review_status": "agent_source_checked_human_review_pending"
+    },
+    {
+      "id": "E06",
+      "category": "extras_total_cost",
+      "title": "NAS storage power and network extras",
+      "families": [
+        "pi4",
+        "pi5"
+      ],
+      "facts": "The official NAS tutorial uses external USB storage, a powered hub and Ethernet.",
+      "guidance": "Check drive power requirements and network speed. A microSD boot card is not automatically sufficient storage for a home file server.",
+      "clarifying_question": null,
+      "limitations": null,
+      "sources": [
+        {
+          "source_id": "rpi-nas",
+          "section": "Supplies; Choose the right storage"
+        }
+      ],
+      "checked_on": "2026-09-07",
+      "review_status": "agent_source_checked_human_review_pending"
+    },
+    {
+      "id": "C01",
+      "category": "constraints",
+      "title": "Pico cannot run a Linux desktop or Home Assistant OS",
+      "families": [
+        "pico",
+        "picow",
+        "pico2",
+        "pico2w"
+      ],
+      "facts": "Pico runs flashed microcontroller firmware and does not run Linux.",
+      "guidance": "If the required application is a Linux desktop or Home Assistant OS, reject Pico for that role and explain the relevant Linux-board choices. Pico may still serve as a peripheral sensor.",
+      "clarifying_question": null,
+      "limitations": null,
+      "sources": [
+        {
+          "source_id": "rpi-pico-series",
+          "section": "Pico microcontroller boards"
+        },
+        {
+          "source_id": "home-assistant",
+          "section": "Suggested hardware"
+        }
+      ],
+      "checked_on": "2026-09-07",
+      "review_status": "agent_source_checked_human_review_pending"
+    },
+    {
+      "id": "C02",
+      "category": "constraints",
+      "title": "No exact battery life, game FPS or AI speed from specifications alone",
+      "families": [
+        "all"
+      ],
+      "facts": "Manufacturer specifications describe processors, memory and interfaces; they do not provide measurements for the customer's particular software and peripherals.",
+      "guidance": "This corpus has no workload-specific battery, emulator FPS, multi-camera AI or SSD-throughput benchmark set. Ask for the workload and mark the requested number unknown rather than inventing it.",
+      "clarifying_question": null,
+      "limitations": "Evidence-boundary rule authored for this spike; not a performance claim from the publishers.",
+      "sources": [
+        {
+          "source_id": "rpi-pi5",
+          "section": "Specification"
+        },
+        {
+          "source_id": "rpi-zero2",
+          "section": "Specification"
+        }
+      ],
+      "checked_on": "2026-09-07",
+      "review_status": "agent_source_checked_human_review_pending"
+    },
+    {
+      "id": "C03",
+      "category": "constraints",
+      "title": "2.4 GHz wireless is not 5 GHz support",
+      "families": [
+        "picow",
+        "pico2w",
+        "zero2w",
+        "zerow"
+      ],
+      "facts": "Pico W/WH, Pico 2 W and Zero 2 W list 2.4 GHz wireless. Pi 4/5 list dual-band wireless.",
+      "guidance": "If the project must connect directly to a 5 GHz-only network, these 2.4 GHz-only boards do not satisfy that requirement without changing the networking plan.",
+      "clarifying_question": null,
+      "limitations": null,
+      "sources": [
+        {
+          "source_id": "rpi-pico",
+          "section": "Specification"
+        },
+        {
+          "source_id": "rpi-pico2",
+          "section": "Specification"
+        },
+        {
+          "source_id": "rpi-zero2",
+          "section": "Specification"
+        },
+        {
+          "source_id": "rpi-pi4",
+          "section": "Specification"
+        }
+      ],
+      "checked_on": "2026-09-07",
+      "review_status": "agent_source_checked_human_review_pending"
+    },
+    {
+      "id": "C04",
+      "category": "constraints",
+      "title": "A tutorial's example board is not a minimum requirement",
+      "families": [
+        "all"
+      ],
+      "facts": "The NAS tutorial demonstrates Pi 4 8 GB. Home Assistant separately publishes an at-least-2-GB recommendation for its Pi installation.",
+      "guidance": "Label example configurations, documented minimums and our suggested headroom separately. Do not infer a universal memory requirement from a project photograph or shopping list.",
+      "clarifying_question": null,
+      "limitations": null,
+      "sources": [
+        {
+          "source_id": "rpi-nas",
+          "section": "Choose the right Raspberry Pi"
+        },
+        {
+          "source_id": "home-assistant",
+          "section": "Suggested hardware"
+        }
+      ],
+      "checked_on": "2026-09-07",
+      "review_status": "agent_source_checked_human_review_pending"
+    },
+    {
+      "id": "C05",
+      "category": "constraints",
+      "title": "An unclear project needs a useful next question",
+      "families": [
+        "all"
+      ],
+      "facts": "Linux Pi and Pico target different software environments, and complete setups require different peripherals.",
+      "guidance": "For 'Which Pi should I buy?', first ask what the project must do. Then ask only unresolved constraints that could change the choice: software, connections, size, budget or assembly comfort. Do not force a recommendation before knowing the task.",
+      "clarifying_question": null,
+      "limitations": "Conversation policy derived for the advisor; not a quoted manufacturer recommendation.",
+      "sources": [
+        {
+          "source_id": "rpi-start",
+          "section": "Device series; Hardware prerequisites"
+        },
+        {
+          "source_id": "rpi-pico-series",
+          "section": "Pico microcontroller boards"
+        }
+      ],
+      "checked_on": "2026-09-07",
+      "review_status": "agent_source_checked_human_review_pending"
+    }
+  ]
+}

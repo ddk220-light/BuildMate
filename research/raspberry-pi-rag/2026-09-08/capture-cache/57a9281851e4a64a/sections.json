@@ -1,0 +1,287 @@
+[
+  {
+    "heading": "Uh oh!",
+    "anchor": "",
+    "text": "There was an error while loading. Please reload this page."
+  },
+  {
+    "heading": "Uh oh!",
+    "anchor": "",
+    "text": "raspberrypi / picamera2 Public"
+  },
+  {
+    "heading": "Uh oh!",
+    "anchor": "",
+    "text": "Notifications You must be signed in to change notification settings"
+  },
+  {
+    "heading": "Uh oh!",
+    "anchor": "",
+    "text": "Fork 257"
+  },
+  {
+    "heading": "Uh oh!",
+    "anchor": "",
+    "text": "Star 1.2k"
+  },
+  {
+    "heading": "Uh oh!",
+    "anchor": "",
+    "text": "mainBranchesTagsGo to fileCodeOpen more actions menu"
+  },
+  {
+    "heading": "Uh oh! / History",
+    "anchor": "",
+    "text": "690 Commits690 Commits"
+  },
+  {
+    "heading": "Uh oh! / Folders and files",
+    "anchor": "folders-and-files",
+    "text": "Name Name Last commit message Last commit date"
+  },
+  {
+    "heading": "Uh oh! / Folders and files",
+    "anchor": "folders-and-files",
+    "text": ".github .github"
+  },
+  {
+    "heading": "Uh oh! / Folders and files",
+    "anchor": "folders-and-files",
+    "text": "picamera2 picamera2"
+  },
+  {
+    "heading": "Uh oh! / Folders and files",
+    "anchor": "folders-and-files",
+    "text": "tools tools"
+  },
+  {
+    "heading": "Uh oh! / Folders and files",
+    "anchor": "folders-and-files",
+    "text": ".gitignore .gitignore"
+  },
+  {
+    "heading": "Uh oh! / Folders and files",
+    "anchor": "folders-and-files",
+    "text": ".pre-commit-config.yaml .pre-commit-config.yaml"
+  },
+  {
+    "heading": "Uh oh! / Folders and files",
+    "anchor": "folders-and-files",
+    "text": "CHANGELOG.md CHANGELOG.md"
+  },
+  {
+    "heading": "Uh oh! / Folders and files",
+    "anchor": "folders-and-files",
+    "text": "LICENSE LICENSE"
+  },
+  {
+    "heading": "Uh oh! / Folders and files",
+    "anchor": "folders-and-files",
+    "text": "README.md README.md"
+  },
+  {
+    "heading": "Uh oh! / Folders and files",
+    "anchor": "folders-and-files",
+    "text": "pyproject.toml pyproject.toml"
+  },
+  {
+    "heading": "Uh oh! / Folders and files",
+    "anchor": "folders-and-files",
+    "text": "pyrightconfig.json pyrightconfig.json"
+  },
+  {
+    "heading": "Uh oh! / Folders and files",
+    "anchor": "folders-and-files",
+    "text": "requirements-test.txt requirements-test.txt"
+  },
+  {
+    "heading": "Uh oh! / Folders and files",
+    "anchor": "folders-and-files",
+    "text": "View all files"
+  },
+  {
+    "heading": "Picamera2 / Picamera2 is currently available here as a beta release. This means there may still be some issues and bugs which we shall work on fixing, and where users identify particularly useful features we may still consider implementing them. Mostly we shall be working on bugs, stability, support, examples and documentation, as well as keeping up with ongoing libcamera development. There will also be quite a strong presumption against making signficant code changes unless it seems absolutely necessary, especially any that break existing behaviour or APIs.",
+    "anchor": "",
+    "text": "Picamera2 is the libcamera-based replacement for Picamera which was a Python interface to the Raspberry Pi's legacy camera stack. Picamera2 also presents an easy to use Python API."
+  },
+  {
+    "heading": "Picamera2 / Picamera2 is currently available here as a beta release. This means there may still be some issues and bugs which we shall work on fixing, and where users identify particularly useful features we may still consider implementing them. Mostly we shall be working on bugs, stability, support, examples and documentation, as well as keeping up with ongoing libcamera development. There will also be quite a strong presumption against making signficant code changes unless it seems absolutely necessary, especially any that break existing behaviour or APIs.",
+    "anchor": "",
+    "text": "You can find documentation here which should help you to get started."
+  },
+  {
+    "heading": "Picamera2 / Picamera2 is currently available here as a beta release. This means there may still be some issues and bugs which we shall work on fixing, and where users identify particularly useful features we may still consider implementing them. Mostly we shall be working on bugs, stability, support, examples and documentation, as well as keeping up with ongoing libcamera development. There will also be quite a strong presumption against making signficant code changes unless it seems absolutely necessary, especially any that break existing behaviour or APIs.",
+    "anchor": "",
+    "text": "There are also many examples, some further Qt application examples and the automated test suite in the separate picamera2-examples repository."
+  },
+  {
+    "heading": "Picamera2 / Installation",
+    "anchor": "",
+    "text": "Picamera2 is only supported on Raspberry Pi OS Bullseye (or later) images, both 32 and 64-bit. As of September 2022, Picamera2 is pre-installed on Raspberry Pi OS images, but not on Raspberry Pi OS Lite images. It works on all Raspberry Pi boards right down to the Pi Zero, although performance in some areas may be worse on less powerful devices."
+  },
+  {
+    "heading": "Picamera2 / Installation",
+    "anchor": "",
+    "text": "Picamera2 is not supported on:"
+  },
+  {
+    "heading": "Picamera2 / Installation",
+    "anchor": "",
+    "text": "Images based on Buster or earlier releases."
+  },
+  {
+    "heading": "Picamera2 / Installation",
+    "anchor": "",
+    "text": "Raspberry Pi OS Legacy images."
+  },
+  {
+    "heading": "Picamera2 / Installation",
+    "anchor": "",
+    "text": "Bullseye (or later) images where the legacy camera stack has been re-enabled."
+  },
+  {
+    "heading": "Picamera2 / Installation",
+    "anchor": "",
+    "text": "On systems where Picamera2 is supported but not pre-installed, you can install it with"
+  },
+  {
+    "heading": "Picamera2 / Installation",
+    "anchor": "",
+    "text": "sudo apt install python3-picamera2 --no-install-recommends"
+  },
+  {
+    "heading": "Picamera2 / Installation",
+    "anchor": "",
+    "text": "to get a slightly reduced installation with fewer of the window system related elements (this would be suitable for installing on a Raspberry Pi OS Lite system), or"
+  },
+  {
+    "heading": "Picamera2 / Installation",
+    "anchor": "",
+    "text": "sudo apt install python3-picamera2"
+  },
+  {
+    "heading": "Picamera2 / Installation",
+    "anchor": "",
+    "text": "for a full installation."
+  },
+  {
+    "heading": "Picamera2 / Installation",
+    "anchor": "",
+    "text": "Picamera2 can be installed using pip, however, we recommend installing through apt as this guarantees you will get versions of Picamera2 and the underlying libcamera libraries that have been confirmed as working together."
+  },
+  {
+    "heading": "Picamera2 / Contributing",
+    "anchor": "",
+    "text": "Please note that the \"main\" branch of this repository corresponds to the currently released version of Picamera2 so that the examples there can be referred to by users. Development for forthcoming releases happens on the \"next\" branch."
+  },
+  {
+    "heading": "Picamera2 / Contributing",
+    "anchor": "",
+    "text": "We are happy to receive pull requests (normally for the \"next\" branch) that will fix bugs, add features and generally improve the code. Pull requests should be:"
+  },
+  {
+    "heading": "Picamera2 / Contributing",
+    "anchor": "",
+    "text": "Restricted to one change or feature each. Please try to avoid \"drive-by fixes\" especially in a larger set of changes, as it can make them harder to review."
+  },
+  {
+    "heading": "Picamera2 / Contributing",
+    "anchor": "",
+    "text": "The commit history should consist of a number of commits that are as easy to review as possible. In particular this means:"
+  },
+  {
+    "heading": "Picamera2 / Contributing",
+    "anchor": "",
+    "text": "Where one commit is fixing errors in an earlier commit in the set, please simply merge them."
+  },
+  {
+    "heading": "Picamera2 / Contributing",
+    "anchor": "",
+    "text": "Where a commit is reverting a commit from earlier in the set, please remove the commit entirely."
+  },
+  {
+    "heading": "Picamera2 / Contributing",
+    "anchor": "",
+    "text": "Please avoid adding merge commits or any other unnecessary commits."
+  },
+  {
+    "heading": "Picamera2 / Contributing",
+    "anchor": "",
+    "text": "The commit message should have a short single line at the top which is nonetheless as descriptive as possible. After that we encourage more lines explaining in a little more detail exactly what has been done."
+  },
+  {
+    "heading": "Picamera2 / Contributing",
+    "anchor": "",
+    "text": "In general, we don't need to see all the trials, errors and bug-fixes that went into this change, we only want to understand how it works now!"
+  },
+  {
+    "heading": "Picamera2 / Contributing",
+    "anchor": "",
+    "text": "Try to ensure that the automated tests are working after all the commits in the set. This avoids other developers going back to an arbitrary earlier commit and finding that things don't work. There can be occasions when other problems cause test failures beyond our control, so we'll just have to remain alert to these and work around them as best we can."
+  },
+  {
+    "heading": "Picamera2 / Contributing",
+    "anchor": "",
+    "text": "Where changes are likely to be more involved, or may change public APIs, authors should start a discussion with us first so that we can agree a good way forward."
+  },
+  {
+    "heading": "Picamera2 / Contributing",
+    "anchor": "",
+    "text": "Before submitting a pull request, please ensure that all the automated tests are passing. They live in the picamera2-examples repository and can be run using its run_tests.py script. Please use run_tests.py --help for more information."
+  },
+  {
+    "heading": "Picamera2 / Contributing",
+    "anchor": "",
+    "text": "Any documentation should be updated accordingly. New examples and tests should be included wherever possible, as pull requests against the picamera2-examples repository. Also consider making an entry in the change log."
+  },
+  {
+    "heading": "Picamera2 / Contributing",
+    "anchor": "",
+    "text": "The author of the pull request needs to agree that they are donating the work to this project and to Raspberry Pi Ltd., so that we can continue to distribute it as open source to all our users. To indicate your agreement to this, we would ask that you finish commit messages with a blank line followed by Signed-off-by: Your Name <your.email@your.domain>."
+  },
+  {
+    "heading": "Picamera2 / Contributing",
+    "anchor": "",
+    "text": "We'd like to conform to the common Python PEP 8 coding style wherever possible. To facilitate this we would recommend using our pre-commit hook, which can be installed by doing the following in the root of the repository:"
+  },
+  {
+    "heading": "Picamera2 / Contributing",
+    "anchor": "",
+    "text": "pip3 install pre-commit pre-commit install"
+  },
+  {
+    "heading": "Picamera2 / Contributing",
+    "anchor": "",
+    "text": "This will install flake8 in a venv and will perform linting of changes prior to committing."
+  },
+  {
+    "heading": "Picamera2 / Contributing",
+    "anchor": "",
+    "text": "Thank you!"
+  },
+  {
+    "heading": "Picamera2 / About",
+    "anchor": "",
+    "text": "New libcamera based python library"
+  },
+  {
+    "heading": "Picamera2 / About / Resources",
+    "anchor": "",
+    "text": "ReadmeBSD-2-Clause licenseActivityCustom properties"
+  },
+  {
+    "heading": "Picamera2 / About / Stars",
+    "anchor": "",
+    "text": "1.2k stars"
+  },
+  {
+    "heading": "Picamera2 / About / Watchers",
+    "anchor": "",
+    "text": "38 watching"
+  },
+  {
+    "heading": "Picamera2 / About / Forks",
+    "anchor": "",
+    "text": "257 forksReport repository"
+  }
+]

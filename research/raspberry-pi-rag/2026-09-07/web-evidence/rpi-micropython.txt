@@ -1,0 +1,107 @@
+Web research extraction (partial page), captured 2026-09-07. This is not a complete HTML snapshot.
+MicroPython - Raspberry Pi Documentation (https://www.raspberrypi.com/documentation/microcontrollers/micropython.html)
+ [wordlim: 200] Crawled: today; Content type: text/html; Source: open({"ref_id":"https://www.raspberrypi.com/documentation/microcontrollers/micropython.html","lineno":24}); Total lines: 185
+L0: [Input]
+L1: 
+L2: We use some essential cookies to make our website work.
+L3: 
+L4: We use optional cookies, as detailed in our  , to remember your settings and understand how you use our website.
+L5: 
+L6: [Button: Accept optional cookies ] [Button: Reject optional cookies ]
+L7: 
+L8: [Input]
+L9: 
+L10:   *  L11:   *  L12: 
+L13:   *  L14:   *  L15:   *  L16:   *  L17:   *  L18:   *  L19:   *  L20: ##  L21: 
+L22: or Ask a question Ask
+L23: 
+L24: # MicroPython
+L25: ## What is MicroPython?
+L26: 
+L27: Edit this  L28: 
+L29: MicroPython is a full implementation of the Python 3 programming language that runs directly on embedded hardware like Raspberry Pi Pico. You get an interactive prompt (the REPL) to execute commands immediately through USB Serial, and a built-in filesystem. The Pico port of MicroPython includes modules for accessing low-level chip-specific hardware.
+L30: 
+L31:   * The  L32: 
+L33:   * The  L34: ## Drag-and-Drop MicroPython
+L35: 
+L36: Edit this  L37: 
+L38: You can program your Pico by connecting it to a computer through USB, then dragging and dropping a file onto it so we’ve put together a downloadable UF2 file to let you install MicroPython more easily.
+L39: 
+L40: Your browser does not support the video tag.
+L41: 
+L42: Download the correct MicroPython UF2 file for your board:
+L43: 
+L44:   *  L45: 
+L46:   *  L47: 
+L48:   *  L49: 
+L50:   *  L51: For more information about using Wi-Fi and Bluetooth on Raspberry Pi Pico W-series devices with C/C++ or MicroPython, see  .
+L52: 
+L53: For more information about  , see the Blue Kitchen  Github repository.
+L54: 
+L55: Note  | MicroPython distributions for other RP2040- and RP2350-based boards are available on the  .
+L56: To program your device, follow these steps:
+L57: 
+L58:   1. Push and hold the BOOTSEL button while connecting your Pico with a USB cable to a computer. Release the BOOTSEL button when your Pico appears as a Mass Storage Device called RPI-RP2 (Pico) or RP2350 (Pico 2).
+L59: 
+L60:   2. Drag and drop the MicroPython UF2 file onto the mounted volume. Your Pico reboots. You are now running MicroPython.
+L61: 
+L62:   3. Access the REPL through USB Serial.
+L63: The  book contains step-by-step instructions for connecting to your Pico and programming it in MicroPython using both the command line and the  IDE.
+L64: ## Where can I find documentation?
+L65: 
+L66: Edit this  L67: 
+L68: You can find information about the MicroPython port to Raspberry Pi Microcontrollers at:
+L69: 
+L70:   *  L71: 
+L72:   *  L73: 
+L74:   *  L75: 
+L76:   *  L77: 
+L78:   *  L79: ## Which hardware am I running on?
+L80: 
+L81: Edit this  L82: 
+L83: There is no direct method for software written in MicroPython to discover whether it is running on a Raspberry Pi Pico or a Pico W by looking at the hardware. However, you can tell indirectly by looking to see if network functionality is included in your particular MicroPython firmware:
+L84: 
+L85:     `import network
+L86:     if hasattr(network, "WLAN"):
+L87:        # the board has WLAN capabilities`
+L88: Alternatively, you can inspect the MicroPython firmware version to check whether it was compiled for Raspberry Pi Pico or for Pico W using the `sys` module.
+L89: 
+L90:     `>>> import sys
+L91:     >>> sys.implementation
+L92:     (name='micropython', version=(1, 19, 1), _machine='Raspberry Pi Pico W with RP2040', _mpy=4102)`
+L93: 
+L94: If the 'Pico W' string is present and in `sys.implementation._machine`, your firmware was compiled for Pico W.
+L95: #### On this page
+L96: 
+L97: You can view and edit the Raspberry Pi documentation source  . Please read our  before you make a Pull Request.
+L98: 
+L99: Raspberry Pi documentation is copyright © 2012-2026 Raspberry Pi Ltd and is licensed under a  (CC BY-SA) licence.
+L100: Some content originates from the  , and is licensed under a  licence.
+L101: 
+L102: The terms HDMI, HDMI High-Definition Multimedia Interface, HDMI trade dress and the HDMI Logos are trademarks or registered trademarks of HDMI Licensing Administrator, Inc
+L103: 
+L104: Follow us
+L105:   *  L106:   *  L107:   *  L108:   *  L109:   *  L110:   *  L111:   *  L112:   *  L113: 
+L114: About Raspberry Pi
+L115:   *  L116:   *  L117:   *  L118:   *  L119:   *  L120:   *  L121:   *  L122:   *  L123:   *  L124:   *  L125:   *  L126:   *  L127:   *  L128:   *  L129:   *  L130:   *  L131:   *  L132:   *  L133: 
+L134: For home
+L135:   *  L136:   *  L137: 
+L138: For industry
+L139: 
+L140:   *  L141:   *  L142:   *  L143:   *  L144:   *  L145:   *  L146:   *  L147:   *  L148: 
+L149: Hardware
+L150: 
+L151:   *  L152:   *  L153:   *  L154:   *  L155:   *  L156:   *  L157: 
+L158: Software
+L159:   *  L160:   *  L161:   *  L162:   *  L163: 
+L164: Documentation
+L165: 
+L166:   *  L167:   *  L168:   *  L169: 
+L170: Community
+L171: 
+L172:   *  L173:   *  L174: 
+L175: Raspberry Pi Store
+L176: 
+L177:   *  L178: 
+L179: Raspberry Pi Press
+L180:   *  L181:   *  L182:   *  L183:   *  L184:   *  

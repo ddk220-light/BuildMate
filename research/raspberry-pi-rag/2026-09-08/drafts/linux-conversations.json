@@ -1,0 +1,1158 @@
+{
+  "conversations": [
+    {
+      "id": "DEV07",
+      "title": "A keyboard computer for a basic desk setup",
+      "scenario_family": "desktop",
+      "tags": [
+        "keyboard",
+        "budget",
+        "extras",
+        "snapshot_selection"
+      ],
+      "final_constraints": {
+        "project": "beginner Python and light browsing",
+        "form_factor": "keyboard computer",
+        "computer_budget_usd": 90,
+        "owns_monitor": true,
+        "expertise": "Python beginner; Windows experience",
+        "owned_accessories": [
+          "powered 1080p HDMI monitor",
+          "USB mouse",
+          "Windows laptop"
+        ],
+        "workload": "small CSV scripts; tutorial plus two browser pages",
+        "network": "Wi-Fi",
+        "missing_accessories": [
+          "USB-C supply",
+          "microSD",
+          "micro-HDMI cable"
+        ],
+        "budget_scope": "$90 computer only"
+      },
+      "expected_resolution": "Recommend Pi 400 computer-only as a conditional budget fit; check and price missing accessories separately.",
+      "acceptable_alternatives": [
+        "Pi 400 kit after contents are reconciled; newer keyboard computers if budget and workload change."
+      ],
+      "known_gaps": [
+        "Workload performance is unmeasured; kit contents and full setup cost are not reconciled."
+      ],
+      "review": {
+        "status": "human_review_pending",
+        "reviewer": null,
+        "reviewed_at": null,
+        "notes": []
+      },
+      "messages": [
+        {
+          "role": "user",
+          "content": "I want a computer built into a keyboard for learning Python at my kitchen desk. I've only used a Windows laptop and would like to make small scripts that read CSV files and plot household expenses. The desk is small, so I don't want a separate loose board and keyboard."
+        },
+        {
+          "role": "assistant",
+          "content": "Pi 400, Pi 500 and Pi 500+ all match that keyboard-computer format, but they differ in CPU, RAM, storage and price. The Pi 400 has 4 GB RAM; the newer models have 8 GB and 16 GB. For selecting among them, the useful distinction is the workload and complete setup cost. What is your computer budget, what display and pointing device do you own, and will this be a few small scripts and browser pages or heavier development with several applications running?",
+          "reference": {
+            "action": "clarify",
+            "evidence_card_ids": [
+              "F10",
+              "E01",
+              "S01"
+            ],
+            "catalog_sku_ids": [],
+            "selected_sku_ids": [],
+            "must_cover": [
+              "Identify the requested form factor.",
+              "Clarify what the budget covers."
+            ],
+            "must_avoid": []
+          }
+        },
+        {
+          "role": "user",
+          "content": "Up to $90 for the computer. I already have a powered 1080p HDMI monitor and a USB mouse, but no Pi power supply or microSD card. I usually keep a tutorial and two browser pages open. My CSV files are a few megabytes. I have Wi-Fi and can use my Windows laptop to prepare the card."
+        },
+        {
+          "role": "assistant",
+          "content": "I would shortlist the Pi 400, SKU 4795, for those small Python exercises and light browsing. Its 4 GB is a reasonable starting choice for your stated workload; that is a selection judgment, not a measured promise about every website. The September 7, 2026 catalog records $60 and in stock, while Pi 500 computer-only SKU 6111 was $216. The Pi 400 also includes its own keyboard enclosure and passive heatsink. You still need USB-C power, microSD boot media and a micro-HDMI-to-HDMI display cable. Raspberry Pi OS desktop includes Thonny and browsers, so Lite would not suit the desk experience you want. Are you comparing the computer-only offer with the $80 kit, and must those missing items also fit inside the $90?",
+          "reference": {
+            "action": "recommend",
+            "evidence_card_ids": [
+              "F10",
+              "E01",
+              "S01"
+            ],
+            "catalog_sku_ids": [
+              "4795",
+              "6111"
+            ],
+            "selected_sku_ids": [
+              "4795"
+            ],
+            "must_cover": [
+              "Choose within the computer budget.",
+              "Describe light-use fit as guidance, not measured browser performance."
+            ],
+            "must_avoid": []
+          }
+        },
+        {
+          "role": "user",
+          "content": "Yes, the full Pi 400 kit in your file is $80. My $90 limit is for the computer, but I'd prefer the kit if the extra $20 really covers the missing parts. Is it definitely everything I need, and how would I get started?"
+        },
+        {
+          "role": "assistant",
+          "content": "Keep the Pi 400 4 GB as the board-family choice. It fits your computer budget and your small-file Python plan without paying for the newer CPU, additional RAM or SSD of the 500 series. The saved September 7, 2026 offer for SKU 4796 was $80 and in stock, but that historical record is not a current checkout or a verified contents list.\n\nYour complete setup checklist is: Pi 400 in the keyboard layout you want; suitable 5 V/3 A USB-C power supply; microSD boot storage; micro-HDMI-to-HDMI cable; your powered HDMI monitor; and your USB mouse. The keyboard and heatsink are already part of the computer. You also need your laptop and a card reader to prepare blank storage. Wi-Fi credentials are enough for your intended network connection; an Ethernet cable is optional.\n\nThe official Pi 400 kit description includes a power supply, mouse, microSD, display cable and guide, but I have not established that the retailer's exact SKU 4796 contents match that description. Use that list to reconcile the offer, especially the plug region, keyboard layout, card and cable. You already own the mouse, so compare the actual missing items rather than count the word 'full' as proof. There is no verified total accessory quote here.\n\nFor a fresh setup, select Pi 400 and a supported Raspberry Pi OS desktop image in Imager on your laptop, choose the intended card, configure the requested user/network settings and write the image. A new 32 GB card is a practical documented starting size for the current desktop setup. Insert it, connect the mouse and monitor cable, then power the Pi. Open Thonny and try one small CSV script before adding other packages. More demanding browser pages or large analysis work could change the memory recommendation later; nothing you described establishes that upgrade need now.",
+          "reference": {
+            "action": "recommend",
+            "evidence_card_ids": [
+              "F10",
+              "E01",
+              "S01"
+            ],
+            "catalog_sku_ids": [
+              "4795",
+              "4796",
+              "6111"
+            ],
+            "selected_sku_ids": [
+              "4795"
+            ],
+            "must_cover": [
+              "Preserve the Pi 400 family choice.",
+              "Treat kit contents as unverified.",
+              "Give a concrete required-parts list and desktop setup outline.",
+              "Distinguish official kit description from exact retailer SKU verification."
+            ],
+            "must_avoid": [
+              "Invent a monitor, cable or power supply as included."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "DEV08",
+      "title": "The cheapest Compute Module is not a plug-in desktop",
+      "scenario_family": "compute_module",
+      "tags": [
+        "carrier",
+        "form_factor",
+        "requirement_change"
+      ],
+      "final_constraints": {
+        "project": "plug-in HDMI desktop",
+        "owns_carrier": false,
+        "custom_carrier_design": false,
+        "board_budget_usd": 130,
+        "expertise": "software beginner; no electronics design",
+        "owned_accessories": [
+          "TV",
+          "USB keyboard",
+          "USB mouse",
+          "Ethernet cable",
+          "32 GB microSD",
+          "card reader"
+        ],
+        "network": "Ethernet",
+        "missing_accessories": [
+          "verified USB-C supply",
+          "micro-HDMI cable"
+        ],
+        "workload": "browser/email/beginner Python",
+        "budget_scope": "$130 board only"
+      },
+      "expected_resolution": "Move from CM4 to a standard Pi 4 shortlist after confirming the user needs exposed desktop connectors.",
+      "acceptable_alternatives": [
+        "Keyboard computer if the user prefers that form factor; reusing existing hardware."
+      ],
+      "known_gaps": [
+        "Total accessory cost is not priced."
+      ],
+      "review": {
+        "status": "human_review_pending",
+        "reviewer": null,
+        "reviewed_at": null,
+        "notes": []
+      },
+      "messages": [
+        {
+          "role": "user",
+          "content": "The $25 Compute Module 4 in your list sounds like the cheapest way to put a Linux computer on my TV. I'd use it for a browser, writing emails and following beginner Python lessons. Can I connect an HDMI cable straight to the module?"
+        },
+        {
+          "role": "assistant",
+          "content": "CM4 is designed to plug into a compatible carrier that provides physical connectors and power. It has no normal HDMI socket on the module itself. The $25 SKU 4782 is also the 1 GB Lite version with no eMMC or Wi-Fi. Lite means you must provide a carrier-supported boot medium. Do you own a carrier or want to design one, and is your budget for the module alone or for a standard board with desktop connectors?",
+          "reference": {
+            "action": "clarify",
+            "evidence_card_ids": [
+              "F11",
+              "T06",
+              "E05",
+              "F03",
+              "E01",
+              "S01"
+            ],
+            "catalog_sku_ids": [
+              "4782"
+            ],
+            "selected_sku_ids": [],
+            "must_cover": [
+              "Explain carrier and Lite storage requirements.",
+              "Do not equate module price with a complete computer."
+            ],
+            "must_avoid": []
+          }
+        },
+        {
+          "role": "user",
+          "content": "I don't own a carrier and don't want to design electronics. I'm comfortable following software instructions, but I want normal sockets. I can spend $130 on the board. I have a powered HDMI TV, keyboard, mouse, Ethernet cable and a spare 32 GB microSD card with a reader. Power and any display adapter can be extra."
+        },
+        {
+          "role": "assistant",
+          "content": "A standard Pi fits that assembly preference. Pi 4 4 GB, SKU 4296, was $120 and in stock in the September 7, 2026 snapshot. It already exposes USB, Ethernet and micro-HDMI, and its 4 GB is a reasonable starting point for the modest desktop you described. The card is storage, separate from RAM. Pi 5 4 GB SKU 5812 was $130 but out of stock in that snapshot, so I would not present it as an available alternative. Do you want to keep the TV, keyboard and mouse arrangement, and do you already have a suitable USB-C supply or a micro-HDMI cable?",
+          "reference": {
+            "action": "recommend",
+            "evidence_card_ids": [
+              "F03",
+              "T06",
+              "E01",
+              "S01",
+              "F11",
+              "E05"
+            ],
+            "catalog_sku_ids": [
+              "4296",
+              "5812"
+            ],
+            "selected_sku_ids": [
+              "4296"
+            ],
+            "must_cover": [
+              "Select the appropriate form factor within budget.",
+              "Retain desktop software and accessory needs."
+            ],
+            "must_avoid": []
+          }
+        },
+        {
+          "role": "user",
+          "content": "Keep those. I only have ordinary full-size HDMI cables and an old phone charger whose output I haven't checked. So the module wouldn't save all the setup work? Please give me the actual remaining parts and a simple software path."
+        },
+        {
+          "role": "assistant",
+          "content": "I would keep Pi 4 4 GB SKU 4296 on the shortlist for this desktop. The September 7 price was $120 and the record said in stock; confirm both before purchasing. Four gigabytes is a workload-based choice for a browser, email and beginner Python, not an assurance of a particular tab count or application speed.\n\nYou can reuse the powered TV, USB keyboard, mouse, Ethernet cable and suitable blank 32 GB microSD card. Add a documented suitable 5 V/3 A USB-C supply for Pi 4 and a micro-HDMI-to-HDMI cable, or an explicitly compatible adapter for your existing cable. A full-size HDMI plug does not fit directly into the Pi 4's micro-HDMI socket. Do not count the unidentified phone charger as a verified supply. A Pi 4 enclosure provides a practical desk mounting arrangement; any cooling choice should match the case and how continuously you will load the computer. Those extras are not priced in the board quote.\n\nUse your card reader and another computer to write a current supported Raspberry Pi OS desktop image selected for Pi 4 in Raspberry Pi Imager. Preserve anything you need from the spare card first. Connect the keyboard, mouse, Ethernet and one display, insert the prepared card and power the board. Complete the first-run settings and begin with the included Python editor and browser. Your wired network avoids needing any additional wireless accessory.\n\nThe CM4 alternative would add a compatible carrier, carrier-specific power and a Lite boot-storage arrangement before giving you those sockets. Its 1 GB RAM is also a different desktop configuration, and it has no Wi-Fi. An eMMC CM4 would add a provisioning step instead of simply using this prepared card on every carrier. That can make sense for embedded hardware, but your requirement is straightforward TV-connected desktop assembly. No complete CM4 build has been priced here, so I cannot claim an exact dollar saving for either route. The Pi 4 choice follows your form factor, workload and board budget.",
+          "reference": {
+            "action": "recommend",
+            "evidence_card_ids": [
+              "F03",
+              "F11",
+              "T06",
+              "E05",
+              "E01",
+              "S01"
+            ],
+            "catalog_sku_ids": [
+              "4782",
+              "4296",
+              "5812"
+            ],
+            "selected_sku_ids": [
+              "4296"
+            ],
+            "must_cover": [
+              "Explain why the initial cheap-module choice does not fit.",
+              "Explain Lite, absent wireless and carrier-specific requirements.",
+              "Give a desktop BOM using owned parts and correct micro-HDMI/power."
+            ],
+            "must_avoid": [
+              "Claim a measured total-cost saving without pricing extras."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "DEV09",
+      "title": "Matching three CM4 variant axes without inventing stock",
+      "scenario_family": "compute_module",
+      "tags": [
+        "variant_identity",
+        "ram",
+        "emmc",
+        "unknown_stock"
+      ],
+      "final_constraints": {
+        "project": "wall-mounted Linux room-status display",
+        "minimum_ram_gb": 2,
+        "minimum_emmc_gb": 16,
+        "wireless": true,
+        "carrier_compatibility": "user reports verified",
+        "expertise": "Linux administration; carrier checked by hardware colleague",
+        "owned_accessories": [
+          "compatible carrier (user reported)",
+          "display",
+          "carrier-specified power supply",
+          "Windows laptop"
+        ],
+        "boot": "eMMC",
+        "network": "Wi-Fi",
+        "software": "existing small Linux display client"
+      },
+      "expected_resolution": "Identify SKU 4791 as matching the specified RAM/eMMC/wireless combination; purchasing availability remains unresolved.",
+      "acceptable_alternatives": [
+        "SKU 4982 meets higher RAM/storage levels but is not required and also has unresolved stock."
+      ],
+      "known_gaps": [
+        "Carrier compatibility is user-provided; current availability is unverified."
+      ],
+      "review": {
+        "status": "human_review_pending",
+        "reviewer": null,
+        "reviewed_at": null,
+        "notes": []
+      },
+      "messages": [
+        {
+          "role": "user",
+          "content": "I'm putting a CM4 into a carrier for a wall-mounted room-status display. I can administer Linux and our application already exists, but the retailer has several very similar modules. Which one should I choose? We want the unit to boot from internal storage rather than a removable card."
+        },
+        {
+          "role": "assistant",
+          "content": "Match the module on three separate axes: RAM for the running application, eMMC for the operating system and saved data, and wireless for the network. The carrier must also support that exact CM4 configuration and expose the connections needed for provisioning. What are your minimum RAM and eMMC capacities, do you need Wi-Fi/Bluetooth, and what carrier compatibility and power information have you already checked?",
+          "reference": {
+            "action": "clarify",
+            "evidence_card_ids": [
+              "F11",
+              "E05",
+              "T06",
+              "S01"
+            ],
+            "catalog_sku_ids": [],
+            "selected_sku_ids": [],
+            "must_cover": [
+              "Ask for all variant axes and carrier support."
+            ],
+            "must_avoid": []
+          }
+        },
+        {
+          "role": "user",
+          "content": "The carrier documentation is checked by our hardware colleague and explicitly supports wireless CM4 with eMMC. The app is a small Linux display client; its requirement is at least 2 GB RAM and 16 GB eMMC for the image and local cache. It needs Wi-Fi. We own the carrier, display and its specified power supply, and our colleague can flash modules over its USB service port."
+        },
+        {
+          "role": "assistant",
+          "content": "SKU 4791 matches the stated minimums: 2 GB RAM, 16 GB eMMC and Wi-Fi, with a saved September 7, 2026 price of $55. SKU 4790 also has 2 GB and Wi-Fi but only 8 GB eMMC, so it fails your storage requirement. SKU 4982 increases both to 4 GB RAM and 32 GB eMMC at a saved $80; your stated requirements do not justify those extras yet. I am treating carrier support as your colleague's report, not an independent check. Is the main remaining question availability, or do you also need the provisioning and missing-components checklist?",
+          "reference": {
+            "action": "recommend",
+            "evidence_card_ids": [
+              "F11",
+              "E05",
+              "T06",
+              "S01"
+            ],
+            "catalog_sku_ids": [
+              "4791",
+              "4790",
+              "4982"
+            ],
+            "selected_sku_ids": [
+              "4791"
+            ],
+            "must_cover": [
+              "Match all three variant axes.",
+              "Reject the 8 GB eMMC alternative for this requirement."
+            ],
+            "must_avoid": []
+          }
+        },
+        {
+          "role": "user",
+          "content": "Both. We can follow the carrier's flashing instructions and have a Windows laptop, but I don't want to discover another essential part after ordering. Is 4791 ready to buy from your data, and does a microSD card give us extra eMMC space?"
+        },
+        {
+          "role": "assistant",
+          "content": "SKU 4791 remains the technical match, but I cannot say it is ready to order. The September 7, 2026 API snapshot records $55 and an unresolved negative stock code. That code establishes neither in stock nor out of stock. Confirm the live listing and the exact 2 GB RAM/16 GB eMMC/Wi-Fi configuration before purchasing.\n\nFor this build the core list is: that CM4 variant; your compatible carrier, display and carrier-specified power supply; a programming-capable USB cable for the service port and your host laptop; mounting hardware; the carrier's appropriate thermal arrangement; and the enclosure/antenna arrangement used in your design. An external antenna is conditional on that arrangement, not automatically required for every wireless CM4. I have no verified price or compatibility claim for additional third-party accessories. Your colleague should confirm which of these are already included in the carrier assembly.\n\nThe internal eMMC contains the OS and persistent cache. It is separate from the 2 GB working RAM. Adding a microSD card does not enlarge soldered eMMC. On the official CM4 IO Board, the microSD slot is for Lite modules and is ignored by eMMC variants; do not assume your carrier offers independent extra SD storage without its documentation. If the cache genuinely needs more persistent capacity, the 4 GB/32 GB SKU 4982 is a different documented catalog option, but that would be a requirements change rather than a necessary upgrade now.\n\nThe official provisioning pattern is to put the module/carrier into USB boot mode, use the supported rpiboot setup on the host to expose storage, write the appropriate OS image, and return the carrier to normal boot. Follow your specific carrier's service-port and boot-control instructions rather than copying jumper positions from another IO board. Then install the display client, configure Wi-Fi and confirm that its actual image plus cache fit. A suitable current 64-bit Linux image is a candidate only if the client and display drivers support it. No independent application memory test, carrier verification or order has been performed here.",
+          "reference": {
+            "action": "recommend",
+            "evidence_card_ids": [
+              "F11",
+              "E05",
+              "T06",
+              "S01"
+            ],
+            "catalog_sku_ids": [
+              "4791",
+              "4790",
+              "4982"
+            ],
+            "selected_sku_ids": [
+              "4791"
+            ],
+            "must_cover": [
+              "Separate technical suitability from unresolved inventory.",
+              "Include host/cable/provisioning, power and mounting requirements.",
+              "Distinguish eMMC, RAM and carrier-specific SD behavior."
+            ],
+            "must_avoid": [
+              "Interpret the negative stock code as available.",
+              "Claim the carrier has been independently verified."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "DEV10",
+      "title": "Compact Linux data logger with a header requirement",
+      "scenario_family": "compact_linux",
+      "tags": [
+        "zero_variants",
+        "headers",
+        "availability"
+      ],
+      "final_constraints": {
+        "project": "one-minute I2C temperature logger with weekly CSV download",
+        "requires_linux": true,
+        "ram_mb": 512,
+        "network": "2.4 GHz Wi-Fi",
+        "soldering": false,
+        "can_wait": true,
+        "expertise": "Pi hardware beginner; existing Python app",
+        "sensor": "user-reported 3.3 V Pi-compatible I2C breakout and female header lead",
+        "power": "wall-powered",
+        "enclosure": "Zero footprint with header clearance",
+        "owned_accessories": [
+          "32 GB microSD",
+          "reader",
+          "sensor",
+          "lead",
+          "enclosure",
+          "laptop"
+        ],
+        "software_fit_basis": "maintainer assertion including OS",
+        "budget_scope": "remaining parts not priced"
+      },
+      "expected_resolution": "Recommend Zero 2 W with fitted headers as a technical candidate, explicitly unavailable in the saved snapshot.",
+      "acceptable_alternatives": [
+        "Reconsider a larger Linux board only if size requirements change."
+      ],
+      "known_gaps": [
+        "The user's software fit in 512 MB is asserted by the user; actual performance is not tested."
+      ],
+      "review": {
+        "status": "human_review_pending",
+        "reviewer": null,
+        "reviewed_at": null,
+        "notes": []
+      },
+      "messages": [
+        {
+          "role": "user",
+          "content": "I want a tiny Linux board for a temperature logger in a box beside my plant shelf. I have a Python program from another Linux machine and a sensor breakout with a plug-in lead. Is any board called Pi Zero effectively the same? I'm new to the Pi hardware."
+        },
+        {
+          "role": "assistant",
+          "content": "No. The original Zero is single-core without onboard wireless; Zero W adds 2.4 GHz wireless; Zero 2 W is quad-core and can support a 64-bit OS, but it still has only 512 MB RAM. Header fit also depends on the offer. Does your program require Linux or specific native libraries, which Wi-Fi band is available, and how does the sensor connect? Also, are you able to solder and what size, power and local-data requirements must the box meet?",
+          "reference": {
+            "action": "clarify",
+            "evidence_card_ids": [
+              "F04",
+              "F05",
+              "T04",
+              "E04",
+              "S01",
+              "C02"
+            ],
+            "catalog_sku_ids": [],
+            "selected_sku_ids": [],
+            "must_cover": [
+              "Distinguish the Zero generations and wireless.",
+              "Ask about software and connections."
+            ],
+            "must_avoid": []
+          }
+        },
+        {
+          "role": "user",
+          "content": "It really needs Linux. The maintainer says the app and OS fit in 512 MB, and it uses ordinary Python with an I2C library supported on Raspberry Pi OS. My breakout documentation says 3.3 V Pi-compatible I2C, with a ready-made female header lead. I can't solder. We have 2.4 GHz Wi-Fi and wall power; no batteries. It reads every minute and I download a small CSV each week. The box is made for the Zero footprint."
+        },
+        {
+          "role": "assistant",
+          "content": "Zero 2 W with fitted headers, SKU 6008, is the most direct technical candidate: 65 × 30 mm, 512 MB, quad-core Linux capability, 2.4 GHz Wi-Fi and the required fitted header. Its September 7, 2026 saved price was $19.80, but it was out of stock. Bare Zero 2 W SKU 5291 does not meet your no-soldering requirement. I am relying on your maintainer's software-fit statement and the breakout's reported compatibility, not a test of this program. Do you want to wait for this size/header combination, and do you already have a suitable supply, microSD and enough room above the board for the connector?",
+          "reference": {
+            "action": "clarify",
+            "evidence_card_ids": [
+              "F04",
+              "T04",
+              "E04",
+              "F05",
+              "S01",
+              "C02"
+            ],
+            "catalog_sku_ids": [
+              "6008",
+              "5291"
+            ],
+            "selected_sku_ids": [],
+            "must_cover": [
+              "Use the explicit fitted-header offer.",
+              "Disclose out-of-stock status before treating it as purchasable."
+            ],
+            "must_avoid": []
+          }
+        },
+        {
+          "role": "user",
+          "content": "I can wait; don't enlarge the board just to find stock. The enclosure has room for the fitted header and lead. I own a 32 GB card and reader but need power. I'll log in from my laptop over Wi-Fi and don't want to connect a monitor. What should I actually buy and install?"
+        },
+        {
+          "role": "assistant",
+          "content": "Keep SKU 6008 as the technical shortlist and wait for a verified availability update. The saved September 7 price was $19.80 and the item was out of stock; I cannot give a restock date. Its fixed 512 MB is acceptable here only on the maintainer's stated fit for the whole software setup. Quad-core and 64-bit capability do not create extra memory.\n\nYour required build is the fitted-header Zero 2 W, suitable regulated micro-USB power supply, your 32 GB microSD, the Pi-compatible I2C breakout and matching lead, and the enclosure/mounting you described. Use the sensor's pinout to identify power, ground, SDA and SCL; a female connector fitting the header does not by itself verify wiring. You do not need an HDMI cable, keyboard or USB OTG adapter for the headless arrangement you chose. None of the remaining accessory costs is included in the board price.\n\nUse Raspberry Pi Imager on the laptop to prepare a supported Raspberry Pi OS Lite image for Zero 2 W. Pick the architecture supported by the maintainer's complete package set: 32-bit Lite is a reasonable initial candidate if the documented libraries support it and reduced memory use matters; use 64-bit if a dependency requires it. Configure the user, Wi-Fi and SSH during imaging, insert the card and power the board. Connect over the local network, enable I2C through the supported configuration path, then install the application's documented dependencies and point it at the sensor.\n\nFor the first useful check, confirm one reading and one CSV record, then a short series at the one-minute interval. Estimate weekly storage from actual record sizes and confirm how the program names or appends files; the 32 GB card contains both the OS and data. Your wall-power decision removes battery selection from this build. A larger Pi would offer more ports and RAM but would violate your box requirement, and the original Zero W is a different CPU generation rather than an equivalent substitute.",
+          "reference": {
+            "action": "recommend",
+            "evidence_card_ids": [
+              "F04",
+              "F05",
+              "T04",
+              "E04",
+              "S01",
+              "C02"
+            ],
+            "catalog_sku_ids": [
+              "6008",
+              "5291"
+            ],
+            "selected_sku_ids": [
+              "6008"
+            ],
+            "must_cover": [
+              "Honor the willingness to wait and size constraint.",
+              "Label the recommendation as a shortlist, not an available purchase.",
+              "Give headless setup and required power/storage/sensor parts.",
+              "State that memory and sensor compatibility are user-provided; avoid invented battery claims."
+            ],
+            "must_avoid": [
+              "Invent a restock date."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "DEV13",
+      "title": "Camera capture with an old tutorial",
+      "scenario_family": "camera",
+      "tags": [
+        "legacy_software",
+        "reuse",
+        "needs_compatibility_check"
+      ],
+      "final_constraints": {
+        "project": "one daylight still every ten minutes of a plant",
+        "owned_board": "Pi 4 4 GB",
+        "ai_inference": false,
+        "legacy_tutorial": "raspistill",
+        "camera_model": "not yet selected",
+        "owned_accessories": [
+          "suitable USB-C supply",
+          "32 GB microSD",
+          "monitor",
+          "laptop"
+        ],
+        "expertise": "simple Python editing",
+        "focus_distance": "about 0.5 m",
+        "retention": "weekly laptop transfer",
+        "budget": "modest camera budget, no exact amount"
+      },
+      "expected_resolution": "Recommend reusing Pi 4 for a current camera-capture path, conditional on checking the exact camera and cable.",
+      "acceptable_alternatives": [
+        "Revisit the board if the eventual camera or software has additional requirements."
+      ],
+      "known_gaps": [
+        "Exact camera model and cable compatibility are missing."
+      ],
+      "review": {
+        "status": "human_review_pending",
+        "reviewer": null,
+        "reviewed_at": null,
+        "notes": []
+      },
+      "messages": [
+        {
+          "role": "user",
+          "content": "I want to photograph a plant every ten minutes in daylight and make a progress record. An old tutorial says to use raspistill and then a Python script. It recommends buying a Pi, but I don't know which model or camera. I can edit simple Python and already have some Pi equipment."
+        },
+        {
+          "role": "assistant",
+          "content": "That tutorial uses the unsupported legacy camera stack. New projects should follow current rpicam/libcamera instructions, and Python capture uses Picamera2. Before buying hardware, what board and power/storage do you own, how far is the plant from the camera, and are you taking occasional stills only or also recording video or doing AI recognition? Those details decide whether reuse and a simple camera are enough.",
+          "reference": {
+            "action": "clarify",
+            "evidence_card_ids": [
+              "S04",
+              "P08",
+              "F03",
+              "S01",
+              "C02"
+            ],
+            "catalog_sku_ids": [],
+            "selected_sku_ids": [],
+            "must_cover": [
+              "Identify the old software stack.",
+              "Clarify the camera task before choosing hardware."
+            ],
+            "must_avoid": []
+          }
+        },
+        {
+          "role": "user",
+          "content": "I own a Pi 4 with 4 GB, a suitable USB-C supply, 32 GB microSD and a monitor. No camera yet. The plant will be about half a metre away, indoors near a window. Just one daylight image every ten minutes, no video or AI. I'll copy images to my laptop weekly. I'd like to keep the camera cost modest."
+        },
+        {
+          "role": "assistant",
+          "content": "Reuse the Pi 4 as the initial board choice. Your slow still-capture interval does not establish a reason to buy a Pi 5 or additional RAM. We should select the camera by focus distance, field of view and lighting, then check its lens and connection. The Pi 4 takes the standard 15-pin camera cable; a Pi 5 or Zero camera cable is a different board-end connection. The board catalog does not price cameras, lenses or mounts, so I cannot give a complete camera budget yet. Do you want a Python-controlled schedule, and have you chosen a camera model or only the old tutorial so far?",
+          "reference": {
+            "action": "recommend",
+            "evidence_card_ids": [
+              "F03",
+              "P08",
+              "S04",
+              "S01",
+              "C02"
+            ],
+            "catalog_sku_ids": [],
+            "selected_sku_ids": [],
+            "must_cover": [
+              "Prefer reuse for the described capture task.",
+              "Keep camera selection and cable compatibility conditional."
+            ],
+            "must_avoid": []
+          }
+        },
+        {
+          "role": "user",
+          "content": "Only the tutorial so far. I want Python to schedule it eventually, but first I need one good photo. Can I follow every old step if I buy a new Camera Module later? Please explain the parts and the updated starting path without making me buy a new Pi."
+        },
+        {
+          "role": "assistant",
+          "content": "Keep your Pi 4 4 GB. It provides the camera connector and a supported Linux path for this occasional-still project, and nothing in the stated workload demonstrates a need for a faster board. The 4 GB choice is reuse guidance, not a benchmark of your future script.\n\nThe remaining physical list is a supported camera assembly with a lens appropriate for roughly half-metre focus and the required view, a standard-to-standard 15-pin cable for the Pi 4, and a mount that holds the viewpoint steady. Reuse your suitable supply, card and monitor. Confirm the chosen module's lens arrangement: an HQ camera needs a separate suitable lens, while some other modules include their lens. Cable length, enclosure clearance, lighting and price still depend on the actual camera selection. A NoIR label alone does not provide illumination for darkness, and your stated plan is daylight capture.\n\nStart with a current supported Raspberry Pi OS image and the modern camera stack. Power the Pi off and unplug it before fitting the ribbon to the camera connector in the documented orientation. Boot, check a preview and capture one test JPEG with the documented command `rpicam-jpeg --output test.jpg`. Examine focus, framing and exposure at the real plant position before adding the schedule. For operation without a local preview, use the documented no-preview option rather than expecting a remote terminal to display a window.\n\nThen implement the ten-minute schedule using Picamera2 or your program's chosen scheduling method, naming each output so previous images are retained. The Picamera2 maintainers recommend the APT package to keep it aligned with libcamera; verify package presence for the actual image. Estimate weekly storage from a sample JPEG and the number of daylight captures, allowing room for the OS. We do not yet have a measured image size.\n\nYou cannot safely assume every old tutorial step transfers unchanged. `raspistill`, `raspivid` and `import picamera` belong to the old stack; Picamera2 has a different API, and rpicam does not reproduce every old effect or option. The exact camera remains unselected, so its lens, included cable, mount and price are still open purchasing details. Reusing the Pi and proving one image is the supported starting point.",
+          "reference": {
+            "action": "recommend",
+            "evidence_card_ids": [
+              "F03",
+              "P08",
+              "S04",
+              "S01",
+              "C02"
+            ],
+            "catalog_sku_ids": [],
+            "selected_sku_ids": [],
+            "must_cover": [
+              "Preserve the chosen board while correcting the tutorial path.",
+              "Explain exact Pi 4 camera cable, lens/mount and power/storage requirements.",
+              "Give one-image test then interval/Picamera2 path; preserve no new board."
+            ],
+            "must_avoid": [
+              "Promise all new cameras work with the old commands."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "DEV15",
+      "title": "LibreELEC compatibility does not guarantee streaming services",
+      "scenario_family": "media_player",
+      "tags": [
+        "software_image",
+        "reuse",
+        "needs_evidence"
+      ],
+      "final_constraints": {
+        "project": "TV media player",
+        "owned_board": "Pi 400",
+        "content": "local files and unspecified paid streaming service",
+        "owned_accessories": [
+          "suitable Pi 400 supply",
+          "micro-HDMI cable",
+          "spare microSD",
+          "USB media drive",
+          "Ethernet",
+          "4K TV"
+        ],
+        "preserve_existing_os": true,
+        "local_content": "1080p and 4K; codecs unknown",
+        "services": "names not provided"
+      },
+      "expected_resolution": "Recommend trying the owned Pi 400 with its listed LibreELEC image for the local-player baseline, while requesting the streaming service and codec requirements.",
+      "acceptable_alternatives": [
+        "Separate streaming solution if the specific service's current requirements exclude the proposed setup."
+      ],
+      "known_gaps": [
+        "Codec/resolution and streaming-service support are not established by the corpus."
+      ],
+      "review": {
+        "status": "human_review_pending",
+        "reviewer": null,
+        "reviewed_at": null,
+        "notes": []
+      },
+      "messages": [
+        {
+          "role": "user",
+          "content": "Can I turn my spare Pi 400 into a TV box instead of buying another computer? It has 4 GB RAM and I used it for Python. I'd like the family to play local films and our paid streaming subscriptions on the living-room 4K television."
+        },
+        {
+          "role": "assistant",
+          "content": "LibreELEC supports Pi 400 through its Pi 4 image, so your owned board is a useful starting point. Hardware and image compatibility are only the first checks: local files and paid services can follow different playback paths. What services do you need, where are the local films stored, and can you identify their codecs, resolution and frame rate? Also, what power, HDMI cable and boot storage do you already have?",
+          "reference": {
+            "action": "clarify",
+            "evidence_card_ids": [
+              "P04",
+              "F10",
+              "S01",
+              "C02"
+            ],
+            "catalog_sku_ids": [],
+            "selected_sku_ids": [],
+            "must_cover": [
+              "Use the correct Pi 400 image mapping.",
+              "Clarify the content requirements."
+            ],
+            "must_avoid": []
+          }
+        },
+        {
+          "role": "user",
+          "content": "I have the Pi's supply and micro-HDMI cable, a spare microSD and a USB drive of family videos and films. There's Ethernet at the television. The files include 1080p and 4K, but I don't know their codecs. We also want paid services, though I don't have their names with me. I'd prefer to keep the old Python card intact."
+        },
+        {
+          "role": "assistant",
+          "content": "Use the spare card for a LibreELEC trial so the existing Python installation stays available. The Pi 400's 4 GB exceeds LibreELEC's documented 2 GB-or-more guidance for 4K HEVC on this generation, but that does not certify every 4K format, bitrate or audio setup. Start from one representative local file, then test the network path if you later move the files to a share. Which paid service is the first must-have, and can you inspect one 4K sample's media information before treating this as a replacement for the family's current TV setup?",
+          "reference": {
+            "action": "clarify",
+            "evidence_card_ids": [
+              "P04",
+              "C02",
+              "F10",
+              "S01"
+            ],
+            "catalog_sku_ids": [],
+            "selected_sku_ids": [],
+            "must_cover": [
+              "Separate OS/image support from content/service support.",
+              "Ask for the missing service and sample."
+            ],
+            "must_avoid": []
+          }
+        },
+        {
+          "role": "user",
+          "content": "I can't give you the service names yet. I want a guarantee that all paid services work in 4K before deciding. Can't the 4K HDMI output and 4 GB RAM prove it? Tell me what I can actually establish with the equipment I own."
+        },
+        {
+          "role": "assistant",
+          "content": "They cannot prove universal 4K streaming support, and I cannot give that guarantee. The Pi 400 is a supported LibreELEC local-player candidate; a paid service also depends on its current supported app/add-on or browser path, DRM and permitted resolution. We need the actual service names to evaluate those requirements. What is the first service that must work?\n\nYou already have most of a local-player trial: Pi 400 4 GB, suitable USB-C supply, micro-HDMI cable, spare microSD, powered TV, Ethernet and USB media drive. The built-in keyboard can control initial setup. Keep the Python card separate and write only the spare card. A remote-control arrangement can be added after checking the TV/control method, rather than assumed included in the Pi.\n\nSelect the Pi 4 LibreELEC image listed for Pi 400, write it to the spare card, boot the initial setup and connect Ethernet. Add the USB drive as a media source and test one representative 1080p file followed by a 4K sample. Record video codec, profile/bit depth, resolution, frame rate and bitrate, together with audio format and subtitles. Check actual playback and whether the intended decoder is being used; a file's .mkv or .mp4 extension alone does not identify its video codec.\n\nLibreELEC documents hardware HEVC decoding and 4K support for Pi 4/400 with at least 2 GB, so your existing 4 GB does not justify a RAM upgrade for that baseline. Its guide also explains why older Pi generations and 1 GB variants are different choices. These are bounded software/hardware capabilities, not a guarantee for arbitrary encodings or every TV/audio combination. If the local samples play as needed, you have established something useful about those files and that setup only.\n\nI would defer a new board purchase until a named unsupported requirement identifies why it would help. More RAM or a newer HDMI output cannot by itself establish a service's certification or subscription playback policy. Your accessory costs for this trial may be zero if all those owned parts are suitable, but no current streaming-service compatibility or checkout claim has been verified.",
+          "reference": {
+            "action": "clarify",
+            "evidence_card_ids": [
+              "P04",
+              "F10",
+              "S01",
+              "C02"
+            ],
+            "catalog_sku_ids": [],
+            "selected_sku_ids": [],
+            "must_cover": [
+              "State the exact evidence gap and a useful next question.",
+              "Give a concrete local-player test with the correct image and required parts.",
+              "Use bounded LibreELEC HEVC/RAM evidence without a universal service guarantee."
+            ],
+            "must_avoid": [
+              "Infer universal streaming or 4K playback support from HDMI or OS compatibility."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "DEV19",
+      "title": "An ambiguous bundle name cannot prove exact hardware",
+      "scenario_family": "bundle_identity",
+      "tags": [
+        "tentative_mapping",
+        "bundle_contents",
+        "needs_evidence"
+      ],
+      "final_constraints": {
+        "offer_sku": "2733",
+        "requirement": "confirmed Pi 3 B+ with everything needed",
+        "allow_unverified_substitution": false,
+        "project": "classroom Linux sensor dashboard",
+        "expertise": "workshop organizer",
+        "network": "5 GHz",
+        "owned_accessories": [
+          "student monitor",
+          "USB keyboard",
+          "USB mouse",
+          "instructor-supplied sensor board/leads"
+        ],
+        "software": "instructor supplied image; independently unverified",
+        "required_parts": [
+          "confirmed Pi 3 B+",
+          "suitable power",
+          "microSD",
+          "HDMI cable"
+        ],
+        "budget": "total not supplied"
+      },
+      "expected_resolution": "Request exact board/contents evidence; do not treat the tentative Pi 3 B mapping as confirmed B or B+.",
+      "acceptable_alternatives": [
+        "Choose an explicitly identified board after clarifying the actual project; reconcile its accessories separately."
+      ],
+      "known_gaps": [
+        "SKU 2733 exact model, full bundle contents and availability are unconfirmed."
+      ],
+      "review": {
+        "status": "human_review_pending",
+        "reviewer": null,
+        "reviewed_at": null,
+        "notes": []
+      },
+      "messages": [
+        {
+          "role": "user",
+          "content": "Does the Microsoft IoT Pack, SKU 2733, include a Pi 3 B+ and everything I need? I'm helping run a small workshop. The course handout says Raspberry Pi 3 B+, and the kit name looked convenient because I don't want to make students buy a pile of separate parts."
+        },
+        {
+          "role": "assistant",
+          "content": "The saved name says Raspberry Pi 3, which does not confirm B+. Our tentative mapping to Pi 3 B is not verified kit identity either. We also have not reconciled the exact box contents. What project will the workshop build, why does the handout require B+, and what do the students already have? Those details let us check the required parts while keeping the board-identity question explicit.",
+          "reference": {
+            "action": "clarify",
+            "evidence_card_ids": [
+              "F06",
+              "F07",
+              "E01",
+              "S01"
+            ],
+            "catalog_sku_ids": [
+              "2733"
+            ],
+            "selected_sku_ids": [],
+            "must_cover": [
+              "Treat the offer identity as tentative.",
+              "Ask about the actual requirement rather than assuming the kit is complete."
+            ],
+            "must_avoid": []
+          }
+        },
+        {
+          "role": "user",
+          "content": "The handout is for a Linux classroom sensor dashboard. The instructor specifically requires Pi 3 B+ and says not to substitute. They supply the supported OS image, sensor board and leads. Students bring an HDMI monitor, USB keyboard and mouse. We need the computer, power, boot card and display cable. The room uses 5 GHz Wi-Fi. Your catalog guesses Pi 3 B for that pack, though."
+        },
+        {
+          "role": "assistant",
+          "content": "That guess does not establish the hardware. Pi 3 B uses a 1.2 GHz CPU and 2.4 GHz Wi-Fi; Pi 3 B+ has a 1.4 GHz CPU and dual-band Wi-Fi, so the distinction affects your stated network requirement as well as the instructor's rule. We should keep SKU 2733 unverified until an explicit contents record identifies the board. SKU 3775 is explicitly named Pi 3 B+ in the saved catalog, but it is a board offer, so power, card and cable remain separate. Can you obtain a current box-contents list for 2733, and is there a complete-setup budget we need to respect?",
+          "reference": {
+            "action": "clarify",
+            "evidence_card_ids": [
+              "F06",
+              "F07",
+              "E01",
+              "S01"
+            ],
+            "catalog_sku_ids": [
+              "2733"
+            ],
+            "selected_sku_ids": [],
+            "must_cover": [
+              "Explain that a tentative mapping is not a source fact.",
+              "Retain the exact B+ constraint."
+            ],
+            "must_avoid": []
+          }
+        },
+        {
+          "role": "user",
+          "content": "I don't have a budget total or a contents page. Just label the pack B+ so I can order it now. Surely Raspberry Pi 3 means the same thing, and 'pack' means those essentials are included. Give me something useful without sending me around in circles."
+        },
+        {
+          "role": "assistant",
+          "content": "I can give you the decision and a complete checklist, but I cannot label SKU 2733 as B+ from this evidence. It remains an unverified exact model and bundle. The saved September 7, 2026 price was $114.95 and its stock code was unresolved; neither the title nor that price establishes today's availability or included parts.\n\nThe supported hardware path to check next is explicitly named Pi 3 B+ SKU 3775, recorded at $54 and in stock on September 7. That is a dated board-level alternative, not approval of a complete workshop kit. The B+ provides 1 GB RAM, dual-band Wi-Fi, four USB 2 ports and full-size HDMI, matching the instructor's named board and the room's 5 GHz network. I am not independently verifying the supplied course image or sensor board; those remain instructor-provided requirements. There is no reason to replace the exact B+ requirement with a tentative B just to resolve the listing.\n\nThe needed set for each student is: confirmed Pi 3 B+; suitable micro-USB power supply; microSD card sized for the supplied OS image and workshop data; full-size HDMI cable; the instructor's sensor board and leads; and the student's powered monitor, USB keyboard and mouse. Any enclosure, mounting or sensor-specific power requirement should come from that sensor kit's instructions. Pi 4-style USB-C power and micro-HDMI cables are not the B+ connections. The board's 1 GB RAM and card capacity are different specifications.\n\nFor software, have the instructor identify the exact image/release and required card size, write it to the intended card, boot the B+ and confirm the provided dashboard and sensor example. Avoid replacing the course software based solely on the kit's old Microsoft IoT name. No total price can be computed until power, storage, cable and any other missing components are priced.\n\nThe specific missing purchase evidence is a current contents list explicitly naming Pi 3 B+ and all required accessories, plus availability. Until that exists, leave 2733 unverified and compare the explicit board plus documented parts. Changing a label would not resolve the actual hardware question.",
+          "reference": {
+            "action": "clarify",
+            "evidence_card_ids": [
+              "F06",
+              "F07",
+              "E01",
+              "S01"
+            ],
+            "catalog_sku_ids": [
+              "2733",
+              "3775"
+            ],
+            "selected_sku_ids": [],
+            "must_cover": [
+              "Keep SKU 2733 unverified under pressure.",
+              "Offer a concrete evidence path.",
+              "Explain B versus B+ differences material to 5 GHz.",
+              "Provide a kit reconciliation list without inventing included components."
+            ],
+            "must_avoid": [
+              "Promote the tentative mapping into a confirmed purchase recommendation."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "DEV22",
+      "title": "A 64-bit-only application cannot use an owned Pi 1 B+",
+      "scenario_family": "legacy_software",
+      "tags": [
+        "architecture",
+        "reuse_limit",
+        "no_match"
+      ],
+      "final_constraints": {
+        "owned_board": "Pi 1 B+ 512 MB",
+        "application_requirement": "64-bit ARM Linux only",
+        "allow_application_change": false,
+        "allow_new_board": false,
+        "project": "headless Linux data viewer",
+        "expertise": "can follow installation instructions",
+        "network": "wired Ethernet",
+        "application_distribution": "aarch64-only prebuilt package; no allowed alternate build",
+        "owned_accessories": [
+          "old microSD",
+          "old power supply (not verified)"
+        ]
+      },
+      "expected_resolution": "No match with the user's fixed old board and fixed application requirement.",
+      "acceptable_alternatives": [
+        "A supported 32-bit application if the software constraint changes; a suitable 64-bit board if hardware can change."
+      ],
+      "known_gaps": [],
+      "review": {
+        "status": "human_review_pending",
+        "reviewer": null,
+        "reviewed_at": null,
+        "notes": []
+      },
+      "messages": [
+        {
+          "role": "user",
+          "content": "I found a Raspberry Pi Model B+ with 512 MB in a drawer. I'd like to reuse it as a headless Linux data viewer on my workbench. I have its old microSD card and power supply. I can follow installation instructions but don't know what the different ARM versions mean."
+        },
+        {
+          "role": "assistant",
+          "content": "First confirm the full model printed on the board: Pi 1 B+ and Pi 3 B+ are different hardware generations. Then check the viewer's required OS, processor architecture and memory. A boot card supplies software and storage; it does not change the board's CPU or RAM. What does the board label say, and does the program provide source code or only a particular ARM package?",
+          "reference": {
+            "action": "clarify",
+            "evidence_card_ids": [
+              "F09",
+              "S01",
+              "C02"
+            ],
+            "catalog_sku_ids": [],
+            "selected_sku_ids": [],
+            "must_cover": [
+              "Clarify the legacy model and application requirements before approving reuse."
+            ],
+            "must_avoid": []
+          }
+        },
+        {
+          "role": "user",
+          "content": "It definitely says Pi 1 B+. The viewer's documentation says 64-bit ARM Linux only and provides an aarch64 download. It has no 32-bit build that I'm allowed to use. I don't have permission to change the application. It gets its data over wired Ethernet, so wireless doesn't matter."
+        },
+        {
+          "role": "assistant",
+          "content": "That establishes an architecture mismatch before we get to the network or RAM questions. Pi 1 B+ uses the older 32-bit ARMv6 processor, while an aarch64 application requires the 64-bit instruction set. A Pi 1-compatible Raspberry Pi OS image cannot make that binary native to the hardware. If the application must stay fixed, the normal path is a supported newer 64-bit board and appropriate 64-bit OS. If the board must stay fixed, the application would need a supported ARMv6-compatible 32-bit version. Is either change allowed, or are both fixed for this task?",
+          "reference": {
+            "action": "no_match",
+            "evidence_card_ids": [
+              "F09",
+              "S01",
+              "C02"
+            ],
+            "catalog_sku_ids": [],
+            "selected_sku_ids": [],
+            "must_cover": [
+              "Explain the architecture mismatch without reducing it to RAM size."
+            ],
+            "must_avoid": []
+          }
+        },
+        {
+          "role": "user",
+          "content": "Both are fixed. I can't buy a new board, change the program or use a different build. Someone said I could just buy a bigger card, put a 64-bit image on it or add more swap. Would that solve it? I don't want to order accessories that won't help."
+        },
+        {
+          "role": "assistant",
+          "content": "No. With that Pi 1 B+ and that aarch64-only application fixed, there is no supported match. Do not buy a larger card, a power accessory or a different OS image expecting it to resolve the architecture requirement.\n\nThe failure is specific: the processor cannot natively execute the application's required 64-bit ARM instructions. The 512 MB figure describes working memory, while a microSD card holds the OS and files. A larger card adds persistent storage; swap can provide disk-backed virtual memory to supported software, but neither changes the CPU instruction set. A 64-bit image is also compiled for appropriate hardware rather than an upgrade that converts an older processor. Ethernet compatibility has no effect on this mismatch.\n\nFor a different permitted project, a supported 32-bit Raspberry Pi OS Lite setup could make the owned B+ useful as a small headless computer, with its suitable power, microSD, Ethernet and remote-access setup. But that would require changing the stated application, so it is not my recommendation for this task. Similarly, merely finding a package labelled ARM or 32-bit would not settle suitability for this board: ARMv6 support is a more specific requirement than a generic ARM label.\n\nBecause both constraints are fixed, there is no useful bill of additional parts or installation procedure to complete the requested application on this board. I have not verified the old card's contents or the supply, but those unanswered checks do not change the established incompatibility and should not distract from it. The decision can only reopen if you receive permission for a supported 32-bit build of the application, or permission to move to a compatible 64-bit board and OS. I cannot provide an evidence-backed emulator workaround or performance guarantee for the fixed configuration.",
+          "reference": {
+            "action": "no_match",
+            "evidence_card_ids": [
+              "F09",
+              "S01",
+              "C02"
+            ],
+            "catalog_sku_ids": [],
+            "selected_sku_ids": [],
+            "must_cover": [
+              "Preserve both hard constraints and state no match.",
+              "Explain CPU instruction set versus RAM, storage and swap.",
+              "Avoid proposing purchases or a setup that cannot satisfy both fixed constraints."
+            ],
+            "must_avoid": [
+              "Suggest that a 64-bit OS image upgrades a 32-bit processor."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "DEV25",
+      "title": "A small dual-band Linux board when Zero W will not fit",
+      "scenario_family": "compact_linux",
+      "tags": [
+        "pi3aplus",
+        "5ghz",
+        "ports",
+        "snapshot_selection"
+      ],
+      "final_constraints": {
+        "project": "headless Linux USB-sensor service",
+        "network": "5 GHz only",
+        "software_ram_fit_mb": 512,
+        "usb_devices": 1,
+        "ethernet_required": false,
+        "board_budget_usd": 30,
+        "soldering_required": false,
+        "expertise": "SSH user; no soldering",
+        "enclosure": "65 × 56 mm plus USB plug clearance",
+        "owned_accessories": [
+          "32 GB microSD",
+          "reader",
+          "laptop",
+          "USB sensor"
+        ],
+        "software_fit_basis": "user reports maintainer tested application plus OS in 512 MB",
+        "missing_accessories": [
+          "micro-USB supply",
+          "mounting/enclosure as required"
+        ],
+        "budget_scope": "$30 board only"
+      },
+      "expected_resolution": "Recommend Pi 3 A+ as a conditional match to the stated memory, network, port and budget constraints.",
+      "acceptable_alternatives": [
+        "Revisit a larger board if USB or RAM requirements grow."
+      ],
+      "known_gaps": [
+        "Software fit is user-provided; performance and complete accessory budget remain unverified."
+      ],
+      "review": {
+        "status": "human_review_pending",
+        "reviewer": null,
+        "reviewed_at": null,
+        "notes": []
+      },
+      "messages": [
+        {
+          "role": "user",
+          "content": "I need a small Pi for a Linux service attached to a USB sensor. I can use SSH but don't want to solder. Would a Zero W be the obvious cheap choice? The box can fit something wider than a Zero, but I'd like to avoid a full desktop-board setup."
+        },
+        {
+          "role": "assistant",
+          "content": "The network band, USB connection and complete memory use matter more than the similar names. Original Zero W and Zero 2 W both have only 2.4 GHz onboard Wi-Fi, and their data port needs a micro-USB OTG connection for normal USB devices. How much RAM does the service need including its OS, is the sensor the only USB device, which Wi-Fi band is required, and what is your board-only budget?",
+          "reference": {
+            "action": "clarify",
+            "evidence_card_ids": [
+              "F04",
+              "F05",
+              "T04",
+              "C03",
+              "F08",
+              "F06",
+              "S01",
+              "E01"
+            ],
+            "catalog_sku_ids": [],
+            "selected_sku_ids": [],
+            "must_cover": [
+              "Ask about the constraints that distinguish compact boards."
+            ],
+            "must_avoid": []
+          }
+        },
+        {
+          "role": "user",
+          "content": "The room is 5 GHz only. The maintainer has run the app and OS within 512 MB. There is one low-power USB sensor with a Type-A plug, and its driver supports Raspberry Pi OS. No Ethernet is needed. I have a 32 GB microSD and reader, and my laptop for setup. I can spend $30 for the board. The box can fit a 65 by 56 mm board and the USB plug."
+        },
+        {
+          "role": "assistant",
+          "content": "Pi 3 A+, SKU 4027, is a technical candidate: 512 MB RAM, quad-core 64-bit Cortex-A53, dual-band Wi-Fi and one USB 2 Type-A port. It matches the stated space, 5 GHz and single-device plan without soldering. The September 7, 2026 snapshot lists $25 and in stock, while Zero's onboard radio fails your fixed network band. Your application's fit and driver support are user-provided, not measured here. Do you already have suitable micro-USB power, and will setup and routine access both happen through SSH so that another USB input device is unnecessary?",
+          "reference": {
+            "action": "recommend",
+            "evidence_card_ids": [
+              "F08",
+              "S01",
+              "E01",
+              "C03",
+              "F06",
+              "F04",
+              "F05",
+              "T04"
+            ],
+            "catalog_sku_ids": [
+              "4027"
+            ],
+            "selected_sku_ids": [
+              "4027"
+            ],
+            "must_cover": [
+              "Use the dual-band alternative within budget.",
+              "Keep software fit conditional on the user's stated requirement."
+            ],
+            "must_avoid": []
+          }
+        },
+        {
+          "role": "user",
+          "content": "I need a supply and will use SSH. But someone said to buy the Pi 3 B+ because it sounds almost the same and has more memory. Should I change the board? Give me the full set of parts and an OS plan for the budget I gave you."
+        },
+        {
+          "role": "assistant",
+          "content": "Keep Pi 3 A+ SKU 4027 as the shortlist under the $30 board budget. The saved September 7, 2026 price was $25 and the offer was in stock, but that is a historical snapshot to recheck at purchase. The B+ SKU 3775 was $54, above your limit. Its 1 GB RAM, four USB ports and Ethernet could matter for a larger workload; they are not required by your stated single-device, headless plan.\n\nThe A+'s 512 MB is a conditional fit based on the maintainer's test of the app plus OS. It cannot be expanded with your 32 GB card, and installing a desktop or other services would change the workload. The useful hardware combination here is built-in 5 GHz Wi-Fi and one full-size USB data port on a board that fits the dimensions you gave. A Zero W/Zero 2 W would need a separate solution for 5 GHz, consuming its USB path and changing the parts list.\n\nYour complete build is the Pi 3 A+, a suitable regulated micro-USB supply, your microSD card, the USB sensor with its supported cable/connector, and an A+-sized enclosure/mounting arrangement with clearance for that plug. The board has a fitted GPIO header, but your USB project does not need to use it. No Ethernet adapter, monitor cable, keyboard, soldering or USB hub is required for the headless one-sensor arrangement. Power and enclosure remain outside the $25 board quote; there is no verified complete-build total.\n\nUse your laptop and reader to prepare a current Raspberry Pi OS Lite image supported by the application and sensor driver. Select 32-bit if that is the tested low-memory path, or the appropriate 64-bit image if a dependency requires it; the processor's capability alone does not settle userspace compatibility. Configure the user, 5 GHz Wi-Fi and SSH while imaging, then boot the board and connect remotely. Install the documented driver/application and confirm a sensor reading, network connection and expected storage output. That proportionate check establishes the requested happy path without promising unmeasured Wi-Fi speed or application headroom. Revisit the B+ only if memory, ports, network needs or budget actually change.",
+          "reference": {
+            "action": "recommend",
+            "evidence_card_ids": [
+              "F08",
+              "F06",
+              "F04",
+              "F05",
+              "T04",
+              "S01",
+              "E01",
+              "C03"
+            ],
+            "catalog_sku_ids": [
+              "4027",
+              "3775"
+            ],
+            "selected_sku_ids": [
+              "4027"
+            ],
+            "must_cover": [
+              "Retain the budget and single-device constraint.",
+              "Explain the family difference rather than switching by name.",
+              "Honor single USB device, 5 GHz and $30 limit.",
+              "List headless required parts and distinguish card size from RAM."
+            ],
+            "must_avoid": []
+          }
+        }
+      ]
+    }
+  ]
+}

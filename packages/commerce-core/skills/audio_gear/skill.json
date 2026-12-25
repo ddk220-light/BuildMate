@@ -1,0 +1,29 @@
+{
+  "name": "audio_gear",
+  "version": "1.0.0",
+  "description": "Helping listeners, gamers and creators choose headphones, IEMs, DAC/amps and microphones that match their source device, environment and sound priorities.",
+  "mode_weights": { "taste": 0.25, "tradeoff": 0.45, "compatibility": 0.3 },
+  "slots": [
+    { "name": "use_case", "type": "string", "description": "commute | office | studio_mixing | gaming | calls | casual_home" },
+    { "name": "source_device", "type": "string", "description": "phone | laptop | audio_interface | desktop_pc | console" },
+    { "name": "form_factor", "type": "string", "description": "over_ear | on_ear | iem | mic | dac_amp | wireless" },
+    { "name": "needs_mic", "type": "boolean", "description": "needs a microphone for voice or calls" },
+    { "name": "low_latency_required", "type": "boolean", "description": "needs low latency (e.g. competitive gaming or live monitoring)" }
+  ],
+  "tools": ["check_audio_compatibility"],
+  "blocks": ["say", "ask", "products", "compare", "kit", "explore", "answer"],
+  "verifiers": ["audio_compat"],
+  "extract": [
+    { "name": "product_type", "type": "string", "description": "type", "enum": ["headphone_over_ear", "headphone_on_ear", "iem", "dac_amp", "microphone", "cable", "earpads", "accessory"] },
+    { "name": "design", "type": "string", "description": "acoustic design", "enum": ["open_back", "closed_back", "in_ear", "anc_wireless", "condenser", "dynamic", "solid_state", "accessory"] },
+    { "name": "impedance_ohm", "type": "number", "description": "headphone impedance in ohms" },
+    { "name": "connector", "type": "string", "description": "connector type", "enum": ["3.5mm", "6.35mm", "usb_c", "xlr", "bluetooth", "2.4ghz_dongle", "balanced_4.4mm"] },
+    { "name": "wireless", "type": "boolean", "description": "wireless connectivity" },
+    { "name": "anc", "type": "boolean", "description": "active noise cancelling" },
+    { "name": "has_mic", "type": "boolean", "description": "built-in microphone" },
+    { "name": "low_latency_dongle", "type": "boolean", "description": "includes 2.4GHz low-latency wireless dongle" },
+    { "name": "max_output_mw", "type": "number", "description": "amplifier max output in mW at 32 ohm" },
+    { "name": "sound_signature", "type": "string", "description": "neutral | warm | v_shaped | bright | bass_boosted" }
+  ],
+  "adapter": null
+}

@@ -1,0 +1,288 @@
+{
+  "schema_version": "0.1",
+  "scope": "Pi/Pico board selection; primary sources hand-selected for this spike, not ranked by citation counts.",
+  "sources": [
+    {
+      "id": "rpi-pi3aplus",
+      "title": "Raspberry Pi 3 Model A+",
+      "url": "https://www.raspberrypi.com/products/raspberry-pi-3-model-a-plus/",
+      "authority": "manufacturer_product",
+      "publisher": "Raspberry Pi",
+      "checked_on": "2026-09-07",
+      "web_evidence": "web-evidence/rpi-pi3aplus.txt",
+      "snapshot_text": "source-snapshots/rpi-pi3aplus.txt",
+      "snapshot_metadata": "source-snapshots/rpi-pi3aplus.json"
+    },
+    {
+      "id": "rpi-pi5",
+      "title": "Raspberry Pi 5",
+      "url": "https://www.raspberrypi.com/products/raspberry-pi-5/",
+      "authority": "manufacturer_product",
+      "publisher": "Raspberry Pi",
+      "checked_on": "2026-09-07",
+      "snapshot_text": "source-snapshots/rpi-pi5.txt",
+      "snapshot_metadata": "source-snapshots/rpi-pi5.json"
+    },
+    {
+      "id": "rpi-pi4",
+      "title": "Raspberry Pi 4 Model B specifications",
+      "url": "https://www.raspberrypi.com/products/raspberry-pi-4-model-b/specifications/",
+      "authority": "manufacturer_product",
+      "publisher": "Raspberry Pi",
+      "checked_on": "2026-09-07",
+      "snapshot_text": "source-snapshots/rpi-pi4.txt",
+      "snapshot_metadata": "source-snapshots/rpi-pi4.json"
+    },
+    {
+      "id": "rpi-pi3bplus",
+      "title": "Raspberry Pi 3 Model B+",
+      "url": "https://www.raspberrypi.com/products/raspberry-pi-3-model-b-plus/",
+      "authority": "manufacturer_product",
+      "publisher": "Raspberry Pi",
+      "checked_on": "2026-09-07",
+      "snapshot_text": "source-snapshots/rpi-pi3bplus.txt",
+      "snapshot_metadata": "source-snapshots/rpi-pi3bplus.json"
+    },
+    {
+      "id": "rpi-pi3b",
+      "title": "Raspberry Pi 3 Model B",
+      "url": "https://www.raspberrypi.com/products/raspberry-pi-3-model-b/",
+      "authority": "manufacturer_product",
+      "publisher": "Raspberry Pi",
+      "checked_on": "2026-09-07",
+      "snapshot_text": "source-snapshots/rpi-pi3b.txt",
+      "snapshot_metadata": "source-snapshots/rpi-pi3b.json"
+    },
+    {
+      "id": "rpi-pi1bplus",
+      "title": "Raspberry Pi 1 Model B+",
+      "url": "https://www.raspberrypi.com/products/raspberry-pi-1-model-b-plus/",
+      "authority": "manufacturer_product",
+      "publisher": "Raspberry Pi",
+      "checked_on": "2026-09-07",
+      "snapshot_text": "source-snapshots/rpi-pi1bplus.txt",
+      "snapshot_metadata": "source-snapshots/rpi-pi1bplus.json"
+    },
+    {
+      "id": "rpi-zero",
+      "title": "Raspberry Pi Zero",
+      "url": "https://www.raspberrypi.com/products/raspberry-pi-zero/",
+      "authority": "manufacturer_product",
+      "publisher": "Raspberry Pi",
+      "checked_on": "2026-09-07",
+      "snapshot_text": "source-snapshots/rpi-zero.txt",
+      "snapshot_metadata": "source-snapshots/rpi-zero.json"
+    },
+    {
+      "id": "rpi-zerow",
+      "title": "Raspberry Pi Zero W",
+      "url": "https://www.raspberrypi.com/products/raspberry-pi-zero-w/",
+      "authority": "manufacturer_product",
+      "publisher": "Raspberry Pi",
+      "checked_on": "2026-09-07",
+      "snapshot_text": "source-snapshots/rpi-zerow.txt",
+      "snapshot_metadata": "source-snapshots/rpi-zerow.json"
+    },
+    {
+      "id": "rpi-zero2",
+      "title": "Raspberry Pi Zero 2 W",
+      "url": "https://www.raspberrypi.com/products/raspberry-pi-zero-2-w/",
+      "authority": "manufacturer_product",
+      "publisher": "Raspberry Pi",
+      "checked_on": "2026-09-07",
+      "snapshot_text": "source-snapshots/rpi-zero2.txt",
+      "snapshot_metadata": "source-snapshots/rpi-zero2.json"
+    },
+    {
+      "id": "rpi-keyboards",
+      "title": "Keyboard computers",
+      "url": "https://www.raspberrypi.com/documentation/computers/keyboard-computers.html",
+      "authority": "manufacturer_documentation",
+      "publisher": "Raspberry Pi",
+      "checked_on": "2026-09-07",
+      "snapshot_text": "source-snapshots/rpi-keyboards.txt",
+      "snapshot_metadata": "source-snapshots/rpi-keyboards.json"
+    },
+    {
+      "id": "rpi-cm4",
+      "title": "Compute Module 4",
+      "url": "https://www.raspberrypi.com/products/compute-module-4/",
+      "authority": "manufacturer_product",
+      "publisher": "Raspberry Pi",
+      "checked_on": "2026-09-07",
+      "snapshot_text": "source-snapshots/rpi-cm4.txt",
+      "snapshot_metadata": "source-snapshots/rpi-cm4.json"
+    },
+    {
+      "id": "rpi-cm",
+      "title": "Compute Module hardware",
+      "url": "https://www.raspberrypi.com/documentation/computers/compute-module.html",
+      "authority": "manufacturer_documentation",
+      "publisher": "Raspberry Pi",
+      "checked_on": "2026-09-07",
+      "snapshot_text": "source-snapshots/rpi-cm.txt",
+      "snapshot_metadata": "source-snapshots/rpi-cm.json"
+    },
+    {
+      "id": "rpi-pico",
+      "title": "Raspberry Pi Pico",
+      "url": "https://www.raspberrypi.com/products/raspberry-pi-pico/",
+      "authority": "manufacturer_product",
+      "publisher": "Raspberry Pi",
+      "checked_on": "2026-09-07",
+      "snapshot_text": "source-snapshots/rpi-pico.txt",
+      "snapshot_metadata": "source-snapshots/rpi-pico.json"
+    },
+    {
+      "id": "rpi-pico2",
+      "title": "Raspberry Pi Pico 2",
+      "url": "https://www.raspberrypi.com/products/raspberry-pi-pico-2/",
+      "authority": "manufacturer_product",
+      "publisher": "Raspberry Pi",
+      "checked_on": "2026-09-07",
+      "snapshot_text": "source-snapshots/rpi-pico2.txt",
+      "snapshot_metadata": "source-snapshots/rpi-pico2.json"
+    },
+    {
+      "id": "rpi-pico-series",
+      "title": "Pico microcontroller boards",
+      "url": "https://www.raspberrypi.com/documentation/microcontrollers/pico-series.html",
+      "authority": "manufacturer_documentation",
+      "publisher": "Raspberry Pi",
+      "checked_on": "2026-09-07",
+      "snapshot_text": "source-snapshots/rpi-pico-series.txt",
+      "snapshot_metadata": "source-snapshots/rpi-pico-series.json"
+    },
+    {
+      "id": "rpi-micropython",
+      "title": "MicroPython",
+      "url": "https://www.raspberrypi.com/documentation/microcontrollers/micropython.html",
+      "authority": "manufacturer_documentation",
+      "publisher": "Raspberry Pi",
+      "checked_on": "2026-09-07",
+      "snapshot_text": "source-snapshots/rpi-micropython.txt",
+      "snapshot_metadata": "source-snapshots/rpi-micropython.json"
+    },
+    {
+      "id": "rpi-csdk",
+      "title": "The C/C++ SDK",
+      "url": "https://www.raspberrypi.com/documentation/microcontrollers/c_sdk.html",
+      "authority": "manufacturer_documentation",
+      "publisher": "Raspberry Pi",
+      "checked_on": "2026-09-07",
+      "snapshot_text": "source-snapshots/rpi-csdk.txt",
+      "snapshot_metadata": "source-snapshots/rpi-csdk.json"
+    },
+    {
+      "id": "rpi-start",
+      "title": "Getting started",
+      "url": "https://www.raspberrypi.com/documentation/computers/getting-started.html",
+      "authority": "manufacturer_documentation",
+      "publisher": "Raspberry Pi",
+      "checked_on": "2026-09-07",
+      "snapshot_text": "source-snapshots/rpi-start.txt",
+      "snapshot_metadata": "source-snapshots/rpi-start.json"
+    },
+    {
+      "id": "rpi-os",
+      "title": "Raspberry Pi OS",
+      "url": "https://www.raspberrypi.com/documentation/computers/os.html",
+      "authority": "manufacturer_documentation",
+      "publisher": "Raspberry Pi",
+      "checked_on": "2026-09-07",
+      "snapshot_text": "source-snapshots/rpi-os.txt",
+      "snapshot_metadata": "source-snapshots/rpi-os.json"
+    },
+    {
+      "id": "rpi-power",
+      "title": "27W USB-C Power Supply",
+      "url": "https://www.raspberrypi.com/products/27w-power-supply/",
+      "authority": "manufacturer_product",
+      "publisher": "Raspberry Pi",
+      "checked_on": "2026-09-07",
+      "snapshot_text": "source-snapshots/rpi-power.txt",
+      "snapshot_metadata": "source-snapshots/rpi-power.json"
+    },
+    {
+      "id": "rpi-cooler",
+      "title": "Active Cooler",
+      "url": "https://www.raspberrypi.com/products/active-cooler/",
+      "authority": "manufacturer_product",
+      "publisher": "Raspberry Pi",
+      "checked_on": "2026-09-07",
+      "snapshot_text": "source-snapshots/rpi-cooler.txt",
+      "snapshot_metadata": "source-snapshots/rpi-cooler.json"
+    },
+    {
+      "id": "rpi-camera",
+      "title": "Camera software",
+      "url": "https://www.raspberrypi.com/documentation/computers/camera_software.html",
+      "authority": "manufacturer_documentation",
+      "publisher": "Raspberry Pi",
+      "checked_on": "2026-09-07",
+      "snapshot_text": "source-snapshots/rpi-camera.txt",
+      "snapshot_metadata": "source-snapshots/rpi-camera.json"
+    },
+    {
+      "id": "rpi-nas",
+      "title": "How to build a Raspberry Pi NAS",
+      "url": "https://www.raspberrypi.com/tutorials/nas-box-raspberry-pi-tutorial/",
+      "authority": "manufacturer_tutorial",
+      "publisher": "Raspberry Pi",
+      "checked_on": "2026-09-07",
+      "snapshot_text": "source-snapshots/rpi-nas.txt",
+      "snapshot_metadata": "source-snapshots/rpi-nas.json"
+    },
+    {
+      "id": "rpi-pico-projects",
+      "title": "Raspberry Pi Pico projects",
+      "url": "https://www.raspberrypi.com/news/raspberry-pi-pico-projects/",
+      "authority": "manufacturer_project_collection",
+      "publisher": "Raspberry Pi",
+      "checked_on": "2026-09-07",
+      "snapshot_text": "source-snapshots/rpi-pico-projects.txt",
+      "snapshot_metadata": "source-snapshots/rpi-pico-projects.json"
+    },
+    {
+      "id": "home-assistant",
+      "title": "Raspberry Pi installation",
+      "url": "https://www.home-assistant.io/installation/raspberrypi/",
+      "authority": "project_maintainer",
+      "publisher": "Home Assistant",
+      "checked_on": "2026-09-07",
+      "snapshot_text": "source-snapshots/home-assistant.txt",
+      "snapshot_metadata": "source-snapshots/home-assistant.json"
+    },
+    {
+      "id": "pihole",
+      "title": "Pi-hole prerequisites",
+      "url": "https://docs.pi-hole.net/main/prerequisites/",
+      "authority": "project_maintainer",
+      "publisher": "Pi-hole",
+      "checked_on": "2026-09-07",
+      "snapshot_text": "source-snapshots/pihole.txt",
+      "snapshot_metadata": "source-snapshots/pihole.json"
+    },
+    {
+      "id": "libreelec",
+      "title": "LibreELEC Raspberry downloads",
+      "url": "https://libreelec.tv/downloads/raspberry/",
+      "authority": "project_maintainer",
+      "publisher": "LibreELEC",
+      "checked_on": "2026-09-07",
+      "snapshot_text": "source-snapshots/libreelec.txt",
+      "snapshot_metadata": "source-snapshots/libreelec.json"
+    }
+  ],
+  "discovery_gaps": [
+    {
+      "url": "https://retropie.org.uk/docs/First-Installation/",
+      "reason": "Browser verification page returned; not used as evidence. Emulator-specific performance remains unresearched."
+    },
+    {
+      "url": "https://projects.raspberrypi.org/en/projects/get-started-pico-w",
+      "reason": "JavaScript shell returned; not used as evidence. Use the accessible official project collection for initial project discovery."
+    }
+  ],
+  "reuse_note": "Source attribution and original page notices remain in snapshots. Authored cards paraphrase facts and label derived advice. This research record does not grant blanket redistribution or training rights to source pages."
+}

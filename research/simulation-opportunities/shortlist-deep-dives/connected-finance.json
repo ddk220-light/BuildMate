@@ -1,0 +1,522 @@
+{
+  "id": "connected-finance",
+  "title": "Connected finance software: capability, plan and quote comparison",
+  "summary": "Conditional go for a small export-and-quote simulator covering FP&A/EPM, accounting/ERP, variance analysis, reconciliation and close. Public catalog facts and worked workflows are obtainable; enterprise quotes and live API entitlements are not generally self-service. Cloud-cost FinOps is adjacent technology-spend management, not the whole business-finance scope.",
+  "catalog_routes": [
+    {
+      "name": "Microsoft Dynamics 365 Finance",
+      "url": "https://www.microsoft.com/en-us/dynamics-365/products/finance/pricing",
+      "access": "Public US plan table; authenticated tenant data via OAuth 2.0/Entra (S04).",
+      "fields": [
+        "edition",
+        "user role",
+        "planning creator entitlement",
+        "annual billing",
+        "published per-user rate",
+        "quote-only implementation/minimums"
+      ],
+      "limitations": "Snapshot prices are not a complete offer. Tenant, app registration and appropriate service-account permissions needed; API quotas not established here.",
+      "status": "conditional"
+    },
+    {
+      "name": "Microsoft Power BI and Fabric",
+      "url": "https://www.microsoft.com/en-us/power-platform/products/power-bi/pricing",
+      "access": "Public plan/capacity comparison.",
+      "fields": [
+        "Pro/PPU",
+        "per-user rate",
+        "capacity option",
+        "refresh allowance",
+        "sharing entitlement",
+        "existing E5 entitlement"
+      ],
+      "limitations": "Capacity costs variable; publishing/consumption licensing differs. Scheduled refresh limits are not guaranteed upstream freshness.",
+      "status": "conditional"
+    },
+    {
+      "name": "Oracle NetSuite",
+      "url": "https://www.netsuite.com/portal/products/erp/financial-management.shtml",
+      "access": "Public capability pages and SuiteQL/OAuth documentation (S06-S07); customer offer and tenant authorization needed.",
+      "fields": [
+        "financial module",
+        "planning/consolidation capability",
+        "quote modules/users/term",
+        "record types",
+        "field availability",
+        "paging"
+      ],
+      "limitations": "No complete numerical offer schedule found. SuiteQL's records catalog describes tenant data, not NetSuite software offers. Pagination and service entitlements require scoped integration discovery.",
+      "status": "conditional"
+    },
+    {
+      "name": "Odoo",
+      "url": "https://github.com/odoo/documentation/blob/19.0/content/developer/reference/external_api.rst",
+      "access": "Official 19.0 documentation repository readable; website pricing fetch timed out.",
+      "fields": [
+        "Custom-plan API eligibility",
+        "deployment/version",
+        "database-specific models",
+        "fields",
+        "API methods"
+      ],
+      "limitations": "Bearer key and selected database required. No current price imported from cached snippets; detailed quotas unverified.",
+      "status": "conditional"
+    },
+    {
+      "name": "Xero",
+      "url": "https://www.xero.com/us/pricing-plans/",
+      "access": "Public US accounting plans and readable developer commercial FAQ (S11).",
+      "fields": [
+        "base subscription",
+        "promotion/expiry",
+        "invoice/bill limits",
+        "currency capability",
+        "developer tier",
+        "connections",
+        "egress allowance"
+      ],
+      "limitations": "Developer and accounting subscriptions are separate. Journals is approval-gated; API-data AI/ML training prohibited. Detailed OAuth flow page rendered only a JavaScript shell (S26).",
+      "status": "conditional"
+    },
+    {
+      "name": "QuickBooks Online",
+      "url": "https://quickbooks.intuit.com/pricing/",
+      "access": "Public US plan table. API examples were indexed but direct reference fetch returned a shell (S13).",
+      "fields": [
+        "plan",
+        "user/accountant allowance",
+        "budget feature",
+        "regular versus promotional price",
+        "offer term"
+      ],
+      "limitations": "Live connector and current developer fees not verified; old indexed fee-guide URL returned 404 (S14). Do not assume that a low accounting subscription includes unrestricted API extraction.",
+      "status": "conditional"
+    },
+    {
+      "name": "Workday Adaptive Planning / Planful / Anaplan",
+      "url": "https://www.workday.com/en-us/products/adaptive-planning/pricing.html",
+      "access": "Adaptive packaging and API overview readable (S16); Planful current help login-gated (S17); Anaplan API and permission docs public (S18-S19).",
+      "fields": [
+        "planning versus consolidation package",
+        "version/scenario capability",
+        "integration prerequisite",
+        "customer quote",
+        "tenant/model/object permissions"
+      ],
+      "limitations": "No comparable numeric enterprise quotes collected. Anaplan flags restrictions on certain AI/MCP integrations. Planful current API details need authorized help access; no inference from old snippets.",
+      "status": "difficult"
+    },
+    {
+      "name": "FloQast / BlackLine",
+      "url": "https://www.floqast.com/pricing",
+      "access": "FloQast public packaging, API authentication and reconciliation guide (S21-S22); BlackLine portal body not readable (S23).",
+      "fields": [
+        "close/reporting package",
+        "scope-based quote",
+        "enabled API services",
+        "entity",
+        "account",
+        "period",
+        "trial/reconciled balance"
+      ],
+      "limitations": "FloQast extra services and in-app testing need vendor enablement. BlackLine entitlement/schema/limits unverified. No universal close-tool quote or API catalog established.",
+      "status": "conditional"
+    }
+  ],
+  "reference_examples": [
+    {
+      "name": "Corporate Spend completed Power BI report",
+      "url": "https://learn.microsoft.com/en-us/power-bi/create-reports/sample-corporate-spend",
+      "usable_for": "Plan/actual/latest-estimate visual patterns and inspectable PBIX link.",
+      "limits": "Docs inspected; sample not downloaded/run. IT spending sample is not a finance-transformation benchmark; reuse rights unassessed."
+    },
+    {
+      "name": "Dynamics financial period close workspace",
+      "url": "https://learn.microsoft.com/en-us/dynamics365/finance/general-ledger/financial-period-close-workspace",
+      "usable_for": "Task templates, calendars, due dates, dependency states and history.",
+      "limits": "Anchor for an original local scheduling simulation; actual task durations need customer inputs."
+    },
+    {
+      "name": "FloQast reconciliation walkthrough",
+      "url": "https://developer.floqast.app/guides/setting-up-reconciliations",
+      "usable_for": "Sequence diagrams for entities, account mapping and period balances; threshold reconciliation.",
+      "limits": "Docs inspected, workflow not executed. Vendor configuration is required for in-app testing."
+    },
+    {
+      "name": "NetSuite SuiteQL request/response examples",
+      "url": "https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/section_157909186990.html",
+      "usable_for": "Adapter shape, pagination and discoverable record fields.",
+      "limits": "Requires authorized tenant; not a prebuilt financial simulator."
+    },
+    {
+      "name": "Odoo 19.0 JSON-2 code examples",
+      "url": "https://github.com/odoo/documentation/blob/19.0/content/developer/reference/external_api.rst",
+      "usable_for": "Documented request/response shape for future adapter.",
+      "limits": "Example is not a verified accounting integration; database schema must be inspected with authorization."
+    }
+  ],
+  "rag_resources": [
+    {
+      "name": "Microsoft Finance integration and close documentation",
+      "url": "https://learn.microsoft.com/en-us/dynamics365/finance/general-ledger/financial-period-close-workspace",
+      "structure": "Tasks, prerequisites, calendars and dependency behavior; cross-link S04 for integration.",
+      "reuse_notes": "Retain concise facts and citations with version/access date. Public reading is not permission for bulk redistribution."
+    },
+    {
+      "name": "Microsoft Corporate Spend tutorial",
+      "url": "https://learn.microsoft.com/en-us/power-bi/create-reports/sample-corporate-spend",
+      "structure": "Walkthrough by report page, dimensions and variance analysis.",
+      "reuse_notes": "Sample license and embedded data rights must be assessed before redistribution; do not treat sample outcomes as expected benefits."
+    },
+    {
+      "name": "Odoo 19.0 developer reference",
+      "url": "https://github.com/odoo/documentation/blob/19.0/content/developer/reference/external_api.rst",
+      "structure": "Versioned reStructuredText, request/response, security, schema and code sections.",
+      "reuse_notes": "Official source is accessible. License/attribution assessment required before corpus distribution; this research stores only concise notes."
+    },
+    {
+      "name": "Workday Adaptive API overview",
+      "url": "https://doc.workday.com/adaptive-planning/en-us/workday-adaptive-planning-documentation/integration/managing-data-integration/api-documentation/understanding-the-adaptive-planning-rest-api/zny1623708514030.html",
+      "structure": "Integration hierarchy, versions, accounts, levels and permission concepts.",
+      "reuse_notes": "Readable page footer says Confidential. Do not infer broad copying or redistribution permission."
+    },
+    {
+      "name": "Anaplan API documentation",
+      "url": "https://help.anaplan.com/anaplan-api-844c6d40-a21c-423d-8435-ebaaa0372b76",
+      "structure": "API family then authentication, resources and model actions.",
+      "reuse_notes": "Separate documentation lookup from permission to build an AI-connected service; applicability of stated restrictions remains unresolved."
+    },
+    {
+      "name": "FloQast reconciliation guide",
+      "url": "https://developer.floqast.app/guides/setting-up-reconciliations",
+      "structure": "Entity/account/period definitions, sequence diagrams and verification steps.",
+      "reuse_notes": "Use source-backed paraphrases; do not republish diagrams without checking rights."
+    }
+  ],
+  "scenarios": [
+    {
+      "opener": "Our California services firm has two entities and eight budget contributors; should we extend accounting or move ERP?",
+      "inputs": [
+        "current subscriptions",
+        "roles",
+        "entity/API needs",
+        "anonymized vendor quotes",
+        "implementation costs",
+        "36-month horizon"
+      ],
+      "visual": "Capability gaps and a cost timeline.",
+      "decision": "Accounting plus planning versus Odoo/NetSuite migration; identify the requirement that changes feasible packages.",
+      "limits": "Missing quote components stay unknown; productivity gains not assumed."
+    },
+    {
+      "opener": "Five departments are over plan. Do we need BI or a planning platform?",
+      "inputs": [
+        "12 monthly plan/actual exports",
+        "account mapping",
+        "thresholds",
+        "headcount",
+        "hiring-date and cash assumptions"
+      ],
+      "visual": "Variance waterfall and cash-plan sliders.",
+      "decision": "Analysis-only BI versus controlled EPM input, approval and version workflows.",
+      "limits": "Deterministic rule flags do not prove financial error; forecasts remain conditional assumptions."
+    },
+    {
+      "opener": "We close five companies with two reconcilers. Would a close package help?",
+      "inputs": [
+        "120 accounts",
+        "dependency graph",
+        "task durations",
+        "review rules",
+        "calendar",
+        "vendor quotes"
+      ],
+      "visual": "Close dependency graph and completion timeline.",
+      "decision": "Existing ERP coordination versus a FloQast/BlackLine proposal.",
+      "limits": "Finish dates depend on durations supplied; actual automation benefit requires measurement."
+    }
+  ],
+  "spike": {
+    "scope": "Local proof using six representative route cards, two pasted anonymized quotes, monthly export fixtures and a small close template. No live API, production change or model training.",
+    "inputs": [
+      "versioned public plan facts",
+      "synthetic or user-supplied monthly exports",
+      "quote line items and expiry",
+      "role/entity requirements",
+      "task dependencies and durations",
+      "supplied tax/FX assumptions"
+    ],
+    "engine": "LLM converts prose into editable typed inputs. Deterministic code checks entitlement constraints, evaluates dated subscription/implementation schedules, calculates budget variances, allocation rules and cash roll-forwards, and schedules dependency tasks under a supplied calendar. Freeze input/source/formula versions; keep unpriced items unknown. No prediction of transformation gains.",
+    "validation": "Proposed smoke check: hand-calculate one quote, reconcile one variance total, check one dependency schedule, and replay identical inputs. Reference docs were inspected; spike and live adapters were not executed.",
+    "first_blocker": "A real purchase recommendation needs a scoped customer quote, including minimums and services. A connected pilot then needs an authorized sandbox/export and endpoint entitlement; some vendors require approval."
+  },
+  "readiness": {
+    "catalog": "conditional",
+    "simulation": "ready",
+    "rag": "conditional",
+    "overall": "conditional",
+    "reason": "Public plan/capability facts and completed workflow examples support an export/quote spike. Negotiated enterprise offers, tenant-specific schemas, gated docs, AI integration restrictions and unclear reuse rights block a universal connected comparison."
+  },
+  "sources": [
+    {
+      "id": "S01",
+      "title": "FinOps Framework 2026",
+      "publisher": "FinOps Foundation",
+      "url": "https://www.finops.org/insights/2026-finops-framework/",
+      "accessed": "2026-09-10",
+      "status": "opened",
+      "claim_supported": "Modern FinOps covers technology value beyond public cloud.",
+      "access_notes": "Public article read; no reuse license assessed."
+    },
+    {
+      "id": "S02",
+      "title": "Dynamics 365 Finance pricing",
+      "publisher": "Microsoft",
+      "url": "https://www.microsoft.com/en-us/dynamics-365/products/finance/pricing",
+      "accessed": "2026-09-10",
+      "status": "opened",
+      "claim_supported": "Finance/Premium list prices and planning role entitlements.",
+      "access_notes": "US page; actual price depends on checkout and licensing terms."
+    },
+    {
+      "id": "S03",
+      "title": "Power BI pricing",
+      "publisher": "Microsoft",
+      "url": "https://www.microsoft.com/en-us/power-platform/products/power-bi/pricing",
+      "accessed": "2026-09-10",
+      "status": "opened",
+      "claim_supported": "Pro/PPU pricing, scheduled refresh limits and Fabric licensing conditions.",
+      "access_notes": "Public US page; capacity costs variable."
+    },
+    {
+      "id": "S04",
+      "title": "Service endpoints overview",
+      "publisher": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/data-entities/services-home-page",
+      "accessed": "2026-09-10",
+      "status": "opened",
+      "claim_supported": "OAuth 2.0, Entra registration, OData and metadata services.",
+      "access_notes": "Article body readable despite authorization banner; no tenant API tested."
+    },
+    {
+      "id": "S05",
+      "title": "NetSuite Financial Management",
+      "publisher": "Oracle NetSuite",
+      "url": "https://www.netsuite.com/portal/products/erp/financial-management.shtml",
+      "accessed": "2026-09-10",
+      "status": "opened",
+      "claim_supported": "Accounting, planning, reporting and consolidation capability categories.",
+      "access_notes": "Public product page; no complete numerical quote schedule found."
+    },
+    {
+      "id": "S06",
+      "title": "Executing SuiteQL Queries Through REST Web Services",
+      "publisher": "Oracle",
+      "url": "https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/section_157909186990.html",
+      "accessed": "2026-09-10",
+      "status": "opened",
+      "claim_supported": "Query examples, field catalog and 100,000-result limit.",
+      "access_notes": "Public technical documentation; customer data needs authorized account."
+    },
+    {
+      "id": "S07",
+      "title": "OAuth 2.0 for REST Web Services",
+      "publisher": "Oracle",
+      "url": "https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/section_157780312610.html",
+      "accessed": "2026-09-10",
+      "status": "opened",
+      "claim_supported": "NetSuite bearer authorization and separate sandbox authorization.",
+      "access_notes": "Public documentation; no credentials or sandbox accessed."
+    },
+    {
+      "id": "S08",
+      "title": "External JSON-2 API, Odoo 19.0 source",
+      "publisher": "Odoo",
+      "url": "https://github.com/odoo/documentation/blob/19.0/content/developer/reference/external_api.rst",
+      "accessed": "2026-09-10",
+      "status": "opened",
+      "claim_supported": "Custom-plan API entitlement, bearer key, dynamic schema and examples.",
+      "access_notes": "Official repository read after documentation website timed out; branch version recorded."
+    },
+    {
+      "id": "S09",
+      "title": "Odoo Pricing",
+      "publisher": "Odoo",
+      "url": "https://www.odoo.com/pricing",
+      "accessed": "2026-09-10",
+      "status": "fetch_timeout_search_index_only",
+      "claim_supported": "Public plan comparison candidate.",
+      "access_notes": "Direct fetch repeatedly timed out; cached search description not treated as a verified current price."
+    },
+    {
+      "id": "S10",
+      "title": "Pricing Plans, United States",
+      "publisher": "Xero",
+      "url": "https://www.xero.com/us/pricing-plans/",
+      "accessed": "2026-09-10",
+      "status": "opened",
+      "claim_supported": "Base plans, feature limits and time-limited promotional offer.",
+      "access_notes": "US prices in USD, tax excluded; retrieved offer expires 2026-09-30."
+    },
+    {
+      "id": "S11",
+      "title": "Pricing and Policy Updates FAQs",
+      "publisher": "Xero Developer",
+      "url": "https://developer.xero.com/faq/pricing-and-policy-updates",
+      "accessed": "2026-09-10",
+      "status": "opened",
+      "claim_supported": "2026 app tiers, API limits, Journals approval and AI/ML training prohibition.",
+      "access_notes": "Developer prices are AUD, distinct from US accounting subscription prices."
+    },
+    {
+      "id": "S12",
+      "title": "QuickBooks Online Pricing",
+      "publisher": "Intuit",
+      "url": "https://quickbooks.intuit.com/pricing/",
+      "accessed": "2026-09-10",
+      "status": "opened",
+      "claim_supported": "Plan/user limits, budget feature and promotional pricing.",
+      "access_notes": "US page read; retain renewal and promotion separately."
+    },
+    {
+      "id": "S13",
+      "title": "Deposit API reference",
+      "publisher": "Intuit Developer",
+      "url": "https://developer.intuit.com/docs/api/accounting/Deposit",
+      "accessed": "2026-09-10",
+      "status": "javascript_shell_search_index_only",
+      "claim_supported": "Candidate schema/reference and sandbox route.",
+      "access_notes": "Search index exposed examples; direct open returned a shell. Live integration not verified."
+    },
+    {
+      "id": "S14",
+      "title": "Intuit Developer Partner Program Benefits Guide",
+      "publisher": "Intuit Developer",
+      "url": "https://developer.intuit.com/cmsimages/partnerprogram/downloads/Intuit-Developer-Partner-Program_Benefits-Guide.pdf",
+      "accessed": "2026-09-10",
+      "status": "404_on_open",
+      "claim_supported": "Developer commercial terms require renewed verification.",
+      "access_notes": "Indexed guide described metered reads, but URL returned 404; no current fee assumed."
+    },
+    {
+      "id": "S15",
+      "title": "Workday Adaptive Planning Pricing & Packaging",
+      "publisher": "Workday",
+      "url": "https://www.workday.com/en-us/products/adaptive-planning/pricing.html",
+      "accessed": "2026-09-10",
+      "status": "opened",
+      "claim_supported": "Planning and Close & Consolidation packages require quotes; guided trial available.",
+      "access_notes": "Public packaging; neither trial registration nor quote requested."
+    },
+    {
+      "id": "S16",
+      "title": "Understanding the Adaptive Planning API",
+      "publisher": "Workday",
+      "url": "https://doc.workday.com/adaptive-planning/en-us/workday-adaptive-planning-documentation/integration/managing-data-integration/api-documentation/understanding-the-adaptive-planning-rest-api/zny1623708514030.html",
+      "accessed": "2026-09-10",
+      "status": "opened",
+      "claim_supported": "Instance data interface, metadata and per-call authorization.",
+      "access_notes": "Body publicly readable; footer says Confidential; no broad corpus reuse rights inferred."
+    },
+    {
+      "id": "S17",
+      "title": "Planful Help",
+      "publisher": "Planful",
+      "url": "https://help.planful.com/",
+      "accessed": "2026-09-10",
+      "status": "opened_login_gate_notice",
+      "claim_supported": "Current Planful Online Help is private to logged-in users.",
+      "access_notes": "Marketing-help content is a different product; old indexed API snippets not accepted as current implementation docs."
+    },
+    {
+      "id": "S18",
+      "title": "Anaplan API",
+      "publisher": "Anaplan",
+      "url": "https://help.anaplan.com/anaplan-api-844c6d40-a21c-423d-8435-ebaaa0372b76",
+      "accessed": "2026-09-10",
+      "status": "opened",
+      "claim_supported": "Public integration/consolidation APIs and restrictions on certain AI/MCP uses.",
+      "access_notes": "Restriction's application to BuildMate requires clarification before a live AI connector."
+    },
+    {
+      "id": "S19",
+      "title": "Authentication, access, and permissions",
+      "publisher": "Anaplan",
+      "url": "https://help.anaplan.com/authentication-access-and-permissions-62989779-a911-415b-a3b7-6a9241eeab39",
+      "accessed": "2026-09-10",
+      "status": "opened",
+      "claim_supported": "Token, workspace, model, action and object permissions.",
+      "access_notes": "Page last modified 2026-09-09; no tenant access."
+    },
+    {
+      "id": "S20",
+      "title": "Pricing & Packaging",
+      "publisher": "FloQast",
+      "url": "https://www.floqast.com/pricing",
+      "accessed": "2026-09-10",
+      "status": "opened",
+      "claim_supported": "Close/reporting package scope; customized pricing without per-user fees.",
+      "access_notes": "Sales contact required for numerical quote; no contact made."
+    },
+    {
+      "id": "S21",
+      "title": "Authentication",
+      "publisher": "FloQast",
+      "url": "https://developer.floqast.app/guides/authentication",
+      "accessed": "2026-09-10",
+      "status": "opened",
+      "claim_supported": "Manager/Admin API-key creation and extra service enablement.",
+      "access_notes": "Core services listed; extra services require vendor contact."
+    },
+    {
+      "id": "S22",
+      "title": "Setting Up Reconciliations",
+      "publisher": "FloQast",
+      "url": "https://developer.floqast.app/guides/setting-up-reconciliations",
+      "accessed": "2026-09-10",
+      "status": "opened",
+      "claim_supported": "Entity/account/period mapping, threshold example, sequence diagrams and refresh guidance.",
+      "access_notes": "Vendor configuration needed for in-app testing; walkthrough not executed."
+    },
+    {
+      "id": "S23",
+      "title": "Open API Platform developer portal",
+      "publisher": "BlackLine",
+      "url": "https://developer.blackline.com/",
+      "accessed": "2026-09-10",
+      "status": "empty_body",
+      "claim_supported": "Potential API route only.",
+      "access_notes": "Direct fetch produced no readable body; schemas, entitlement and limits unverified."
+    },
+    {
+      "id": "S24",
+      "title": "Corporate Spend sample for Power BI: Take a tour",
+      "publisher": "Microsoft Learn / obviEnce",
+      "url": "https://learn.microsoft.com/en-us/power-bi/create-reports/sample-corporate-spend",
+      "accessed": "2026-09-10",
+      "status": "opened",
+      "claim_supported": "Completed variance-analysis report, PBIX link and exploration walkthrough.",
+      "access_notes": "Docs read; sample not downloaded or run; data described as real anonymized, not universal benchmark."
+    },
+    {
+      "id": "S25",
+      "title": "Financial period close workspace",
+      "publisher": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/dynamics365/finance/general-ledger/financial-period-close-workspace",
+      "accessed": "2026-09-10",
+      "status": "opened",
+      "claim_supported": "Working calendars, task templates, dependencies and historical timestamps.",
+      "access_notes": "Article readable despite authorization banner; workflow documented rather than executed."
+    },
+    {
+      "id": "S26",
+      "title": "OAuth 2.0 overview",
+      "publisher": "Xero Developer",
+      "url": "https://developer.xero.com/documentation/guides/oauth2/overview",
+      "accessed": "2026-09-10",
+      "status": "javascript_shell",
+      "claim_supported": "OAuth documentation route.",
+      "access_notes": "Direct open only said JavaScript enabled; detailed auth flow/scopes remain unverified here."
+    }
+  ]
+}

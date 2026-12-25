@@ -1,0 +1,339 @@
+{
+  "sources": [
+    {
+      "id": "v2-b-pico-series",
+      "title": "Pico microcontroller boards",
+      "publisher": "Raspberry Pi",
+      "url": "https://www.raspberrypi.com/documentation/microcontrollers/pico-series.html",
+      "checked_on": "2026-09-08",
+      "license_note": "Primary reference checked for factual grounding. No redistribution or training licence is asserted; review source terms and any bundled code/assets separately.",
+      "sections_of_interest": [
+        "Pico and Pico 2 variants",
+        "Key features",
+        "Board layouts",
+        "Wireless models"
+      ]
+    },
+    {
+      "id": "v2-b-micropython",
+      "title": "MicroPython on Raspberry Pi Pico",
+      "publisher": "Raspberry Pi",
+      "url": "https://www.raspberrypi.com/documentation/microcontrollers/micropython.html",
+      "checked_on": "2026-09-08",
+      "license_note": "Primary reference checked for factual grounding. No redistribution or training licence is asserted; review source terms and any bundled code/assets separately.",
+      "sections_of_interest": [
+        "What is MicroPython?",
+        "Drag-and-drop MicroPython",
+        "MicroPython blink"
+      ]
+    },
+    {
+      "id": "v2-b-rp2-quickref",
+      "title": "Quick reference for the RP2",
+      "publisher": "MicroPython",
+      "url": "https://docs.micropython.org/en/latest/rp2/quickref.html",
+      "checked_on": "2026-09-08",
+      "license_note": "Primary reference checked for factual grounding. No redistribution or training licence is asserted; review source terms and any bundled code/assets separately.",
+      "sections_of_interest": [
+        "Pins and GPIO",
+        "PWM",
+        "ADC",
+        "Hardware I2C bus",
+        "Networking"
+      ]
+    },
+    {
+      "id": "v2-b-framebuf",
+      "title": "framebuf — frame buffer manipulation",
+      "publisher": "MicroPython",
+      "url": "https://www.micropython.org/resources/docs/en/latest/library/framebuf.html",
+      "checked_on": "2026-09-08",
+      "license_note": "Primary reference checked for factual grounding. No redistribution or training licence is asserted; review source terms and any bundled code/assets separately.",
+      "sections_of_interest": [
+        "FrameBuffer constructor",
+        "RGB565",
+        "Monochrome formats"
+      ]
+    },
+    {
+      "id": "v2-b-c-sdk",
+      "title": "The C/C++ SDK",
+      "publisher": "Raspberry Pi",
+      "url": "https://www.raspberrypi.com/documentation/microcontrollers/c_sdk.html",
+      "checked_on": "2026-09-08",
+      "license_note": "Primary reference checked for factual grounding. No redistribution or training licence is asserted; review source terms and any bundled code/assets separately.",
+      "sections_of_interest": [
+        "SDK setup",
+        "Board selection",
+        "Your first binaries",
+        "Quick-start your own project"
+      ]
+    },
+    {
+      "id": "v2-b-examples",
+      "title": "pico-examples README",
+      "publisher": "Raspberry Pi",
+      "url": "https://github.com/raspberrypi/pico-examples/blob/master/README.md",
+      "checked_on": "2026-09-08",
+      "license_note": "Primary reference checked for factual grounding. No redistribution or training licence is asserted; review source terms and any bundled code/assets separately.",
+      "sections_of_interest": [
+        "Building the examples",
+        "Board and platform selection",
+        "blink",
+        "adc",
+        "pwm",
+        "i2c",
+        "pio"
+      ]
+    },
+    {
+      "id": "v2-b-projects",
+      "title": "Raspberry Pi Pico projects",
+      "publisher": "Raspberry Pi",
+      "url": "https://www.raspberrypi.com/news/raspberry-pi-pico-projects/",
+      "checked_on": "2026-09-08",
+      "license_note": "Primary reference checked for factual grounding. No redistribution or training licence is asserted; review source terms and any bundled code/assets separately.",
+      "sections_of_interest": [
+        "Simple weather dashboard",
+        "IoT sensor",
+        "Robots and drones",
+        "Stair lights"
+      ]
+    },
+    {
+      "id": "v2-b-weather",
+      "title": "Pico Weather Dashboard",
+      "publisher": "Pete Cornish / outofcoffee",
+      "url": "https://github.com/outofcoffee/pico-weather",
+      "checked_on": "2026-09-08",
+      "license_note": "Primary reference checked for factual grounding. No redistribution or training licence is asserted; review source terms and any bundled code/assets separately.",
+      "sections_of_interest": [
+        "Hardware",
+        "Dependencies",
+        "Setup",
+        "Deploy and run"
+      ],
+      "retrieval_url": "https://raw.githubusercontent.com/outofcoffee/pico-weather/refs/heads/main/README.md"
+    },
+    {
+      "id": "v2-b-soil",
+      "title": "Adafruit STEMMA Soil Sensor — I2C Capacitive Moisture Sensor",
+      "publisher": "Adafruit",
+      "url": "https://learn.adafruit.com/adafruit-stemma-soil-sensor-i2c-capacitive-moisture-sensor?view=all",
+      "checked_on": "2026-09-08",
+      "license_note": "Primary reference checked for factual grounding. No redistribution or training licence is asserted; review source terms and any bundled code/assets separately.",
+      "sections_of_interest": [
+        "Overview",
+        "Pinouts",
+        "Python and CircuitPython",
+        "FAQ"
+      ]
+    },
+    {
+      "id": "v2-b-mosfet",
+      "title": "Adafruit MOSFET Driver",
+      "publisher": "Adafruit",
+      "url": "https://learn.adafruit.com/adafruit-mosfet-driver?view=all",
+      "checked_on": "2026-09-08",
+      "license_note": "Primary reference checked for factual grounding. No redistribution or training licence is asserted; review source terms and any bundled code/assets separately.",
+      "sections_of_interest": [
+        "Overview",
+        "Pinouts",
+        "CircuitPython and Python",
+        "Separate motor power"
+      ]
+    },
+    {
+      "id": "v2-b-sprinkler",
+      "title": "Sprinkler Controller",
+      "publisher": "ESPHome maintainers",
+      "url": "https://esphome.io/components/sprinkler/",
+      "checked_on": "2026-09-08",
+      "license_note": "Primary reference checked for factual grounding. No redistribution or training licence is asserted; review source terms and any bundled code/assets separately.",
+      "sections_of_interest": [
+        "Controller actions",
+        "Pump and distribution valve coordination",
+        "GPIO switches and control",
+        "Single valve examples"
+      ]
+    },
+    {
+      "id": "v2-b-neopixel-power",
+      "title": "Powering NeoPixels",
+      "publisher": "Adafruit",
+      "url": "https://learn.adafruit.com/adafruit-neopixel-uberguide/powering-neopixels",
+      "checked_on": "2026-09-08",
+      "license_note": "Primary reference checked for factual grounding. No redistribution or training licence is asserted; review source terms and any bundled code/assets separately.",
+      "sections_of_interest": [
+        "Estimating power requirements",
+        "Driving 5V NeoPixels from 3.3V microcontrollers",
+        "Distributing power"
+      ]
+    },
+    {
+      "id": "v2-b-pir",
+      "title": "PIR Motion Sensor",
+      "publisher": "Adafruit",
+      "url": "https://learn.adafruit.com/pir-passive-infrared-proximity-motion-sensor/overview",
+      "checked_on": "2026-09-08",
+      "license_note": "Primary reference checked for factual grounding. No redistribution or training licence is asserted; review source terms and any bundled code/assets separately.",
+      "sections_of_interest": [
+        "Overview",
+        "Output signal",
+        "Example sensor specifications"
+      ]
+    },
+    {
+      "id": "v2-b-picosmars",
+      "title": "PicoSMARS robot",
+      "publisher": "Kevin McAleer / SMARS Fan",
+      "url": "https://www.smarsfan.com/bots/pico/picosmars",
+      "checked_on": "2026-09-08",
+      "license_note": "Primary reference checked for factual grounding. No redistribution or training licence is asserted; review source terms and any bundled code/assets separately.",
+      "sections_of_interest": [
+        "Build and programming resources",
+        "Hardware"
+      ]
+    },
+    {
+      "id": "v2-b-pico2-firmware",
+      "title": "MicroPython download for Pico 2",
+      "publisher": "MicroPython",
+      "url": "https://micropython.org/download/RPI_PICO2/",
+      "checked_on": "2026-09-08",
+      "license_note": "Primary reference checked for factual grounding. No redistribution or training licence is asserted; review source terms and any bundled code/assets separately.",
+      "sections_of_interest": [
+        "Firmware",
+        "Installation instructions"
+      ]
+    },
+    {
+      "id": "v2-b-weather-config",
+      "title": "Pico Weather configuration example",
+      "publisher": "Pete Cornish / outofcoffee",
+      "url": "https://github.com/outofcoffee/pico-weather/blob/main/config.txt.example",
+      "sections_of_interest": [
+        "Wi-Fi",
+        "Location and API key",
+        "Refresh and cache",
+        "Display selection"
+      ],
+      "checked_on": "2026-09-08",
+      "license_note": "Primary reference for factual grounding; redistribution and training permission not asserted.",
+      "retrieval_url": "https://raw.githubusercontent.com/outofcoffee/pico-weather/refs/heads/main/config.txt.example"
+    },
+    {
+      "id": "v2-b-weather-code",
+      "title": "Pico Weather API implementation",
+      "publisher": "Pete Cornish / outofcoffee",
+      "url": "https://github.com/outofcoffee/pico-weather/blob/main/weather.py",
+      "sections_of_interest": [
+        "fetch_weather",
+        "OpenWeather One Call 3.0 endpoint"
+      ],
+      "checked_on": "2026-09-08",
+      "license_note": "Primary reference for factual grounding; redistribution and training permission not asserted."
+    },
+    {
+      "id": "v2-b-circuitpython-pico2",
+      "title": "CircuitPython for Pico 2",
+      "publisher": "Adafruit / CircuitPython",
+      "url": "https://circuitpython.org/board/raspberry_pi_pico2/",
+      "sections_of_interest": [
+        "Board-specific download",
+        "Included modules"
+      ],
+      "checked_on": "2026-09-08",
+      "license_note": "Primary reference for factual grounding; redistribution and training permission not asserted."
+    },
+    {
+      "id": "v2-b-circuitpython-install",
+      "title": "Installing CircuitPython",
+      "publisher": "Adafruit",
+      "url": "https://learn.adafruit.com/welcome-to-circuitpython/installing-circuitpython",
+      "sections_of_interest": [
+        "Firmware installation",
+        "CIRCUITPY"
+      ],
+      "checked_on": "2026-09-08",
+      "license_note": "Primary reference for factual grounding; redistribution and training permission not asserted."
+    },
+    {
+      "id": "v2-b-start",
+      "title": "Getting started with Raspberry Pi",
+      "publisher": "Raspberry Pi",
+      "url": "https://www.raspberrypi.com/documentation/computers/getting-started.html",
+      "sections_of_interest": [
+        "Device series",
+        "Hardware prerequisites"
+      ],
+      "checked_on": "2026-09-08",
+      "license_note": "Primary reference for factual grounding; redistribution and training permission not asserted."
+    },
+    {
+      "id": "v2-b-soil-pinouts",
+      "title": "STEMMA Soil Sensor pinouts",
+      "publisher": "Adafruit",
+      "url": "https://learn.adafruit.com/adafruit-stemma-soil-sensor-i2c-capacitive-moisture-sensor/pinouts",
+      "sections_of_interest": [
+        "VIN and I2C pullups",
+        "JST PH cable",
+        "Default address"
+      ],
+      "checked_on": "2026-09-08",
+      "license_note": "Manufacturer documentation for factual grounding. Example snippets mark MIT where shown; no licence for the complete guide or training is inferred."
+    },
+    {
+      "id": "v2-b-soil-python",
+      "title": "STEMMA Soil Sensor Python and CircuitPython test",
+      "publisher": "Adafruit",
+      "url": "https://learn.adafruit.com/adafruit-stemma-soil-sensor-i2c-capacitive-moisture-sensor/python-circuitpython-test",
+      "sections_of_interest": [
+        "CircuitPython wiring",
+        "Library installation",
+        "Example",
+        "Soil-dependent readings"
+      ],
+      "checked_on": "2026-09-08",
+      "license_note": "Manufacturer documentation for factual grounding. Example snippets mark MIT where shown; no licence for the complete guide or training is inferred."
+    },
+    {
+      "id": "v2-b-soil-faq",
+      "title": "STEMMA Soil Sensor FAQ",
+      "publisher": "Adafruit",
+      "url": "https://learn.adafruit.com/adafruit-stemma-soil-sensor-i2c-capacitive-moisture-sensor/faq",
+      "sections_of_interest": [
+        "Volumetric water-content limitation",
+        "Seesaw registers"
+      ],
+      "checked_on": "2026-09-08",
+      "license_note": "Manufacturer documentation for factual grounding. Example snippets mark MIT where shown; no licence for the complete guide or training is inferred."
+    },
+    {
+      "id": "v2-b-mosfet-pinouts",
+      "title": "MOSFET Driver pinouts",
+      "publisher": "Adafruit",
+      "url": "https://learn.adafruit.com/adafruit-mosfet-driver/pinouts",
+      "sections_of_interest": [
+        "Load voltage",
+        "Logic input",
+        "Common ground",
+        "Output current and connectors"
+      ],
+      "checked_on": "2026-09-08",
+      "license_note": "Manufacturer documentation for factual grounding. Example snippets mark MIT where shown; no licence for the complete guide or training is inferred."
+    },
+    {
+      "id": "v2-b-mosfet-python",
+      "title": "MOSFET Driver CircuitPython and Python",
+      "publisher": "Adafruit",
+      "url": "https://learn.adafruit.com/adafruit-mosfet-driver/circuitpython-python",
+      "sections_of_interest": [
+        "Microcontroller wiring",
+        "CircuitPython digital output example"
+      ],
+      "checked_on": "2026-09-08",
+      "license_note": "Manufacturer documentation for factual grounding. Example snippets mark MIT where shown; no licence for the complete guide or training is inferred."
+    }
+  ]
+}

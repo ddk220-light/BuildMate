@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "status": "draft_assumptions",
+  "researchBasis": [
+    {
+      "title": "NN/g: 3 Persona Types",
+      "url": "https://www.nngroup.com/articles/persona-types/"
+    },
+    {
+      "title": "GOV.UK: Learning about users and their needs",
+      "url": "https://www.gov.uk/service-manual/user-research/start-by-learning-user-needs"
+    },
+    {
+      "title": "NN/g: Personas vs. Jobs-to-Be-Done",
+      "url": "https://www.nngroup.com/articles/personas-jobs-be-done/"
+    }
+  ],
+  "personas": [
+    {
+      "id": "hobbyist",
+      "data": {
+        "icon": "🌱",
+        "name": "Robin",
+        "role": "Practical hobbyist",
+        "background": "Comfortable with computers, simple scripts, and following wiring diagrams. Has some electronics experience, but builds to support other interests: healthier plants, a more comfortable home, or something playful to share.",
+        "interests": [
+          "Plant care",
+          "Home projects",
+          "Playful objects"
+        ],
+        "goal": "Pick a manageable starting board for a useful weekend project, with a clear sense of what could come next.",
+        "constraints": "Limited weekend time; prefers familiar tools and manageable setup. Will spend more only when the extra capability has a believable use.",
+        "interactionStyle": "Starts with the desired result rather than specifications. May skip an unfamiliar clarifying question. Compares three options through concrete project examples, then adds context if the choices feel too ambitious.",
+        "keepEngaged": "Plain explanations of effort, limitations, and future projects build confidence. Unexplained specifications, constant upselling, or turning a simple idea into a shopping list lose attention.",
+        "exampleQuestion": "I want to keep my balcony plants watered while I'm away. What kind of board should I start with?"
+      },
+      "createdAt": "2026-09-08T23:15:42.454Z",
+      "updatedAt": "2026-09-08T23:15:42.454Z",
+      "updatedBy": {
+        "name": "BuildMate draft",
+        "identity": "agent"
+      }
+    },
+    {
+      "id": "student",
+      "data": {
+        "icon": "🎓",
+        "name": "Alex",
+        "role": "Student learner",
+        "background": "New to electronics and learning through classes, tutorials, and small experiments. Can follow instructions but does not yet know which hardware differences matter. Wants an early success that makes the next experiment less intimidating.",
+        "interests": [
+          "Hands-on learning",
+          "Creative experiments",
+          "Class projects"
+        ],
+        "goal": "Choose an affordable board that supports a first project and helps build transferable skills.",
+        "constraints": "A firm budget and limited equipment. Unfamiliar terminology makes it hard to tell essential capabilities from optional extras.",
+        "interactionStyle": "Asks a broad beginner question, sometimes borrowing words from a tutorial. Answers one simple question if possible, or skips it. Compares cost and learning value, then explains what still feels confusing.",
+        "keepEngaged": "Brief definitions, achievable examples, and honest explanations of the cheapest option's limits encourage exploration. Jargon, condescension, or ignoring the stated budget undermine trust.",
+        "exampleQuestion": "I'm new to electronics and want to make an LED blink, then try sensors. Which board makes sense on a small budget?"
+      },
+      "createdAt": "2026-09-08T23:15:42.454Z",
+      "updatedAt": "2026-09-08T23:15:42.454Z",
+      "updatedBy": {
+        "name": "BuildMate draft",
+        "identity": "agent"
+      }
+    },
+    {
+      "id": "experienced-builder",
+      "data": {
+        "icon": "🛠️",
+        "name": "Morgan",
+        "role": "Experienced builder",
+        "background": "A technical professional with several completed personal and work projects. Comfortable reading documentation, coding, and integrating hardware. Usually knows the broad architecture, but a new workload or environment creates a decision worth checking.",
+        "interests": [
+          "Home automation",
+          "Outdoor projects",
+          "Useful prototypes"
+        ],
+        "goal": "Quickly compare credible boards for the next project and understand which constraint makes each one a good or poor fit.",
+        "constraints": "Specific software, connectivity, power, or performance requirements. Values time and reliability, but still wants evidence before paying for extra capacity.",
+        "interactionStyle": "Often arrives with requirements and candidates already in mind. Skips clarification when the request is complete. Scans three options, checks decisive specifications, and supplies a tighter constraint when the comparison misses something.",
+        "keepEngaged": "Traceable specifications, explicit assumptions, and concise trade-offs earn trust. Unsupported performance claims, repeating beginner explanations, or quietly relaxing requirements cause frustration.",
+        "exampleQuestion": "I'm replacing a home sensor gateway. I need Ethernet, Linux, and room for another service. Which three boards are worth comparing?"
+      },
+      "createdAt": "2026-09-08T23:15:42.454Z",
+      "updatedAt": "2026-09-08T23:15:42.454Z",
+      "updatedBy": {
+        "name": "BuildMate draft",
+        "identity": "agent"
+      }
+    }
+  ]
+}

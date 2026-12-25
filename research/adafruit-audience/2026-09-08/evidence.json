@@ -1,0 +1,300 @@
+{
+  "title": "Adafruit audience evidence for BuildMate's Pi/Pico chooser",
+  "researchedOn": "2026-09-08",
+  "scope": "One Pi or Pico choice from Adafruit; user confirmed this priority during research.",
+  "method": "Purposeful desk research of retailer guidance, manufacturer documentation, public customer discussions and UX methods. Search-indexed excerpts are labeled. No customer analytics, representative survey, interviews or purchase verification.",
+  "status": "research_informed_hypotheses",
+  "sources": [
+    {
+      "id": "E01",
+      "title": "Adafruit — About Us",
+      "url": "https://www.adafruit.com/about",
+      "date": "Undated; accessed 2026-09-08",
+      "type": "retailer_positioning",
+      "access": "page_text",
+      "observation": "Adafruit describes its purpose around learning electronics and serving makers across ages and skill levels.",
+      "supports": [
+        "all"
+      ],
+      "limit": "Positioning establishes intended audience, not the share or behavior of purchasers."
+    },
+    {
+      "id": "E02",
+      "title": "Adafruit — Resources for Educators",
+      "url": "https://www.adafruit.com/educators",
+      "date": "Undated; accessed 2026-09-08",
+      "type": "retailer_offering",
+      "access": "page_text",
+      "observation": "Dedicated educator offers, curriculum resources, classroom packs and board-selection support show an explicit teaching and workshop buying context.",
+      "supports": [
+        "secondary_educator_journey"
+      ],
+      "limit": "Some examples are older. This does not establish education revenue share or make an educator interchangeable with a student."
+    },
+    {
+      "id": "E03",
+      "title": "Which CircuitPython Board Is Right for You?",
+      "url": "https://learn.adafruit.com/choose-your-circuitpython-board/overview",
+      "date": "Published 2020-11-18; guide last edited 2024-04-23",
+      "type": "retailer_guidance",
+      "access": "page_text",
+      "observation": "Adafruit directly addresses difficulty choosing among boards with overlapping features, organizing comparisons around capabilities and reasons to choose each.",
+      "supports": [
+        "all",
+        "J1",
+        "J3"
+      ],
+      "limit": "Evidence that the retailer addresses this decision; not measured frequency or proof that exactly three options performs best."
+    },
+    {
+      "id": "E04",
+      "title": "Getting Started with Raspberry Pi Pico and CircuitPython",
+      "url": "https://learn.adafruit.com/getting-started-with-raspberry-pi-pico-circuitpython?view=all",
+      "date": "Published 2021-01-21; guide last edited 2025-03-04",
+      "type": "retailer_guidance",
+      "access": "search_indexed_text",
+      "observation": "A beginner-oriented Pico path includes language choice, editor setup and initial electronics experiments. It explicitly discusses differences between MicroPython and CircuitPython.",
+      "supports": [
+        "student",
+        "J2",
+        "J3"
+      ],
+      "limit": "An offered learning path is not learner purchase data. Historical install details must be rechecked before use as current technical advice."
+    },
+    {
+      "id": "E05",
+      "title": "Quick Start: Pico W / 2W with WipperSnapper",
+      "url": "https://learn.adafruit.com/quick-start-the-pico-w-with-wippersnapper",
+      "date": "Published 2023-01-04; guide last edited 2025-06-12",
+      "type": "retailer_guidance",
+      "access": "page_text",
+      "observation": "The guide offers Wi-Fi projects without coding, including buttons, LEDs and temperature measurements, using Adafruit IO.",
+      "supports": [
+        "hobbyist",
+        "student",
+        "J1",
+        "J2"
+      ],
+      "limit": "Supports a low-code preference as a plausible need; not all shoppers prefer it. Cloud dependence must be made explicit."
+    },
+    {
+      "id": "E06",
+      "title": "Pi Hole Ad Blocker with Pi Zero W",
+      "url": "https://learn.adafruit.com/pi-hole-ad-blocker-with-pi-zero-w",
+      "date": "Published 2017-08-15; overview last edited 2026-02-04",
+      "type": "retailer_guidance",
+      "access": "search_indexed_text",
+      "observation": "An application-led Pi project exists, but its current overview warns of reports that the guide does not work with Pi-hole 6 and later and gives no update ETA.",
+      "supports": [
+        "experienced-builder",
+        "J3",
+        "J4"
+      ],
+      "limit": "Use to identify the version-compatibility decision, not as current installation instructions or a universal board-sizing recommendation."
+    },
+    {
+      "id": "E07",
+      "title": "Raspberry Pi — Pico microcontroller boards",
+      "url": "https://www.raspberrypi.com/documentation/microcontrollers/pico-series.html",
+      "date": "Current documentation accessed 2026-09-08",
+      "type": "manufacturer_documentation",
+      "access": "page_text",
+      "observation": "Pico boards run microcontroller programs rather than Linux. Documented variants differ in generation, wireless support and presoldered headers.",
+      "supports": [
+        "all",
+        "J1",
+        "J2",
+        "J3"
+      ],
+      "limit": "Technical reference for meaningful comparisons, not evidence of audience size. A Pico runs embedded applications; saying it cannot run applications is inaccurate."
+    },
+    {
+      "id": "E08",
+      "title": "First project — temp and sunlight pump controller",
+      "url": "https://forums.adafruit.com/viewtopic.php?t=224398",
+      "date": "2026-07-05 to 2026-07-06",
+      "type": "customer_discussion",
+      "access": "search_indexed_text",
+      "observation": "A self-described newcomer asks for a low-cost Raspberry device for an outdoor sensing/control idea, including weather resistance. The discussion brings microcontroller alternatives into the decision.",
+      "supports": [
+        "hobbyist",
+        "J1"
+      ],
+      "limit": "One self-selected post; buyer status is not independently verified. Electrical/pump advice in replies is not adopted as validated guidance."
+    },
+    {
+      "id": "E09",
+      "title": "Art project with a round display",
+      "url": "https://forums.adafruit.com/viewtopic.php?t=221855",
+      "date": "2025-12-30 to 2026-01-05",
+      "type": "customer_discussion",
+      "access": "search_indexed_text; direct page returned 403",
+      "observation": "A person who can follow instructions but does not code reports buying a Pi 5 and a round display, then seeks help because the combination is difficult. Support points to a different board, and the person reports ordering it.",
+      "supports": [
+        "hobbyist",
+        "J1",
+        "J3",
+        "scope_gap"
+      ],
+      "limit": "One self-reported purchase journey. The eventual choice is outside the Pi/Pico catalog, illustrating a scope limit rather than authorizing catalog expansion."
+    },
+    {
+      "id": "E10",
+      "title": "Project Planning: Raspberry Pi, PWM, Adafruit Eyes",
+      "url": "https://forums.adafruit.com/viewtopic.php?t=210552",
+      "date": "2024-05-05 to 2024-05-25",
+      "type": "customer_discussion",
+      "access": "search_indexed_text",
+      "observation": "A software developer and 3D-printing enthusiast with existing Pi boards describes limited electronics experience and compares architecture, displays, control requirements and power for a cosplay project.",
+      "supports": [
+        "experienced-builder",
+        "hobbyist",
+        "J3",
+        "J5"
+      ],
+      "limit": "One detailed example demonstrates uneven skill across domains. Technical statements in the discussion require separate manufacturer/project verification."
+    },
+    {
+      "id": "E11",
+      "title": "Help with MPL3115A2 and Raspberry Pi Pico",
+      "url": "https://forums.adafruit.com/viewtopic.php?t=184555",
+      "date": "2021-10-26",
+      "type": "customer_discussion",
+      "access": "search_indexed_text",
+      "observation": "A first-time microcontroller user attempts a Pico sensor project with CircuitPython and needs help getting the example working.",
+      "supports": [
+        "student",
+        "J2",
+        "J3"
+      ],
+      "limit": "Older, post-purchase support example. It informs first-success friction, not current software instructions or conversion frequency."
+    },
+    {
+      "id": "E12",
+      "title": "SOLVED: Raspberry Pico relay motor plant watering",
+      "url": "https://forums.adafruit.com/viewtopic.php?t=179718",
+      "date": "2021-06-11 resolution",
+      "type": "customer_discussion",
+      "access": "search_indexed_text",
+      "observation": "A plant-watering builder reports that a Pico program worked while connected to a computer but did not initially run on separate power; the reported cause was how the program was saved.",
+      "supports": [
+        "hobbyist",
+        "student",
+        "J1",
+        "J2"
+      ],
+      "limit": "Older single-user account. Used for the need to understand standalone operation, not as current wiring or safety guidance."
+    },
+    {
+      "id": "E13",
+      "title": "PI-hole Mini PiTFT issue",
+      "url": "https://forums.adafruit.com/viewtopic.php?t=160540",
+      "date": "2020-01-04",
+      "type": "customer_discussion",
+      "access": "search_indexed_text",
+      "observation": "A shopper reports purchasing a Pi-hole/display product and finding that the linked project instructions describe a different display. They compare another Pi setup while troubleshooting.",
+      "supports": [
+        "experienced-builder",
+        "J3",
+        "J4"
+      ],
+      "limit": "Older single purchase account; supports a tutorial/product mismatch journey, not the current state of that product."
+    },
+    {
+      "id": "E14",
+      "title": "Using 2.4g IoT devices at trade show",
+      "url": "https://forums.adafruit.com/viewtopic.php?t=219347",
+      "date": "2025-07-22",
+      "type": "customer_discussion",
+      "access": "search_indexed_text",
+      "observation": "A builder reports taking a Pico W-controlled product to a crowded event and seeks help about communication reliability, comparing behavior with Pi computers.",
+      "supports": [
+        "experienced-builder",
+        "J5"
+      ],
+      "limit": "One deployment anecdote. Does not establish that any board or radio is generally more reliable."
+    },
+    {
+      "id": "E15",
+      "title": "LCD Display for an art project",
+      "url": "https://forums.adafruit.com/viewtopic.php?p=770203",
+      "date": "2019-09-08",
+      "type": "customer_discussion",
+      "access": "search_indexed_text",
+      "observation": "A high-school animation teacher considers Pi-based student displays and weighs image quality, batteries, unfamiliar terminology and a multi-unit budget.",
+      "supports": [
+        "secondary_educator_journey"
+      ],
+      "limit": "Older, individual educator example. Classroom procurement adds needs beyond a single board choice."
+    },
+    {
+      "id": "E16",
+      "title": "Help with dimmable LED strip project",
+      "url": "https://forums.adafruit.com/viewtopic.php?t=222870",
+      "date": "2026-03-04 to 2026-03-06",
+      "type": "customer_discussion",
+      "access": "search_indexed_text",
+      "observation": "A software-oriented builder helping with art is confident about code but unsure about power, wants to reuse parts and later discovers a desired sensor is unavailable.",
+      "supports": [
+        "experienced-builder",
+        "hobbyist",
+        "J3",
+        "J5"
+      ],
+      "limit": "This project uses a Feather outside the current catalog. It informs behavior and uneven expertise, not Pi/Pico demand."
+    },
+    {
+      "id": "E17",
+      "title": "Jameco's Great American Electronics Hobbyist Survey",
+      "url": "https://blog.adafruit.com/2015/08/13/jamecos-great-american-electronics-hobbyist-survey/",
+      "date": "2015-08-13",
+      "type": "excluded_market_proxy",
+      "access": "search_indexed_text",
+      "observation": "Adafruit's write-up explicitly says the Jameco results do not represent all hobbyist communities such as Adafruit.",
+      "supports": [
+        "method_limit"
+      ],
+      "limit": "Excluded from persona demographics and segment sizing: another retailer, older research and a selected hobbyist sample."
+    },
+    {
+      "id": "E18",
+      "title": "NN/g — Personas vs. Jobs-to-Be-Done",
+      "url": "https://www.nngroup.com/articles/personas-jobs-be-done/",
+      "date": "Accessed 2026-09-08",
+      "type": "ux_method",
+      "access": "page_text",
+      "observation": "Personas benefit from context and behavior; a person may have several jobs and journeys. Demographics alone do not explain interface needs.",
+      "supports": [
+        "method"
+      ],
+      "limit": "Method guidance, not evidence about Adafruit customers."
+    },
+    {
+      "id": "E19",
+      "title": "GOV.UK — Learning about users and their needs",
+      "url": "https://www.gov.uk/service-manual/user-research/start-by-learning-user-needs",
+      "date": "Accessed 2026-09-08",
+      "type": "ux_method",
+      "access": "page_text",
+      "observation": "Discovery examines likely users, their goals, current approaches and frustrations, followed by testing with likely users.",
+      "supports": [
+        "method",
+        "validation_next"
+      ],
+      "limit": "Method guidance; no user interviews or observations were conducted for this spike."
+    },
+    {
+      "id": "E20",
+      "title": "Adafruit — Open for Business, Open for the Future",
+      "url": "https://blog.adafruit.com/2026/06/15/open-for-business-open-for-the-future/",
+      "date": "2026-06-15",
+      "type": "retailer_positioning",
+      "access": "search_indexed_text",
+      "observation": "Adafruit's founders explicitly describe serving beginners through professional engineers.",
+      "supports": [
+        "all"
+      ],
+      "limit": "Current positioning supports breadth of intended audience, not a ranked breakdown of actual customers."
+    }
+  ]
+}

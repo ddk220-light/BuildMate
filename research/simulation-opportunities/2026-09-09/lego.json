@@ -1,0 +1,524 @@
+{
+  "domain": "lego",
+  "summary": "Ten source-backed buying and allocation hypotheses for LEGO/building-toy/STEM programs. Prioritize shared-parts workshop scheduling, classroom kit allocation and legacy robotics fleet transition. All scores are analyst judgments; no buyer demand, learning gains, mechanical performance or savings were measured. Local language model proposes typed editable patches; validated scenario, engine version and dated source snapshot drive deterministic diagrams, kinematics and accounting. Research only, U.S.-first, accessed 2026-09-09.",
+  "sources": [
+    {
+      "id": "S01",
+      "title": "Computer Science & AI Classroom Bundle 3–5, 5010028",
+      "publisher": "LEGO Education",
+      "url": "https://education.lego.com/en-us/products/lego-education-computer-science-and-ai-bundle/5010028/",
+      "published_or_updated": "Not stated",
+      "accessed": "2026-09-09",
+      "claim_supported": "Current classroom bundle specifies six kits for 24 students and includes two multi-chargers; individual kit hardware and teacher resources are described.",
+      "access_notes": "Opened public U.S. product page. Snapshot supports quantities, not learning-effectiveness claims. Product-page access does not grant redistribution of lesson media or a catalog feed."
+    },
+    {
+      "id": "S02",
+      "title": "SPIKE Portfolio Retirement — What Users Need to Know",
+      "publisher": "LEGO Education",
+      "url": "https://education.lego.com/en-us/spike-update-2026/",
+      "published_or_updated": "Not stated",
+      "accessed": "2026-09-09",
+      "claim_supported": "SPIKE company sales ended June 30, 2026; app support and curriculum availability continue through June 30, 2031. Retirement need not mean immediate replacement.",
+      "access_notes": "Opened official retirement notice and FAQ. Preserve dated rules and distinguish company sales, software support, resale availability and competition requirements. No automatic license to reproduce lessons."
+    },
+    {
+      "id": "S03",
+      "title": "Rebrickable API Documentation",
+      "publisher": "Rebrickable",
+      "url": "https://rebrickable.com/api/",
+      "published_or_updated": "Not stated",
+      "accessed": "2026-09-09",
+      "claim_supported": "Developer API requires an account-generated API key; documentation directs whole-catalog/high-volume users to Downloads.",
+      "access_notes": "Opened documentation, not an authenticated API. Bulk Downloads page failed in this research tool; commercial redistribution, caching, rate limits and image rights remain unverified. Public API documentation is not a blanket data license."
+    },
+    {
+      "id": "S04",
+      "title": "Import a LEGO set in the viewport",
+      "publisher": "BrickLink Studio Help Center",
+      "url": "https://studiohelp.bricklink.com/hc/en-us/articles/6153757706135-Import-a-LEGO-set-in-the-viewport",
+      "published_or_updated": "Not stated",
+      "accessed": "2026-09-09",
+      "claim_supported": "Studio already imports set inventories into a building palette and distinguishes regular, counterpart, alternate and extra inventory categories.",
+      "access_notes": "Opened public help article. This verifies competition and inventory complexity, not permission to extract or redistribute BrickLink catalog data."
+    },
+    {
+      "id": "S05",
+      "title": "LDraw.org Contributor Agreement",
+      "publisher": "LDraw.org",
+      "url": "https://www.ldraw.org/docs-main/licenses/ldraw-org-contributor-agreement.html",
+      "published_or_updated": "2024-06-06 revision",
+      "accessed": "2026-09-09",
+      "claim_supported": "Current contributor agreement offers CC BY 4.0 or CC0, while the page retains a legacy CC BY 2.0 agreement for authors who have not adopted the newer one.",
+      "access_notes": "Opened license document. Check each actual file's license and attribution; do not assume every historical asset has the same license or that trademark rights are included."
+    },
+    {
+      "id": "S06",
+      "title": "Collision",
+      "publisher": "BrickLink Studio Help Center",
+      "url": "https://studiohelp.bricklink.com/hc/en-us/articles/5412820155927-Collision",
+      "published_or_updated": "Not stated",
+      "accessed": "2026-09-09",
+      "claim_supported": "Studio offers collision checking and explicitly says its guidance is not always accurate for real part connections.",
+      "access_notes": "Opened public help article. Useful fidelity boundary and direct competitor. Does not provide an electrical, structural or mechanical load validation engine."
+    },
+    {
+      "id": "S07",
+      "title": "Gear lesson",
+      "publisher": "LEGO Education",
+      "url": "https://education.lego.com/en-us/lessons/advancing-with-spm/gear/",
+      "published_or_updated": "Not stated",
+      "accessed": "2026-09-09",
+      "claim_supported": "Official lesson explains tooth-count ratios, direction changes, idlers and compound gear arrangements.",
+      "access_notes": "Opened legacy Simple & Powered Machines lesson. Public lesson availability is not evidence its referenced kit remains on sale. Use independently implemented equations and original diagrams; lesson/instruction redistribution rights are not established."
+    },
+    {
+      "id": "S08",
+      "title": "A compilation of LEGO Technic parts to support learning experiments on linkages",
+      "publisher": "Zoltán Kovács and Benedek Kovács / arXiv",
+      "url": "https://arxiv.org/abs/1712.00440",
+      "published_or_updated": "2017-12-12, version 2",
+      "accessed": "2026-09-09",
+      "claim_supported": "Authors describe building basic planar linkages and using GeoGebra to resolve exact motion questions.",
+      "access_notes": "Opened abstract and version history; not a claim that mechanical performance or educational gains were validated. Do not copy figures or instructions without checking their separate license."
+    },
+    {
+      "id": "S09",
+      "title": "robotics — Robotics and drive bases, v3.5.0",
+      "publisher": "Pybricks",
+      "url": "https://docs.pybricks.com/en/v3.5.0/robotics.html",
+      "published_or_updated": "Version 3.5.0; publication date not stated",
+      "accessed": "2026-09-09",
+      "claim_supported": "DriveBase takes wheel diameter and axle track; documentation warns wheel slip makes traveled distance and angle estimates.",
+      "access_notes": "Opened versioned primary API documentation. No firmware was installed or code reused. Device support, software licensing and calibration must be checked for any future integration."
+    },
+    {
+      "id": "S10",
+      "title": "BlueBrick start page",
+      "publisher": "BlueBrick / Alban Nanty",
+      "url": "https://bluebrick.lswproject.com/doc/doc_main.php?lang=en&page=Start_Page.htm",
+      "published_or_updated": "Documentation identifies version 1.9.2; date not stated",
+      "accessed": "2026-09-09",
+      "claim_supported": "BlueBrick is existing exhibition-layout software with layers, annotation and area assignments, distributed under GPLv3.",
+      "access_notes": "Opened official documentation and homepage. Program license is explicit; third-party parts/image packages require their own rights review. No code or asset reuse occurred."
+    },
+    {
+      "id": "S11",
+      "title": "Mosaic Maker 40179",
+      "publisher": "LEGO",
+      "url": "https://www.lego.com/en-us/product/mosaic-maker-40179",
+      "published_or_updated": "Not stated",
+      "accessed": "2026-09-09",
+      "claim_supported": "Mosaic Maker already converts uploaded photographs to digital building grids for a specified palette and baseplate.",
+      "access_notes": "Opened U.S. product page. Conflicting total-piece wording appears across sections, so no total kit-piece count is adopted. Images, branding and service access are not a reusable API license."
+    },
+    {
+      "id": "S12",
+      "title": "Fair Play",
+      "publisher": "LEGO",
+      "url": "https://www.lego.com/en-us/legal/notices-and-policies/fair-play",
+      "published_or_updated": "Not stated",
+      "accessed": "2026-09-09",
+      "claim_supported": "Policy addresses noncommercial fan references and asserts rights in instructions, publications and photographs; it is not blanket permission for a commercial product.",
+      "access_notes": "Opened rights-holder policy. Source for stated permissions and restrictions, not an independent legal opinion. Commercial catalog/media use needs an appropriate rights basis."
+    }
+  ],
+  "ideas": [
+    {
+      "id": "LEGO-01",
+      "title": "Classroom kit quantity and activity allocation",
+      "goal": "I need a kit purchase that can run these activities for these groups next term.",
+      "buyer": "Operational buyer: STEM coordinator or lead teacher at a school, private learning center or after-school provider. Trigger: new program, larger enrollment or a supplier quote.",
+      "payer": "School principal/district curriculum budget owner, or private center owner; education reseller embedding is a later distribution hypothesis.",
+      "inputs": [
+        "Class periods and group counts without student names",
+        "Teacher-confirmed activity requirements: kit family, hardware and duration",
+        "Owned kit count and missing-component exceptions",
+        "Current dated single-kit/bundle quotes and included accessories",
+        "Allowed students per group, sharing windows and setup/return duration"
+      ],
+      "engine": "Integer kit/bundle quantity arithmetic plus interval resource allocation. Each confirmed activity consumes named complete kits or hardware for a declared interval; compare permissible schedules and pack combinations using exact quotes. Coverage means satisfying supplied resource requirements, not curriculum or learning effectiveness.",
+      "visual": "Drag groups across a class timetable; kit tokens move between available, assigned and incomplete states. Changing group size or bundle quantity exposes the specific conflict and purchase delta.",
+      "decision_changed": "Whether extra kits, a different bundle or altered session timing actually resolves the activity resource shortage.",
+      "agent_role": "Turns a teacher's email, enrollment note and pasted activity outline into editable sessions, group sizes and component requirements; marks inferred lesson requirements for teacher confirmation.",
+      "uncertainty": "Teacher workload, learning quality and willingness to share are not predicted. Bundles, prices and required peripherals are dated inputs; kit quantity alone does not establish pedagogical suitability.",
+      "data_access": "Small customer can supply a timetable, kit tally and supplier quote. S01 supplies a current family example. Initial requirements entered and approved by teacher; no scraping or redistributing protected curriculum.",
+      "competition": "LEGO Education sells classroom bundles and provides teacher resources, so a simple student-count calculator is weak. Studio prepares inventories but does not by itself establish this multi-session procurement workflow. Spreadsheet and supplier consultation remain strong substitutes.",
+      "mvp": "One grades 3–5 kit family, one school, one week and three teacher-confirmed activities. Setup: tally complete kits, paste a timetable, approve requirements, enter two quotes; first workflow compares one additional bundle with staggered sessions.",
+      "validation": "Replay an actual teacher's planned week; manually count simultaneous kit demand and compare the two purchasing options with the current quote. Then ask the budget owner whether the conflict explanation changes the requisition.",
+      "source_ids": [
+        "S01",
+        "S04",
+        "S12"
+      ],
+      "scores": {
+        "decision_value": 5,
+        "fidelity": 5,
+        "data": 4,
+        "visual": 4,
+        "scope": 4,
+        "commercial": 3,
+        "trust": 5
+      },
+      "gate": "pass",
+      "gate_reason": "Resource arithmetic is defensible with customer-approved inputs and a small catalog; paid demand is still unvalidated.",
+      "confidence": "medium"
+    },
+    {
+      "id": "LEGO-02",
+      "title": "Shared-parts workshop scheduling and replenishment",
+      "goal": "Run these builds across workshop sessions without buying every project a separate kit.",
+      "buyer": "Operational buyer: camp instructor, makerspace coordinator or building-toy workshop manager. Trigger: publishing a new workshop schedule or accepting another group.",
+      "payer": "Workshop/camp owner, library program budget holder or club treasurer; direct operational B2B.",
+      "inputs": [
+        "Owned loose-part counts by exact part and permitted color",
+        "Operator-owned project BOMs pasted as lists",
+        "Session start/end and group counts",
+        "Which models remain assembled, go home or are dismantled",
+        "Observed teardown/sorting duration and actual replenishment quotes"
+      ],
+      "engine": "Time-indexed integer inventory conservation: available stock minus held project reservations plus confirmed returns. Reusable parts return only after declared teardown; take-home parts do not. Enumerate a few permissible session orders and purchased quantities, with deterministic tie-breaking.",
+      "visual": "Part-family lanes and a draggable session timeline show where the same gear or axle is reserved twice. Animate build, display, teardown and return; click a shortage to see reschedule versus buy options.",
+      "decision_changed": "Which loose parts to buy, whether another complete kit is needed, or whether changing session order supports the same booked groups.",
+      "agent_role": "Extracts BOMs and retention policies from informal project notes; connects 'keep the model until pickup' to explicit inventory reservations instead of silently assuming instant reuse.",
+      "uncertainty": "Missing/lost pieces, sorting delays and attendance remain operator-supplied scenarios. It does not predict instructor productivity or learning outcomes.",
+      "data_access": "Start with the operator's own recipes and a hand-counted small inventory. Studio's documented inventory categories show why extras and alternates need explicit handling. Rebrickable integration is optional and requires separate access/rights confirmation.",
+      "competition": "Studio inventory preparation and Rebrickable catalog tools address adjacent parts work; spreadsheets/manual trays address scheduling. Differentiation is the temporal reuse explanation from workshop notes, not another universal parts catalog.",
+      "mvp": "One operator, three original mechanisms, one Saturday and a curated collection of 30 part types. Setup: count trays once and confirm each project's return rule; first workflow compares a shifted session with a small replenishment order.",
+      "validation": "Dry-run the actual three builds with counted trays, reconciling each reservation and return. Have the owner compare the predicted shortage and purchase choice with their existing preparation method; no claimed savings until observed.",
+      "source_ids": [
+        "S04",
+        "S07",
+        "S03"
+      ],
+      "scores": {
+        "decision_value": 5,
+        "fidelity": 5,
+        "data": 4,
+        "visual": 5,
+        "scope": 4,
+        "commercial": 3,
+        "trust": 5
+      },
+      "gate": "pass",
+      "gate_reason": "Narrow physical inventory and session data are supplied by the paying operator; repeated commercial value still needs a pilot.",
+      "confidence": "medium"
+    },
+    {
+      "id": "LEGO-03",
+      "title": "Owned collection to incremental build order",
+      "goal": "Build this chosen project using what I own and buy only the confirmed missing pieces.",
+      "buyer": "Adult hobby builder, parent or club collection custodian. Trigger: choosing a specific project or deciding between loose parts and another set.",
+      "payer": "Consumer pays per project, or club treasurer pays for collection planning; retailer embedding would be a separate consumer-shopping route.",
+      "inputs": [
+        "Customer-owned/exported collection counts",
+        "Rights-cleared project BOM",
+        "Exact part variants and approved color substitutions",
+        "Parts currently locked in displayed models",
+        "Current seller quotes including pack sizes, shipping and minimum order"
+      ],
+      "engine": "Multiset subtraction with explicit equivalence classes, stock reservations and pack rounding. Compare supplied candidate baskets and whole-set purchases by exact total delivered quote; no claim of a global cheapest marketplace order.",
+      "visual": "Exploded abstract part tiles and an inventory coverage matrix; toggle color strictness or unlock a model and watch the missing-parts basket change.",
+      "decision_changed": "Whether to buy another set, order loose parts or alter the selected build's allowed palette.",
+      "agent_role": "Converts 'use my blue pieces except the displayed train' and a pasted parts list into inventory exclusions, variant rules and a reviewable order scenario.",
+      "uncertainty": "An owned set ID does not prove every original part is present. Mold substitutions can change fit; seller stock and delivered quotes expire.",
+      "data_access": "Manual counts and authorized user exports first. Rebrickable documents keyed API access but bulk/commercial terms are unresolved; BrickLink/Studio access is not permission to republish catalogs.",
+      "competition": "Rebrickable's catalog and set comparison tools, plus Studio set palettes, are substantial substitutes. A new product must demonstrate easier natural-language exclusions or multi-project reservations; whitespace is unproven.",
+      "mvp": "One builder, one rights-cleared BOM and 50 relevant inventory rows, comparing two customer-supplied baskets with one candidate set. Setup includes a physical count of the needed categories.",
+      "validation": "Build from the proposed basket and reconcile every shortage with a manual multiset calculation; compare task completion against the builder's existing catalog workflow.",
+      "source_ids": [
+        "S03",
+        "S04",
+        "S12"
+      ],
+      "scores": {
+        "decision_value": 4,
+        "fidelity": 5,
+        "data": 3,
+        "visual": 4,
+        "scope": 4,
+        "commercial": 2,
+        "trust": 4
+      },
+      "gate": "conditional",
+      "gate_reason": "Strong existing catalog workflows and unresolved scalable data rights limit a standalone business.",
+      "confidence": "medium"
+    },
+    {
+      "id": "LEGO-04",
+      "title": "Gear ratio and shaft-layout purchase explainer",
+      "goal": "Make the output turn this many times, in this direction, using a compact gear arrangement.",
+      "buyer": "Hobby builder, parent assembling a STEM purchase, or teacher buying mechanism parts. Trigger: a pasted gearing tutorial or a desired rotation relationship.",
+      "payer": "Consumer, club parts budget or educational workshop owner; kit-maker embedding is hypothetical.",
+      "inputs": [
+        "Desired input/output rotation ratio and direction",
+        "Curated gear tooth counts and verified geometry",
+        "Available shafts, mounting positions and purchased gear options",
+        "Declared hand-driven input angle or assumed angular speed",
+        "Actual part prices and owned quantities"
+      ],
+      "engine": "Exact rational products of tooth-count ratios and gear-mesh direction parity; constraints on center distances and supported shaft positions for a curated spur-gear subset. Kinematic angles are functions of declared input rotation. No motor torque, efficiency or load rating is inferred.",
+      "visual": "Drag candidate gears between shafts; animate one input revolution and output pointers, with direction arrows, ratio fractions and missing-part badges.",
+      "decision_changed": "Which gear sizes and extra shaft/beam pieces produce the desired ideal motion within the selected mounting geometry.",
+      "agent_role": "Translates 'three times slower and the same way round' or tutorial prose into editable signed ratio targets, stage counts and mounting constraints.",
+      "uncertainty": "Backlash, friction, tooth engagement, actual strength and motor speed under load are outside the model. Geometry validity is limited to bench-checked combinations.",
+      "data_access": "Independent equations supported by S07; original schematic gear circles avoid copied lesson illustrations. Measured part dimensions or per-file licensed LDraw assets may seed the curated catalog.",
+      "competition": "LEGO's free gear lesson teaches the same relationships and Studio checks approximate geometry. The hypothesis is combining an editable motion target with an actual parts delta.",
+      "mvp": "Hand-driven, two-stage spur gears, a small verified gear palette and fixed parallel shaft planes. Setup: select owned gears and mounting holes; first workflow compares two candidate ratios.",
+      "validation": "Count output rotations of physical reference assemblies for one full input turn and verify each allowed center-distance combination. Do not extrapolate load capacity from this check.",
+      "source_ids": [
+        "S07",
+        "S05",
+        "S06"
+      ],
+      "scores": {
+        "decision_value": 3,
+        "fidelity": 5,
+        "data": 4,
+        "visual": 5,
+        "scope": 4,
+        "commercial": 2,
+        "trust": 4
+      },
+      "gate": "pass",
+      "gate_reason": "Ideal rotational relationships can be explained faithfully in a deliberately small geometry catalog.",
+      "confidence": "medium"
+    },
+    {
+      "id": "LEGO-05",
+      "title": "Planar linkage reach and beam selection",
+      "goal": "Create a hand-cranked linkage whose tip follows this stroke or reaches these positions.",
+      "buyer": "Mechanism hobbyist, STEM club coach or workshop curriculum creator. Trigger: adapting a linkage tutorial before buying beams and connectors.",
+      "payer": "Consumer or workshop/club materials budget; curriculum publisher partnership is an unvalidated route.",
+      "inputs": [
+        "Desired tip positions or stroke envelope",
+        "Measured hole-center beam lengths and permitted joint types",
+        "Ground-pivot positions and assembly branch",
+        "Owned beams, pins and spacers",
+        "Candidate part quotes"
+      ],
+      "engine": "Two-dimensional rigid-link loop closure using circle intersections, declared branch continuity and explicit singular/unreachable states. Trace the coupler point across input angles; compute geometric stroke and bounding envelope only.",
+      "visual": "Scrub a crank angle through a line-and-joint mechanism; drag a pivot or choose a beam length to compare traced paths, unreachable positions and the parts list.",
+      "decision_changed": "Which beam lengths and pivot layout approximate the intended geometric motion before purchasing a mechanism assortment.",
+      "agent_role": "Turns 'move this platform between here and here' and tutorial descriptions into a typed linkage graph and editable geometric targets; asks for missing pivot measurements.",
+      "uncertainty": "Planar centerline geometry does not establish real assembly clearance, pin friction, rigidity, fatigue or usable force. Near singularities require explicit display rather than implied smooth physical motion.",
+      "data_access": "S08 provides primary construction precedent, not reusable diagram rights or mechanical validation. Begin with original mechanisms and measured lengths; inspect licenses before using LDraw meshes.",
+      "competition": "The research authors reference GeoGebra for exact motion questions; Studio offers part placement/collision guidance. A narrower bridge from motion target to purchasable beam lengths is a hypothesis.",
+      "mvp": "One four-bar family using hand crank input and one measured beam series. Setup: four lengths and two ground pivots; first workflow compares three purchasable length combinations.",
+      "validation": "Compare calculated points with an independent geometric construction and a photographed/measured bench prototype at selected angles, recording discrepancies without claiming dynamic fidelity.",
+      "source_ids": [
+        "S08",
+        "S05",
+        "S06"
+      ],
+      "scores": {
+        "decision_value": 3,
+        "fidelity": 4,
+        "data": 3,
+        "visual": 5,
+        "scope": 3,
+        "commercial": 2,
+        "trust": 3
+      },
+      "gate": "conditional",
+      "gate_reason": "Useful ideal geometry is feasible, but mapping to physically reliable assemblies needs curated physical examples.",
+      "confidence": "medium"
+    },
+    {
+      "id": "LEGO-06",
+      "title": "Robot wheelbase and course geometry preview",
+      "goal": "Choose wheels and chassis spacing that geometrically suit this planned two-wheel robot route.",
+      "buyer": "Robotics club coach, experienced parent or workshop instructor with compatible owned hardware. Trigger: buying wheel/chassis parts or adapting an existing driving tutorial.",
+      "payer": "Team treasurer, parent or workshop materials budget.",
+      "inputs": [
+        "Measured effective wheel diameter and axle track",
+        "Chassis footprint and overhangs",
+        "Explicit left/right wheel rotation sequence or piecewise route",
+        "Course dimensions and obstacle footprints",
+        "Owned components and current upgrade quotes"
+      ],
+      "engine": "Ideal differential-drive kinematics from wheel travel and axle track, with piecewise circular/straight paths and swept-footprint geometry. Compare fixed declared slip/calibration scenarios if supplied; never invent traction or closed-loop accuracy.",
+      "visual": "Animate top-down robot footprint along a path; change wheel diameter/track and overlay traces, turn envelope and obstacle intersections.",
+      "decision_changed": "Whether a wheel/chassis purchase addresses a geometric turning or footprint constraint, and which measurements require a physical trial.",
+      "agent_role": "Extracts wheel commands and route dimensions from a tutorial into an inspectable path scenario; distinguishes commanded travel from measured real travel.",
+      "uncertainty": "Pybricks explicitly warns about wheel slip. Sensor response, surface traction, motor dynamics, autonomous mission success and competition scores are not simulated.",
+      "data_access": "Customer measurements and routes first. S09 documents relevant parameters for supported Pybricks drive bases; do not assume all new education hardware supports that API or reuse its code without checking licensing.",
+      "competition": "Pybricks already provides drive-base programming and measurement guidance; Studio covers model geometry. The incremental hypothesis is pre-purchase course-envelope comparison for a small chassis family.",
+      "mvp": "One owned two-motor base, three wheel choices and a flat measured course with a fixed command sequence. No firmware installation or generated autonomous program.",
+      "validation": "Check ideal straight/arc cases analytically, then measure a real base's traces on the user's surface and display the gap between ideal and observed behavior.",
+      "source_ids": [
+        "S09",
+        "S06"
+      ],
+      "scores": {
+        "decision_value": 3,
+        "fidelity": 3,
+        "data": 4,
+        "visual": 5,
+        "scope": 3,
+        "commercial": 2,
+        "trust": 3
+      },
+      "gate": "conditional",
+      "gate_reason": "Geometry is demonstrable; purchase claims must not slide into predictive robot performance.",
+      "confidence": "medium"
+    },
+    {
+      "id": "LEGO-07",
+      "title": "Powered-kit charging and session readiness",
+      "goal": "Keep the required powered kits ready across consecutive classes without overbuying chargers or spare hardware.",
+      "buyer": "School lab technician, camp operations manager or mobile workshop owner. Trigger: adding back-to-back sessions or purchasing powered-kit bundles.",
+      "payer": "School equipment budget owner or workshop business owner; direct operational B2B.",
+      "inputs": [
+        "Actual rechargeable-device inventory and compatibility pairs",
+        "Confirmed charger/cable port counts",
+        "Observed time to ready and observed usable session count for the actual devices",
+        "Timetable, starting readiness and available charging windows",
+        "Current charger/accessory/extra-kit quotes"
+      ],
+      "engine": "Discrete-event resource schedule with ready, in-use, waiting and charging states. Charging occupies a declared compatible slot for the customer-measured duration; usage consumes an explicitly entered session allowance. Enumerate charger-count and timetable alternatives.",
+      "visual": "Device tokens move through a charging queue and classroom timeline; drag a charging window or add ports to reveal which next session still lacks ready hardware.",
+      "decision_changed": "Whether buying chargers, another kit or altering turnaround time removes a documented readiness bottleneck.",
+      "agent_role": "Converts staff notes such as 'the afternoon group gets the uncharged boxes' into ready-state assumptions and dated charging observations, highlighting missing measurements.",
+      "uncertainty": "No invented battery curve, runtime, degradation or charging speed. This models an operator's measured readiness protocol; it does not validate electrical installation or charger safety.",
+      "data_access": "The current S01 bundle makes charging accessories a concrete purchase dimension but does not supply all timing/port inputs. Customer records, physical labels and manufacturer-approved compatibility are required.",
+      "competition": "LEGO's bundled multi-chargers and manual charging rosters are strong substitutes; generic scheduling tools handle queues. The proposed value is explaining kit-specific readiness and incremental purchases.",
+      "mvp": "One kit family, one classroom day and one observed charge-to-ready protocol. Setup requires a short operator observation cycle before any readiness result is shown.",
+      "validation": "Replay a real classroom day with timestamped ready/charging states, checking every queue transition and comparing proposed hardware additions with a simple manual roster.",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "scores": {
+        "decision_value": 4,
+        "fidelity": 4,
+        "data": 3,
+        "visual": 4,
+        "scope": 4,
+        "commercial": 3,
+        "trust": 4
+      },
+      "gate": "conditional",
+      "gate_reason": "Specific timing and compatibility inputs are necessary; a product-page bundle alone cannot support runtime predictions.",
+      "confidence": "medium"
+    },
+    {
+      "id": "LEGO-08",
+      "title": "Train exhibition footprint and track purchase plan",
+      "goal": "Fit a closed train layout with these sidings on the available tables using owned tracks.",
+      "buyer": "Adult train builder, club exhibition coordinator or display-rental business. Trigger: a new venue footprint or expanding a display.",
+      "payer": "Consumer, club treasurer or exhibition business owner.",
+      "inputs": [
+        "Measured table/venue polygons and user-declared keep-clear regions",
+        "Owned track part IDs with verified connector transforms",
+        "Desired loops, sidings and platform positions",
+        "Train footprint and declared overhang envelope",
+        "Current track-pack quantities and quotes"
+      ],
+      "engine": "Planar rigid transforms compose track endpoints; graph connectivity and closure checks identify gaps. Polygon intersections evaluate table bounds and declared envelopes; multiset subtraction and pack rounding produce track purchases.",
+      "visual": "Snap track schematics into an overhead layout; show endpoint mismatch vectors, footprint conflicts and a movable train envelope alongside missing track counts.",
+      "decision_changed": "Whether more straight, curved or switch tracks can create the desired topology within the actual footprint, or whether the layout must change.",
+      "agent_role": "Parses 'two sidings beside the back wall' and venue notes into editable topology goals and measured placement constraints.",
+      "uncertainty": "Nominal connector geometry is not proof of real track tolerance, derailment resistance, safe operating speed or venue accessibility. No structural table-load claim.",
+      "data_access": "Start with measured generic connector geometries and customer inventory. BlueBrick is GPLv3; separate part-package/image permissions must be checked before reuse. Optional LDraw assets require per-file license review.",
+      "competition": "BlueBrick already targets exhibition layouts and provides layers/annotations, so basic track CAD is not whitespace. A conversational purchase-delta workflow must outperform its existing process for an identified club.",
+      "mvp": "A flat rectangular table, one manufacturer/track system and a small standard track palette. Setup: table dimensions and owned counts; first workflow compares two closed loops and a siding.",
+      "validation": "Check a physical reference loop against the displayed dimensions and exact piece count, then compare an actual club order decision with BlueBrick.",
+      "source_ids": [
+        "S10",
+        "S05"
+      ],
+      "scores": {
+        "decision_value": 4,
+        "fidelity": 4,
+        "data": 3,
+        "visual": 5,
+        "scope": 3,
+        "commercial": 2,
+        "trust": 4
+      },
+      "gate": "conditional",
+      "gate_reason": "Mature free competition and geometry-data rights weaken the independent business case.",
+      "confidence": "medium"
+    },
+    {
+      "id": "LEGO-09",
+      "title": "Stock-constrained mosaic panel and parts order",
+      "goal": "Build this original grid or text design at a chosen size without exceeding the available color inventory.",
+      "buyer": "Hobby gift maker, mural-workshop operator or building-toy event organizer. Trigger: selecting a mosaic size, participant panel plan or color replenishment order.",
+      "payer": "Consumer or workshop/event business owner; brand-sponsored work requires customer-held design rights.",
+      "inputs": [
+        "User-authored cell grid or text design",
+        "Allowed color palette and exact plate inventory",
+        "Panel/baseplate cell dimensions",
+        "Permitted color replacements and objective weights",
+        "Actual pack quantities and supplier quotes"
+      ],
+      "engine": "Deterministic grid layout, per-color histograms, panel tiling and integer inventory/pack arithmetic. If allowed, deterministic minimum-cost cell-to-palette assignment under stock limits; color difference is a declared mathematical score, not perceived quality.",
+      "visual": "Interactive colored-cell diagram with panel boundaries and shortage highlights; vary resolution, panel count or palette constraints and inspect the resulting purchase basket.",
+      "decision_changed": "Whether to buy more of a specific color, reduce the grid, split panels or approve visible palette substitutions.",
+      "agent_role": "Converts 'use only these trays, four groups, keep the lettering readable to me' into stock constraints and editable panel plans; user judges readability directly.",
+      "uncertainty": "No generated images, artistic-quality guarantee or predicted participant build time. Physical color appearance differs from screen swatches and requires user approval.",
+      "data_access": "Original/user-authorized grids and customer counts avoid copying protected imagery. S11 establishes direct product precedent; it provides no API or license to reuse its service/assets. Do not infer total inventory from contradictory product-page totals.",
+      "competition": "LEGO Mosaic Maker already produces digital building grids from photos. The only proposed wedge is owned-stock constraints and multiple workshop panels, not generic photo-to-brick conversion.",
+      "mvp": "User-entered text/cell grid, fixed palette and one baseplate family, with 1x1 plate counts. Setup: count colors and choose panel dimensions; compare exact-palette versus allowed substitution baskets.",
+      "validation": "Hand-count a small reference grid, assemble one panel and verify per-color depletion; test whether the operator changes a real replenishment order versus using Mosaic Maker plus a tally.",
+      "source_ids": [
+        "S11",
+        "S12"
+      ],
+      "scores": {
+        "decision_value": 3,
+        "fidelity": 5,
+        "data": 4,
+        "visual": 4,
+        "scope": 4,
+        "commercial": 2,
+        "trust": 5
+      },
+      "gate": "conditional",
+      "gate_reason": "Counting is reliable but a strong existing official product limits differentiation and pricing power.",
+      "confidence": "medium"
+    },
+    {
+      "id": "LEGO-10",
+      "title": "Legacy robotics fleet retention and transition plan",
+      "goal": "Decide what to retain and what to buy across the next program years without treating retirement as immediate obsolescence.",
+      "buyer": "Operational buyer: school STEM lead, robotics program director or camp equipment manager with an owned SPIKE fleet. Trigger: end-of-sales notice, replacement request or next-year program budget.",
+      "payer": "Principal/district equipment budget owner or private program owner; direct operational B2B.",
+      "inputs": [
+        "Counted working/incomplete owned kits and device platform versions",
+        "Planned class/session demand by term",
+        "Teacher-approved activities and hardware-family requirements",
+        "Desired support horizon and independently checked event requirements when applicable",
+        "Actual replacement/accessory quotes and budget limits",
+        "Explicit planned retirements or user-specified failure scenarios, not predicted failures"
+      ],
+      "engine": "Versioned date rules and integer fleet/resource accounting by term. Compute purchase quantities and cash outlay for retain, phased replacement and immediate replacement scenarios; flag unsupported dates or unsatisfied activity requirements. No failure, resale-value or learning-outcome forecast.",
+      "visual": "Scrub a term-by-term fleet timeline showing usable, retained, replaced and unassigned kits; toggle support preferences and compare purchase steps and activity conflicts.",
+      "decision_changed": "Whether to retain working equipment, replace only specific activity groups or phase a new purchase; which timing rule actually changes the decision.",
+      "agent_role": "Extracts dates from a retirement notice and requirements from program plans, separating manufacturer sales/support facts from a school's own risk preferences and lesson compatibility judgments.",
+      "uncertainty": "Future OS compatibility, spare-part resale supply and future prices are unknown. Competition eligibility needs current organizer rules; this MVP does not certify eligibility or assume new kits reproduce legacy lessons.",
+      "data_access": "S02 provides dated manufacturer support facts; S01 gives a current candidate family. Customer supplies asset list, lesson mapping and quotes. Store citations/date snapshots; no student records or copied curricula required.",
+      "competition": "LEGO's retirement FAQ directs customers to sales representatives; vendor consultation and school asset/budget spreadsheets are direct substitutes. Proposed differentiation is an inspectable cross-term scenario using the customer's installed fleet.",
+      "mvp": "One school, one owned SPIKE family, two program years and two teacher-approved activity tracks. Setup: count working kits and paste planned sessions/quotes. First workflow compares retaining the fleet with replacing only one track; exclude competition eligibility initially.",
+      "validation": "Have the teacher and budget owner independently reconcile term counts, date boundaries and quoted cash outlays. Check whether the scenario changes an actual requisition; no financial benefit claim until that decision is observed.",
+      "source_ids": [
+        "S02",
+        "S01"
+      ],
+      "scores": {
+        "decision_value": 5,
+        "fidelity": 5,
+        "data": 4,
+        "visual": 4,
+        "scope": 4,
+        "commercial": 3,
+        "trust": 4
+      },
+      "gate": "pass",
+      "gate_reason": "Current support dates and installed-fleet counts can inform a real budget decision without predicting equipment or educational performance.",
+      "confidence": "medium"
+    }
+  ]
+}

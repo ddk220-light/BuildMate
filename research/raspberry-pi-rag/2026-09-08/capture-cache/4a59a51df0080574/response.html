@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <link rel="stylesheet" href="https://use.typekit.net/kdt8bby.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-+0n0xVW2eSR5OomGNYDnhzAbDsOXxcvSN1TPprVMTNDbiYZCxYbOOl7+AMvyTG2x" crossorigin="anonymous">
+  <link rel="stylesheet" href="/assets/css/main.css" type="text/css">
+  <link rel="alternate" href="podcast_feed.xml" type="application/rss+xml" title="RSS Feed for SMARSFan.com">
+  <title>SMARS Fan</title>
+  <script src="//cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js"></script>
+  <script src="//maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js"></script> -->
+  <script src="https://kit.fontawesome.com/6146b6da74.js" crossorigin="anonymous"></script>
+  
+    <meta property="og:image" content="http://www.smarsfan.com//assets/img/bots/picosmars01.jpg" />
+
+
+<meta property="og:description" content="A SMARS Robot powered with a Raspberry Pi Pico, and MX1806 board" />
+
+
+<meta property="og:description" content="A Raspberry Pi Pico Powered SMARS Robot" />
+
+
+
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-N9XZQH3');</script>
+<!-- End Google Tag Manager -->
+
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-127070637-1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'UA-127070637-1');
+</script>
+
+<meta property="og:image" content="http://www.smarsfan.com" />
+
+<!-- Fav Icon -->
+  <link rel="shortcut icon" type="image/png" href="/favicon-96x96.png?">
+  <link rel="apple-touch-icon" sizes="57x57" href="/apple-icon-57x57.png">
+  <link rel="apple-touch-icon" sizes="60x60" href="/apple-icon-60x60.png">
+  <link rel="apple-touch-icon" sizes="72x72" href="/apple-icon-72x72.png">
+  <link rel="apple-touch-icon" sizes="76x76" href="/apple-icon-76x76.png">
+  <link rel="apple-touch-icon" sizes="114x114" href="/apple-icon-114x114.png">
+  <link rel="apple-touch-icon" sizes="120x120" href="/apple-icon-120x120.png">
+  <link rel="apple-touch-icon" sizes="144x144" href="/apple-icon-144x144.png">
+  <link rel="apple-touch-icon" sizes="152x152" href="/apple-icon-152x152.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-icon-180x180.png">
+  <link rel="icon" type="image/png" sizes="192x192"  href="/android-icon-192x192.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="manifest" href="/manifest.json">
+  <meta name="msapplication-TileColor" content="#ffffff">
+  <meta name="msapplication-TileImage" content="/ms-icon-144x144.png">
+  <meta name="theme-color" content="#ffffff">
+  <!-- End Fav Icon -->
+</head>
+<body>
+  
+    <header>
+  <nav class="navbar navbar-expand-lg bg-white">
+  <div class="container-fluid">
+  <a class="navbar-brand" href="http://www.smarsfan.com"><img height="40px" alt="the smarsfan logo - made up of the letters of smarfan in white, green and orange letters" src="/assets/img/smarsfan_logo.png" class="d-inline-block align-top"></a>
+  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+    <span class="navbar-toggler-icon bg-orange"></span>
+  </button>
+   <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+    
+    <div class="dropdown">
+    
+        <button class="btn btn-orange"></button>
+        
+        
+        
+        <a href="/" class="dropdownitem ">
+          
+          Home
+          </a>
+        </button>
+      
+    </div>
+    
+    <div class="dropdown">
+    
+        <button class="btn btn-orange"></button>
+        
+        
+        
+        <a href="/learn/" class="dropdownitem ">
+          
+          Learn
+          </a>
+        </button>
+      
+    </div>
+    
+    <div class="dropdown">
+    
+        <button class="btn btn-orange"></button>
+        
+        
+        
+        <a href="/watch/" class="dropdownitem ">
+          
+          Watch
+          </a>
+        </button>
+      
+    </div>
+    
+    <div class="dropdown">
+    
+        <button class="btn btn-orange"></button>
+        
+        
+        
+        <a href="/bots" class="dropdownitem active">
+          
+          Bots
+          </a>
+        </button>
+      
+    </div>
+    
+    <div class="dropdown">
+    
+        <button class="btn btn-orange"></button>
+        
+        
+        
+        <a href="/about/" class="dropdownitem ">
+          
+          About Us
+          </a>
+        </button>
+      
+    </div>
+    
+    <div class="dropdown">
+    
+        <button class="btn btn-orange"></button>
+        
+        
+        
+        <a href="/membership" class="dropdownitem ">
+          
+          ⭐️ Membership
+          </a>
+        </button>
+      
+    </div>
+    
+    <div class="dropdown">
+    
+        <button class="btn btn-orange"></button>
+        
+        
+        
+        <a href="http://www.kevsrobots.com" class="dropdownitem ">
+          
+          🤖 KevsRobots
+          </a>
+        </button>
+      
+    </div>
+    
+  </div>
+  <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+    <div class="container-fluid">
+      <ul class="nav fa-ul justify-content-end">
+          <li class="p-0 m-0 align-middle">
+              <a href="https://www.youtube.com/c/kevinmcaleer28" class="p-0 m-0">
+                  <small class="fa-li m-0 p-0 align-middle text-end">
+                      <i class="fa fa-youtube align-middle mx-2"></i>
+                  </small>On YouTube</a>
+          </li>
+      </ul>
+  </div>
+  </div>
+  
+</div>
+</nav>
+
+  <!-- <div class="row container-fluid m-0 p-0 align-items-center">
+    <div class="col-3 col-xl-2 col-lg-2 col-md-2 bg-light">
+        <div class="d-flex align-items-center my-auto">
+            <img src="/assets/img/smarsfan_logo.png" height="40px" class="">
+        </div>
+    </div>
+    <div class="col-6 col-xl-8 col-lg-8 col-md-8 bg-light">
+        <div class="container-fluid">
+            <ul class="nav justify-content-center">
+                <li class="nav-item">
+                    <a class="nav-link" href="">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="">Learn</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="">Bots</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="">About Us</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="">Memberships</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+    <div class="col-3 col-xl-2 col-lg-2 col-md-2 m-0 p-0  bg-light">
+        <div class="container-fluid">
+            <ul class="nav fa-ul justify-content-end">
+                <li class="p-0 m-0 align-middle">
+                    <a href="https://www.youtube.com/c/kevinmcaleer28" class="p-0 m-0">
+                        <small class="fa-li m-0 p-0 align-middle text-end">
+                            <i class="fa fa-youtube align-middle mx-2"></i>
+                        </small>On YouTube</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</div>
+ -->
+</header>
+
+    <!-- <div class="debug text-white">
+  <div class="debug-extra-small">
+    <p>Extra Small</p>
+  </div>
+  <div class="debug-small">
+    <p>Small</p>
+  </div>
+  <div class="debug-medium">
+    <p>Medium</p>
+  </div>
+  <div class="debug-large">
+    <p>Large</p>
+  </div>
+  <div class="debug-extra-large">
+    <p>Extra Large</p>
+  </div>
+  <div class="debug-oversize">
+    <p>Oversize</p>
+  </div>
+</div>
+ -->
+      <div class="bg-red pagenav">
+  <nav class="nav justify-content-end second_nav align-items-baseline">
+    
+  <a class="nav-link  px-4" href="/bots">
+    <div class="row ">
+    <div class="col"> 
+      <img class="img-fluid text-center mx-auto d-block" src="/assets/img/nav/bots-icon.png" style="max-width: 100px;">
+      </div>
+    </div>
+    <div class="row text-center">
+      <p>Bots</p>
+    </div>
+    </a>
+    
+  <a class="nav-link  px-4" href="/bots/pico">
+    <div class="row ">
+    <div class="col"> 
+      <img class="img-fluid text-center mx-auto d-block" src="/assets/img/nav/pico-icon.png" style="max-width: 100px;">
+      </div>
+    </div>
+    <div class="row text-center">
+      <p>Raspbery Pi Pico Robots</p>
+    </div>
+    </a>
+    
+  <a class="nav-link  px-4" href="/bots/smars">
+    <div class="row ">
+    <div class="col"> 
+      <img class="img-fluid text-center mx-auto d-block" src="/assets/img/nav/smars-icon.png" style="max-width: 100px;">
+      </div>
+    </div>
+    <div class="row text-center">
+      <p>SMARS Robots</p>
+    </div>
+    </a>
+    
+  <a class="nav-link  px-4" href="/bots/other/weatherbot">
+    <div class="row ">
+    <div class="col"> 
+      <img class="img-fluid text-center mx-auto d-block" src="/assets/img/nav/other-icon.png" style="max-width: 100px;">
+      </div>
+    </div>
+    <div class="row text-center">
+      <p>Other Bots</p>
+    </div>
+    </a>
+    
+  </nav>
+</div>
+<div class="main-content mt-4">
+<div class="">
+<h1>PicoSMARS</h1>
+<h2>A Raspberry Pi Pico Powered SMARS Robot</h2>
+<p class="mb-4">A SMARS Robot powered with a Raspberry Pi Pico, and MX1806 board</p>
+<hr />
+</div>
+
+<img src="/assets/img/bots/picosmars01.jpg" class="img-fluid mb-3" style="height:400px; width:100%; object-fit: cover;">
+
+<p>PicoSMARS differs from the Arduino SMARS in that it uses MicroPython as the programming language. The code on the Pico is interpreted at runtime, rather than precompiled into machine code. This makes the robot easier to develop, with quicker test/fix cycles too, Plus the language is easier to work with and cleaner to read and write.</p>
+
+
+
+<h2>Videos</h2>
+<p>Watch the video(s) associated with this build:</p>
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/Gl4o4iHPvDM" frameborder="0" allowfullscreen></iframe>
+
+
+<hr>
+
+
+
+<h2>Gallery</h2>
+
+<a href="/assets/img/bots/picosmars01.jpg"><img src="/assets/img/bots/picosmars01.jpg" class="img-fluid w-25" /></a>
+
+<a href="/assets/img/bots/picosmars02.jpg"><img src="/assets/img/bots/picosmars02.jpg" class="img-fluid w-25" /></a>
+
+<a href="/assets/img/bots/picosmars03.jpg"><img src="/assets/img/bots/picosmars03.jpg" class="img-fluid w-25" /></a>
+
+<hr />
+
+
+
+
+<h2>Code</h2>
+Code for this robot can be downloaded here:
+<a href="https://www.github.com/kevinmcaleer/picosmars">https://www.github.com/kevinmcaleer/picosmars</a>
+<hr>
+
+
+
+
+<h2>STL files</h2>
+Download the STL file(s) here:
+
+  <a href="/assets/stl/picosmars/picoholder.stl">picoholder.stl</a>
+
+<hr>
+
+
+
+
+</div>
+
+
+    <div class="breadcrumb-area border-0">
+  <nav aria-label="breadcrumb">
+    <ol class="breadcrumb p-2 m-0">
+      
+      <li class="breadcrumb-item"><a href="/">Home </a></li>
+      
+        
+          <li class="breadcrumb-item"><a href="/bots/">Bots</li></a>
+        
+      
+        
+          <li class="breadcrumb-item"><a href="/bots/pico/">Pico</li></a>
+        
+      
+        
+          <li class="breadcrumb-item active">Picosmars</li>
+        
+      
+    </ol>
+  </nav>
+  </div>
+  
+    <div class="sitemap">
+  <div class="sitemap-content row">
+    
+    <div class="section col-sm-4 col-xs-6 col-md-3 col-lg-2">
+      <h2 class="text-white">Learn</h2>
+      <ul>
+        
+        <li><a href="/learn"> Learn </a></li>
+        
+        <li><a href="/learn/learning_paths"> Learning Paths </a></li>
+        
+        <li><a href="/learn/featured"> Featured Courses </a></li>
+        
+        <li><a href="/learn/by_level"> Learning Pathways by Level </a></li>
+        
+        <li><a href="/learn/by_tag"> Learning Pathways by Subject </a></li>
+        
+        <li><a href="/learn/by_type"> Learning Pathways by Types </a></li>
+        
+      </ul>
+      </div>
+    
+    <div class="section col-sm-4 col-xs-6 col-md-3 col-lg-2">
+      <h2 class="text-white">About</h2>
+      <ul>
+        
+        <li><a href="/about/what_is_smars"> What is SMARS </a></li>
+        
+        <li><a href="/about/"> About </a></li>
+        
+        <li><a href="/about/interview"> Interview with the designer </a></li>
+        
+      </ul>
+      </div>
+    
+    <div class="section col-sm-4 col-xs-6 col-md-3 col-lg-2">
+      <h2 class="text-white">Links</h2>
+      <ul>
+        
+        <li><a href="/links/joinus"> Join Us </a></li>
+        
+        <li><a href="/links/tags"> Tags </a></li>
+        
+        <li><a href="/links"> Links </a></li>
+        
+      </ul>
+      </div>
+    
+    <div class="section col-sm-4 col-xs-6 col-md-3 col-lg-2">
+      <h2 class="text-white">Blog</h2>
+      <ul>
+        
+        <li><a href="/blog"> Latest Posts </a></li>
+        
+      </ul>
+      </div>
+    
+  </div>
+</div>
+
+    <footer class="fluid-container">
+  <div class="row">
+    <div class="col">
+      <div class="media">
+        <a href="http://www.advicefactory.co.uk"><img class="mr-3 align-self-center" src="/assets/img/white_logo_circle.png" width="30px" alt="Generic placeholder image"></a>
+        <div class="media-body">
+          <a class="text-white" href="http://www.advicefactory.co.uk">Copyright 2020 Advice Factory Ltd, All rights reserved</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+</body>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta3/dist/js/bootstrap.bundle.min.js" integrity="sha384-JEW9xMcG8R+pH31jmWH6WWP0WintQrMb4s7ZOdauHnUtxwoG2vI5DkLtS3qm9Ekf" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js" integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo" crossorigin="anonymous"></script>
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.min.js" integrity="sha384-wfSDF2E50Y2D1uUdj0O3uMBJnjuUD4Ih7YwaYd1iqfktj0Uod8GCExl3Og8ifwB6" crossorigin="anonymous"></script> -->
+
+</html>

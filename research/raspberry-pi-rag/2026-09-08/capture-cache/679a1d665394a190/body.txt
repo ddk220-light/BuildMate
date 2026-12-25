@@ -1,0 +1,185 @@
+## Welcome to CircuitPython!
+# Welcome to CircuitPython!
+
+## Installing CircuitPython
+## Installing CircuitPython
+
+## Installing CircuitPython
+Danger:
+
+## Installing CircuitPython
+Some of the CircuitPython compatible boards come with CircuitPython installed. Others are _CircuitPython-ready_, but need to have it installed. As well, you may want to update the version of CircuitPython already installed on your board. The steps are the same for installing and updating. This section will cover how to install or update CircuitPython on your board.
+
+## Installing CircuitPython
+Info:
+
+## Download the latest version!
+## Download the latest version!
+
+## Download the latest version!
+The first thing you'll want to do is download the most recent version of CircuitPython.
+
+## Download the latest version!
+If you're already running CircuitPython, make sure you're running the latest version! If you're unsure, you can follow the steps below to ensure you have the latest version installed.
+
+## Download the latest version!
+Warning:
+
+## Download the latest version!
+**ALWAYS BACKUP YOUR CODE BEFORE INSTALLING OR UPDATING CIRCUITPYTHON.** Most of the time, nothing will be removed from your board during the update, but it can happen. If you already have code on your board, be sure to back it up to your computer before following the steps below.
+
+## Download the latest version!
+Download the latest software for your board by clicking the green button below to go to [CircuitPython.org](https://circuitpython.org/downloads).
+
+## Download the latest version!
+[Click here to download CircuitPython from CircuitPython.org](https://circuitpython.org/downloads)
+![](https://cdn-learn.adafruit.com/assets/assets/000/105/794/medium800/circuitpython_WtCP_cp_org_downloads.png?1634850920)
+
+## Download the latest version!
+Next, you'll want to plug in your board using a known-good USB data cable. **Make sure the USB cable is a data cable!** There are some that work only for charging and can lead to a lot of frustration.
+
+## Download the latest version!
+Warning: If you're still using Windows 7 or 8.1, there is [some limited driver support available](). **It is highly recommended that you upgrade to Windows 10 or later**.
+
+## Start the UF2 Bootloader
+# Start the UF2 Bootloader
+
+## Start the UF2 Bootloader
+Nearly all CircuitPython boards ship with a bootloader called UF2 (USB Flashing Format) that makes installing and updating CircuitPython a quick and easy process. The bootloader is the mode your board needs to be in for the CircuitPython **.uf2** file you downloaded to work. If the file you downloaded that matches the board name ends in **uf2** then you want to continue with this section. **However, if the file ends in .bin, you have to do a more complex installation - go to [this page](https://learn.adafruit.com/welcome-to-circuitpython/non-uf2-installation) for details.**
+
+## For most boards:
+## For most boards:
+
+## For most boards:
+Find the reset button on your board. It's a small, black button, and on most of the boards, it will be the only button available. It is typically labeled&nbsp; **RESET&nbsp;** or&nbsp; **RST** on the board. (On Circuit Playground Express and Bluefruit, it's the smaller button located in the center of the board.)
+
+## For most boards:
+![](https://cdn-learn.adafruit.com/assets/assets/000/048/977/medium800/circuitpython_ResetButton.jpg?1512750806)
+
+## For most boards:
+Tap this button twice to enter the bootloader. If it doesn't work on the first try, don't be discouraged. The rhythm of the taps needs to be correct and sometimes it takes a few tries. If you have a Circuit Playground Express, and it's fresh-out-of-the-bag try pressing the button once.
+
+## For RP2040 boards:
+## For RP2040 boards:
+
+## For RP2040 boards:
+You'll want to find two buttons on the RP2040 boards: reset and BOOTSEL/BOOT. The two buttons are the same size - small black buttons. Reset is typically labeled **RESET** or **RST** on the board. The boot button is labeled **BOOTSEL** or **BOOT** on the board.
+
+## For RP2040 boards:
+![](https://cdn-learn.adafruit.com/assets/assets/000/105/959/medium800/circuitpython_WtCP_BOOTSEL_or_BOOT_buttons.png?1635277042)
+
+## For RP2040 boards:
+To enter the bootloader on an RP2040 board, you must hold down the boot select button, and while continuing to hold it, press and release the reset button. Continue to hold the boot select button until the bootloader drive appears.
+
+## Bootloader Mode
+# Bootloader Mode
+
+## Bootloader Mode
+Once successful, the RGB status LED(s) on the board will flash red and then stay green. A new drive will show up on your computer.
+
+## For most boards:
+## For most boards:
+
+## For most boards:
+The drive will be called **_boardname_BOOT** where **_boardname_** is a reference to your specific board. For example, a basic Feather will have **FEATHERBOOT** and a Trinket will have **TRINKETBOOT** etc.
+
+## For most boards:
+![](https://cdn-learn.adafruit.com/assets/assets/000/048/978/medium800/circuitpython_FeatherBootWindows.png?1512750806)
+
+## For RP2040 boards:
+## For RP2040 boards:
+
+## For RP2040 boards:
+The drive will be called **RPI-RP2** on all RP2040 boards.
+
+## For RP2040 boards:
+![](https://cdn-learn.adafruit.com/assets/assets/000/105/960/medium800/circuitpython_WtCP_RPI_RP2.png?1635278098)
+
+## For RP2040 boards:
+Going forward, the bootloader drive will be referred to as the **boot** drive.
+
+## For RP2040 boards:
+The board is now in bootloader mode! This is what you need to install or update CircuitPython.
+
+## Install CircuitPython
+# Install CircuitPython
+
+## Install CircuitPython
+Now find the file you downloaded. Drag that file to the **boot** drive on your computer.
+
+## Install CircuitPython
+![](https://cdn-learn.adafruit.com/assets/assets/000/049/259/medium800/circuitpython_circuit_playground_drag.png?1513181045)
+
+## Install CircuitPython
+The lights should flash again, **boot** will disappear and a **new** drive will show up on your computer called **CIRCUITPY**.
+
+## Install CircuitPython
+![](https://cdn-learn.adafruit.com/assets/assets/000/048/980/medium800/circuitpython_adafruit_gemma_circuipy.png?1512750807)
+
+## Install CircuitPython
+Congratulations! You've successfully installed or updated CircuitPython!
+
+## What's the difference between **CIRCUITPY** and **_boardname_BOOT** or **RPI-RP2**?
+# What's the difference between **CIRCUITPY** and **_boardname_BOOT** or **RPI-RP2**?
+
+## What's the difference between **CIRCUITPY** and **_boardname_BOOT** or **RPI-RP2**?
+When you plug a CircuitPython board into your computer, your computer will see the board's flash memory as a USB flash drive where files can be stored. When you have successfully installed CircuitPython, you'll see the **CIRCUITPY** drive. When you double-tap the reset button on most boards, you'll see the **_boardname_BOOT** drive, or when hold boot select and tap reset for RP2040 boards, you'll see **RPI-RP2**. You can drag files to the **boot** drives and **CIRCUITPY** , but only **CIRCUITPY** will run your CircuitPython code.
+
+## What's the difference between **CIRCUITPY** and **_boardname_BOOT** or **RPI-RP2**?
+Normally, when you drag a file to a mounted USB drive, the file copies to the drive and then is able to be seen in your file explorer. However, when you drag the CircuitPython UF2 file to the **boot** drive, it seems to disappear, and the drive disconnects. This is normal! The UF2 is essentially an installer file, and does not simply sit on the drive, but installs CircuitPython if the board is in bootloader mode (i.e. the **boot** drive).
+
+## What's the difference between **CIRCUITPY** and **_boardname_BOOT** or **RPI-RP2**?
+You will be able to copy other files to the **boot** drive but they will not run or be accessible to CircuitPython. So make sure that once you're done installing CircuitPython, that you're dragging to and editing files on the **CIRCUITPY** drive!
+
+## Bootloader Drive Names
+## Bootloader Drive Names
+
+## Bootloader Drive Names
+This list is not exhaustive, but should give you an idea what to look for in a bootloader drive name.
+
+## Bootloader Drive Names
+- Feather RP2040 = RPI-RP2
+- QT Py RP2040 = RPI-RP2
+- ItsyBitsy RP2040 = RPI-RP2
+- Trinket M0 = TRINKETBOOT
+- Gemma M0 = GEMMABOOT
+- Circuit Playground Express = CPLAYBOOT
+- ItsyBitsy M0 Express = ITSYBOOT
+- ItsyBitsy M4 Express = ITSYM4BOOT
+- Feather M0 Express = FEATHERBOOT
+- Feather M4 Express = FEATHERBOOT
+- Metro M0 Express = METROBOOT
+- Metro M4 Express = METROM4BOOT
+- Grand Central M4 Express = GCM4BOOT
+- NeoTrelis M4 Express = TRELM4BOOT&nbsp;
+- PyPortal, Pynt and Titano = PORTALBOOT
+
+## Bootloader Drive Names
+- [Previous Page](https://learn.adafruit.com/welcome-to-circuitpython/installing-mu-editor.md)
+- [Next Page](https://learn.adafruit.com/welcome-to-circuitpython/the-circuitpy-drive.md)
+
+## Related Guides
+## Related Guides
+
+## Related Guides
+- [Adafruit Feather M0 Express](https://learn.adafruit.com/adafruit-feather-m0-express-designed-for-circuit-python-circuitpython.md)
+- [Adafruit Metro M0 Express](https://learn.adafruit.com/adafruit-metro-m0-express.md)
+- [Adafruit Circuit Playground Express](https://learn.adafruit.com/adafruit-circuit-playground-express.md)
+- [Adafruit PyPortal - IoT for CircuitPython](https://learn.adafruit.com/adafruit-pyportal.md)
+- [Adafruit Circuit Playground Bluefruit](https://learn.adafruit.com/adafruit-circuit-playground-bluefruit.md)
+- [Introducing Adafruit CLUE](https://learn.adafruit.com/adafruit-clue.md)
+- [Creating Slideshows in CircuitPython](https://learn.adafruit.com/creating-slideshows-in-circuitpython.md)
+- [USB Morse Code Key with CircuitPython](https://learn.adafruit.com/usb-morse-code-paddle-with-circuitpython.md)
+- [Digital Egg Drop Experiment with CLUE](https://learn.adafruit.com/egg-drop-clue.md)
+- [Infinite Text Adventure](https://learn.adafruit.com/infinite-text-adventure.md)
+- [CompuCanvas 101 - Transitions](https://learn.adafruit.com/compucanvas-101.md)
+- [Easy No-Soldering Bluetooth Controlled Room Lights](https://learn.adafruit.com/easy-no-solder-bluetooth-controlled-room-lights.md)
+- [CRICKIT Snake Bot](https://learn.adafruit.com/crickit-snake-bot.md)
+- [Getting Started with Braille Output for CircuitPython REPL](https://learn.adafruit.com/getting-started-braille-output-circuitpython-repl.md)
+- [LEGO Compatible Crickit Rover](https://learn.adafruit.com/lego-compatible-crickit-rover.md)
+- [Animatronic Hand](https://learn.adafruit.com/animatronic-hands.md)
+- [MakeCode Maker](https://learn.adafruit.com/makecode-maker.md)
+- [Magical Cardboard Craft Obsidian Sword](https://learn.adafruit.com/cardboard-obsidian-sword.md)
+- [PyPortal IoT Plant Monitor with Google Cloud IoT Core and CircuitPython](https://learn.adafruit.com/pyportal-iot-plant-monitor-with-google-cloud-iot-core-and-circuitpython.md)
+- [PyPortal Retro Cases](https://learn.adafruit.com/pyportal-retro-compys.md)
+- [Dotstar Featherwing in CircuitPython](https://learn.adafruit.com/dotstar-featherwing-in-circuitpython.md)

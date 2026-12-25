@@ -1,0 +1,863 @@
+[
+  {
+    "product_id": "tf-01",
+    "title": "Cascade 3L Rain Shell (28k mm)",
+    "url": "https://example.com/products/tf-01",
+    "vendor": "TrailForm",
+    "currency": "USD",
+    "price_min": 249,
+    "price_max": 249,
+    "available": true,
+    "options": [
+      {
+        "name": "Size",
+        "values": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ]
+      }
+    ],
+    "tags": [
+      "rain-shell",
+      "waterproof",
+      "28k",
+      "hiking",
+      "minimalist"
+    ],
+    "image_url": null,
+    "description_text": "3-layer breathable waterproof shell rated 28,000mm hydrostatic head. Taped seams, pit zips, helmet-compatible hood. 12 oz, regular fit for layering."
+  },
+  {
+    "product_id": "tf-02",
+    "title": "Drizzle Packable Shell (15k mm)",
+    "url": "https://example.com/products/tf-02",
+    "vendor": "TrailForm",
+    "currency": "USD",
+    "price_min": 139,
+    "price_max": 139,
+    "available": true,
+    "options": [
+      {
+        "name": "Size",
+        "values": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ]
+      }
+    ],
+    "tags": [
+      "rain-shell",
+      "packable",
+      "city",
+      "minimalist"
+    ],
+    "image_url": null,
+    "description_text": "Clean minimalist waterproof rain jacket (15,000mm) that packs into its chest pocket. 8.5 oz, great for city commutes and day hikes."
+  },
+  {
+    "product_id": "tf-03",
+    "title": "Mist Wind & Shower Anorak (3k mm)",
+    "url": "https://example.com/products/tf-03",
+    "vendor": "TrailForm",
+    "currency": "USD",
+    "price_min": 89,
+    "price_max": 89,
+    "available": true,
+    "options": [
+      {
+        "name": "Size",
+        "values": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ]
+      }
+    ],
+    "tags": [
+      "windbreaker",
+      "light-rain",
+      "bright",
+      "running"
+    ],
+    "image_url": null,
+    "description_text": "Lightweight water-resistant windbreaker (3,000mm DWR only — handles light drizzle, NOT sustained heavy rain). 5.2 oz, trim fit."
+  },
+  {
+    "product_id": "tf-04",
+    "title": "Metro Trench Rain Coat (12k mm)",
+    "url": "https://example.com/products/tf-04",
+    "vendor": "TrailForm",
+    "currency": "USD",
+    "price_min": 179,
+    "price_max": 179,
+    "available": true,
+    "options": [
+      {
+        "name": "Size",
+        "values": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ]
+      }
+    ],
+    "tags": [
+      "rain-shell",
+      "city",
+      "minimalist",
+      "commute"
+    ],
+    "image_url": null,
+    "description_text": "Thigh-length matte waterproof commuter coat (12,000mm) that dresses up cleanly over office wear. Relaxed fit."
+  },
+  {
+    "product_id": "tf-05",
+    "title": "Alpine Ridge Down Parka (10°F)",
+    "url": "https://example.com/products/tf-05",
+    "vendor": "TrailForm",
+    "currency": "USD",
+    "price_min": 299,
+    "price_max": 299,
+    "available": true,
+    "options": [
+      {
+        "name": "Size",
+        "values": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ]
+      }
+    ],
+    "tags": [
+      "down",
+      "winter",
+      "insulated",
+      "cold"
+    ],
+    "image_url": null,
+    "description_text": "800-fill RDS down parka rated to 10°F. DWR shell (not fully waterproof in heavy rain — layer a shell in sleet/rain). 19 oz."
+  },
+  {
+    "product_id": "tf-06",
+    "title": "WetCloud Synthetic Jacket (25°F)",
+    "url": "https://example.com/products/tf-06",
+    "vendor": "TrailForm",
+    "currency": "USD",
+    "price_min": 199,
+    "price_max": 199,
+    "available": true,
+    "options": [
+      {
+        "name": "Size",
+        "values": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ]
+      }
+    ],
+    "tags": [
+      "synthetic",
+      "insulated",
+      "wet-weather",
+      "hiking"
+    ],
+    "image_url": null,
+    "description_text": "Recycled synthetic insulation stays warm even when damp, rated to 25°F. 5,000mm weather-resistant face fabric. 13.5 oz."
+  },
+  {
+    "product_id": "tf-07",
+    "title": "City Puffer Light (38°F)",
+    "url": "https://example.com/products/tf-07",
+    "vendor": "TrailForm",
+    "currency": "USD",
+    "price_min": 149,
+    "price_max": 149,
+    "available": true,
+    "options": [
+      {
+        "name": "Size",
+        "values": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ]
+      }
+    ],
+    "tags": [
+      "insulated",
+      "city",
+      "minimalist",
+      "lightweight"
+    ],
+    "image_url": null,
+    "description_text": "Sleek matte-finish puffer rated to 38°F for brisk autumn errands and mild winter commutes. Not waterproof."
+  },
+  {
+    "product_id": "tf-08",
+    "title": "GridFleece Midlayer Pullover",
+    "url": "https://example.com/products/tf-08",
+    "vendor": "TrailForm",
+    "currency": "USD",
+    "price_min": 79,
+    "price_max": 79,
+    "available": true,
+    "options": [
+      {
+        "name": "Size",
+        "values": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ]
+      }
+    ],
+    "tags": [
+      "fleece",
+      "midlayer",
+      "breathable",
+      "hiking"
+    ],
+    "image_url": null,
+    "description_text": "Breathable grid-fleece half-zip adding ~15°F of warmth under a shell or parka. 8.8 oz, trim layering fit."
+  },
+  {
+    "product_id": "tf-09",
+    "title": "CloudPile Classic Fleece Jacket",
+    "url": "https://example.com/products/tf-09",
+    "vendor": "TrailForm",
+    "currency": "USD",
+    "price_min": 95,
+    "price_max": 95,
+    "available": true,
+    "options": [
+      {
+        "name": "Size",
+        "values": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ]
+      }
+    ],
+    "tags": [
+      "fleece",
+      "casual",
+      "warm",
+      "classic"
+    ],
+    "image_url": null,
+    "description_text": "Plush high-pile full-zip fleece jacket for camp nights and casual everyday warmth. Relaxed fit."
+  },
+  {
+    "product_id": "tf-10",
+    "title": "Merino 200 Base Layer Crew",
+    "url": "https://example.com/products/tf-10",
+    "vendor": "TrailForm",
+    "currency": "USD",
+    "price_min": 68,
+    "price_max": 68,
+    "available": true,
+    "options": [
+      {
+        "name": "Size",
+        "values": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ]
+      }
+    ],
+    "tags": [
+      "merino",
+      "base-layer",
+      "odor-resistant",
+      "hiking"
+    ],
+    "image_url": null,
+    "description_text": "100% 200gsm merino wool crew neck — regulates warmth, resists odor for multi-day hikes, dries fast. Trim fit."
+  },
+  {
+    "product_id": "tf-11",
+    "title": "Merino 260 Thermal Tights",
+    "url": "https://example.com/products/tf-11",
+    "vendor": "TrailForm",
+    "currency": "USD",
+    "price_min": 72,
+    "price_max": 72,
+    "available": true,
+    "options": [
+      {
+        "name": "Size",
+        "values": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ]
+      }
+    ],
+    "tags": [
+      "merino",
+      "base-layer",
+      "winter",
+      "cold"
+    ],
+    "image_url": null,
+    "description_text": "Heavyweight 260gsm merino wool bottom layer for sub-freezing commutes and winter hikes."
+  },
+  {
+    "product_id": "tf-12",
+    "title": "Synthetic Active Base Tee",
+    "url": "https://example.com/products/tf-12",
+    "vendor": "TrailForm",
+    "currency": "USD",
+    "price_min": 34,
+    "price_max": 34,
+    "available": true,
+    "options": [
+      {
+        "name": "Size",
+        "values": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ]
+      }
+    ],
+    "tags": [
+      "base-layer",
+      "running",
+      "budget"
+    ],
+    "image_url": null,
+    "description_text": "Fast-wicking recycled polyester long-sleeve base for high-output trail running."
+  },
+  {
+    "product_id": "tf-13",
+    "title": "Summit Waterproof Boot (GTX)",
+    "url": "https://example.com/products/tf-13",
+    "vendor": "TrailForm",
+    "currency": "USD",
+    "price_min": 179,
+    "price_max": 179,
+    "available": true,
+    "options": [
+      {
+        "name": "Size",
+        "values": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ]
+      }
+    ],
+    "tags": [
+      "boots",
+      "waterproof",
+      "hiking",
+      "ankle-support"
+    ],
+    "image_url": null,
+    "description_text": "Mid-cut waterproof leather/mesh hiking boot with Vibram lug sole and ankle support. 20,000mm membrane. Check US/UK/EU sizing chart."
+  },
+  {
+    "product_id": "tf-14",
+    "title": "TrailStride Mesh Runner",
+    "url": "https://example.com/products/tf-14",
+    "vendor": "TrailForm",
+    "currency": "USD",
+    "price_min": 125,
+    "price_max": 125,
+    "available": true,
+    "options": [
+      {
+        "name": "Size",
+        "values": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ]
+      }
+    ],
+    "tags": [
+      "shoes",
+      "trail-running",
+      "breathable",
+      "lightweight"
+    ],
+    "image_url": null,
+    "description_text": "Fast breathable non-waterproof trail runner for dry summer paths and travel walking."
+  },
+  {
+    "product_id": "tf-15",
+    "title": "RainBoot Chelsea City (25k mm)",
+    "url": "https://example.com/products/tf-15",
+    "vendor": "TrailForm",
+    "currency": "USD",
+    "price_min": 109,
+    "price_max": 109,
+    "available": true,
+    "options": [
+      {
+        "name": "Size",
+        "values": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ]
+      }
+    ],
+    "tags": [
+      "boots",
+      "city",
+      "rain",
+      "minimalist"
+    ],
+    "image_url": null,
+    "description_text": "Sleek ankle waterproof Chelsea boot for wet city sidewalks."
+  },
+  {
+    "product_id": "tf-16",
+    "title": "DayTrek 22L Pack",
+    "url": "https://example.com/products/tf-16",
+    "vendor": "TrailForm",
+    "currency": "USD",
+    "price_min": 99,
+    "price_max": 99,
+    "available": true,
+    "options": [
+      {
+        "name": "Size",
+        "values": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ]
+      }
+    ],
+    "tags": [
+      "backpack",
+      "day-hike",
+      "22l"
+    ],
+    "image_url": null,
+    "description_text": "Lightweight 22L daypack with rain cover pocket and hydration sleeve."
+  },
+  {
+    "product_id": "tf-17",
+    "title": "RidgeLine 45L Backpacking Pack",
+    "url": "https://example.com/products/tf-17",
+    "vendor": "TrailForm",
+    "currency": "USD",
+    "price_min": 189,
+    "price_max": 189,
+    "available": true,
+    "options": [
+      {
+        "name": "Size",
+        "values": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ]
+      }
+    ],
+    "tags": [
+      "backpack",
+      "backpacking",
+      "45l"
+    ],
+    "image_url": null,
+    "description_text": "Adjustable-torso 45L pack with ventilated frame and built-in 10k mm rain cover."
+  },
+  {
+    "product_id": "tf-18",
+    "title": "Merino Beanie Hat",
+    "url": "https://example.com/products/tf-18",
+    "vendor": "TrailForm",
+    "currency": "USD",
+    "price_min": 28,
+    "price_max": 28,
+    "available": true,
+    "options": [
+      {
+        "name": "Size",
+        "values": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ]
+      }
+    ],
+    "tags": [
+      "hat",
+      "merino",
+      "warm",
+      "winter"
+    ],
+    "image_url": null,
+    "description_text": "Soft itch-free merino wool cuff beanie. Packs flat in any pocket."
+  },
+  {
+    "product_id": "tf-19",
+    "title": "Thermal Waterproof Gloves",
+    "url": "https://example.com/products/tf-19",
+    "vendor": "TrailForm",
+    "currency": "USD",
+    "price_min": 48,
+    "price_max": 48,
+    "available": true,
+    "options": [
+      {
+        "name": "Size",
+        "values": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ]
+      }
+    ],
+    "tags": [
+      "gloves",
+      "waterproof",
+      "winter"
+    ],
+    "image_url": null,
+    "description_text": "Insulated windproof/waterproof gloves with touchscreen fingertips (down to 20°F)."
+  },
+  {
+    "product_id": "tf-20",
+    "title": "Merino Hiking Socks (2-Pack)",
+    "url": "https://example.com/products/tf-20",
+    "vendor": "TrailForm",
+    "currency": "USD",
+    "price_min": 32,
+    "price_max": 32,
+    "available": true,
+    "options": [
+      {
+        "name": "Size",
+        "values": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ]
+      }
+    ],
+    "tags": [
+      "socks",
+      "merino",
+      "hiking",
+      "pack"
+    ],
+    "image_url": null,
+    "description_text": "Cushioned merino crew socks (pack of 2 pairs) preventing blisters on long hikes."
+  },
+  {
+    "product_id": "tf-21",
+    "title": "Pack Rain Cover (30-50L)",
+    "url": "https://example.com/products/tf-21",
+    "vendor": "TrailForm",
+    "currency": "USD",
+    "price_min": 22,
+    "price_max": 22,
+    "available": true,
+    "options": [
+      {
+        "name": "Size",
+        "values": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ]
+      }
+    ],
+    "tags": [
+      "rain-cover",
+      "backpack",
+      "waterproof"
+    ],
+    "image_url": null,
+    "description_text": "Elasticated 15,000mm waterproof pack cover fitting 30–50L backpacks."
+  },
+  {
+    "product_id": "tf-22",
+    "title": "DWR Wash-In Reproofer",
+    "url": "https://example.com/products/tf-22",
+    "vendor": "TrailForm",
+    "currency": "USD",
+    "price_min": 18,
+    "price_max": 18,
+    "available": true,
+    "options": [
+      {
+        "name": "Size",
+        "values": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ]
+      }
+    ],
+    "tags": [
+      "care",
+      "waterproof",
+      "maintenance"
+    ],
+    "image_url": null,
+    "description_text": "Restores water-beading DWR finish on technical rain shells and jackets."
+  },
+  {
+    "product_id": "tf-23",
+    "title": "Compact Travel Umbrella",
+    "url": "https://example.com/products/tf-23",
+    "vendor": "TrailForm",
+    "currency": "USD",
+    "price_min": 34,
+    "price_max": 34,
+    "available": true,
+    "options": [
+      {
+        "name": "Size",
+        "values": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ]
+      }
+    ],
+    "tags": [
+      "umbrella",
+      "city",
+      "rain"
+    ],
+    "image_url": null,
+    "description_text": "Wind-vented compact umbrella for city showers."
+  },
+  {
+    "product_id": "tf-24",
+    "title": "Softshell Stretch Jacket (1k mm)",
+    "url": "https://example.com/products/tf-24",
+    "vendor": "TrailForm",
+    "currency": "USD",
+    "price_min": 129,
+    "price_max": 129,
+    "available": true,
+    "options": [
+      {
+        "name": "Size",
+        "values": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ]
+      }
+    ],
+    "tags": [
+      "softshell",
+      "hiking",
+      "breathable",
+      "windproof"
+    ],
+    "image_url": null,
+    "description_text": "Super stretchy wind-blocking softshell for dry alpine hikes (1,000mm — NOT for heavy rain). Rated ~40°F with fleece underneath."
+  },
+  {
+    "product_id": "tf-25",
+    "title": "Down Vest Core (42°F)",
+    "url": "https://example.com/products/tf-25",
+    "vendor": "TrailForm",
+    "currency": "USD",
+    "price_min": 109,
+    "price_max": 109,
+    "available": true,
+    "options": [
+      {
+        "name": "Size",
+        "values": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ]
+      }
+    ],
+    "tags": [
+      "vest",
+      "down",
+      "layering",
+      "minimalist"
+    ],
+    "image_url": null,
+    "description_text": "Packable 750-fill down vest to warm your core under a rain shell."
+  },
+  {
+    "product_id": "tf-26",
+    "title": "SunHoodie UPF 50",
+    "url": "https://example.com/products/tf-26",
+    "vendor": "TrailForm",
+    "currency": "USD",
+    "price_min": 58,
+    "price_max": 58,
+    "available": true,
+    "options": [
+      {
+        "name": "Size",
+        "values": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ]
+      }
+    ],
+    "tags": [
+      "base-layer",
+      "summer",
+      "hiking",
+      "breathable"
+    ],
+    "image_url": null,
+    "description_text": "Ultra-breathable UPF 50 sun hoodie for bright high-elevation summer trails."
+  },
+  {
+    "product_id": "tf-27",
+    "title": "Micro-Grip Trail Gaiters",
+    "url": "https://example.com/products/tf-27",
+    "vendor": "TrailForm",
+    "currency": "USD",
+    "price_min": 26,
+    "price_max": 26,
+    "available": true,
+    "options": [
+      {
+        "name": "Size",
+        "values": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ]
+      }
+    ],
+    "tags": [
+      "gaiters",
+      "hiking",
+      "accessory"
+    ],
+    "image_url": null,
+    "description_text": "Debris and mud ankle gaiters for dusty or wet trail shoes."
+  },
+  {
+    "product_id": "tf-28",
+    "title": "Ultralight Rain Pants (15k mm)",
+    "url": "https://example.com/products/tf-28",
+    "vendor": "TrailForm",
+    "currency": "USD",
+    "price_min": 95,
+    "price_max": 95,
+    "available": true,
+    "options": [
+      {
+        "name": "Size",
+        "values": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ]
+      }
+    ],
+    "tags": [
+      "rain-pants",
+      "waterproof",
+      "hiking"
+    ],
+    "image_url": null,
+    "description_text": "Side-zip waterproof overpants (15,000mm) you can pull on over boots in a storm. 6.8 oz."
+  },
+  {
+    "product_id": "tf-29",
+    "title": "Canvas Weekender Duffel 35L",
+    "url": "https://example.com/products/tf-29",
+    "vendor": "TrailForm",
+    "currency": "USD",
+    "price_min": 115,
+    "price_max": 115,
+    "available": true,
+    "options": [
+      {
+        "name": "Size",
+        "values": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ]
+      }
+    ],
+    "tags": [
+      "bag",
+      "travel",
+      "classic"
+    ],
+    "image_url": null,
+    "description_text": "Waxed canvas 35L travel duffel (light water resistance only)."
+  },
+  {
+    "product_id": "tf-30",
+    "title": "Alpine Shell Bright Signal (28k)",
+    "url": "https://example.com/products/tf-30",
+    "vendor": "TrailForm",
+    "currency": "USD",
+    "price_min": 259,
+    "price_max": 259,
+    "available": true,
+    "options": [
+      {
+        "name": "Size",
+        "values": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ]
+      }
+    ],
+    "tags": [
+      "rain-shell",
+      "28k",
+      "bright",
+      "visibility"
+    ],
+    "image_url": null,
+    "description_text": "High-visibility rescue-orange 28,000mm 3L storm shell for ridge hikes and heavy downpours."
+  }
+]

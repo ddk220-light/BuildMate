@@ -1,0 +1,299 @@
+{
+  "sources": [
+    {
+      "id": "v2-c-keyboard",
+      "title": "Keyboard computers",
+      "publisher": "Raspberry Pi",
+      "url": "https://www.raspberrypi.com/documentation/computers/keyboard-computers.html",
+      "checked_on": "2026-09-08",
+      "license_note": "Retain publisher attribution and source notices. No blanket redistribution or training rights asserted; licensing not independently audited.",
+      "sections_of_interest": [
+        "Features",
+        "Keyboard computer kits",
+        "Hardware prerequisites",
+        "Prepare your boot media"
+      ]
+    },
+    {
+      "id": "v2-c-cm-hardware",
+      "title": "Compute Module hardware",
+      "publisher": "Raspberry Pi",
+      "url": "https://www.raspberrypi.com/documentation/computers/compute-module.html",
+      "checked_on": "2026-09-08",
+      "license_note": "Retain publisher attribution and source notices. No blanket redistribution or training rights asserted; licensing not independently audited.",
+      "sections_of_interest": [
+        "Compute Module 4",
+        "Compute Module 4 IO Board",
+        "Flash an image to a Compute Module",
+        "Wire peripherals"
+      ]
+    },
+    {
+      "id": "v2-c-camera-hardware",
+      "title": "Camera hardware and cables",
+      "publisher": "Raspberry Pi",
+      "url": "https://www.raspberrypi.com/documentation/accessories/camera.html",
+      "checked_on": "2026-09-08",
+      "license_note": "Retain publisher attribution and source notices. No blanket redistribution or training rights asserted; licensing not independently audited.",
+      "sections_of_interest": [
+        "Install a Raspberry Pi camera",
+        "Camera comparison",
+        "Camera connector pinout"
+      ]
+    },
+    {
+      "id": "v2-c-camera-software",
+      "title": "Camera software",
+      "publisher": "Raspberry Pi",
+      "url": "https://www.raspberrypi.com/documentation/computers/camera_software.html",
+      "checked_on": "2026-09-08",
+      "license_note": "Retain publisher attribution and source notices. No blanket redistribution or training rights asserted; licensing not independently audited.",
+      "sections_of_interest": [
+        "rpicam-apps",
+        "rpicam-jpeg",
+        "Legacy camera stack",
+        "Use libcamera from Python with Picamera2"
+      ]
+    },
+    {
+      "id": "v2-c-libreelec-hardware",
+      "title": "Raspberry Pi HEVC and RAM guidance",
+      "publisher": "LibreELEC",
+      "url": "https://wiki.libreelec.tv/hardware/raspberry-pi",
+      "checked_on": "2026-09-08",
+      "license_note": "Retain publisher attribution and source notices. No blanket redistribution or training rights asserted; licensing not independently audited.",
+      "sections_of_interest": [
+        "HEVC on LibreELEC 9.2.x and 10.x or newer",
+        "Memory"
+      ]
+    },
+    {
+      "id": "v2-c-libreelec-downloads",
+      "title": "LibreELEC Raspberry downloads",
+      "publisher": "LibreELEC",
+      "url": "https://libreelec.tv/downloads/raspberry/",
+      "checked_on": "2026-09-08",
+      "license_note": "Retain publisher attribution and source notices. No blanket redistribution or training rights asserted; licensing not independently audited.",
+      "sections_of_interest": [
+        "Latest Stable Version",
+        "Raspberry Pi 400",
+        "Raspberry CM4",
+        "Raspberry Pi 3"
+      ]
+    },
+    {
+      "id": "v2-c-os",
+      "title": "Raspberry Pi OS",
+      "publisher": "Raspberry Pi",
+      "url": "https://www.raspberrypi.com/documentation/computers/os.html",
+      "checked_on": "2026-09-08",
+      "license_note": "Retain publisher attribution and source notices. No blanket redistribution or training rights asserted; licensing not independently audited.",
+      "sections_of_interest": [
+        "Editions",
+        "Architecture",
+        "Install software"
+      ]
+    },
+    {
+      "id": "v2-c-getting-started",
+      "title": "Getting started with Raspberry Pi",
+      "publisher": "Raspberry Pi",
+      "url": "https://www.raspberrypi.com/documentation/computers/getting-started.html",
+      "checked_on": "2026-09-08",
+      "license_note": "Retain publisher attribution and source notices. No blanket redistribution or training rights asserted; licensing not independently audited.",
+      "sections_of_interest": [
+        "Set up your Raspberry Pi",
+        "Storage",
+        "Install using Imager",
+        "OS customisation"
+      ]
+    },
+    {
+      "id": "v2-c-hardware",
+      "title": "Raspberry Pi computer hardware",
+      "publisher": "Raspberry Pi",
+      "url": "https://www.raspberrypi.com/documentation/computers/raspberry-pi.html",
+      "checked_on": "2026-09-08",
+      "license_note": "Retain publisher attribution and source notices. No blanket redistribution or training rights asserted; licensing not independently audited.",
+      "sections_of_interest": [
+        "Board specifications",
+        "Power supply",
+        "Typical power requirements",
+        "GPIO"
+      ]
+    },
+    {
+      "id": "v2-c-picamera2",
+      "title": "Picamera2 official repository README",
+      "publisher": "Raspberry Pi",
+      "url": "https://github.com/raspberrypi/picamera2",
+      "checked_on": "2026-09-08",
+      "license_note": "Retain publisher attribution and source notices. No blanket redistribution or training rights asserted; licensing not independently audited.",
+      "sections_of_interest": [
+        "Installation",
+        "Supported systems",
+        "Examples"
+      ]
+    },
+    {
+      "id": "v2-c-pi5",
+      "title": "Raspberry Pi 5 specifications and accessory FAQs",
+      "publisher": "Raspberry Pi",
+      "url": "https://www.raspberrypi.com/products/raspberry-pi-5/",
+      "checked_on": "2026-09-08",
+      "license_note": "Retain publisher attribution and source notices. No blanket redistribution or training rights asserted; licensing not independently audited.",
+      "sections_of_interest": [
+        "Specification",
+        "Your questions answered"
+      ]
+    },
+    {
+      "id": "v2-c-cm4",
+      "title": "Compute Module 4 specifications",
+      "publisher": "Raspberry Pi",
+      "url": "https://www.raspberrypi.com/products/compute-module-4/",
+      "checked_on": "2026-09-08",
+      "license_note": "Retain publisher attribution and source notices. No blanket redistribution or training rights asserted; licensing not independently audited.",
+      "sections_of_interest": [
+        "Specification",
+        "Documents"
+      ]
+    },
+    {
+      "id": "v2-c-pi4",
+      "title": "Raspberry Pi 4 Model B specifications",
+      "publisher": "Raspberry Pi",
+      "url": "https://www.raspberrypi.com/products/raspberry-pi-4-model-b/specifications/",
+      "checked_on": "2026-09-08",
+      "license_note": "Retain publisher attribution and source notices. No blanket redistribution or training rights asserted; licensing not independently audited.",
+      "sections_of_interest": [
+        "Specifications",
+        "Specification",
+        "Getting started",
+        "Software & OS"
+      ]
+    },
+    {
+      "id": "v2-c-zero2",
+      "title": "Raspberry Pi Zero 2 W",
+      "publisher": "Raspberry Pi",
+      "url": "https://www.raspberrypi.com/products/raspberry-pi-zero-2-w/",
+      "checked_on": "2026-09-08",
+      "license_note": "Retain publisher attribution and source notices. No blanket redistribution or training rights asserted; licensing not independently audited.",
+      "sections_of_interest": [
+        "Specifications",
+        "Specification",
+        "Getting started",
+        "Software & OS"
+      ]
+    },
+    {
+      "id": "v2-c-zero",
+      "title": "Raspberry Pi Zero",
+      "publisher": "Raspberry Pi",
+      "url": "https://www.raspberrypi.com/products/raspberry-pi-zero/",
+      "checked_on": "2026-09-08",
+      "license_note": "Retain publisher attribution and source notices. No blanket redistribution or training rights asserted; licensing not independently audited.",
+      "sections_of_interest": [
+        "Specifications",
+        "Specification",
+        "Getting started",
+        "Software & OS"
+      ]
+    },
+    {
+      "id": "v2-c-zerow",
+      "title": "Raspberry Pi Zero W",
+      "publisher": "Raspberry Pi",
+      "url": "https://www.raspberrypi.com/products/raspberry-pi-zero-w/",
+      "checked_on": "2026-09-08",
+      "license_note": "Retain publisher attribution and source notices. No blanket redistribution or training rights asserted; licensing not independently audited.",
+      "sections_of_interest": [
+        "Specifications",
+        "Specification",
+        "Getting started",
+        "Software & OS"
+      ]
+    },
+    {
+      "id": "v2-c-pi3bplus",
+      "title": "Raspberry Pi 3 Model B+",
+      "publisher": "Raspberry Pi",
+      "url": "https://www.raspberrypi.com/products/raspberry-pi-3-model-b-plus/",
+      "checked_on": "2026-09-08",
+      "license_note": "Retain publisher attribution and source notices. No blanket redistribution or training rights asserted; licensing not independently audited.",
+      "sections_of_interest": [
+        "Specifications",
+        "Specification",
+        "Getting started",
+        "Software & OS"
+      ]
+    },
+    {
+      "id": "v2-c-pi3b",
+      "title": "Raspberry Pi 3 Model B",
+      "publisher": "Raspberry Pi",
+      "url": "https://www.raspberrypi.com/products/raspberry-pi-3-model-b/",
+      "checked_on": "2026-09-08",
+      "license_note": "Retain publisher attribution and source notices. No blanket redistribution or training rights asserted; licensing not independently audited.",
+      "sections_of_interest": [
+        "Specifications",
+        "Specification",
+        "Getting started",
+        "Software & OS"
+      ]
+    },
+    {
+      "id": "v2-c-pi3aplus",
+      "title": "Raspberry Pi 3 Model A+",
+      "publisher": "Raspberry Pi",
+      "url": "https://www.raspberrypi.com/products/raspberry-pi-3-model-a-plus/",
+      "checked_on": "2026-09-08",
+      "license_note": "Retain publisher attribution and source notices. No blanket redistribution or training rights asserted; licensing not independently audited.",
+      "sections_of_interest": [
+        "Specifications",
+        "Specification",
+        "Getting started",
+        "Software & OS"
+      ]
+    },
+    {
+      "id": "v2-c-pi1bplus",
+      "title": "Raspberry Pi 1 Model B+",
+      "publisher": "Raspberry Pi",
+      "url": "https://www.raspberrypi.com/products/raspberry-pi-1-model-b-plus/",
+      "checked_on": "2026-09-08",
+      "license_note": "Retain publisher attribution and source notices. No blanket redistribution or training rights asserted; licensing not independently audited.",
+      "sections_of_interest": [
+        "Specifications",
+        "Specification",
+        "Getting started",
+        "Software & OS"
+      ]
+    },
+    {
+      "id": "v2-c-arm-architecture",
+      "title": "Raspberry Pi OS (64-bit): processor architecture table",
+      "publisher": "Raspberry Pi",
+      "url": "https://www.raspberrypi.com/news/raspberry-pi-os-64-bit/",
+      "checked_on": "2026-09-08",
+      "license_note": "Use the authored article's architecture table, not reader comments. Preserve publisher notices; no blanket reuse or training rights asserted.",
+      "sections_of_interest": [
+        "Product/processor/ARM core/architecture table",
+        "arm6hf and ARMv7-only instructions"
+      ]
+    },
+    {
+      "id": "v2-c-pi3aplus-brief",
+      "title": "Raspberry Pi 3 Model A+ product brief",
+      "publisher": "Raspberry Pi",
+      "url": "https://datasheets.raspberrypi.com/rpi3/raspberry-pi-3-a-plus-product-brief.pdf",
+      "checked_on": "2026-09-08",
+      "license_note": "Manufacturer PDF, published April 2024 as printed. Preserve attribution and notices; no blanket reuse or training rights asserted.",
+      "sections_of_interest": [
+        "Specification (page 3)",
+        "Physical Specification (page 4): 65 × 56 mm outline"
+      ]
+    }
+  ]
+}

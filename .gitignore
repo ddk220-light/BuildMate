@@ -33,3 +33,44 @@ coverage/
 
 # Misc
 *.tgz
+
+# Local review state and launch metadata
+review-studio/.run/
+review-studio/dist/
+research/retailer-review/
+
+# Rebuildable local vector data for the project-research revision
+research/raspberry-pi-rag/2026-09-08/chroma/
+research/raspberry-pi-rag/2026-09-08/embedding-cache.json
+
+# Local model checkpoints and GGUF exports
+train/zocivoci/outputs/
+train/studio/
+unsloth_compiled_cache/
+deploy/modal/.venv/
+apps/zocivoci-advisor/node_modules/
+apps/zocivoci-advisor/dist/
+apps/zocivoci-advisor/.vercel/
+deploy/modal-studio/.secrets.local
+deploy/modal-studio/.gemini_key.local
+GEMINI_API_KEY*
+train/gemma/
+research/gemma-data/
+apps/model-studio/node_modules/
+apps/model-studio/dist/
+apps/model-studio/.vercel/
+research/studio-data/
+
+# Commerce v2 local weights, checkpoints, and large raw training dumps
+**/*.safetensors
+**/*.gguf
+train/commerce/**/merged/
+train/commerce/**/lora_*/
+train/commerce/**/checkpoints/
+train/commerce/smoke*/
+train/commerce/adapters/smoke*/
+train/commerce/data/smoke*/
+train/commerce/data/*.jsonl
+research/raspberry-pi-rag/**/chroma/
+research/raspberry-pi-rag/**/embedding-cache.json
+

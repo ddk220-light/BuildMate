@@ -18,6 +18,7 @@ import {
   saveShownOptions,
 } from "../lib/agents";
 import { detectSkill, getSkillSectionsForAgent } from '../lib/skills';
+import zociRoutes from './zocivoci';
 
 // Create router with typed bindings
 const routes = new Hono<{ Bindings: Env; Variables: Variables }>();
@@ -1503,5 +1504,8 @@ routes.post("/builds/:id/feedback", async (c) => {
     );
   }
 });
+
+// Mount Zoci Voci Gift Advisor routes under /api/zocivoci
+routes.route("/zocivoci", zociRoutes);
 
 export default routes;

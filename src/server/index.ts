@@ -2,6 +2,7 @@ import { serve } from '@hono/node-server';
 import { serveStatic } from '@hono/node-server/serve-static';
 import { Hono } from 'hono';
 import * as dotenv from 'dotenv';
+import { readFileSync } from 'fs';
 import { resolve, dirname } from 'path';
 import { fileURLToPath } from 'url';
 
@@ -48,6 +49,17 @@ app.use('*', loggingMiddleware);
 
 // Mount API routes under /api prefix
 app.route('/api', routes);
+
+// Serve UCP agent profile with explicit application/json header (required by Shopify UCP)
+app.get('/.well-known/ucp', (c) => {
+  const ucpPath = resolve(process.cwd(), 'public', '.well-known', 'ucp');
+  const body = readFileSync(ucpPath, 'utf-8');
+  return c.body(body, 200, {
+    'Content-Type': 'application/json; charset=utf-8',
+    'Access-Control-Allow-Origin': '*',
+    'Cache-Control': 'public, max-age=3600',
+  });
+});
 
 // Serve static frontend files from 'dist/client'
 app.use('/*', serveStatic({ root: './dist/client' }));

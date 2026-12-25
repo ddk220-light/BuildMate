@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+:root {
+  --d-accent: #333;
+  --d-ink: #1c1915;
+  --d-paper: #fbf8f3;
+}
+
+body {
+  margin: 0;
+  background: var(--d-paper);
+  color: var(--d-ink);
+  -webkit-font-smoothing: antialiased;
+}
+
+body.d-gifts {
+  font-family: "Figtree", ui-sans-serif, sans-serif;
+}
+body.d-electronics {
+  font-family: "Archivo", ui-sans-serif, sans-serif;
+  --d-paper: #f4f5f2;
+}
+
+.d-display {
+  font-family: "Fraunces", Georgia, serif;
+  font-optical-sizing: auto;
+}
+.d-electronics .d-display {
+  font-family: "Archivo", sans-serif;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+.d-mono {
+  font-family: "Chivo Mono", ui-monospace, monospace;
+}
+
+.d-grain {
+  background-image: radial-gradient(rgba(0, 0, 0, 0.05) 1px, transparent 0);
+  background-size: 16px 16px;
+}
+.d-electronics .d-grain {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 0, 0, 0.045) 1px, transparent 1px);
+  background-size: 22px 22px;
+}
+
+@keyframes dFade {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.d-fade {
+  animation: dFade 340ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}

@@ -1,0 +1,2479 @@
+
+
+<!doctype html>
+  <!--[if lt IE 7]>      <html lang="en" class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
+  <!--[if IE 7]>         <html lang="en" class="no-js lt-ie9 lt-ie8"> <![endif]-->
+  <!--[if IE 8]>         <html lang="en" class="no-js lt-ie9"> <![endif]-->
+  <!--[if gt IE 8]><!--> <html lang="en"> <!--<![endif]-->
+  <head>
+    <meta charset="utf-8">
+    
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <title>Zigbee Home Automation - Home Assistant</title>
+    <meta name="author" content="Home Assistant">
+    <meta name="description" content="Instructions on how to integrate your Zigbee Home Automation (ZHA) devices within Home Assistant.">
+    
+    <meta name="viewport" content="width=device-width">
+    
+    <link rel="canonical" href="https://www.home-assistant.io/integrations/zha/">
+    
+
+    
+
+
+
+
+<meta property="fb:app_id" content="338291289691179">
+<meta property="og:title" content="Zigbee Home Automation">
+<meta property="og:site_name" content="Home Assistant">
+
+<meta property="og:url" content="https://www.home-assistant.io/integrations/zha/">
+
+<meta property="og:type" content="article">
+<meta property="og:description" content="Instructions on how to integrate your Zigbee Home Automation (ZHA) devices within Home Assistant.">
+<meta property="og:image" content="https://assets.openhomefoundation.org/opengraph?url=https%3A%2F%2Fwww.home-assistant.io%2Fintegrations%2Fzha%2F">
+
+
+
+<meta property="og:image:installs" content="25.8%">
+
+
+<meta property="og:image:codeowners" content="@dmulcahey, @adminiuga, @puddly, @TheJulianJES">
+
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@home_assistant">
+
+<meta name="twitter:title" content="Zigbee Home Automation">
+<meta name="twitter:description" content="Instructions on how to integrate your Zigbee Home Automation (ZHA) devices within Home Assistant.">
+<meta name="twitter:image" content="https://assets.openhomefoundation.org/opengraph?url=https%3A%2F%2Fwww.home-assistant.io%2Fintegrations%2Fzha%2F">
+
+
+
+<link rel="me" href="https://fosstodon.org/@homeassistant">
+
+    
+
+    <link href="https://cdn.jsdelivr.net/npm/@docsearch/css@3/dist/style.min.css" rel="stylesheet" />
+    <link href="/stylesheets/prism.css?1304e8e8c717584921b418a0a8dca04b" rel="stylesheet">
+    <link href="/stylesheets/photoswipe/photoswipe.css?d8960b9a37d34b26e2dfc8a8991843cc" rel="stylesheet">
+    <link href="/stylesheets/screen.css?815f46d636aae7c68a07a0fe8c8a46de" media="screen, projection, print" rel="stylesheet">
+    <link href="/atom.xml" rel="alternate" title="Home Assistant" type="application/atom+xml">
+    <link rel='shortcut icon' href='/images/favicon.ico' />
+    <link rel='icon' type='image/svg+xml' href='/images/favicon.svg' sizes='any' />
+    <link rel='icon' type='image/png' href='/images/favicon-192x192.png' sizes='192x192' />
+    <link rel='apple-touch-icon' href='/images/favicon-192x192.png' sizes='192x192' />
+    <meta name='apple-mobile-web-app-title' content='Home Assistant' />
+    <meta name='theme-color' content='#18bcf2' />
+    <link rel='manifest' href='/site.webmanifest' />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&amp;family=Instrument+Sans:ital,wdth,wght@0,99,400..700;1,99,400..700&amp;" rel="stylesheet">
+    <script src="https://code.iconify.design/iconify-icon/2.1.0/iconify-icon.min.js" integrity="sha384-GPb5RlngihS9H0z1D137JsvzmeZ7tCpWEF4t5YDoTZyMsPP8S7h7vFDh4XhheU83" crossorigin="anonymous"></script>
+
+    <script async src="https://plausible.openhomefoundation.org/js/pa-GblWI1uyqaEhRvQL3NLz5.js"></script>
+<script type="text/javascript">
+  var allowedReferrers = ["01net.com","1140369499-atari-embeds.googleusercontent.com","1ms.run","360.cn","3dmart.com.hk","3dpm.ru","4pda.to","a2t.ro","abfalltermine.de","acciyo.com","adaptive-lighting.nijho.lt","adonno.com","agsi.gie.eu","aio-libs.org","air-q.com","airgradient.com","akamatis.com","akkudoktor.net","alarmy-olomouc.eu","alkly.de","all3dp.com","alvinchen.club","alza.cz","amazon.com","ameridroid.com","amplipi.discourse.group","androidauthority.com","androidpolice.com","api.daily.dev","api.home-connect.com","api.mcs3.miele.com","api.smartthings.com","apolloautomation.com","app.aevocam.com","app.parqet.com","appleid.apple.com","apps.garmin.com","apps.yunohost.org","arstechnica.com","askubuntu.com","asustor.com","atomic14.com","audiosciencereview.com","auth.tesla.com","authelia.com","automatedhome.co.uk","auweb3.isolarcloud.com","avenom.ru","awesome-ha.com","badrpc.net","bafista.ru","baidu.com","baidu.io","banglejs.com","basehim.com","bazmac.me","bbs.hassbian.com","bbs.io-tech.fi","bega.com","berrybase.de","better-thermostat.org","billboard.com.br","bindicator.net","bing.com","bitbucket.org","blog.decryption.net.au","blog.disane.dev","blog.eischmann.cz","blog.fidelramos.net","blog.frankel.ch","blog.fxpblogs.win","blog.iot7m.ru","blog.kastanis.gr","blog.matterxiaomi.com","blog.meyerrj.com","blog.michivonah.ch","blog.oppedahl.com","blog.slabnet.com","blog.tindie.com","blog.tomayac.com","blog.uaid.net.ua","blog.vyoralek.cz","blogspot.com","botland.com.pl","botland.de","braiins.com","brandlogos.org","bricozone.be","broddin.be","bsky.app","bthome.io","buildroot.org","byteoversea.com","card.camera","cb.wjz.im","cdninstagram.com","cgx13.de","chat.novaapp.ai","chat.qwen.ai","chatgpt.com","check.anomify.ai","chip.de","chuck-builds.com","chytrevypinace.cz","ci.computer","claude.ai","clausio.fr","cloud.bemfa.com","cloud.vento.build","cloudfree.shop","clubic.com","cn.d5render.com","cnblogs.com","cnet.com","cnx-software.com","cnx-software.ru","coccoc.com","codeberg.org","codechimp.org","coinforum.de","community-smarthome.com","community.asti.ga","community.evnex.com","community.hubitat.com","community.openhab.org","community.shelly.cloud","community.victronenergy.com","computerbase.de","connexion.hiloenergie.com","coolify.io","copilot.com","copilot.microsoft.com","couto.io","creator-spring.com","credexalarmsystems.eu","crowdsupply.com","dakboard.freshdesk.com","danielmartingonzalez.com","darsycertificationconsumer-wu2.azurewebsites.net","dashieapp.com","dastereo.ru","dc9vq.de","de.aliexpress.com","de.jackery.com","de.wikipedia.org","dealabs.com","deepwiki.com","degroenenerds.nl","derekseaman.com","desdeelreloj.com","dev.to","developer.chrome.com","developer.home-connect.com","developer.tuya.com","developerinsider.co","devotics.fr","devzen.ru","dfrobot.com","dietpi.com","digikey.com","digital-io.de","dinamotech.it","discord.com","discovergit.app","disq.us","diy-smart-home.ei23.de","diyenjoying.com","diyfun.de","diyless.com","diysolarforum.com","doc.embedfire.com","doc.mocreo.com","docker.com","docs.evcc.io","docs.everythingsmart.io","docs.fregata.app","docs.futureproofhomes.net","docs.gl-inet.com","docs.kilowahti.fi","docs.ncnynl.com","docs.openpublictransport.net","docs.paperd.ink","docs.powercalc.nl","docs.sunfounder.com","docs.tandoor.dev","docs.yaha-cloud.ru","docs.zephyrproject.org","documentation.grandstream.com","domadoo.fr","domasist.sk","domocraft.fr","domoticafacile.it","done.land","donetick.com","dopper.de","dou.ua","doubao.com","drive2.ru","duck.ai","duckduckgo.com","duurzamerhand.nl","ecosia.org","edubox.org","efulfillservice.sugarondemand.com","element.io","en.m.nu","en.wikipedia.org","energyforecast.de","engadget.com","esp32.co.uk","espboards.dev","esphome.io","espresense.com","espressif.com","espruino.com","everythingsmarthome.co.uk","ewelinkstore.com","facebook.be","facebook.com","facebook.de","facebook.dk","facebook.es","facebook.fr","facebook.is","facebook.it","facebook.jp","facebook.mx","facebook.nl","facebook.no","facebook.se","facebook.us","faire-ca-soi-meme.fr","fancontroller.arthofer.dev","fb.com","fb.me","fbcdn.com","fbcdn.net","fitbit.com","flasher.site","fleet-auth.prd.vn.cloud.tesla.com","flipboard.com","flow.bosch-ebike.com","flows.blueforcer.de","foro.domoticaencasa.es","forum.arduino.cc","forum.armbian.com","forum.arturhome.pl","forum.ecoflow.com","forum.ewelink.cc","forum.hardware.fr","forum.heimnetz.de","forum.iobroker.net","forum.it.mk","forum.jdtech.pl","forum.keenetic.ru","forum.magicmirror.builders","forum.mikrotik.com","forum.mypower.cz","forum.proxmox.com","forum.sailfishos.org","forum.sessy.nl","forum.wiimhome.com","forum.yunohost.org","forums.dansdeals.com","forums.lyrion.org","forums.pocketcasts.com","forums.raspberrypi.com","forums.truenas.com","fosstodon.org","foxesscommunity.com","fr.aliexpress.com","frandroid.com","frenck.dev","front-page.com","fuzznotes.com","fwd.nl","gadgets.seeed.cc","gea.com","geekxw.top","genbeta.com","getaipilot.com","gethomepage.dev","gigazine.net","git.hubp.de","gitee.com","github.blog","github.com","github.io","gitlab.com","gitlab.io","go.aftvnews.com","golem.de","google.at","google.be","google.bg","google.ca","google.ch","google.co.jp","google.co.kr","google.co.nz","google.co.uk","google.co.za","google.com","google.com.au","google.com.br","google.com.hk","google.com.mx","google.com.my","google.com.pk","google.com.sa","google.com.sg","google.com.tr","google.com.tw","google.com.ua","google.com.vn","google.cz","google.de","google.es","google.fi","google.fr","google.hu","google.io","google.it","google.nl","google.pl","google.pt","google.ro","google.se","gotailwind.com","grokipedia.com","gstatic.com","haade.fr","habr-com.cdn.ampproject.org","habr.com","hacf.fr","hachyderm.io","hackaday.com","hacks.mozilla.org","hackster.io","hacs.dev","hacs.xyz","hadevices.com","hads.smarti.dev","haeo.io","handbook.buildwithmatter.com","hanselman.com","hardware.info","hashop.nl","hass-agent.io","hass-cloud.auth.us-east-1.amazoncognito.com","hass.dev","hasscn.top","hatenablog-parts.com","haus-bus.de","hcker.news","hckrnews.com","healthassistantlink.com","heise.de","helgejohnsen.no","helios-ha.org","help.olarm.com","hiringcafe.com","hjemmeautomasjon.no","home-assistant-guide.com","home-assistant.cloud","home-assistant.dev","home-assistant.io","home-assistant.jp","home-master.eu","homeassistant-cz.cz","homeassistant.cloud","homeassistant.io","homeassistantbrasil.com.br","homeautocentral.com","homebrainz.de","homekitnews.com","homething.io","homey.app","hotmart.com","howtogeek.com","hwupgrade.it","hydrificwater.com","hydroqc.ca","hyotynen.iki.fi","iam.viessmann-climatesolutions.com","ias-lab.de","ibytedtos.com","ictfreak.nl","id.daikin.eu","id.whoop.com","ifa-berlin.com","ig.me","igen.fr","ikriz.nl","improv-wifi.com","indomus.it","industrialshields.com","inet.se","influxdata.com","infosec.exchange","inoreader.com","insiderllm.com","instagr.am","instagram.com","install.wled.me","intellicaai.space","internet.org","interop.ondilo.com","iona-ha.tinohox.de","iot.vivo.com.cn","ipstatp.com","it.makeinlab.fr","ithelp.ithome.com.tw","itmedia.co.jp","itrend24.de","itsfoss.com","jamesachambers.com","jimwillis.org","jiuyv.info","joekarlsson.com","jonashietala.se","jpk.io","jpt.sh","jupiterbroadcasting.com","kagi.com","kb.shelly.cloud","kincony.com","kitchenowl.org","kiwi-warmer.co.nz","kjell.com","knightsoft-net.de","knuspermagier.de","knx-user-forum.de","kofler.info","konnected.io","konnected.readme.io","korben.info","kotyara12.ru","l.meta.ai","lampopumput.info","languagetool.org","lappari.com","legeek.info","leios.consulting","lemmy.lundgrensjostrom.com","lemmy.ml","lemmy.world","libhunt.com","life.taikun.blog","liliputing.com","link.csdn.net","link.gitcode.com","linkedin.com","linkshop.gr","linuxiac.com","linuxmint.com","listenbrainz.org","llmvision.gitbook.io","lnkd.in","lobste.rs","loxwiki.atlassian.net","lunoo.com","luxxle.com","lwn.net","m.me","m.sogou.com","m5stack.com","macrumors.com","mactechnews.de","magicareas.io","mail.gnome.org","mail.qq.com","maison-et-domotique.com","makerworld.com","makeuseof.com","manelrodero.com","manuals.plus","masto.pt","mastodon.me.uk","mastodon.social","mastodon.top","matrix.to","matteoschizzerotto.dev","matteralpha.com","mattgerega.com","mauser.pt","mediarath.de","medievalapple.net","medium.com","meetco.daily.co","meinesmartewelt.de","memory.gmbot.name.vn","mergeo.dev","metabrainz.org","metager.de","michaelsleen.com","mikesolin.com","mistyreverie.org","mobiflip.de","mobile-ma.app","moi.ouraring.com","mojeek.com","mostlychris.com","mqtt.cn","mrdarrengriffin.com","ms0701.tistory.com","msn.com","mu.zpete.de","mushkatyush.com","music-assistant.com","music-assistant.io","musical.ly","mwunderling.com","mypal.wang","mysku.club","nabucasa.com","nachbelichtet.com","nathan.gs","nathanorick.com","nativesprings.com","naver.com","navid.nl","navimow-h5-fra.willand.com","ncot.uk","neilturner.me.uk","netlify.app","nettop.gr","newepisody.com","newinlinux.com","news.hada.io","news.ycombinator.com","newsblur.com","ngocjohn.is-a.dev","norbert.tech","note.com","notebookcheck.net","notenoughtech.com","notify.events","npmjs.com","nspanel.domodreams.it","ntp.msn.cn","nuki.io","numerama.com","oauth.hijuconn.com","oceanhero.today","ogo.live","ohf.to","okosotthon.bolt.hu","olausson.de","olegtarasov.me","omgubuntu.co.uk","openai.com","opendisplay.org","openelab.io","openhasp.com","openhasp.haswitchplate.com","openhomefoundation.org","openthread.io","opera.com","oshwhub.com","osnews.com","ottelo.jimdofree.com","ozsmartthings.com.au","pages.dev","paulusschoutsen.nl","pdx.su","perfectmediaserver.com","perplexity.ai","phanpy.social","phoronix.com","pi-shop.ch","pidiylab.com","pikabu.ru","pinboard.in","pine64.org","pinimg.com","pinterest.at","pinterest.ca","pinterest.co.uk","pinterest.com","pinterest.com.au","pinterest.com.mx","pinterest.de","pinterest.dk","pinterest.es","pinterest.fr","pinterest.ie","pinterest.it","pinterest.jp","pinterest.ph","pinterest.se","pixelstech.net","pluginsolarexplained.co.uk","portal.alarmtrade.ru","powerbaas.nl","powerforum.co.za","printables.com","privacywall.org","prodindego.b2clogin.com","programarfacil.com","protopage.com","psenyukov.ru","psmart.pl","publish.obsidian.md","pushover.net","pypi.org","qiita.com","quark.cn","qwant.com","racemat.de","radio-browser.info","raspberrypi.dk","rbaron.net","read.readwise.io","readthedocs.io","reddit.com","reedah.com","remote-logger.rhizomatics.org.uk","repo.webosbrew.org","rivianforums.com","robbshop.nl","robert.stadsbygd.net","roboter-forum.com","robpickering.com","root.cz","rudd-o.com","runtimeterror.dev","ruuvi.com","safe.menlosecurity.com","search.avastbrowser.com","search.brave.com","search.kafu.ovh","search.nixos.org","search.nortonsafesearch.com","search.yahoo.com","seeedstudio.com","seegel-systeme.de","selectra.info","selfh.st","selorahomes.com","sendspin-audio.com","sequr.be","sergiocarracedo.es","servercan.net","serverfault.com","servethehome.com","seznam.cz","sheekgeek.org","sheets.works","shellagent.io","shop.everythingsmart.io","shop.haus-automatisierung.com","shop.pimoroni.com","signalk.org","signalkraft.com","simon42.com","simplehomelab.com","simplepush.io","sl-alex.net","slack.com","slashdot.org","slimhuisje.nl","smart-home-insights.net","smartdomo.de","smarterhome.sk","smarterkram.de","smarterpapa.de","smartevchargers.co.nz","smartguys.com.au","smarthome-assistant.info","smarthome.com.au","smarthomeassistent.de","smarthomegids.com","smarthomepursuits.com","smarthomescene.com","smarthomesecrets.ca","smarthomesolver.com","smarthomeyourself.de","smartmania.cz","smartnetandhubs.com","smlight.tech","snbforums.com","so.com","social.slat.org","solar-assistant.io","sonocotta.com","sonoff.tech","sourceforge.net","spacen.io","speaktothegeek.co.uk","spfile.heimanhome.com","splitbrain.org","srwiez.com","sso.bluettipower.com","stackexchange.com","stackoverflow.com","stadt-bremerhaven.de","startpage.com","static.xtremeownage.com","steamcommunity.com","steeman.be","student-techlife.com","style.oversubstance.net","substack.com","sunenergyxt.com","superuser.com","support.bbdl.co.uk","support.lightwaverf.com","support.powerfox.energy","support.weheat.nl","svrforum.com","sweclockers.com","swiss-domotique.ch","swisscows.com","symbaloo.com","sysadmin.in.th","t.co","t.me","t3n.de","taiwansensor.com.tw","teams.public.onecdn.static.microsoft","techboys.de","techcrunch.com","techenclair.fr","techfeed.io","technikblock.de","techurls.com","tecnoyfoto.com","telegram.me","telegram.org","terncy.com.tw","teslafacts.nl","teslemetry.com","thecandidstartup.org","themalibucrew.com","theorangeone.net","thepihut.com","theregister.com","thestockpot.net","theverge.com","threads.net","tightloop.io","tiktok.com","tiktokcdn.com","tiktokv.com","tomshardware.com","tomshw.it","tomtut.de","tool.screek.io","toot.community","topgit.dev","toppodcast.com","totaldebug.uk","trello.com","trick.vanstaveren.us","trmnl.com","troyhernandez.com","tutorials-raspberrypi.de","tweakers.net","tweetdeck.com","twingate.com","twitter.com","typingmind.com","uix.lf.technology","ultravehiclecard.com","unfoldedcircle.com","uniuit.com","university.revotion.app","url-opener.com","us.shelly.com","uscardforum.com","ut.buglloc.com","varac.net","vercel.app","verdrahtet.info","verkkokauppa.nurkantakaa.fi","versatile-thermostat.org","web.archive.org","web.max.ru","webhallen.com","webshed.org","westhaver.com","wiert.me","wifishop.ro","wiki.fabianhorst.com","wiki.freshtomato.org","wiki.futo.org","wimme.net","wired.com","wordpress.com","wulu.zone","www-hacs-xyz.translate.goog","www-home--assistant-io.translate.goog","x.com","xataka.com","xda-developers.com","xfinderr.org","xn--80abzsjfcff6fi.xn--p1ai","ya.ru","yahoo.co.jp","yandex.by","yandex.com","yandex.kz","yandex.ru","yandex.uz","yandex.xyz","yetanothersmarthome.com","youtu.be","youtube-nocookie.com","youtube.com","yuanbao.tencent.com","yuque.com","zdnet.com","zenodo.org","zerlo.net","zigbee.blakadder.com","zigbee2mqtt.io","zimaspace.com","zuidwijk.com"];
+  ((window.plausible =
+    window.plausible ||
+    function () {
+      (plausible.q = plausible.q || []).push(arguments);
+    }),
+    (plausible.init =
+      plausible.init ||
+      function (i) {
+        plausible.o = i || {};
+      }));
+  plausible.init({
+    transformRequest: function (payload) {
+      var ref = payload.r;
+      if (!ref) return payload;
+
+      var host = "";
+      try {
+        host = new URL(ref).hostname.replace(/\.$/, "");
+      } catch (e) {
+        // Unparseable referrer: falls through and gets replaced.
+      }
+
+      for (var i = 0; i < allowedReferrers.length; i++) {
+        var d = allowedReferrers[i];
+        if (host === d || (host.length > d.length && host.slice(-(d.length + 1)) === "." + d)) {
+          return payload;
+        }
+      }
+
+      // One aggregate bucket so we can see how much we filter without learning
+      // anything about individual visitors. .invalid is reserved by RFC 2606 and
+      // can never collide with a real domain.
+      payload.r = "https://unlisted.invalid/";
+      return payload;
+    },
+  });
+</script>
+
+  </head>
+
+  <body  class=" integration-page  ">
+    <header class='site-header '>
+      
+
+
+
+<div class="grid-wrapper">
+  <div class="grid">
+    <div class="grid__item three-tenths lap-two-sixths palm-one-whole ha-title">
+      <a href="/" class="site-title">
+        <div class="logo"></div>
+      </a>
+      <a class="release-date" href="/blog/2026/09/02/release-20269/" title="Latest version 2026.9.1 released September  5, 2026">
+        2026.9.1
+      </a>
+    </div>
+
+    <div class="grid__item seven-tenths lap-four-sixths palm-one-whole">
+      <nav>
+        <input type="checkbox" id="toggle" />
+        <label
+          for="toggle"
+          class="toggle"
+          data-open="Main Menu"
+          data-close="⨉"
+        ></label>
+        <ul class="menu pull-right">
+          <li><a  href="/installation/">Getting started</a></li>
+          <li>
+            <a  href="/docs/">Documentation <iconify-icon inline icon='mdi:chevron-down' title='Chevron down'></iconify-icon></a>
+            <ul>
+              <li><a href="/installation/"><iconify-icon inline icon='simple-icons:homeassistant' title='Homeassistant'></iconify-icon> Installation</a></li>
+              <li><a href="/docs/automation/"><iconify-icon inline icon='mdi:robot-happy' title='Robot happy'></iconify-icon> Automations</a></li>
+              <li><a href="/dashboards/"><iconify-icon inline icon='mdi:gauge' title='Gauge'></iconify-icon> Dashboards</a></li>
+              <li><a href="/voice_control/"><iconify-icon inline icon='mdi:comment-processing-outline' title='Comment processing outline'></iconify-icon> Voice assistants</a></li>
+              <li><a href="/docs/organizing/"><iconify-icon inline icon='mdi:view-grid' title='View grid'></iconify-icon> Device organization</a></li>
+              <li><a href="/docs/energy/"><iconify-icon inline icon='mdi:solar-power-variant' title='Solar power variant'></iconify-icon> Energy management</a></li>
+              <li><a href="/docs/templating/"><iconify-icon inline icon='mdi:code-braces' title='Code braces'></iconify-icon> Templating</a></li>
+              <li><a href="/docs/configuration/"><iconify-icon inline icon='mdi:cog' title='Cog'></iconify-icon> Configuration using the YAML file</a></li>
+            </ul>
+          </li>
+          <li>
+            <a href="#">Our hardware <iconify-icon inline icon='mdi:chevron-down' title='Chevron down'></iconify-icon></a>
+            <ul>
+              <li><a href="/green/">Home Assistant Green</a></li>
+              <li><a href="/connect/zbt-2/">Connect ZBT-2</a></li>
+              <li><a href="/connect/zwa-2/">Connect ZWA-2</a></li>
+              <li><a href="/voice-pe/">Voice Preview Edition</a></li>
+            </ul>
+          </li>
+          <li><a class="active" href="/integrations/">Integrations</a></li>
+          <li><a  href="/blog/">Blog</a></li>
+          <li><a  href="/help/">Need help?</a></li>
+          <li>
+            <div class="docsearch" id="docsearch"></div>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+</div>
+
+    </header>
+
+    <div class="page-content">
+
+      
+
+      <div class="grid-wrapper">
+        <div class="grid grid-center">
+
+          <aside id="toc-bar" class="grid__item desk-wide-one-sixth">
+                
+                <section class="aside-module grid__item one-whole">
+                  <div class='section'>
+                    <label for="toc-toggle"><span class="title epsilon"><iconify-icon inline icon='mdi:toc' title='Toc'></iconify-icon> On this page</span> <input type="checkbox" id="toc-toggle"/> <span class="toc-current"></span></label>
+                    <ul id="toc" class="section-nav">
+<li class="toc-entry toc-h2"><a href="#introduction">Introduction</a>
+<ul>
+<li class="toc-entry toc-h3"><a href="#zigbee-terminology">Zigbee terminology</a></li>
+<li class="toc-entry toc-h3"><a href="#zigbee-concepts">Zigbee concepts</a></li>
+</ul>
+</li>
+<li class="toc-entry toc-h2"><a href="#compatible-hardware">Compatible hardware</a>
+<ul>
+<li class="toc-entry toc-h3"><a href="#recommended-official-home-assistant-hardware">Recommended: official Home Assistant hardware</a></li>
+<li class="toc-entry toc-h3"><a href="#other-tested-and-compatible-zigbee-adapters">Other tested and compatible Zigbee adapters</a></li>
+<li class="toc-entry toc-h3"><a href="#supported-but-not-recommended-zigbee-adapters">Supported but not recommended Zigbee adapters</a></li>
+</ul>
+</li>
+<li class="toc-entry toc-h2"><a href="#configuration-requirements">Configuration requirements</a></li>
+<li class="toc-entry toc-h2"><a href="#configuration">Configuration</a>
+<ul>
+<li class="toc-entry toc-h3"><a href="#zigate-or-sonoff-zbbridge-devices">ZiGate or Sonoff ZBBridge devices</a></li>
+<li class="toc-entry toc-h3"><a href="#global-options">Global options</a></li>
+<li class="toc-entry toc-h3"><a href="#about-network-information">About network information</a></li>
+<li class="toc-entry toc-h3"><a href="#defining-the-zigbee-channel-to-use">Defining the Zigbee channel to use</a></li>
+<li class="toc-entry toc-h3"><a href="#modifying-the-device-type">Modifying the device type</a></li>
+<li class="toc-entry toc-h3"><a href="#ota-updates-of-zigbee-device-firmware">OTA updates of Zigbee device firmware</a></li>
+</ul>
+</li>
+<li class="toc-entry toc-h2"><a href="#adding-devices">Adding devices</a>
+<ul>
+<li class="toc-entry toc-h3"><a href="#using-router-devices-to-add-more-devices">Using router devices to add more devices</a></li>
+<li class="toc-entry toc-h3"><a href="#discovery-via-usb-or-zeroconf">Discovery via USB or Zeroconf</a></li>
+</ul>
+</li>
+<li class="toc-entry toc-h2"><a href="#list-of-actions">List of actions</a></li>
+<li class="toc-entry toc-h2"><a href="#zigbee-groups-and-binding-devices">Zigbee groups and binding devices</a>
+<ul>
+<li class="toc-entry toc-h3"><a href="#groups">Groups</a></li>
+<li class="toc-entry toc-h3"><a href="#binding">Binding</a></li>
+</ul>
+</li>
+<li class="toc-entry toc-h2"><a href="#backups-and-migration">Backups and migration</a>
+<ul>
+<li class="toc-entry toc-h3"><a href="#migrating-to-a-new-zigbee-adapter-inside-zha">Migrating to a new Zigbee adapter inside ZHA</a></li>
+</ul>
+</li>
+<li class="toc-entry toc-h2"><a href="#troubleshooting">Troubleshooting</a>
+<ul>
+<li class="toc-entry toc-h3"><a href="#limitations">Limitations</a></li>
+<li class="toc-entry toc-h3"><a href="#knowing-which-devices-are-supported">Knowing which devices are supported</a></li>
+<li class="toc-entry toc-h3"><a href="#how-to-add-support-for-new-and-unsupported-devices">How to add support for new and unsupported devices</a></li>
+<li class="toc-entry toc-h3"><a href="#best-practices-to-avoid-pairingconnection-difficulties">Best practices to avoid pairing/connection difficulties</a></li>
+<li class="toc-entry toc-h3"><a href="#zigbee-interference-avoidance-and-network-rangecoverage-optimization">Zigbee interference avoidance and network range/coverage optimization</a></li>
+<li class="toc-entry toc-h3"><a href="#problems-upgrading-zigbee-device-firmware-via-ota">Problems upgrading Zigbee device firmware via OTA</a></li>
+<li class="toc-entry toc-h3"><a href="#visualization-of-the-zigbee-network-topology-and-device-links">Visualization of the Zigbee network topology and device links</a></li>
+<li class="toc-entry toc-h3"><a href="#reporting-issues">Reporting issues</a></li>
+<li class="toc-entry toc-h3"><a href="#debug-logging">Debug logging</a></li>
+<li class="toc-entry toc-h3"><a href="#add-philips-hue-bulbs-that-have-previously-been-added-to-another-bridge">Add Philips Hue bulbs that have previously been added to another bridge</a></li>
+<li class="toc-entry toc-h3"><a href="#zha-start-up-issue-with-home-assistant-or-home-assistant-container">ZHA Start up issue with Home Assistant or Home Assistant Container</a></li>
+<li class="toc-entry toc-h3"><a href="#cant-connect-to-usb-device-and-using-docker">Can’t connect to USB device and using Docker</a></li>
+<li class="toc-entry toc-h3"><a href="#ezsp-error-and-other-log-messages">EZSP error and other log messages</a></li>
+<li class="toc-entry toc-h3"><a href="#zigbee-30-support">Zigbee 3.0 support</a></li>
+</ul>
+</li>
+</ul>
+                  </div>
+                </section>
+              </aside>
+
+          
+          
+
+          
+          <div class="grid__item two-thirds desk-wide-seven-twelfths lap-one-whole palm-one-whole">
+          
+
+            
+              <article class="page">
+  
+  <header>
+    
+    
+      <div class="breadcrumbs">
+        <a href="/">Home</a>
+        
+          
+            
+            ▸ <a href="/integrations/">Integrations</a>
+          
+        
+          
+        
+      </div>
+      <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://www.home-assistant.io/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Integrations",
+            "item": "https://www.home-assistant.io/integrations/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Zigbee Home Automation",
+            "item": "https://www.home-assistant.io/integrations/zha/"
+          }
+        ]
+      }
+      </script>
+    
+    <h1 class="title indent">
+      
+        Zigbee Home Automation
+      
+    </h1>
+  </header>
+  
+    
+    
+    
+  
+  
+  <p>The <strong>Zigbee Home Automation</strong> (ZHA) <span class="terminology">integration<span class="terminology-tooltip">Integrations connect and integrate Home Assistant with your devices, services, and more.<a class="terminology-link" href="/getting-started/concepts-terminology/#integrations"> [Learn more]</a></span></span> allows you to wirelessly connect many off-the-shelf <a href="https://csa-iot.org/csa-iot_products/" rel="external nofollow">Zigbee-based devices</a> directly to Home Assistant, using one of many compatible hardware adapters called <em>Zigbee coordinators</em>.</p>
+<p>This <span class="terminology">integration<span class="terminology-tooltip">Integrations connect and integrate Home Assistant with your devices, services, and more.<a class="terminology-link" href="/getting-started/concepts-terminology/#integrations"> [Learn more]</a></span></span> currently supports the following device types within Home Assistant:</p>
+<ul>
+<li><a href="/integrations/alarm_control_panel/">Alarm control panel</a></li>
+<li><a href="/integrations/binary_sensor/">Binary sensor</a></li>
+<li><a href="/integrations/button/">Button</a></li>
+<li>
+<a href="/integrations/climate/">Climate</a> (beta)</li>
+<li><a href="/integrations/cover/">Cover</a></li>
+<li><a href="/integrations/device_tracker/">Device tracker</a></li>
+<li><a href="/integrations/fan/">Fan</a></li>
+<li><a href="/integrations/light/">Light</a></li>
+<li><a href="/integrations/lock/">Lock</a></li>
+<li>
+<a href="/integrations/number/">Number</a> (analog input/output)</li>
+<li><a href="/integrations/select/">Select</a></li>
+<li><a href="/integrations/sensor/">Sensor</a></li>
+<li><a href="/integrations/siren/">Siren</a></li>
+<li><a href="/integrations/switch/">Switch</a></li>
+<li><a href="/integrations/update/">Update</a></li>
+</ul>
+<h2>Introduction <a class="title-link" name="introduction" href="#introduction"></a>
+</h2>
+<p>The ZHA integration is a hardware-independent Zigbee gateway implementation that can replace most proprietary Zigbee gateways (or bridges, hubs, or controllers). ZHA creates a single Zigbee network to which you can add most Zigbee-based devices.</p>
+<p>If you do not have a coordinator yet, the <a href="/connect/zbt-2/">Home Assistant Connect ZBT-2</a> is the recommended choice. For all the options, refer to <a href="#compatible-hardware">compatible hardware</a>.</p>
+<h3>Zigbee terminology <a class="title-link" name="zigbee-terminology" href="#zigbee-terminology"></a>
+</h3>
+<ul>
+<li>
+<strong>Zigbee network</strong>: A mesh-network of devices with low-power digital radios using a low-bandwidth communication protocol.</li>
+<li>
+<strong>Zigbee coordinator</strong>: A hardware radio adapter (typically a USB dongle) that plugs directly into the same computer running your Home Assistant installation.</li>
+<li>
+<strong>Zigbee router device</strong>: A hardware device that is always mains-powered (AC) such as outlets or fans.</li>
+<li>
+<strong>Zigbee end device</strong>: A hardware device that is typically battery-powered (DC) such as remotes or motion sensors.</li>
+<li>
+<strong>Zigbee group</strong>: A collection of two or more Zigbee devices of the same type, different from Home Assistant’s <a href="/integrations/group/">Groups</a>.</li>
+</ul>
+<h3>Zigbee concepts <a class="title-link" name="zigbee-concepts" href="#zigbee-concepts"></a>
+</h3>
+<ul>
+<li>A Zigbee network can have only one Zigbee coordinator.</li>
+<li>The Zigbee coordinator can have multiple <strong>Zigbee router devices</strong> or <strong>Zigbee end devices</strong> connected.</li>
+<li>Each Zigbee router device can have multiple <strong>Zigbee end devices</strong> connected to it.</li>
+<li>A Zigbee device can only be connected to a single Zigbee network.</li>
+<li>Zigbee networks depend heavily on having multiple <a href="#using-router-devices-to-add-more-devices">Zigbee Router devices</a> to expand coverage and increase device capacity.</li>
+<li>Router devices help pass messages to other nearby devices in the Zigbee network and therefore can improve range and increase the number of devices you can add.</li>
+</ul>
+<h2>Compatible hardware <a class="title-link" name="compatible-hardware" href="#compatible-hardware"></a>
+</h2>
+<p>The hardware-independent design of this integration provides support for many Zigbee coordinators available from different manufacturers, as long as the coordinator is compatible with the <a href="https://github.com/zigpy/zigpy" rel="external nofollow">zigpy</a> library.</p>
+<h3>Recommended: official Home Assistant hardware <a class="title-link" name="recommended-official-home-assistant-hardware" href="#recommended-official-home-assistant-hardware"></a>
+</h3>
+<p>Official Home Assistant hardware is the recommended choice for ZHA. It is designed and built by Nabu Casa, a commercial partner of the <a href="https://www.openhomefoundation.org">Open Home Foundation</a>, together with the team at Home Assistant responsible for Zigbee. The Zigbee firmware is maintained by that same team, with optimizations for ZHA and support for large Zigbee networks. You can keep it up to date from within Home Assistant.</p>
+<ul>
+<li>
+<a href="/connect/zbt-2/">Home Assistant Connect ZBT-2</a>: USB adapter. If you are setting up a new Zigbee network, this is the one to get.</li>
+<li>Home Assistant Connect ZBT-1: USB adapter. Discontinued and replaced by the Connect ZBT-2, but fully supported if you already have one.</li>
+<li>Home Assistant Yellow: hub with a built-in Zigbee radio. Currently out of stock, but fully supported if you already have one.</li>
+</ul>
+<div class="alert alert-tip">
+  <p class="alert-title"><iconify-icon inline icon="mdi:lightbulb-outline"></iconify-icon> Tip</p>
+  <div class="alert-content">
+<p>Home Assistant Green does not have a built-in Zigbee radio. To use ZHA with Green, or with any other computer running Home Assistant, add a Zigbee adapter such as the <a href="/connect/zbt-2/">Home Assistant Connect ZBT-2</a>.</p>
+  </div>
+</div>
+<h3>Other tested and compatible Zigbee adapters <a class="title-link" name="other-tested-and-compatible-zigbee-adapters" href="#other-tested-and-compatible-zigbee-adapters"></a>
+</h3>
+<p>The following adapters are made by other manufacturers. They are not official Home Assistant hardware, but they are known to work well with ZHA. Home Assistant does not update the firmware on these adapters. To keep them up to date, use the tools their manufacturer provides.</p>
+<ul>
+<li>Silicon Labs EmberZNet based radios using the EZSP protocol (via the <a href="https://github.com/zigpy/bellows" rel="external nofollow">bellows</a> library for zigpy)
+<ul>
+<li><a href="https://itead.cc/product/zigbee-3-0-usb-dongle/" rel="external nofollow">ITead SONOFF Zigbee 3.0 USB Dongle Plus Model “ZBDongle-E” (EFR32MG21 variant)</a></li>
+<li>
+<a href="https://smlight.tech/product/slzb-07/" rel="external nofollow">SMLIGHT SLZB-07</a> (EFR32MG21-based USB dongle)</li>
+</ul>
+</li>
+<li>Texas Instruments based radios (via the <a href="https://github.com/zigpy/zigpy-znp" rel="external nofollow">zigpy-znp</a> library for zigpy)
+<ul>
+<li><a href="https://www.zigbee2mqtt.io/guide/adapters/" rel="external nofollow">CC2652P/CC2652R/CC2652RB-based USB adapters flashed with Z-Stack coordinator firmware</a></li>
+<li><a href="https://www.zigbee2mqtt.io/guide/adapters/" rel="external nofollow">CC1352P/CC1352R-based USB adapters flashed with Z-Stack coordinator firmware</a></li>
+</ul>
+</li>
+<li>dresden elektronik deCONZ based Zigbee radios (via the <a href="https://github.com/zigpy/zigpy-deconz" rel="external nofollow">zigpy-deconz</a> library for zigpy)
+<ul>
+<li><a href="https://phoscon.de/conbee3" rel="external nofollow">ConBee III (a.k.a. ConBee 3) USB adapter from dresden elektronik</a></li>
+</ul>
+</li>
+</ul>
+<h3>Supported but not recommended Zigbee adapters <a class="title-link" name="supported-but-not-recommended-zigbee-adapters" href="#supported-but-not-recommended-zigbee-adapters"></a>
+</h3>
+<p>The following hardware is supported, but <em>not recommended</em>. Specific models and details are noted where available in each section.</p>
+<div class="details-block">
+  <details class="details-block-item">
+    <summary class="details-block-title">
+      <span>List of hardware that is not recommended</span>
+      <div class="details-block-arrow">
+      <svg class="down" width="24" height="24" viewbox="0 0 24 24"><path d="M7.41,8.58L12,13.17L16.59,8.58L18,10L12,16L6,10L7.41,8.58Z"></path></svg>
+      <svg class="up" width="24" height="24" viewbox="0 0 24 24"><path d="M7.41,15.41L12,10.83L16.59,15.41L18,14L12,8L6,14L7.41,15.41Z"></path></svg>
+      </div>
+    </summary>
+    <div class="details-block-content" id="content_0">
+<div class="alert alert-caution">
+  <p class="alert-title"><iconify-icon inline icon="mdi:alert-circle-outline"></iconify-icon> Caution</p>
+  <div class="alert-content">
+<ul>
+<li>
+<p>It is <em>not recommended</em> to run a coordinator via <strong>Serial-Proxy-Server</strong> <em>(also called Serial-to-IP bridge or Ser2Net remote adapter)</em> over:</p>
+<ul>
+<li>
+<strong>Wi-Fi</strong>,</li>
+<li>
+<strong>WAN</strong>, or</li>
+<li><strong>VPN</strong></li>
+</ul>
+</li>
+<li>
+<p>The coordinator requires a stable, local connection to its serial port interface without drops in communication with the Zigbee gateway application running on the host computer.</p>
+</li>
+<li>
+<p>Serial protocols used by the coordinator do not have enough robustness, resilience, or fault tolerance to handle packet loss and latency delays that can occur over unstable connections.</p>
+</li>
+</ul>
+</div>
+
+
+</div>
+<p><strong>Silicon Labs EmberZNet based radios using legacy hardware using the EZSP protocol (via the <a href="https://github.com/zigpy/bellows" rel="external nofollow">bellows</a> library for zigpy)</strong></p>
+<ul>
+<li>
+<a href="https://elelabs.com/products/elelabs-usb-adapter.html" rel="external nofollow">Elelabs Zigbee USB Adapter</a>/POPP ZB-Stick
+<ul>
+<li>It is suggested to <a href="https://github.com/Elelabs/elelabs-zigbee-ezsp-utility" rel="external nofollow">upgrade the EmberZNet NCP application firmware</a>
+</li>
+</ul>
+</li>
+<li>
+<a href="https://elelabs.com/products/elelabs-zigbee-shield.html" rel="external nofollow">Elelabs Zigbee Raspberry Pi Shield</a>
+<ul>
+<li>It is suggested to <a href="https://github.com/Elelabs/elelabs-zigbee-ezsp-utility" rel="external nofollow">upgrade the EmberZNet NCP application firmware</a>
+</li>
+</ul>
+</li>
+<li>
+<a href="https://itead.cc/product/sonoff-zbbridge/" rel="external nofollow">ITead Sonoff ZBBridge</a>
+<ul>
+<li>Note: <a href="https://github.com/home-assistant/home-assistant.io/issues/17170" rel="external nofollow">Wi-Fi-based bridges are not recommended for ZHA with EZSP radios</a>.</li>
+<li>These first need to be flashed with <a href="https://www.digiblur.com/2020/07/how-to-use-sonoff-zigbee-bridge-with.html" rel="external nofollow">Tasmota firmware and Silabs EmberZNet NCP EZSP UART Host firmware to use as Serial-to-IP adapter</a>
+</li>
+</ul>
+</li>
+<li>
+<a href="https://www.nortekcontrol.com/products/2gig/husbzb-1-gocontrol-quickstick-combo/" rel="external nofollow">Nortek GoControl QuickStick Combo Model HUSBZB-1 (Z-Wave &amp; Zigbee Ember 3581 USB Adapter)</a>
+<ul>
+<li>It is suggested to <a href="https://github.com/walthowd/husbzb-firmware" rel="external nofollow">upgrade the EmberZNet NCP application firmware</a>
+</li>
+</ul>
+</li>
+<li>
+<a href="https://manuals.smabit.eu/len/av2010_10.html" rel="external nofollow">Bitron Video/Smabit BV AV2010/10 USB-Stick</a> with Silicon Labs Ember 3587</li>
+<li>Telegesis ETRX357USB/ETRX357USB-LR/ETRX357USB-LRS+8M
+<ul>
+<li>These first need to be <a href="https://github.com/walthowd/husbzb-firmware" rel="external nofollow">flashed with other EmberZNet firmware</a>
+</li>
+</ul>
+</li>
+</ul>
+<p><strong>Texas Instruments based radios using legacy hardware (via the <a href="https://github.com/zigpy/zigpy-znp" rel="external nofollow">zigpy-znp</a> library for zigpy)</strong></p>
+<ul>
+<li>
+<a href="https://www.zigbee2mqtt.io/information/supported_adapters" rel="external nofollow">CC2538 USB stick, module, or dev board hardware flashed with Z-Stack coordinator firmware</a>
+<ul>
+<li>This is no longer recommended as it can only run deprecated (old/end-of-life) firmware.</li>
+</ul>
+</li>
+<li>
+<a href="https://www.zigbee2mqtt.io/information/supported_adapters" rel="external nofollow">CC2530/CC2531 USB stick, module, or dev board hardware flashed with Z-Stack coordinator firmware</a>
+<ul>
+<li>This is no longer recommended as it uses deprecated hardware and very old, end-of-life firmware.</li>
+<li>This will not work properly if the Zigbee network has more than 15-20 devices.</li>
+</ul>
+</li>
+</ul>
+<p><strong>dresden elektronik deCONZ based Zigbee radios using legacy hardware (via the <a href="https://github.com/zigpy/zigpy-deconz" rel="external nofollow">zigpy-deconz</a> library for zigpy)</strong></p>
+<ul>
+<li><a href="https://phoscon.de/conbee2" rel="external nofollow">ConBee II (a.k.a. ConBee 2) USB adapter from dresden elektronik</a></li>
+<li><a href="https://phoscon.de/raspbee2" rel="external nofollow">RaspBee II (a.k.a. RaspBee 2) Raspberry Pi Shield from dresden elektronik</a></li>
+<li><a href="https://phoscon.de/conbee" rel="external nofollow">ConBee USB adapter from dresden elektronik</a></li>
+<li><a href="https://phoscon.de/raspbee" rel="external nofollow">RaspBee Raspberry Pi Shield from dresden elektronik</a></li>
+</ul>
+<p><strong>Digi XBee Zigbee based radios (via the <a href="https://github.com/zigpy/zigpy-xbee" rel="external nofollow">zigpy-xbee</a> library for zigpy)</strong></p>
+<ul>
+<li>
+<a href="https://www.digi.com/products/embedded-systems/digi-xbee/rf-modules/2-4-ghz-rf-modules/xbee3-zigbee-3" rel="external nofollow">Digi XBee Series 3 (xbee3-24)</a> and <a href="https://www.digi.com/products/embedded-systems/digi-xbee/rf-modules/2-4-ghz-rf-modules/xbee-zigbee" rel="external nofollow">Digi XBee Series S2C</a> modules
+<ul>
+<li>It is suggested to <a href="https://www.digi.com/resources/documentation/Digidocs/90002002/Default.htm#Tasks/t_load_zb_firmware.htm" rel="external nofollow">upgrade XBee Series 3 and S2C to newest firmware using XCTU</a>
+</li>
+</ul>
+</li>
+<li>
+<a href="https://www.digi.com/support/productdetail?pid=3430" rel="external nofollow">Digi XBee Series 2 (S2)</a> modules
+<ul>
+<li>These first need to be <a href="https://www.digi.com/support/productdetail?pid=3430" rel="external nofollow">flashed with Zigbee Coordinator API firmware</a>
+</li>
+</ul>
+</li>
+</ul>
+<p><strong>ZiGate based radios (via the <a href="https://github.com/zigpy/zigpy-zigate" rel="external nofollow">zigpy-zigate</a> library for zigpy and require firmware 3.1d or later)</strong></p>
+<ul>
+<li><a href="https://zigate.fr/produit/zigate-usb/" rel="external nofollow">ZiGate USB</a></li>
+<li><a href="https://zigate.fr/produit/zigatev2-usb-din/" rel="external nofollow">ZiGate USB-DIN</a></li>
+<li><a href="https://zigate.fr/produit/pizigatev2/" rel="external nofollow">PiZiGate (ZiGate Raspberry Pi module)</a></li>
+<li><a href="https://zigate.fr/produit/zigate-ethernet/" rel="external nofollow">ZiGate-Ethernet (Ethernet gateway board for PiZiGate)</a></li>
+<li><a href="https://zigate.fr/produit/zigatev2-pack-wifi/" rel="external nofollow">ZiGate + WiFi Pack</a></li>
+</ul>
+</div>
+  </details>
+</div>
+<h2>Configuration requirements <a class="title-link" name="configuration-requirements" href="#configuration-requirements"></a>
+</h2>
+<div class="alert alert-important">
+  <p class="alert-title"><iconify-icon inline icon="mdi:message-alert-outline"></iconify-icon> Important</p>
+  <div class="alert-content">
+<p>Be sure to connect a compatible radio module and restart Home Assistant before proceeding with configuration.</p>
+  </div>
+</div>
+<p>ZHA will automatically create a Zigbee network once configured with a Zigbee coordinator; you can then add compatible devices.</p>
+<p>It is strongly encouraged to review the guidance for <a href="#zigbee-interference-avoidance-and-network-rangecoverage-optimization">Zigbee interference avoidance and network range/coverage optimization</a>.</p>
+<h2>Configuration <a class="title-link" name="configuration" href="#configuration"></a>
+</h2>
+<p>To add the <strong>Zigbee Home Automation</strong> hub to your Home Assistant instance, use this My button:</p>
+<p><a href="https://my.home-assistant.io/redirect/config_flow_start?domain=zha" class="my badge" target="_blank"><img src="https://my.home-assistant.io/badges/config_flow_start.svg"></a></p>
+<p>Zigbee Home Automation can be auto-discovered by Home Assistant. If an instance was found,
+it will be shown as <strong>Discovered</strong>. You can then set it up right away.</p>
+<div class="details-block">
+  <details class="details-block-item">
+    <summary class="details-block-title">
+      <span><iconify-icon inline icon="mdi:cursor-hand"></iconify-icon> Manual configuration steps</span>
+      <div class="details-block-arrow">
+      <svg class="down" width="24" height="24" viewbox="0 0 24 24"><path d="M7.41,8.58L12,13.17L16.59,8.58L18,10L12,16L6,10L7.41,8.58Z"></path></svg>
+      <svg class="up" width="24" height="24" viewbox="0 0 24 24"><path d="M7.41,15.41L12,10.83L16.59,15.41L18,14L12,8L6,14L7.41,15.41Z"></path></svg>
+      </div>
+    </summary>
+    <div class="details-block-content" id="content_1">
+<p>If it wasn’t discovered automatically, don’t worry! You can set up a
+manual integration entry:</p>
+<ul>
+<li>
+<p>Browse to your Home Assistant instance.</p>
+</li>
+<li>
+<p>Go to <strong><a href="https://my.home-assistant.io/redirect/integrations" class="my" target="_blank"><iconify-icon inline icon="mdi:devices"></iconify-icon> Settings &gt; Devices &amp; services</a></strong>.</p>
+</li>
+<li>
+<p>In the bottom right corner, select the
+<strong><a href="https://my.home-assistant.io/redirect/config_flow_start?domain=zha" class="my" target="_blank"><iconify-icon inline icon="mdi:plus"></iconify-icon> Add Integration</a></strong> button.</p>
+</li>
+<li>
+<p>From the list, select <strong>Zigbee Home Automation</strong>.</p>
+</li>
+<li>
+<p>Follow the instructions on screen to complete the setup.</p>
+</li>
+</ul>
+</div>
+  </details>
+</div>
+<ol>
+<li>In the popup dialog, select the <strong>Serial Device Path</strong> from the detected options on your system.
+<ul>
+<li>Choose the one to which your radio is connected.</li>
+</ul>
+</li>
+<li>Select <strong>Submit</strong>.</li>
+<li>After submitting, the <span class="terminology">integration<span class="terminology-tooltip">Integrations connect and integrate Home Assistant with your devices, services, and more.<a class="terminology-link" href="/getting-started/concepts-terminology/#integrations"> [Learn more]</a></span></span> will try to detect the radio type automatically.</li>
+<li>If unsuccessful, you will need to manually set your radio type:
+<ul>
+<li>Choose your <strong>Radio Type</strong>:
+<ul>
+<li>
+<strong>ezsp</strong>: Silicon Labs EmberZNet protocol (for example, Home Assistant ZBT-1 or ZBT-2, Elelabs, HUSBZB-1, Telegesis)</li>
+<li>
+<strong>deCONZ</strong>: dresden elektronik deCONZ protocol (for example, ConBee I/II, RaspBee I/II)</li>
+<li>
+<strong>znp</strong>: Texas Instruments (for example, CC253x, CC26x2, CC13x2)</li>
+<li>
+<strong>zigate</strong>: ZiGate Serial protocol (for example, ZiGate USB-TTL, PiZiGate, ZiGate WiFi)</li>
+<li>
+<strong>xbee</strong>: Digi XBee ZB Coordinator Firmware protocol (for example, Digi XBee Series 2, 2C, 3)</li>
+</ul>
+</li>
+<li>Select <strong>Submit</strong> to proceed to the next step.</li>
+</ul>
+</li>
+<li>Enter the <strong>Serial device path</strong>:
+<ul>
+<li>Most devices need at the very least the serial device path, such as <code>/dev/ttyUSB0</code>, but it is recommended to use the device path from the <code>/dev/serial/by-id</code> folder (for example, <code>/dev/serial/by-id/usb-Silicon_Labs_HubZ_Smart_Home_Controller_C0F003D3-if01-port0</code>).</li>
+<li>A list of available device paths can be found in <a href="https://my.home-assistant.io/redirect/hardware" class="my" target="_blank">Settings &gt; System &gt; Hardware</a> &gt; <strong>dot menu</strong> &gt; <strong>All Hardware</strong>.</li>
+</ul>
+</li>
+<li>Set the <strong>Port speed</strong> (not applicable for all radios).</li>
+<li>Set the <strong>Data flow control</strong> (not applicable for all radios).</li>
+<li>Press <strong>Submit</strong>.
+<ul>
+<li>If unsuccessful, an error will be displayed in the popup.</li>
+<li>An error is likely if Home Assistant can’t access the USB device or your device is not up to date.</li>
+<li>Refer to <a href="#troubleshooting">Troubleshooting</a> below for more information.</li>
+</ul>
+</li>
+</ol>
+<h3>ZiGate or Sonoff ZBBridge devices <a class="title-link" name="zigate-or-sonoff-zbbridge-devices" href="#zigate-or-sonoff-zbbridge-devices"></a>
+</h3>
+<p>If you use a ZiGate or Sonoff ZBBridge device, you need additional configuration for <code>usb_path</code>.</p>
+<div class="details-block">
+  <details class="details-block-item">
+    <summary class="details-block-title">
+      <span>Additional ZBBridge config</span>
+      <div class="details-block-arrow">
+      <svg class="down" width="24" height="24" viewbox="0 0 24 24"><path d="M7.41,8.58L12,13.17L16.59,8.58L18,10L12,16L6,10L7.41,8.58Z"></path></svg>
+      <svg class="up" width="24" height="24" viewbox="0 0 24 24"><path d="M7.41,15.41L12,10.83L16.59,15.41L18,14L12,8L6,14L7.41,15.41Z"></path></svg>
+      </div>
+    </summary>
+    <div class="details-block-content" id="content_1">
+<ul>
+<li>ZiGate USB TTL or DIN: <code>/dev/ttyUSB0</code> or <code>auto</code> to auto discover the zigate</li>
+<li>PiZigate: <code>pizigate:/dev/ttyS0</code>
+</li>
+<li>Wi-Fi ZiGate: <code>socket://[IP]:[PORT]</code> (for example, <code>socket://192.168.1.10:9999</code>)</li>
+<li>Sonoff ZBBridge: <code>socket://[IP]:[PORT]</code> (for example, <code>socket://192.168.1.11:8888</code>)</li>
+</ul>
+</div>
+  </details>
+</div>
+<h3>Global options <a class="title-link" name="global-options" href="#global-options"></a>
+</h3>
+<p>There are a few global options available once ZHA has been configured. To access these settings, go to <a href="https://my.home-assistant.io/redirect/config_zha" class="my" target="_blank"><strong>Settings</strong> &gt; <strong>Connectivity</strong> &gt; <strong>Zigbee</strong></a> and select <strong>Options</strong>.</p>
+<p>The options are as follows:</p>
+<div class="config-vars basic">
+  <div class="">
+<div class="config-vars-item">
+<div class="config-vars-label">
+<span class="config-vars-label-name">Identify on join</span><a name="identify-on-join" class="title-link" href="#identify-on-join"></a>
+</div>
+<div class="config-vars-description-and-children"><span class="config-vars-description"><p>When a new device joins the network, it performs an identify procedure (such as blinking) so you can locate it. Turn this off if you are adding many devices in bulk and don’t need the visual feedback, or if a particular device’s identify behavior is disruptive (for example, a siren that beeps). Default: <code>on</code>.</p>
+</span></div>
+</div>
+<div class="config-vars-item">
+<div class="config-vars-label">
+<span class="config-vars-label-name">Light transition time</span><a name="light-transition-time" class="title-link" href="#light-transition-time"></a>
+</div>
+<div class="config-vars-description-and-children"><span class="config-vars-description"><p>The default transition time (in seconds) used when changing light state. Set to <code>0</code> to disable transitions. Increase this (for example, to <code>1</code> or <code>2</code>) if you want all lights to fade in and out by default, without having to set a transition on every automation. Default: <code>0</code>.</p>
+</span></div>
+</div>
+<div class="config-vars-item">
+<div class="config-vars-label">
+<span class="config-vars-label-name">Smooth transition power-on</span><a name="smooth-transition-power-on" class="title-link" href="#smooth-transition-power-on"></a>
+</div>
+<div class="config-vars-description-and-children"><span class="config-vars-description"><p>For older non-Zigbee 3.0 lights, this allows a smooth transition from an off-state to a new color or brightness level, without first showing the old color. Enable this if you have older bulbs (such as older IKEA or Philips bulbs) that briefly flash their previous color when turning on with a transition. Only enable this option if absolutely necessary. If multiple lights are turned on at the same time, this can lead to temporary network congestion. Default: <code>off</code>.</p>
+</span></div>
+</div>
+<div class="config-vars-item">
+<div class="config-vars-label">
+<span class="config-vars-label-name">Prevent slider jumping during transitions</span><a name="prevent-slider-jumping-during-transitions" class="title-link" href="#prevent-slider-jumping-during-transitions"></a>
+</div>
+<div class="config-vars-description-and-children"><span class="config-vars-description"><p>Prevents the brightness slider from jumping to an intermediate value while a light is transitioning. This avoids a confusing visual flicker in the UI when turning lights on with a transition effect. Disable this if you are debugging light behavior and want to see the actual intermediate brightness values during a transition. Default: <code>on</code>.</p>
+</span></div>
+</div>
+<div class="config-vars-item">
+<div class="config-vars-label">
+<span class="config-vars-label-name">Assume state of group</span><a name="assume-state-of-group" class="title-link" href="#assume-state-of-group"></a>
+</div>
+<div class="config-vars-description-and-children"><span class="config-vars-description"><p>When you turn on a ZHA group light, all group members optimistically update to the <code>on</code> state, instead of waiting to be polled. Disable this if you have unreliable bulbs in a group that sometimes don’t respond, so the UI reflects the actual state rather than an assumed state. Default: <code>on</code>.</p>
+</span></div>
+</div>
+<div class="config-vars-item">
+<div class="config-vars-label">
+<span class="config-vars-label-name">Consider mains-powered devices unavailable after</span><a name="consider-mains-powered-devices-unavailable-after" class="title-link" href="#consider-mains-powered-devices-unavailable-after"></a>
+</div>
+<div class="config-vars-description-and-children"><span class="config-vars-description"><p>The time (in seconds) after which a mains-powered device with no activity is considered unavailable. Set to <code>0</code> to disable. Lower this value (for example, to <code>3600</code> (1 hour)) if you want faster detection when a plug or bulb loses power. Default: <code>7200</code> (2 hours).</p>
+</span></div>
+</div>
+<div class="config-vars-item">
+<div class="config-vars-label">
+<span class="config-vars-label-name">Consider battery-powered devices unavailable after</span><a name="consider-battery-powered-devices-unavailable-after" class="title-link" href="#consider-battery-powered-devices-unavailable-after"></a>
+</div>
+<div class="config-vars-description-and-children"><span class="config-vars-description"><p>The time (in seconds) after which a battery-powered device with no activity is considered unavailable. Set to <code>0</code> to disable. Raise this for sleepy sensors (such as door or temperature sensors) that only report when triggered, to prevent them from repeatedly going unavailable. Lower it if you want quicker notification when a battery runs out. Default: <code>21600</code> (6 hours).</p>
+</span></div>
+</div>
+<div class="config-vars-item">
+<div class="config-vars-label">
+<span class="config-vars-label-name">Refresh mains-powered devices state on startup</span><a name="refresh-mains-powered-devices-state-on-startup" class="title-link" href="#refresh-mains-powered-devices-state-on-startup"></a>
+</div>
+<div class="config-vars-description-and-children"><span class="config-vars-description"><p>Poll mains-powered devices to refresh their state when ZHA starts up. Disable this if your network is large and the startup polling causes congestion, or if your devices are slow to reconnect after a restart. Default: <code>on</code>.</p>
+</span></div>
+</div>
+</div>
+</div>
+<h3>About network information <a class="title-link" name="about-network-information" href="#about-network-information"></a>
+</h3>
+<p>The network information page provides details about your Zigbee network and coordinator. To open it, go to <a href="https://my.home-assistant.io/redirect/config_zha" class="my" target="_blank"><strong>Settings</strong> &gt; <strong>Connectivity</strong> &gt; <strong>Zigbee</strong></a> and select <strong>Network information</strong>.</p>
+<p>The following information is shown:</p>
+<ul>
+<li>
+<strong>Channel</strong>: The Zigbee channel currently in use by the network. Valid channels are 11 to 26 (all in the 2.4 GHz band). This is the only field you can change. To edit it, select the pencil <iconify-icon inline icon="mdi:edit" title="Edit"></iconify-icon> icon.</li>
+<li>
+<strong>PAN ID</strong>: The 16-bit Personal Area Network identifier of your Zigbee network. This value uniquely identifies the network among nearby Zigbee networks.</li>
+<li>
+<strong>Extended PAN ID</strong>: The 64-bit extended version of the PAN ID. This value is used to uniquely identify the network across longer distances and more devices.</li>
+<li>
+<strong>Coordinator IEEE</strong>: The IEEE 802.15.4 hardware address (MAC address) of the Zigbee coordinator. This address is fixed and unique to the coordinator hardware.</li>
+<li>
+<strong>Radio type</strong>: The Zigbee radio stack used by the coordinator. Common values are <code>ezsp</code> (Silicon Labs), <code>znp</code> (Texas Instruments), <code>deconz</code> (ConBee/RaspBee), <code>zigate</code>, and <code>xbee</code>.</li>
+<li>
+<strong>Serial port</strong>: The path to the serial device the coordinator is connected to, for example, <code>/dev/ttyUSB0</code> or a <code>socket://</code> URL for network-connected adapters.</li>
+<li>
+<strong>Baudrate</strong>: The communication speed of the serial connection in bits per second (for example, <code>115200</code>). This field is only shown for direct serial connections and is hidden for network/socket-based (Ethernet) adapters.</li>
+</ul>
+<h3>Defining the Zigbee channel to use <a class="title-link" name="defining-the-zigbee-channel-to-use" href="#defining-the-zigbee-channel-to-use"></a>
+</h3>
+<div class="alert alert-important">
+  <p class="alert-title"><iconify-icon inline icon="mdi:message-alert-outline"></iconify-icon> Important</p>
+  <div class="alert-content">
+<p>The best practice is to <em>not change the Zigbee channel</em> from the ZHA default.</p>
+  </div>
+</div>
+<div class="alert alert-note">
+  <p class="alert-title"><iconify-icon inline icon="mdi:information-outline"></iconify-icon> Note</p>
+  <div class="alert-content">
+<p><strong>Before changing the Zigbee channel on an existing network</strong>, review the following sections on this page:</p>
+<ul>
+<li><a href="#best-practices-to-avoid-pairingconnection-difficulties">Best practices to avoid pairing/connection difficulties</a></li>
+<li><a href="#zigbee-interference-avoidance-and-network-rangecoverage-optimization">Zigbee interference avoidance and network range/coverage optimization</a></li>
+</ul>
+<p>These sections both provide helpful advice on improving your Zigbee network performance.</p>
+  </div>
+</div>
+<h4>To change the Zigbee channel <a class="title-link" name="to-change-the-zigbee-channel" href="#to-change-the-zigbee-channel"></a>
+</h4>
+<ol>
+<li>
+<p>Go to <a href="https://my.home-assistant.io/redirect/config_zha" class="my" target="_blank"><strong>Settings</strong> &gt; <strong>Connectivity</strong> &gt; <strong>Zigbee</strong></a>.</p>
+</li>
+<li>
+<p>Select <strong>Network information</strong>.</p>
+</li>
+<li>
+<p>To edit the Zigbee channel, select the pencil <iconify-icon inline icon="mdi:edit" title="Edit"></iconify-icon>.</p>
+</li>
+<li>
+<p>Select the desired Zigbee channel from the dropdown menu.</p>
+<ul>
+<li>
+<strong>Smart</strong>: scans all of the channels and then picks the best one, preferring <code>15</code>, <code>20</code>, <code>25</code> over all other channels.
+<ul>
+<li>This is a one-time operation. It does not continuously monitor the channels and change the channel if interference is detected.</li>
+<li>This is most likely the best option. Only change it if you have a specific reason to do so.</li>
+</ul>
+</li>
+</ul>
+<p><img src="/images/integrations/zha/zha-change-channel.png" alt="Changing the Zigbee channel"></p>
+</li>
+<li>
+<p>To confirm, select <strong>Change channel</strong>.</p>
+</li>
+<li>
+<p>It might take up to an hour for all devices to reconnect to the new channel.</p>
+<ul>
+<li>To check the status, take a look at the <a href="#visualization-of-the-zigbee-network-topology-and-device-links">visualization of the Zigbee network topology</a>.</li>
+<li>To speed up this process, power cycle your Zigbee end devices.</li>
+</ul>
+</li>
+</ol>
+<h4>Troubleshooting Zigbee channels <a class="title-link" name="troubleshooting-zigbee-channels" href="#troubleshooting-zigbee-channels"></a>
+</h4>
+<p>The related troubleshooting segments mentioned above will, among other things, inform that if you have issues with overlapping frequencies between Wi-Fi and Zigbee, then it is usually better to first only try changing and setting a static Wi-Fi channel on your Wi-Fi router or all your Wi-Fi access points (instead of just changing to another Zigbee channel).</p>
+<p>MetaGeek Support has a good reference article about channel selection for <a href="https://support.metageek.com/hc/en-us/articles/203845040-ZigBee-and-WiFi-Coexistence" rel="external nofollow">Zigbee and WiFi coexistence</a>.</p>
+<h4>About Zigbee channels <a class="title-link" name="about-zigbee-channels" href="#about-zigbee-channels"></a>
+</h4>
+<p>The Zigbee specification standards divide the 2.4 GHz ISM radio band into 16 Zigbee channels (that is, distinct radio frequencies for Zigbee). For all Zigbee devices to be able to communicate, they must support the same Zigbee channel (that is, the Zigbee radio frequency) that is set on the Zigbee Coordinator as the channel to use for its Zigbee network. Not all Zigbee devices support all Zigbee channels. Channel support usually depends on the age of the hardware and firmware, as well as on the device’s power ratings.</p>
+<p>The general recommendation is to only use channels 15, 20, or 25 to avoid interoperability problems with Zigbee devices. Not only because there is less chance of Wi-Fi networks interfering too much with the Zigbee network on other channels, but also because not all Zigbee devices support all channels.</p>
+<h3>Modifying the device type <a class="title-link" name="modifying-the-device-type" href="#modifying-the-device-type"></a>
+</h3>
+<p>As not all device manufacturers follow the Zigbee standard, at times a device can be incorrectly classified. For example, a switch could be classified as a light.</p>
+<p>To correct the device type, also called domain, add the following to your <span class="terminology"><code>configuration.yaml</code><span class="terminology-tooltip">The configuration.yaml file is the main configuration file for Home Assistant. It lists the integrations to be loaded and their specific configurations. In some cases, the configuration needs to be edited manually directly in the configuration.yaml file. Most integrations can be configured in the UI.<a class="terminology-link" href="/docs/configuration/"> [Learn more]</a></span></span> and restart Home Assistant:</p>
+<div class="language-yaml highlighter-rouge"><div class="highlight"><pre class="highlight"><code data-lang="yaml"><span class="na">zha</span><span class="pi">:</span>
+  <span class="na">device_config</span><span class="pi">:</span>
+    <span class="na">84:71:27:ff:fe:93:17:24-1</span><span class="pi">:</span>    <span class="c1"># format: {ieee}-{endpoint_id}</span>
+      <span class="na">type</span><span class="pi">:</span> <span class="s2">"</span><span class="s">switch"</span>              <span class="c1"># corrected device type</span>
+</code></pre></div></div>
+<p>The <code>{ieee}</code> is the device hardware address which can be read from the Home Assistant UI when looking at <em>Device info</em>. The <code>{endpoint_id}</code> can be found from device info, by viewing the <em>Zigbee device signature</em>. <em>Please make sure to transpose the <code>{ieee}</code> entirely in <em>lowercase</em> when adding it to your configuration.yaml file, as the device hardware address is case-sensitive.</em></p>
+<h3>OTA updates of Zigbee device firmware <a class="title-link" name="ota-updates-of-zigbee-device-firmware" href="#ota-updates-of-zigbee-device-firmware"></a>
+</h3>
+<p>The ZHA integration can perform OTA (over-the-air) firmware updates of Zigbee devices. This feature is enabled by default. As it uses standard <a href="/integrations/update/">Update</a> entities in Home Assistant, users will get a UI notification if and when an OTA firmware update is available for a specific device, with an option to initiate the update or ignore that specific update for the device.</p>
+<p>To see OTA updates for a device, it must support OTA updates and firmware images for the device must be publicly provided by the manufacturer. ZHA currently only includes OTA providers for a few manufacturers that provide these updates publicly.</p>
+<p><strong>Included manufacturers:</strong></p>
+<ul>
+<li>IKEA</li>
+<li>Inovelli</li>
+<li>Ledvance/OSRAM</li>
+<li>Sonoff/iTead</li>
+<li>Third Reality</li>
+</ul>
+<div class="alert alert-warning">
+  <p class="alert-title"><iconify-icon inline icon="mdi:alert-outline"></iconify-icon> Warning</p>
+  <div class="alert-content">
+<p>Before updating a device, you should search for any disadvantages or if you even need to install an available update. Some firmware updates can break features you might use (for example, group binding for IKEA devices). Some updates might also require changes to ZHA. In rare cases, you can even brick devices by installing a firmware update.</p>
+  </div>
+</div>
+<h4>Advanced OTA configuration <a class="title-link" name="advanced-ota-configuration" href="#advanced-ota-configuration"></a>
+</h4>
+<p>OTA for a few manufacturers is enabled by default, currently Ledvance, Sonoff, Inovelli, and ThirdReality. Other manufacturers are supported but disabled by default because their updates may change or remove device functionality, may require you to reconfigure devices, or are contributed by the community and may be minimally tested.</p>
+<p>Refer to the <a href="https://github.com/zigpy/zigpy/wiki/OTA-Configuration" rel="external nofollow">zigpy documentation for OTA configuration</a> for more information on additional OTA providers.</p>
+<h2>Adding devices <a class="title-link" name="adding-devices" href="#adding-devices"></a>
+</h2>
+<div class="alert alert-tip">
+  <p class="alert-title"><iconify-icon inline icon="mdi:lightbulb-outline"></iconify-icon> Tip</p>
+  <div class="alert-content">
+<p>When adding devices, review the following sections on this page:</p>
+<ul>
+<li><a href="#best-practices-to-avoid-pairingconnection-difficulties">Best practices to avoid pairing/connection difficulties</a></li>
+<li><a href="#zigbee-interference-avoidance-and-network-rangecoverage-optimization">Zigbee interference avoidance and network range/coverage optimization</a></li>
+</ul>
+<p>These sections both provide helpful advice on improving your Zigbee network performance.</p>
+  </div>
+</div>
+<p><strong>To add a new Zigbee device:</strong></p>
+<ol>
+<li>Go to <a href="https://my.home-assistant.io/redirect/config_zha" class="my" target="_blank"><strong>Settings</strong> &gt; <strong>Connectivity</strong> &gt; <strong>Zigbee</strong></a>.</li>
+<li>To start a scan for new devices, on the bottom right corner of the screen, select <strong>Add device</strong>.</li>
+<li>Reset your Zigbee devices to factory default settings according to the device instructions provided by the manufacturer (for example, turn lights on and off up to 10 times; switches usually have a reset button or pin). It might take a few seconds for the devices to appear. You can select <strong>Show logs</strong> for more verbose output.</li>
+<li>Once the device is found, it will appear on that page and will be automatically added to your devices. You can optionally change its name and add it to an area (you can change this later). You can search again to add another device, or you can go back to the list of added devices.</li>
+</ol>
+<h3>Using router devices to add more devices <a class="title-link" name="using-router-devices-to-add-more-devices" href="#using-router-devices-to-add-more-devices"></a>
+</h3>
+<p>Most mains-powered devices, such as many always-powered wall plugs or light bulbs in your Zigbee network, will automatically act as a Zigbee router device (sometimes also referred to as a Zigbee “signal repeater” or “range extender”).</p>
+<p>Because Zigbee should use a <a href="https://en.wikipedia.org/wiki/Wireless_mesh_network" rel="external nofollow">wireless mesh network</a> to be effective, you will need to add Zigbee router devices to increase the number of Zigbee devices that can be used in your Zigbee network, both in the total number of devices that can be added as well as the total range and coverage of the network. Some Zigbee router devices do a much better job at routing and repeating Zigbee signals and messages than some other devices. You should not have a setup where Zigbee router devices (for example, light bulbs) are often powered off. Zigbee router devices are meant to be always available.</p>
+<p>All Zigbee coordinator firmware will only allow you to directly connect a certain number of devices. That limit is set for two reasons; firstly, to not overload the Zigbee coordinator, and secondly, to encourage your Zigbee network to quickly begin to use a “<a href="https://en.wikipedia.org/wiki/Mesh_networking" rel="external nofollow">mesh networking</a>” topology instead of only a “<a href="https://en.wikipedia.org/wiki/Star_network" rel="external nofollow">star network</a>” topology.</p>
+<p>The total number of Zigbee devices that you can have on a Zigbee network depends on a few things. The Zigbee coordinator hardware and its firmware only play a larger role in Zigbee networks with a lot of devices. More important is the number of directly connected devices (“direct children”) versus the number of routers that are connected to your Zigbee coordinator. The Zigpy library, which the ZHA <span class="terminology">integration<span class="terminology-tooltip">Integrations connect and integrate Home Assistant with your devices, services, and more.<a class="terminology-link" href="/getting-started/concepts-terminology/#integrations"> [Learn more]</a></span></span> depends on, has an upper limit that is 32 direct children, but you can still have hundreds of Zigbee devices in total connected indirectly through routes via Zigbee router devices.</p>
+<p>In this theoretical example, a CC2652-based Zigbee coordinator has three CC2530 Zigbee router devices for a total limit of 77 devices:</p>
+<ul>
+<li>Coordinator: 32 Zigbee End devices - 3 routers = 29</li>
+<li>Router one: + 16 devices</li>
+<li>Router two: + 16 devices</li>
+<li>Router three: + 16 devices</li>
+<li>Total device limit = <strong>77 devices</strong>
+</li>
+</ul>
+<p>In practice, you will likely need to add a lot more Zigbee router devices than in this example to extend the coverage of the network to reach that many devices.</p>
+<h3>Discovery via USB or Zeroconf <a class="title-link" name="discovery-via-usb-or-zeroconf" href="#discovery-via-usb-or-zeroconf"></a>
+</h3>
+<p>Some devices can be auto-discovered, which can simplify the ZHA setup process. The following devices have been tested with discovery and offer a quick setup experience.</p>
+<div class="details-block">
+  <details class="details-block-item">
+    <summary class="details-block-title">
+      <span>USB discovery devices</span>
+      <div class="details-block-arrow">
+      <svg class="down" width="24" height="24" viewbox="0 0 24 24"><path d="M7.41,8.58L12,13.17L16.59,8.58L18,10L12,16L6,10L7.41,8.58Z"></path></svg>
+      <svg class="up" width="24" height="24" viewbox="0 0 24 24"><path d="M7.41,15.41L12,10.83L16.59,15.41L18,14L12,8L6,14L7.41,15.41Z"></path></svg>
+      </div>
+    </summary>
+    <div class="details-block-content" id="content_2">
+<ul>
+<li>
+<strong>Bitron</strong>
+<ul>
+<li>
+<a href="https://manuals.smabit.eu/len/av2010_10.html" rel="external nofollow">Bitron Video/SMaBiT BV AV2010/10</a>
+<ul>
+<li>Identifier: <code>10C4:8B34</code>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>
+<strong>ConBee</strong>
+<ul>
+<li>
+<a href="https://phoscon.de/conbee2" rel="external nofollow">ConBee II</a>
+<ul>
+<li>Identifier: <code>1CF1:0030</code>
+</li>
+</ul>
+</li>
+<li>
+<a href="https://phoscon.de/conbee3" rel="external nofollow">ConBee III</a>
+<ul>
+<li>Identifier: <code>0403:6015</code>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>
+<strong>ITead</strong>
+<ul>
+<li>
+<a href="https://itead.cc/product/zigbee-3-0-usb-dongle/" rel="external nofollow">ITead SONOFF Zigbee 3.0 USB Dongle Plus V2 Model “ZBDongle-E” (EFR32MG21 variant)</a>
+<ul>
+<li>Identifier: <code>1A86:55D4</code>
+</li>
+</ul>
+</li>
+<li>
+<a href="https://itead.cc/product/sonoff-zigbee-3-0-usb-dongle-plus" rel="external nofollow">ITead SONOFF Zigbee 3.0 USB Dongle Plus Model “ZBDongle-P” (CC2652P variant)</a>
+<ul>
+<li>Identifier: <code>10C4:EA60</code>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>
+<strong>Nortek</strong>
+<ul>
+<li>
+<a href="https://www.nortekcontrol.com/products/2gig/husbzb-1-gocontrol-quickstick-combo/" rel="external nofollow">Nortek HUSBZB-1</a>
+<ul>
+<li>Identifier: <code>10C4:8A2A</code>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>
+<strong>slae.sh</strong>
+<ul>
+<li>
+<a href="https://slae.sh/projects/cc2652/" rel="external nofollow">slae.sh CC2652RB development stick</a>
+<ul>
+<li>Identifier: <code>10C4:EA60</code>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>
+<strong>SMLIGHT</strong>
+<ul>
+<li>
+<a href="https://smlight.tech/product/slzb-07/" rel="external nofollow">SMLIGHT SLZB-07</a>
+<ul>
+<li>Identifier: <code>10C4:EA60</code>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>
+<strong>Tube</strong>
+<ul>
+<li>
+<a href="https://www.tubeszb.com/" rel="external nofollow">Tube’s EFR32 Pro Ethernet/Serial Coordinator</a>
+<ul>
+<li>Identifier: <code>10C4:EA60</code>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>
+<strong>ZigStar</strong>
+<ul>
+<li>
+<a href="https://zig-star.com/projects/zigbee-stick-v4/" rel="external nofollow">ZigStar Stick (CC2652 + CH340B variant)</a>
+<ul>
+<li>Identifier: <code>1A86:7523</code>
+</li>
+</ul>
+</li>
+<li>
+<a href="https://zig-star.com/" rel="external nofollow">ZigStar Coordinators</a>
+<ul>
+<li>Identifier: <code>1A86:7523</code>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</div>
+  </details>
+</div>
+<div class="details-block">
+  <details class="details-block-item">
+    <summary class="details-block-title">
+      <span>Zeroconf discovery devices</span>
+      <div class="details-block-arrow">
+      <svg class="down" width="24" height="24" viewbox="0 0 24 24"><path d="M7.41,8.58L12,13.17L16.59,8.58L18,10L12,16L6,10L7.41,8.58Z"></path></svg>
+      <svg class="up" width="24" height="24" viewbox="0 0 24 24"><path d="M7.41,15.41L12,10.83L16.59,15.41L18,14L12,8L6,14L7.41,15.41Z"></path></svg>
+      </div>
+    </summary>
+    <div class="details-block-content" id="content_3">
+<ul>
+<li>
+<strong>cod.m</strong>
+<ul>
+<li>
+<a href="https://docs.codm.de/zigbee/coordinator/" rel="external nofollow">cod.m Zigbee Coordinator</a>
+<ul>
+<li>Identifier: <code>czc._tcp.local.</code>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>
+<strong>SMLIGHT</strong>
+<ul>
+<li>
+<a href="https://smlight.tech/product/slzb-06/" rel="external nofollow">SMLIGHT SLZB-06 POE Zigbee LAN WiFi USB Adapter</a>
+<ul>
+<li>Identifier: <code>slzb-06.local.</code>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>
+<strong>Tube</strong>
+<ul>
+<li>
+<a href="https://www.tubeszb.com/" rel="external nofollow">Tube’s CC2652P2 USB-powered Zigbee to Ethernet Serial Coordinator</a>
+<ul>
+<li>Identifier: <code>tube_zb_gw_cc2652p2.local.</code>
+</li>
+</ul>
+</li>
+<li>
+<a href="https://www.tubeszb.com/" rel="external nofollow">Tube’s CC2652P2 PoE-powered Zigbee to Ethernet Serial Coordinator</a>
+<ul>
+<li>Identifier: <code>tube_zb_gw_cc2652p2_poe.local.</code>
+</li>
+</ul>
+</li>
+<li>
+<a href="https://www.tubeszb.com/" rel="external nofollow">Tube’s EFR32 Based Zigbee to Ethernet Serial Coordinator</a>
+<ul>
+<li>Identifier: <code>tube_zb_gw_efr32.local.</code>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>
+<strong>XZG</strong>
+<ul>
+<li>
+<a href="https://xzg.xyzroe.cc/" rel="external nofollow">XZG - Universal Firmware for Zigbee Gateway</a>
+<ul>
+<li>Identifier: <code>xzg.local.</code>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>
+<strong>ZigStar</strong>
+<ul>
+<li>
+<a href="https://uzg.zig-star.com" rel="external nofollow">ZigStar UZG Universal Zigbee Gateway (UZG-01)</a>
+<ul>
+<li>Identifier: <code>uzg-01._tcp.local.</code>
+</li>
+</ul>
+</li>
+<li>
+<a href="https://zig-star.com/projects/zigbee-gw-lan/" rel="external nofollow">ZigStar LAN/POE Coordinators</a>
+<ul>
+<li>Identifier: <code>zigstargw.local.</code>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</div>
+  </details>
+</div>
+<p>Additional devices in the <a href="#compatible-hardware">Compatible hardware</a> section may be discoverable, however, only devices that have been confirmed discoverable are listed above.</p>
+<h2>List of actions <a class="title-link" name="list-of-actions" href="#list-of-actions"></a>
+</h2>
+<p>The Zigbee Home Automation <span class="terminology">integration<span class="terminology-tooltip">Integrations connect and integrate Home Assistant with your devices, services, and more.<a class="terminology-link" href="/getting-started/concepts-terminology/#integrations"> [Learn more]</a></span></span> provides the following actions. Each link below opens a dedicated page with examples, parameters, and a step-by-step UI walkthrough.</p>
+<ul>
+<li>
+<p><a href="/actions/zha.clear_lock_user_code/">Clear a lock user code</a> (<code>zha.clear_lock_user_code</code>)
+Removes a user code from a slot on a Zigbee lock.</p>
+</li>
+<li>
+<p><a href="/actions/zha.disable_lock_user_code/">Disable a lock user code</a> (<code>zha.disable_lock_user_code</code>)
+Disables a user code in a slot on a Zigbee lock.</p>
+</li>
+<li>
+<p><a href="/actions/zha.enable_lock_user_code/">Enable a lock user code</a> (<code>zha.enable_lock_user_code</code>)
+Enables a user code in a slot on a Zigbee lock.</p>
+</li>
+<li>
+<p><a href="/actions/zha.issue_zigbee_cluster_command/">Issue a Zigbee cluster command</a> (<code>zha.issue_zigbee_cluster_command</code>)
+Sends a command to a Zigbee cluster on a device.</p>
+</li>
+<li>
+<p><a href="/actions/zha.issue_zigbee_group_command/">Issue a Zigbee group command</a> (<code>zha.issue_zigbee_group_command</code>)
+Sends a command to a Zigbee cluster on a group of devices.</p>
+</li>
+<li>
+<p><a href="/actions/zha.permit/">Permit devices to join the Zigbee network</a> (<code>zha.permit</code>)
+Opens the ZHA Zigbee network so new devices can join.</p>
+</li>
+<li>
+<p><a href="/actions/zha.remove/">Remove a device from the Zigbee network</a> (<code>zha.remove</code>)
+Removes a node from the ZHA Zigbee network.</p>
+</li>
+<li>
+<p><a href="/actions/zha.set_lock_user_code/">Set a lock user code</a> (<code>zha.set_lock_user_code</code>)
+Stores a user code in a slot on a Zigbee lock.</p>
+</li>
+<li>
+<p><a href="/actions/zha.set_zigbee_cluster_attribute/">Set a Zigbee cluster attribute</a> (<code>zha.set_zigbee_cluster_attribute</code>)
+Writes a value to a Zigbee cluster attribute on a device.</p>
+</li>
+<li>
+<p><a href="/actions/zha.warning_device_squawk/">Make a warning device squawk</a> (<code>zha.warning_device_squawk</code>)
+Emits a short audible and visible pulse on a Zigbee warning device.</p>
+</li>
+<li>
+<p><a href="/actions/zha.warning_device_warn/">Start an alert on a warning device</a> (<code>zha.warning_device_warn</code>)
+Starts a siren and strobe alert on a Zigbee warning device.</p>
+</li>
+</ul>
+<p>For an overview of every action across all integrations, see the <a href="/actions/">actions reference</a>.</p>
+<h2>Zigbee groups and binding devices <a class="title-link" name="zigbee-groups-and-binding-devices" href="#zigbee-groups-and-binding-devices"></a>
+</h2>
+<p>ZHA supports the creation of Zigbee groups (different from Home Assistant’s <a href="/integrations/group/">Group</a> integration), as well as binding devices to each other. Groups and device binding can be set up independently of each other, but they can be also used in combination (such as binding a device to another group of devices).</p>
+<h3>Groups <a class="title-link" name="groups" href="#groups"></a>
+</h3>
+<p>A Zigbee group is a collection of two or more Zigbee lights, switches, or fans. A Zigbee group can then be controlled using only one command/entity.</p>
+<div class="alert alert-note">
+  <p class="alert-title"><iconify-icon inline icon="mdi:information-outline"></iconify-icon> Note</p>
+  <div class="alert-content">
+<p>While using a native Zigbee group instead of Home Assistant’s <a href="/integrations/group/">Group</a> integration can improve the visual responsiveness, the broadcast commands issued can flood the Zigbee network if issued repeatedly.</p>
+  </div>
+</div>
+<h4>To create a Zigbee group <a class="title-link" name="to-create-a-zigbee-group" href="#to-create-a-zigbee-group"></a>
+</h4>
+<ol>
+<li>Go to <a href="https://my.home-assistant.io/redirect/config_zha" class="my" target="_blank"><strong>Settings</strong> &gt; <strong>Connectivity</strong> &gt; <strong>Zigbee</strong></a>.</li>
+<li>Choose <strong>Groups</strong> and select the <strong>Create group</strong> button.</li>
+<li>Enter a name for the group.</li>
+<li>Select which devices to include in the group:
+<ul>
+<li>At least two devices must be added to a Zigbee Group before a group entity is created.</li>
+<li>The group should consist of products of the same device type (all lights, all switches, or all fans).</li>
+</ul>
+</li>
+<li>To confirm, select <strong>Create group</strong>.
+<ul>
+<li>You can now control all devices in the group with a single command or entity. For example, you can add a toggle to the dashboard to turn on/off all lights in the group.</li>
+</ul>
+</li>
+</ol>
+<h3>Binding <a class="title-link" name="binding" href="#binding"></a>
+</h3>
+<p>Binding a Zigbee device attaches an endpoint from one device to an endpoint of another device (or group).</p>
+<p>Commands sent between bound devices bypass ZHA (even when ZHA or Home Assistant are not working) and directly control the targeted device. Binding devices can also allow for faster response times and smoother control.</p>
+<p>Before binding devices, note the following:</p>
+<ul>
+<li>ZHA binds remotes to the Zigbee coordinator by default to forward click events to Home Assistant.</li>
+<li>Some remotes can only be bound to a single target; you might need to unbind the remote from the coordinator before binding it to another target.</li>
+<li>All remotes have some upper limit as to the number of devices they can bind.</li>
+<li>Not all devices support binding, some only support binding groups, others only devices; refer to the device manufacturer’s or the community’s documentation to confirm features.</li>
+</ul>
+<h4>To manage bindings of a Zigbee device <a class="title-link" name="to-manage-bindings-of-a-zigbee-device" href="#to-manage-bindings-of-a-zigbee-device"></a>
+</h4>
+<div class="alert alert-note">
+  <p class="alert-title"><iconify-icon inline icon="mdi:information-outline"></iconify-icon> Note</p>
+  <div class="alert-content">
+<p>This section only outlines how to manage bindings in general. It will not cover all use cases.</p>
+<p>Prerequisites and steps can vary depending on the device type, manufacturer, and your desired end result.</p>
+  </div>
+</div>
+<ol>
+<li>Go to <a href="https://my.home-assistant.io/redirect/config_zha" class="my" target="_blank"><strong>Settings</strong> &gt; <strong>Connectivity</strong> &gt; <strong>Zigbee</strong></a>.</li>
+<li>Select <strong>Devices</strong>, then select the device you want to manage bindings for.</li>
+<li>In the three dots <iconify-icon inline icon="mdi:dots-vertical" title="Dots vertical"></iconify-icon> menu next to the <strong>Reconfigure</strong> button, select <strong>Manage Zigbee device</strong>.</li>
+<li>In the pop-up dialog, select the <strong>Bindings</strong> tab.</li>
+<li>Choose the device from the list of <strong>Bindable devices</strong> (or <strong>Bindable groups</strong>).</li>
+<li>If the remote is battery-powered or low-power, wake it by pressing a button immediately before sending a command.</li>
+<li>Confirm the <strong>Bind</strong> or <strong>Unbind</strong> action:
+<ul>
+<li>To bind devices, select <strong>Bind</strong> (or <strong>Bind group</strong>).</li>
+<li>To unbind devices, select <strong>Unbind</strong> (or <strong>Unbind group</strong>).</li>
+</ul>
+</li>
+</ol>
+<h2>Backups and migration <a class="title-link" name="backups-and-migration" href="#backups-and-migration"></a>
+</h2>
+<p>The ZHA <span class="terminology">integration<span class="terminology-tooltip">Integrations connect and integrate Home Assistant with your devices, services, and more.<a class="terminology-link" href="/getting-started/concepts-terminology/#integrations"> [Learn more]</a></span></span> performs automatic backups of your Zigbee network allowing you to restore/recover the network from a backup or migrate to a different Zigbee Coordinator (radio adapter).</p>
+<p>After restoring a Home Assistant backup, you can reconfigure ZHA or migrate to a new Zigbee Coordinator without any loss of your settings or devices that were connected. This can be helpful if your current radio fails or a new radio adapter type/model comes out that you want to migrate to.</p>
+<p>Manual backups can also be created from the configuration page under <strong>Network Settings</strong>.</p>
+<h3>Migrating to a new Zigbee adapter inside ZHA <a class="title-link" name="migrating-to-a-new-zigbee-adapter-inside-zha" href="#migrating-to-a-new-zigbee-adapter-inside-zha"></a>
+</h3>
+<p>ZHA supports migrating the Zigbee network between different Zigbee adapters based on chips from Silicon Labs, Texas Instruments, or ConBee/RaspBee if the backup was made from inside ZHA.</p>
+<h4>Prerequisites <a class="title-link" name="prerequisites" href="#prerequisites"></a>
+</h4>
+<p>Confirm you meet the following requirements before migrating:</p>
+<ul>
+<li>The previous adapter is used in the ZHA <span class="terminology">integration<span class="terminology-tooltip">Integrations connect and integrate Home Assistant with your devices, services, and more.<a class="terminology-link" href="/getting-started/concepts-terminology/#integrations"> [Learn more]</a></span></span> and <em>not</em> in deCONZ or Zigbee2MQTT.</li>
+<li>The radio type is one of the following:
+<ul>
+<li>ezsp <em>(Silicon Labs EmberZNet)</em>
+</li>
+<li>znp <em>(Texas Instruments Z-Stack ZNP)</em>
+</li>
+<li>deCONZ <em>(ConBee/RaspBee from dresden elektronik)</em>
+<ul>
+<li>Be sure it is running <a href="https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/Firmware-Changelog" rel="external nofollow">firmware 0x26700700 (from 2021-08-18)</a> or later.</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<div class="details-block">
+  <details class="details-block-item">
+    <summary class="details-block-title">
+      <span>To migrate to a new Zigbee adapter inside ZHA:</span>
+      <div class="details-block-arrow">
+      <svg class="down" width="24" height="24" viewbox="0 0 24 24"><path d="M7.41,8.58L12,13.17L16.59,8.58L18,10L12,16L6,10L7.41,8.58Z"></path></svg>
+      <svg class="up" width="24" height="24" viewbox="0 0 24 24"><path d="M7.41,15.41L12,10.83L16.59,15.41L18,14L12,8L6,14L7.41,15.41Z"></path></svg>
+      </div>
+    </summary>
+    <div class="details-block-content" id="content_4">
+<div class="alert alert-important">
+  <p class="alert-title"><iconify-icon inline icon="mdi:message-alert-outline"></iconify-icon> Important</p>
+  <div class="alert-content">
+<p>You will not be able to control your existing Zigbee devices until they join the network after the migration. This can take a few minutes.</p>
+<p>If some existing devices do not resume normal functions after some time, try power-cycling them to attempt rejoining to the network.</p>
+  </div>
+</div>
+<ol>
+<li>Go to <a href="https://my.home-assistant.io/redirect/config_zha" class="my" target="_blank"><strong>Settings</strong> &gt; <strong>Connectivity</strong> &gt; <strong>Zigbee</strong></a>.</li>
+<li>Select <strong>Migrate</strong>.</li>
+<li>Plug in the new Zigbee adapter.
+<ul>
+<li>To minimize interference:
+<ul>
+<li>Use a USB extension cable.</li>
+<li>Use a USB 2.0 port or a powered USB 2.0 hub.</li>
+<li>Keep the Zigbee adapter away from USB 3.0 devices.</li>
+<li>This <a href="https://support.nabucasa.com/hc/articles/26124431414557">video</a> shows the effect of interference.</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>Reconfiguration of ZHA starts. Select <strong>Submit</strong>.
+<ul>
+<li>An automatic backup will be performed.</li>
+</ul>
+</li>
+<li>Under <strong>Migrate or change adapter settings</strong>, select <strong>Migrate to a new adapter</strong>.</li>
+<li>Select the new Zigbee adapter from the list of serial ports and select <strong>Submit</strong>.</li>
+<li>Choose what backup to use for migration:
+<ul>
+<li>
+<strong>Option 1</strong>: To use the backup that was created during this migration, select <strong>Migrate automatically (recommended)</strong>.
+<ul>
+<li>This is the quickest way to complete the migration.</li>
+</ul>
+</li>
+<li>
+<strong>Option 2</strong>: To restore a specific, older backup, select <strong>Advanced migration</strong> instead.
+<ul>
+<li>This will let you select a backup of your choice.</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>In the rare event the new radio requires overwriting the IEEE address (the unique MAC address), you will see the prompt for <strong>Overwrite Radio IEEE Address</strong>.
+<ul>
+<li>Check the <strong>Permanently replace the radio IEEE address</strong> box and select <strong>Submit</strong>.</li>
+<li>Selecting this option is required for the migration process to complete successfully.</li>
+<li>Overwriting the IEEE address may take a while.</li>
+<li>Both the old and new Zigbee adapters now have the same Zigbee IEEE address.</li>
+<li>You should not operate the old adapter in the same area unless you change its Zigbee IEEE address.</li>
+<li>If you do not migrate the Zigbee IEEE address from the old Zigbee adapter, you will have to reconnect many of your devices to keep them working.</li>
+</ul>
+</li>
+<li>The migration process is now complete.
+<ul>
+<li>The old adapter is being reset.</li>
+<li>For combined Z-Wave and Zigbee adapters, like the HUSBZB-1 adapter, only the Zigbee radio portion is reset.</li>
+<li>
+<strong>Info</strong>: You won’t be able to control the devices until they rejoin the network.
+<ul>
+<li>Normally, they rejoin within one hour.</li>
+<li>You may be able to accelerate that process by power-cycling devices.</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>You can now remove the old Zigbee adapter.</li>
+</ol>
+</div>
+  </details>
+</div>
+<h2>Troubleshooting <a class="title-link" name="troubleshooting" href="#troubleshooting"></a>
+</h2>
+<div class="alert alert-note">
+  <p class="alert-title"><iconify-icon inline icon="mdi:information-outline"></iconify-icon> Note</p>
+  <div class="alert-content">
+<p>To help resolve any kinks or compatibility problems, report bugs as issues with debug logs.</p>
+  </div>
+</div>
+<h3>Limitations <a class="title-link" name="limitations" href="#limitations"></a>
+</h3>
+<p>The list of ZHA limitations may not be exhaustive.</p>
+<div class="details-block">
+  <details class="details-block-item">
+    <summary class="details-block-title">
+      <span>List of ZHA limitations:</span>
+      <div class="details-block-arrow">
+      <svg class="down" width="24" height="24" viewbox="0 0 24 24"><path d="M7.41,8.58L12,13.17L16.59,8.58L18,10L12,16L6,10L7.41,8.58Z"></path></svg>
+      <svg class="up" width="24" height="24" viewbox="0 0 24 24"><path d="M7.41,15.41L12,10.83L16.59,15.41L18,14L12,8L6,14L7.41,15.41Z"></path></svg>
+      </div>
+    </summary>
+    <div class="details-block-content" id="content_5">
+<p><strong>ZHA only supports connecting a single dedicated Zigbee coordinator with a single Zigbee network:</strong></p>
+<ul>
+<li>The Zigbee Coordinator cannot already be connected or used by any other application.</li>
+<li>Devices currently or previously connected to another Zigbee implementation will need to be reset to their factory default settings before they can be paired/joined to ZHA.</li>
+<li>Refer to each device manufacturer’s documentation for reset steps.</li>
+</ul>
+<p><strong>A Zigbee device can only be connected to a single Zigbee Coordinator (only one Zigbee gateway):</strong></p>
+<ul>
+<li>This is a limitation in the Zigbee protocol specifications, governed by the <a href="https://csa-iot.org/all-solutions/zigbee/" rel="external nofollow">CSA (Connectivity Standards Alliance)</a>, applying to all Zigbee implementations and not just the ZHA implementation.</li>
+</ul>
+<p><strong>Support for commissioning Zigbee 3.0 devices via “Install Code” or “QR Code” via the <code>zha.permit</code> action:</strong></p>
+<ul>
+<li>Home Assistant’s user interface does not currently support scanning a QR code for Zigbee 3.0 secure provisioning for device pre-commissioning in ZHA’s UI (instead, you currently need to use the <code>zha.permit</code> action with the qr_code parameter).</li>
+</ul>
+<p><strong>ZHA does <em>not</em> currently support devices that can only use:</strong></p>
+<ul>
+<li>The ZGP (“Zigbee Green Power”) profile:
+<ul>
+<li>This is used in a few batteryless self-powered or energy harvesting devices, (such as Philips Hue Click, Philips Hue Tap, and some “Friends of Hue” partnership switches).</li>
+</ul>
+</li>
+<li>The ZSE (“Zigbee Smart Energy”) profile:
+<ul>
+<li>This is due to the “Zigbee SE” specification not being part of the standard Zigbee 3.0 specification and thus not implemented in most of the Zigbee protocol stacks that are commonly available Zigbee Coordinator radio adapters and modules.</li>
+</ul>
+</li>
+</ul>
+</div>
+  </details>
+</div>
+<h3>Knowing which devices are supported <a class="title-link" name="knowing-which-devices-are-supported" href="#knowing-which-devices-are-supported"></a>
+</h3>
+<p>Home Assistant’s ZHA <span class="terminology">integration<span class="terminology-tooltip">Integrations connect and integrate Home Assistant with your devices, services, and more.<a class="terminology-link" href="/getting-started/concepts-terminology/#integrations"> [Learn more]</a></span></span> supports all standard Zigbee device types as defined by the <a href="https://csa-iot.org/all-solutions/zigbee/" rel="external nofollow">CSA (Connectivity Standards Alliance, formerly the Zigbee Alliance)</a>.</p>
+<p>There is therefore no official compatibility list of devices that will work out-of-the-box with the ZHA <span class="terminology">integration<span class="terminology-tooltip">Integrations connect and integrate Home Assistant with your devices, services, and more.<a class="terminology-link" href="/getting-started/concepts-terminology/#integrations"> [Learn more]</a></span></span>.</p>
+<div class="alert alert-tip">
+  <p class="alert-title"><iconify-icon inline icon="mdi:lightbulb-outline"></iconify-icon> Tip</p>
+  <div class="alert-content">
+<p>Check out <a href="https://zigbee.blakadder.com" rel="external nofollow">blakadder’s unofficial Zigbee Device Compatibility Repository</a>.</p>
+<p>This unofficial list contains independent community members’ reports <em>(or device-specific pairing tips)</em> for several home automation gateway/bridge/hub software (including open-source Zigbee implementations such as ZHA, Zigbee2MQTT, and Tasmota/Zigbee2Tasmota).</p>
+<p>Anyone can help maintain the site by submitting device compatibility information to it.</p>
+  </div>
+</div>
+<p>Not all hardware manufacturers fully comply with the standard. This can include:</p>
+<ul>
+<li>Implementing unique (but non-standard) features,</li>
+<li>Not showing all expected entities within the Home Assistant <span class="terminology">integration<span class="terminology-tooltip">Integrations connect and integrate Home Assistant with your devices, services, and more.<a class="terminology-link" href="/getting-started/concepts-terminology/#integrations"> [Learn more]</a></span></span> overview.</li>
+<li>Showing no entities within Home Assistant at all.</li>
+</ul>
+<p>If you’re comfortable writing Python code, you can work around such interoperability issues by adding conversion/translation code in custom device handlers. For more information, refer to <a href="#how-to-add-support-for-new-and-unsupported-devices">How to add support for new and unsupported devices</a>.</p>
+<div class="alert alert-note">
+  <p class="alert-title"><iconify-icon inline icon="mdi:information-outline"></iconify-icon> Note</p>
+  <div class="alert-content">
+<p><em>If a device will not join or pair</em> at all, review the following sections on this page:</p>
+<ul>
+<li><a href="#best-practices-to-avoid-pairingconnection-difficulties">Best practices to avoid pairing/connection difficulties</a></li>
+<li><a href="#zigbee-interference-avoidance-and-network-rangecoverage-optimization">Zigbee interference avoidance and network range/coverage optimization</a></li>
+</ul>
+<p>These sections both provide helpful advice on improving your Zigbee network performance.</p>
+  </div>
+</div>
+<h3>How to add support for new and unsupported devices <a class="title-link" name="how-to-add-support-for-new-and-unsupported-devices" href="#how-to-add-support-for-new-and-unsupported-devices"></a>
+</h3>
+<p>If your Zigbee device pairs/joins successfully with the ZHA <span class="terminology">integration<span class="terminology-tooltip">Integrations connect and integrate Home Assistant with your devices, services, and more.<a class="terminology-link" href="/getting-started/concepts-terminology/#integrations"> [Learn more]</a></span></span> but does not show all of the expected entities:</p>
+<ol>
+<li>Try to re-pair/re-join the device several times.</li>
+<li>Review the troubleshooting sections.</li>
+<li>Search for similar situations in the Home Assistant <a href="/help/">community forum or Discord chat server</a>.</li>
+<li>Still not working? You might need a new custom ZHA device handler. This device handler adds exception handling code to ZHA to work around device-specific issues.
+To submit a device support request for a new custom ZHA device handler, see <a href="#zha-device-handlers">ZHA device handlers</a>.</li>
+</ol>
+<h4>ZHA device handlers <a class="title-link" name="zha-device-handlers" href="#zha-device-handlers"></a>
+</h4>
+<p>For devices that do not follow the standard defined in the CSA’s ZCL (Zigbee Cluster Library), the ZHA <span class="terminology">integration<span class="terminology-tooltip">Integrations connect and integrate Home Assistant with your devices, services, and more.<a class="terminology-link" href="/getting-started/concepts-terminology/#integrations"> [Learn more]</a></span></span> relies on a project called “<a href="https://github.com/zigpy/zha-device-handlers" rel="external nofollow">ZHA Device Handlers (also known as “zha-quirk”)</a>”.</p>
+<p>The project contains device-specific Python scripts called “quirks” that can resolve compliance and interoperability issues by implementing on-the-fly conversion of custom Zigbee configurations or by implementing manufacturer-specific features for specific devices.</p>
+<p>Other Zigbee gateway solutions have similar concepts of using custom handlers/converters for non-standard devices, such as Zigbee2MQTT (and IoBroker) using <a href="https://www.zigbee2mqtt.io/advanced/support-new-devices/01_support_new_devices.html" rel="external nofollow">zigbee-herdsman converters</a>.</p>
+<p>If you do not want to create a “quirk” yourself, you can submit a “device support request” as a new issue to the <a href="https://github.com/zigpy/zha-device-handlers/issues" rel="external nofollow">ZHA Device Handlers project repository on GitHub</a>.</p>
+<div class="details-block">
+  <details class="details-block-item">
+    <summary class="details-block-title">
+      <span>To submit a new device support request:</span>
+      <div class="details-block-arrow">
+      <svg class="down" width="24" height="24" viewbox="0 0 24 24"><path d="M7.41,8.58L12,13.17L16.59,8.58L18,10L12,16L6,10L7.41,8.58Z"></path></svg>
+      <svg class="up" width="24" height="24" viewbox="0 0 24 24"><path d="M7.41,15.41L12,10.83L16.59,15.41L18,14L12,8L6,14L7.41,15.41Z"></path></svg>
+      </div>
+    </summary>
+    <div class="details-block-content" id="content_6">
+<div class="alert alert-note">
+  <p class="alert-title"><iconify-icon inline icon="mdi:information-outline"></iconify-icon> Note</p>
+  <div class="alert-content">
+<p>Without device support requests, the community of volunteer developers may not be aware that your specific Zigbee device is not working correctly in ZHA.</p>
+<p>The project relies on volunteers; submitting a new device support request does not guarantee that someone will develop a custom quirk for ZHA.</p>
+  </div>
+</div>
+<ol>
+<li>Sign in to GitHub.com (an account is required)</li>
+<li>Go to the <a href="https://github.com/zigpy/zha-device-handlers/issues" rel="external nofollow">ZHA Device Handlers project issues page</a>
+</li>
+<li>Select <strong>New issue</strong> and follow the instructions.
+<ul>
+<li>New device support requests require the device signature + diagnostic information.</li>
+<li>You may also need to actively help in further testing or provide additional information to the volunteering developers.</li>
+</ul>
+</li>
+</ol>
+</div>
+  </details>
+</div>
+<h3>Best practices to avoid pairing/connection difficulties <a class="title-link" name="best-practices-to-avoid-pairingconnection-difficulties" href="#best-practices-to-avoid-pairingconnection-difficulties"></a>
+</h3>
+<p>If you experience problems pairing a device, verify that you follow best practices to avoid pairing/connection issues:</p>
+<ol>
+<li>Reduce network interference:
+<ul>
+<li>Check that your setup and environment are optimized to avoid interference.</li>
+<li>Interference avoidance is an extremely important topic on its own. Review the tips in the separate section below about Zigbee interference avoidance and network range/coverage optimization.</li>
+</ul>
+</li>
+<li>Strengthen your network:
+<ul>
+<li>Check that you have enough Zigbee router devices (Zigbee signal repeaters or range extenders).</li>
+<li>If you do not have any, you should add additional mains-powered devices to serve as Zigbee routers.</li>
+<li>Aim to start with mains-powered devices before adding battery-operated devices.
+<ul>
+<li>A “weak” Zigbee network mesh may prevent some devices from being paired (such as a device being too far from a Zigbee router or coordinator).</li>
+</ul>
+</li>
+<li>Zigbee router devices are also needed to increase the maximum of devices that can be connected to your Zigbee mesh network.</li>
+<li>Some Zigbee devices are not fully compatible with all brands of Zigbee router devices.
+<ul>
+<li>Xiaomi/Aqara devices known not to work with Zigbee router devices from Centralite, General Electrics, Iris, Ledvance/OSRAM, LIGHTIFY/Sylvania, Orvibo, PEQ, Securifi, and SmartThings/Samsung.</li>
+</ul>
+</li>
+<li>Better results can usually be achieved by using mains-powered devices IKEA and Nue/3A Home or dedicated DIY routing devices based on Texas Instruments CC253x/CC26x2 and XBee Series 2/3 Zigbee radios.</li>
+</ul>
+</li>
+<li>Plan your pairing:
+<ul>
+<li>Try to pair Zigbee devices where you intend to use them:
+<ul>
+<li>Avoid pairing next to the Zigbee coordinator if you intend to move its location afterward.</li>
+<li>Pairing a device next to the coordinator and moving it later can result in degraded connections.</li>
+</ul>
+</li>
+<li>If the device you want to add has been previously paired to another network, you will likely need to manually factory-reset the device to add/pair it.</li>
+<li>Some battery-operated Zigbee devices are known to have problems with pairing if they have low battery voltage.
+<ul>
+<li>Some people have reported replacing the battery on their newly received Xiaomi/Aqara devices solved pairing issues.</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>Be patient:
+<ul>
+<li>The pairing of some Zigbee devices may require multiple or repeated attempts.</li>
+<li>Some devices, such as those from Xiaomi/Aqara, may not be fully compliant with Zigbee standards and may therefore require many paring attempts over 10-20 minutes or longer.</li>
+</ul>
+</li>
+</ol>
+<h3>Zigbee interference avoidance and network range/coverage optimization <a class="title-link" name="zigbee-interference-avoidance-and-network-rangecoverage-optimization" href="#zigbee-interference-avoidance-and-network-rangecoverage-optimization"></a>
+</h3>
+<p>Sources of interference for radios can lead to connection problems, errors in sending and receiving Zigbee messages or signals, and significant degradation in performance. Implementing some good practices can serve as a starting point to achieve better signal quality and reception, improved coverage, and extended range.</p>
+<p>It is important to understand the known limitations of low-power/low-bandwidth 2.4 GHz digital radios to avoid issues caused by interference or poor placement of your Zigbee radio adapter or devices.</p>
+<p>All electric devices/appliances, especially computers and computer peripherals, generate EMI/EMF/RMI (electromagnetic fields that cause <a href="https://en.wikipedia.org/wiki/Electromagnetic_interference" rel="external nofollow">electromagnetic interference</a>). This is often called <em>radio-frequency interference</em> or <em>signal noise</em>, and it can interfere with signal transmissions over 2.4 GHz radios. It can partially degrade or even fully jam wireless communications between your Zigbee adapter and devices.</p>
+<p>Examples of real-world interference sources include:</p>
+<ul>
+<li>Signal noise from USB 3.x ports,</li>
+<li>Unshielded USB 3.x devices,</li>
+<li>Non-shielded USB 3.x peripheral cables
+<ul>
+<li>These are widely known to affect 2.4 GHz radio reception for low-power/low-bandwidth devices.</li>
+<li>You should always place your Zigbee adapter as far away as possible from any potential sources of EMI/EMF/RMI, preferably by using an adequately long shielded USB extension cable connected to a USB 2.0 port.</li>
+</ul>
+</li>
+</ul>
+<p>Zigbee relies on a concept of <a href="https://en.wikipedia.org/wiki/Mesh_networking" rel="external nofollow">mesh networking</a> with most mains-powered devices being “Zigbee Routers” that act as signal repeaters and range extenders. Collectively, they transmit data over long distances by passing data messages through the Zigbee network mesh of intermediate devices to reach more distant Zigbee devices.</p>
+<div class="alert alert-tip">
+  <p class="alert-title"><iconify-icon inline icon="mdi:lightbulb-outline"></iconify-icon> Tip</p>
+  <div class="alert-content">
+<p>To have a healthy Zigbee network, you need many Zigbee Router devices relatively close to each other to achieve good coverage and range.</p>
+  </div>
+</div>
+<h4>Actions to optimize Zigbee Coordinator radio hardware <a class="title-link" name="actions-to-optimize-zigbee-coordinator-radio-hardware" href="#actions-to-optimize-zigbee-coordinator-radio-hardware"></a>
+</h4>
+<p>Common root causes of unreliable performance are often seen with outdated Zigbee Coordinator radio adapter hardware, limited by obsolete chips, bad antenna designs, or old/buggy firmware. You can improve most Zigbee setups by using a good Zigbee Coordinator radio adapter and maintaining it.</p>
+<ul>
+<li>
+<p>Buy and use a supported Zigbee Coordinator USB adapter based on newer/modern chip hardware.</p>
+<ul>
+<li>Consider a Zigbee Coordinator USB adapter with an external antenna for more flexibility.</li>
+</ul>
+</li>
+<li>
+<p>Update to a later version of Zigbee Coordinator firmware on the existing radio adapter.</p>
+<ul>
+<li>Most manufacturers usually provide straightforward guides for updating the firmware.</li>
+</ul>
+</li>
+<li>
+<p>Try different physical placement and orientations of the Zigbee Coordinator and its antenna.</p>
+<ul>
+<li>Optimal placement of the Zigbee adapter is close to the middle of the house as possible.</li>
+<li>Try placing Zigbee Coordinator at some distance away from walls, ceilings, and floors.</li>
+<li>Try different orientations of the Zigbee Coordinator adapter or its antenna.</li>
+</ul>
+</li>
+</ul>
+<p>While using an older Zigbee Coordinator radio adapter hardware might work, using obsolete hardware or old firmware can prevent reliable operation. It is also generally a good idea to upgrade Zigbee Coordinator firmware before troubleshooting any further if and when you run into problems with devices.</p>
+<h4>Actions to avoid or workaround EMI/EMF/RMI interference <a class="title-link" name="actions-to-avoid-or-workaround-emiemfrmi-interference" href="#actions-to-avoid-or-workaround-emiemfrmi-interference"></a>
+</h4>
+<p>Since all Zigbee Coordinator radio adapters are very sensitive/susceptible to all types of EMI/EMF/RMI you should always try to optimize the placement of the Zigbee Coordinator and avoid known sources of interference.</p>
+<ul>
+<li>
+<p>Use a long USB extension cable and place Zigbee Coordinator away from interference and obstacles.</p>
+<ul>
+<li>Ensure the USB extension cable is adequately shielded (thicker cables usually have better shielding).</li>
+<li>Place Zigbee Coordinator away from electrical wires/cables, power supplies, and household appliances.</li>
+<li>Extension cables also make it easier to try different orientations of the adapter or antenna.</li>
+</ul>
+</li>
+<li>
+<p>Avoid USB 3.0 ports/computers/peripherals as they are known culprits of RFI/EMI/EMF disruption. (See Ref. <a href="https://www.usb.org/sites/default/files/327216.pdf" rel="external nofollow">1</a> and <a href="https://www.unit3compliance.co.uk/2-4ghz-intra-system-or-self-platform-interference-demonstration/" rel="external nofollow">2</a>).</p>
+<ul>
+<li>Make sure to only connect the Zigbee USB adapter to a USB 2.0 port (and not to a USB 3.x port).</li>
+<li>If a computer only has USB 3.x ports then buy and connect Zigbee Coordinator via a powered USB 2.0 hub.</li>
+</ul>
+</li>
+<li>
+<p>Shield any unshielded computers/peripherals/devices by adding all-metal enclosures/chassis/casings.</p>
+<ul>
+<li>Use shielded USB cables for all external peripherals/devices, especially USB 3.x peripherals.</li>
+<li>Be aware that metal casings can decrease the performance of an internal/built-in Zigbee Coordinator.</li>
+</ul>
+</li>
+<li>
+<p>Avoid Wi-Fi Routers and Wi-Fi Access Points, alternatively change the Wi-Fi channel or Zigbee channel.</p>
+<ul>
+<li>Place your Zigbee Coordinator away from any Wi-Fi access points and all other sources of Wi-Fi.</li>
+<li>Wi-Fi frequency ranges can overlap with Zigbee, see the section above on defining Zigbee channel use.</li>
+</ul>
+</li>
+</ul>
+<h3>Problems upgrading Zigbee device firmware via OTA <a class="title-link" name="problems-upgrading-zigbee-device-firmware-via-ota" href="#problems-upgrading-zigbee-device-firmware-via-ota"></a>
+</h3>
+<p>Before upgrading any OTA firmware, it is recommended to install fresh batteries in the device. OTA firmware updates are power-intensive, and some devices check for a minimum battery level before starting the upgrade. These devices may refuse to initiate the update process if the battery level is too low. However, not all device firmware includes this check.</p>
+<p>If Zigbee firmware upgrades do not start on a Zigbee End Device (that is, a battery-powered product), then note that you usually need to “wake up the device” (for example, trigger a state change or press a button if available) so that the device becomes awake and is thus able to receive commands to start the OTA upgrade. The reason for this is that battery-powered products are so-called “sleepy devices,” so they normally are asleep and only receive commands when the state of the device is changed.</p>
+<p>If the upgrade still does not start, then try manually restarting the device by disconnecting the power/battery for a few seconds and try again; then again make sure to activate the device by triggering state change or pressing a button on it right before sending the update request. Sometimes, it also helps to try keeping the device awake by repeatedly pushing a button or triggering state change until you see the first “Updating… “ message in the user interface.</p>
+<p>Be aware that OTAU (Over-The-Air Upgrade) of Zigbee devices typically takes around 10 minutes per device, if it takes longer then another common reason for Zigbee firmware upgrades not starting, taking a very long time, or even failing, is poor reception or not having a stable Zigbee network mesh. Take action to try to optimize your Zigbee network by avoiding radio frequency interference and adding many Zigbee Router devices (repeaters/extenders) to extend range and coverage. Try to follow all the best practice tips above in the <a href="#zigbee-interference-avoidance-and-network-rangecoverage-optimization">Zigbee interference avoidance and network range/coverage optimization)</a> section under troubleshooting.</p>
+<h3>Visualization of the Zigbee network topology and device links <a class="title-link" name="visualization-of-the-zigbee-network-topology-and-device-links" href="#visualization-of-the-zigbee-network-topology-and-device-links"></a>
+</h3>
+<p>To visualize device links in your Zigbee network topology, go to <a href="https://my.home-assistant.io/redirect/config_zha" class="my" target="_blank"><strong>Settings</strong> &gt; <strong>Connectivity</strong> &gt; <strong>Zigbee</strong></a> and select <strong>Show map</strong>.</p>
+<p>The network visualization can help to identify devices with poor connection (that is, low values on the link). You will need to look at the ZHA logs to find more detailed information required for troubleshooting.</p>
+<p>The visualization shows multi-hop connections between your paired devices and their reported cumulative values of Received Signal Strength Indicator (RSSI) and Link Quality Indication (LQI).</p>
+<p>The exact method in which these values are reported depends on the Zigbee network stack used on each device. LQI values can be modified at each step as the message propagates through the mesh networking matrix.</p>
+<h4>Why some links are missing in Zigbee network topology maps <a class="title-link" name="why-some-links-are-missing-in-zigbee-network-topology-maps" href="#why-some-links-are-missing-in-zigbee-network-topology-maps"></a>
+</h4>
+<p>Missing links between Zigbee end devices (often battery-powered devices) in the Zigbee network visualization map are common. They are generally not a sign of a faulty device if the device is still reporting state changes. This happens with sleepy Zigbee end devices and does not mean that the device is no longer connected.</p>
+<p>Some end devices (for example, Xiaomi door sensors) sleep for an extended period, causing the parent Zigbee Router to remove them from its child table via a feature called router child aging. Since using child aging and removing them from the child table is a Zigbee 3.0 feature, this does not always occur because not all Zigbee router devices use child aging.</p>
+<p>This is what causes devices to show a missing link. Even though the device is no longer in the child table, the end device can still communicate via the parent Zigbee router.</p>
+<h4>How to interpret RSSI and LQI values <a class="title-link" name="how-to-interpret-rssi-and-lqi-values" href="#how-to-interpret-rssi-and-lqi-values"></a>
+</h4>
+<p>Interpreting RSSI and LQI values can be complex, as metrics of network health and communication quality are provided by the devices themselves, and each device could get to its results in different ways. Unless you are a Zigbee specialist yourself or are guided by one, please ignore those values. They can be misleading.</p>
+<div class="alert alert-note">
+  <p class="alert-title"><iconify-icon inline icon="mdi:information-outline"></iconify-icon> Note</p>
+  <div class="alert-content">
+<p>It is important to not judge RSSI or LQI values on their own. When troubleshooting Zigbee messages that are being dropped, you must interpret the combination of both RSSI and LQI.</p>
+  </div>
+</div>
+<div class="details-block">
+  <details class="details-block-item">
+    <summary class="details-block-title">
+      <span>About RSSI (Received Signal Strength Indicator)</span>
+      <div class="details-block-arrow">
+      <svg class="down" width="24" height="24" viewbox="0 0 24 24"><path d="M7.41,8.58L12,13.17L16.59,8.58L18,10L12,16L6,10L7.41,8.58Z"></path></svg>
+      <svg class="up" width="24" height="24" viewbox="0 0 24 24"><path d="M7.41,15.41L12,10.83L16.59,15.41L18,14L12,8L6,14L7.41,15.41Z"></path></svg>
+      </div>
+    </summary>
+    <div class="details-block-content" id="content_7">
+RSSI (Received Signal Strength Indicator) values are an indicator value of the raw signal strength between two devices. 
+<p>RSSI values are negative numbers in -dBm format ranging from 0 to -100 power ratio in decibels of the measured power referenced to one milliwatt. Lower negative values indicate less interference and a good signal.</p>
+<p>The value is a measurement between the endpoint device and the first hop from that device. It may not necessarily show signal strength to the Zigbee Coordinator but instead could be showing signal strength to the nearest Zigbee Router device.</p>
+<p>Generally:</p>
+<ul>
+<li>Values -60 and above (meaning -50, -40, and so on) indicate a strong signal and very low risk of losing messages.</li>
+<li>Values at -80 and below (meaning -85, -90, and so on) indicate a “noisy” environment and you may risk losing messages.</li>
+</ul>
+</div>
+  </details>
+</div>
+<div class="details-block">
+  <details class="details-block-item">
+    <summary class="details-block-title">
+      <span>About LQI (Link Quality Index)</span>
+      <div class="details-block-arrow">
+      <svg class="down" width="24" height="24" viewbox="0 0 24 24"><path d="M7.41,8.58L12,13.17L16.59,8.58L18,10L12,16L6,10L7.41,8.58Z"></path></svg>
+      <svg class="up" width="24" height="24" viewbox="0 0 24 24"><path d="M7.41,15.41L12,10.83L16.59,15.41L18,14L12,8L6,14L7.41,15.41Z"></path></svg>
+      </div>
+    </summary>
+    <div class="details-block-content" id="content_8">
+<p>LQI (Link Quality Index) values are shown as positive numbers on a scale but can be very hard to interpret for Zigbee and not as useful as an individual metric for troubleshooting.</p>
+<p>This is due to the Zigbee and IEEE 802.15.4 specifications not standardizing how to perform LQI measurements. The LQI value provided by the Zigbee devices is not measured using unified standards from all device manufacturers and Zigbee stacks, and LQI is often only a measure of the last-hop link quality which is not always useful information.</p>
+<p>In theory, a positive high LQI value is better, and a lower LQI value is worse. Depending on your devices, that might not always reflect the reality. A good practice is to only include LQI with other types of metrics or data points, not as a standalone indicator.</p>
+<p>Vendor-specific examples:</p>
+<ul>
+<li>Zigbee devices based on Silicon Labs EmberZNet stack use positive display numbers for LQI where higher values are better and lower values are worse.</li>
+<li>Texas Instruments Z-Stack computes LQI for each received packet from the raw Received Signal Strength Index (RSSI) by linearly scaling it between the minimum and maximum defined RF power levels for the radio that in effect provides an LQI value that is based on the strength of the received signal.
+<ul>
+<li>This can be misleading in case you have a noisy environment with interference within the same frequency range as the RSSI value may be shown as increased even though the true link quality decreases.</li>
+</ul>
+</li>
+<li>Other manufacturers and Zigbee stacks measure and calculate LQI values in another way.</li>
+</ul>
+</div>
+  </details>
+</div>
+<h3>Reporting issues <a class="title-link" name="reporting-issues" href="#reporting-issues"></a>
+</h3>
+<p>For more details on where and how to report issues, please refer to the <a href="/help/reporting_issues/">Reporting issues page</a>.</p>
+<p>When reporting potential bugs related to the ZHA integration on the issues trackers, please always provide the following ZHA/Zigbee-specific information in addition to the information requested by the standard issue template:</p>
+<ol>
+<li>Debug logs for the issue, see <a href="#debug-logging">debug logging</a>.</li>
+<li>Exact model and firmware of the Zigbee radio (Zigbee Coordinator adapter) being used.</li>
+<li>If the issue is related to a specific Zigbee device, provide both the <strong>Zigbee Device Signature</strong> and the <strong>Diagnostics</strong> information.
+<ul>
+<li>Go to <a href="https://my.home-assistant.io/redirect/config_zha" class="my" target="_blank"><strong>Settings</strong> &gt; <strong>Connectivity</strong> &gt; <strong>Zigbee</strong></a>.
+<ol>
+<li>Select <strong>Devices</strong> and from the list, select your device.</li>
+<li>In the three dots <iconify-icon inline icon="mdi:dots-vertical" title="Dots vertical"></iconify-icon> menu next to the <strong>Reconfigure</strong> button, select <strong>Download diagnostics</strong>.</li>
+<li>In the three dots <iconify-icon inline icon="mdi:dots-vertical" title="Dots vertical"></iconify-icon> menu next to the <strong>Reconfigure</strong> button, select <strong>Manage Zigbee device</strong>.</li>
+<li>Open the <strong>Signature</strong> tab and copy the signature.</li>
+</ol>
+</li>
+</ul>
+</li>
+</ol>
+<div class="alert alert-tip">
+  <p class="alert-title"><iconify-icon inline icon="mdi:lightbulb-outline"></iconify-icon> Tip</p>
+  <div class="alert-content">
+<p>For troubleshooting, read the following sections on this page. They provide information on improving your Zigbee network performance.</p>
+<ul>
+<li>
+<p><a href="#best-practices-to-avoid-pairingconnection-difficulties">Best practices to avoid pairing/connection difficulties</a></p>
+</li>
+<li>
+<p><a href="#zigbee-interference-avoidance-and-network-rangecoverage-optimization">Zigbee interference avoidance and network range/coverage optimization</a></p>
+</li>
+</ul>
+</div>
+
+
+</div>
+<h3>Debug logging <a class="title-link" name="debug-logging" href="#debug-logging"></a>
+</h3>
+<p>To enable debug logging, follow the steps on <a href="/docs/configuration/troubleshooting/#debug-logs-and-diagnostics">Debug logs and diagnostics</a>.</p>
+<h3>Add Philips Hue bulbs that have previously been added to another bridge <a class="title-link" name="add-philips-hue-bulbs-that-have-previously-been-added-to-another-bridge" href="#add-philips-hue-bulbs-that-have-previously-been-added-to-another-bridge"></a>
+</h3>
+<p>Philips Hue bulbs that have previously been paired to another bridge or gateway will not show up during search in ZHA to add a Zigbee device. Bulbs must be restored to their factory default settings.</p>
+<div class="alert alert-important">
+  <p class="alert-title"><iconify-icon inline icon="mdi:message-alert-outline"></iconify-icon> Important</p>
+  <div class="alert-content">
+<p>You must factory-reset the device.</p>
+<ul>
+<li>
+<p>Simply “removing” them from your old bridge/gateway is not sufficient.</p>
+</li>
+<li>
+<p>Be sure there are no other Hue bulbs nearby that have just been powered-on when using this method or you will risk resetting them in this process.</p>
+</li>
+</ul>
+</div>
+
+
+</div>
+<p>The following reset methods can be used (depending on the bulb version):</p>
+<ul>
+<li>
+<strong>Zigbee remote:</strong>
+<ul>
+<li>Steps are outlined below for either the <em>Philips Hue Dimmer Switch</em> or <em>Lutron Connected Bulb Remote</em>.</li>
+<li>The remote does not have to be paired with your previous bridge.</li>
+</ul>
+</li>
+<li>
+<strong>Bluetooth via Android app:</strong>
+<ul>
+<li>Newer Philips Hue bulbs can reset via Bluetooth using the official Android app.</li>
+<li>This is an option even if the bulb is already paired to a bridge.</li>
+</ul>
+</li>
+<li>
+<strong>Hue Thief command-line tool</strong>:
+<ul>
+<li>If you are comfortable using a command-line tool, you can use a third-party tool called <a href="https://github.com/vanviegen/hue-thief/" rel="external nofollow">Hue Thief</a>.</li>
+<li>This requires an EZSP-based Zigbee USB stick.</li>
+</ul>
+</li>
+</ul>
+<h4>Factory-reset using a Zigbee remote <a class="title-link" name="factory-reset-using-a-zigbee-remote" href="#factory-reset-using-a-zigbee-remote"></a>
+</h4>
+<p>Icons or button names may vary between generations of remotes. The remote used for resetting does not have to be paired with your previous bridge.</p>
+<div class="details-block">
+  <details class="details-block-item">
+    <summary class="details-block-title">
+      <span>To reset using a remote:</span>
+      <div class="details-block-arrow">
+      <svg class="down" width="24" height="24" viewbox="0 0 24 24"><path d="M7.41,8.58L12,13.17L16.59,8.58L18,10L12,16L6,10L7.41,8.58Z"></path></svg>
+      <svg class="up" width="24" height="24" viewbox="0 0 24 24"><path d="M7.41,15.41L12,10.83L16.59,15.41L18,14L12,8L6,14L7.41,15.41Z"></path></svg>
+      </div>
+    </summary>
+    <div class="details-block-content" id="content_9">
+<ol>
+<li>Identify which buttons will be used later to perform the reset (based on the brand of remote):
+<ul>
+<li>
+<strong>Philips Hue Dimmer Switch</strong>:
+<ul>
+<li>Use the <strong>(I)/(ON)</strong> and <strong>(O)/(OFF)</strong> buttons.</li>
+<li>Button labels or icons may vary based on the generation of Hue remote.</li>
+</ul>
+</li>
+<li>
+<strong>Lutron Connected Bulb Remote:</strong>
+<ul>
+<li>Use the <strong>2nd (up arrow)</strong> and <strong>4th (light off)</strong> buttons.</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>Turn on the Hue bulb you want to reset.
+<ul>
+<li>It is important that the bulb has <em>just</em> been powered on.</li>
+</ul>
+</li>
+<li>Hold the remote near your bulb, closer than 10cm (about 4 inches).</li>
+<li>Press-and-hold both buttons identified in the first step and continue holding them once the bulb begins to blink.
+<ul>
+<li>Expect to hold the buttons for about another 10 seconds while the bulb blinks.</li>
+<li>
+<strong>Lutron Connected Bulb Remote:</strong> The green LED on the remote should also begin to blink slowly.</li>
+</ul>
+</li>
+<li>Release both buttons once the bulb turns off.
+<ul>
+<li>
+<strong>Lutron Connected Bulb Remote:</strong> You can release the buttons after the green LED stops flashing on the remote.</li>
+</ul>
+</li>
+<li>The bulb will turn back on immediately after to indicate the factory-reset is complete.
+<ul>
+<li>The bulb is now ready for pairing to ZHA following normal steps for <a href="#adding-devices">adding devices</a>.</li>
+</ul>
+</li>
+</ol>
+<div class="alert alert-tip">
+  <p class="alert-title"><iconify-icon inline icon="mdi:lightbulb-outline"></iconify-icon> Tip</p>
+  <div class="alert-content">
+<p>A green light on the top left of the Philips Hue Dimmer Switch remote indicates that your bulb has been successfully reset to factory default settings.</p>
+  </div>
+</div>
+</div>
+  </details>
+</div>
+<p>If you are unable to reset the bulb using a method above, remove it from the Hue Bridge (if it was re-discovered by the Hue Bridge) and try the procedure again.</p>
+<h3>ZHA Start up issue with Home Assistant or Home Assistant Container <a class="title-link" name="zha-start-up-issue-with-home-assistant-or-home-assistant-container" href="#zha-start-up-issue-with-home-assistant-or-home-assistant-container"></a>
+</h3>
+<p>On Linux hosts, ZHA can fail to start during Home Assistant startup or restarts because the Zigbee USB device is being claimed by the host’s modemmanager service. To fix this, disable the modemmanager on the host system.</p>
+<p>To remove modemmanager from a Debian/Ubuntu host run this command:</p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code data-lang="bash"><span class="nb">sudo </span>apt-get purge modemmanager
+</code></pre></div></div>
+<h3>Can’t connect to USB device and using Docker <a class="title-link" name="cant-connect-to-usb-device-and-using-docker" href="#cant-connect-to-usb-device-and-using-docker"></a>
+</h3>
+<p>If you are using Docker and can’t connect, you most likely need to forward your device from the host machine to the Docker instance. This can be achieved by adding the device mapping to the end of the startup string or ideally using Docker compose.</p>
+<h4>Docker Compose <a class="title-link" name="docker-compose" href="#docker-compose"></a>
+</h4>
+<p>Install Docker-Compose for your platform (Linux - <code>sudo apt-get install docker-compose</code>).</p>
+<p>Create a <code>docker-compose.yml</code> with the following data:</p>
+<div class="language-yaml highlighter-rouge"><div class="highlight"><pre class="highlight"><code data-lang="yaml"><span class="na">version</span><span class="pi">:</span> <span class="s1">'</span><span class="s">2'</span>
+<span class="na">services</span><span class="pi">:</span>
+  <span class="na">homeassistant</span><span class="pi">:</span>
+    <span class="c1"># customizable name</span>
+    <span class="na">container_name</span><span class="pi">:</span> <span class="s">home-assistant</span>
+
+    <span class="c1"># must be image for your platform, this is the rpi3 variant</span>
+    <span class="na">image</span><span class="pi">:</span> <span class="s">homeassistant/raspberrypi3-homeassistant</span>
+    <span class="na">volumes</span><span class="pi">:</span>
+      <span class="pi">-</span> <span class="s">&lt;DIRECTORY HOLDING HOME ASSISTANT CONFIG FILES&gt;:/config</span>
+      <span class="pi">-</span> <span class="s">/etc/localtime:/etc/localtime:ro</span>
+    <span class="na">devices</span><span class="pi">:</span>
+      <span class="c1"># your usb device forwarding to the docker image</span>
+      <span class="pi">-</span> <span class="s">/dev/ttyUSB0:/dev/ttyUSB0</span>
+    <span class="na">restart</span><span class="pi">:</span> <span class="s">always</span>
+    <span class="na">network_mode</span><span class="pi">:</span> <span class="s">host</span>
+</code></pre></div></div>
+<h3>EZSP error and other log messages <a class="title-link" name="ezsp-error-and-other-log-messages" href="#ezsp-error-and-other-log-messages"></a>
+</h3>
+<h4>NCP entered failed state <a class="title-link" name="ncp-entered-failed-state" href="#ncp-entered-failed-state"></a>
+</h4>
+<p>When you see <code>NCP entered failed state. Requesting APP controller restart</code> in logs during normal operation, it indicates a drop in communication between ZHA and the serial interface of the Silabs EmberZNet Zigbee Coordinator.</p>
+<p>The EZSP (EmberZNet Serial Protocol) interface used by Silicon Labs EmberZNet Zigbee Coordinator adapters requires a stable connection to the serial port. Therefore, it is not recommended to use a connection over Wi-Fi, WAN, or VPN.</p>
+<h3>Zigbee 3.0 support <a class="title-link" name="zigbee-30-support" href="#zigbee-30-support"></a>
+</h3>
+<p>Some coordinators may not support firmware capable of Zigbee 3.0, but they can still be fully functional and feature-complete for your needs.</p>
+<div class="alert alert-note">
+  <p class="alert-title"><iconify-icon inline icon="mdi:information-outline"></iconify-icon> Note</p>
+  <div class="alert-content">
+<p>It is up to hardware manufacturers to make such firmware available to them. If your coordinator was shipped with an older firmware version, you may be able to manually upgrade the firmware.</p>
+  </div>
+</div>
+
+
+  
+
+
+  
+<div class="material-card text feedback">
+  <h4>
+<iconify-icon inline icon="mdi:feedback" title="Feedback"></iconify-icon> <b> Help us improve our documentation</b><a href="#feedback_section" class="title-link" name="feedback_section"></a>
+</h4>
+  Suggest an edit to this page, or provide/view feedback for this page.
+  <div class="links">
+    <ul aria-label="Page feedback options">
+    <li><a href="https://github.com/home-assistant/home-assistant.io/tree/current/source/_integrations/zha.markdown" target="_blank" title="Edit this page" rel="external nofollow"><iconify-icon inline icon="mdi:edit"></iconify-icon> Edit</a></li>
+    
+    <li><a href="https://github.com/home-assistant/home-assistant.io/issues/new?template=feedback.yml&amp;url=https%3A%2F%2Fwww.home-assistant.io%2Fintegrations%2Fzha%2F&amp;version=2026.9.1&amp;labels=current,integration%3A%20zha" target="_blank" title="Provide feedback on this page" rel="external nofollow"><iconify-icon inline icon="mdi:comment-edit-outline"></iconify-icon> Provide feedback</a></li>
+    <li><a href="https://github.com/home-assistant/home-assistant.io/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc+label%3A%22integration%3A+zha%22" target="_blank" title="View pending feedback for this page" rel="external nofollow"><iconify-icon inline icon="mdi:comment-text-multiple-outline"></iconify-icon> View pending feedback</a></li>
+    
+  </ul>
+  </div>
+</div>
+
+
+</article>
+
+            
+          </div>
+
+
+          
+          
+          
+          
+            
+              <aside id="integration-sidebar" class="grid__item one-third desk-wide-one-quarter lap-one-whole palm-one-whole">
+              
+            <div class="grid">
+  
+
+
+
+
+  
+
+
+<section class="aside-module grid__item one-whole lap-one-half">
+  <div class='brand-logo-container section'>
+      <img src='https://brands.home-assistant.io/_/zha//logo.png' srcset='https://brands.home-assistant.io/_/zha/logo@2x.png 2x' /><a href='https://my.home-assistant.io/redirect/config_flow_start?domain=zha' class='my badge' target='_blank'><img src='https://my.home-assistant.io/badges/config_flow_start.svg' /></a></div>
+
+  <div class='section'>The Zigbee Home Automation  hub  was introduced in Home Assistant 0.44, and it's used by <a title="Open analytics.home-assistant.io" href="https://analytics.home-assistant.io/integrations" target="_blank" rel="noopener">
+        
+          25.8%</a> of the active installations.
+        
+      
+    
+  </div>
+    <div class='section'>
+      <iconify-icon icon='mdi:download-network-outline'></iconify-icon>&nbsp;Its IoT class is <a href='/blog/2016/02/12/classifying-the-internet-of-things/#classifiers'>Local Polling.</a>
+    </div>
+  <div class='section'>
+    <a href="https://github.com/home-assistant/core/tree/dev/homeassistant/components/zha" target="_blank"><iconify-icon inline icon='simple-icons:github' title='Github'></iconify-icon> View source on GitHub</a><br />
+    <a href="https://github.com/home-assistant/core/issues?q=is%3Aissue+label%3A%22integration%3A+zha%22" target="_blank"><iconify-icon inline icon='mdi:bug' title='Bug'></iconify-icon> View known issues</a><br />
+    <a href="https://github.com/orgs/home-assistant/discussions?discussions_q=label%3A%22integration%3A+zha%22" target="_blank"><iconify-icon inline icon='mdi:lightbulb-question' title='Lightbulb question'></iconify-icon> View feature requests</a>
+  </div></section>
+
+<section class="aside-module grid__item one-whole lap-one-half">
+  <div class='section'>
+    <h2 class="h1 title epsilon"><iconify-icon inline icon='mdi:person-heart' title='Person heart'></iconify-icon> Integration owners</h2>
+    
+        
+        
+
+          
+          <div class="section">
+            We are incredibly grateful to the following contributors who currently maintain this integration:<br />
+          </div>
+          <div class="section"><a href="https://github.com/dmulcahey" target="_blank"><img class="codeowner-avatar" src="https://avatars.githubusercontent.com/dmulcahey?size=96" alt="@dmulcahey"/> @dmulcahey</a><br /><a href="https://github.com/adminiuga" target="_blank"><img class="codeowner-avatar" src="https://avatars.githubusercontent.com/adminiuga?size=96" alt="@adminiuga"/> @adminiuga</a><br /><a href="https://github.com/puddly" target="_blank"><img class="codeowner-avatar" src="https://avatars.githubusercontent.com/puddly?size=96" alt="@puddly"/> @puddly</a><br /><a href="https://github.com/TheJulianJES" target="_blank"><img class="codeowner-avatar" src="https://avatars.githubusercontent.com/TheJulianJES?size=96" alt="@TheJulianJES"/> @TheJulianJES</a><br /></div>
+        
+    
+  </div>
+</section>
+
+
+
+
+<section id="category-module" class="aside-module grid__item one-whole lap-one-half">
+      <div class='section'>
+        <h2 class="h1 title epsilon"><iconify-icon inline icon='mdi:category' title='Category'></iconify-icon> Categories</h2>
+        <ul class='divided'><li>
+            <a href='/integrations/#alarm'>Alarm</a>
+          </li><li>
+            <a href='/integrations/#binary-sensor'>Binary sensor</a>
+          </li><li>
+            <a href='/integrations/#button'>Button</a>
+          </li><li>
+            <a href='/integrations/#climate'>Climate</a>
+          </li><li>
+            <a href='/integrations/#cover'>Cover</a>
+          </li><li>
+            <a href='/integrations/#device-tracker'>Device tracker</a>
+          </li><li>
+            <a href='/integrations/#fan'>Fan</a>
+          </li><li>
+            <a href='/integrations/#hub'>Hub</a>
+          </li><li>
+            <a href='/integrations/#light'>Light</a>
+          </li><li>
+            <a href='/integrations/#lock'>Lock</a>
+          </li><li>
+            <a href='/integrations/#number'>Number</a>
+          </li><li>
+            <a href='/integrations/#select'>Select</a>
+          </li><li>
+            <a href='/integrations/#sensor'>Sensor</a>
+          </li><li>
+            <a href='/integrations/#siren'>Siren</a>
+          </li><li>
+            <a href='/integrations/#switch'>Switch</a>
+          </li><li>
+            <a href='/integrations/#update'>Update</a>
+          </li></ul>
+      </div>
+    </section><section id="toc-module" class="aside-module grid__item one-whole lap-one-half">
+        <div class='section'>
+          <h2 class="h1 title epsilon"><iconify-icon inline icon='mdi:toc' title='Toc'></iconify-icon> On this page</h2>
+          <ul id="toc" class="section-nav">
+<li class="toc-entry toc-h2"><a href="#introduction">Introduction</a>
+<ul>
+<li class="toc-entry toc-h3"><a href="#zigbee-terminology">Zigbee terminology</a></li>
+<li class="toc-entry toc-h3"><a href="#zigbee-concepts">Zigbee concepts</a></li>
+</ul>
+</li>
+<li class="toc-entry toc-h2"><a href="#compatible-hardware">Compatible hardware</a>
+<ul>
+<li class="toc-entry toc-h3"><a href="#recommended-official-home-assistant-hardware">Recommended: official Home Assistant hardware</a></li>
+<li class="toc-entry toc-h3"><a href="#other-tested-and-compatible-zigbee-adapters">Other tested and compatible Zigbee adapters</a></li>
+<li class="toc-entry toc-h3"><a href="#supported-but-not-recommended-zigbee-adapters">Supported but not recommended Zigbee adapters</a></li>
+</ul>
+</li>
+<li class="toc-entry toc-h2"><a href="#configuration-requirements">Configuration requirements</a></li>
+<li class="toc-entry toc-h2"><a href="#configuration">Configuration</a>
+<ul>
+<li class="toc-entry toc-h3"><a href="#zigate-or-sonoff-zbbridge-devices">ZiGate or Sonoff ZBBridge devices</a></li>
+<li class="toc-entry toc-h3"><a href="#global-options">Global options</a></li>
+<li class="toc-entry toc-h3"><a href="#about-network-information">About network information</a></li>
+<li class="toc-entry toc-h3"><a href="#defining-the-zigbee-channel-to-use">Defining the Zigbee channel to use</a></li>
+<li class="toc-entry toc-h3"><a href="#modifying-the-device-type">Modifying the device type</a></li>
+<li class="toc-entry toc-h3"><a href="#ota-updates-of-zigbee-device-firmware">OTA updates of Zigbee device firmware</a></li>
+</ul>
+</li>
+<li class="toc-entry toc-h2"><a href="#adding-devices">Adding devices</a>
+<ul>
+<li class="toc-entry toc-h3"><a href="#using-router-devices-to-add-more-devices">Using router devices to add more devices</a></li>
+<li class="toc-entry toc-h3"><a href="#discovery-via-usb-or-zeroconf">Discovery via USB or Zeroconf</a></li>
+</ul>
+</li>
+<li class="toc-entry toc-h2"><a href="#list-of-actions">List of actions</a></li>
+<li class="toc-entry toc-h2"><a href="#zigbee-groups-and-binding-devices">Zigbee groups and binding devices</a>
+<ul>
+<li class="toc-entry toc-h3"><a href="#groups">Groups</a></li>
+<li class="toc-entry toc-h3"><a href="#binding">Binding</a></li>
+</ul>
+</li>
+<li class="toc-entry toc-h2"><a href="#backups-and-migration">Backups and migration</a>
+<ul>
+<li class="toc-entry toc-h3"><a href="#migrating-to-a-new-zigbee-adapter-inside-zha">Migrating to a new Zigbee adapter inside ZHA</a></li>
+</ul>
+</li>
+<li class="toc-entry toc-h2"><a href="#troubleshooting">Troubleshooting</a>
+<ul>
+<li class="toc-entry toc-h3"><a href="#limitations">Limitations</a></li>
+<li class="toc-entry toc-h3"><a href="#knowing-which-devices-are-supported">Knowing which devices are supported</a></li>
+<li class="toc-entry toc-h3"><a href="#how-to-add-support-for-new-and-unsupported-devices">How to add support for new and unsupported devices</a></li>
+<li class="toc-entry toc-h3"><a href="#best-practices-to-avoid-pairingconnection-difficulties">Best practices to avoid pairing/connection difficulties</a></li>
+<li class="toc-entry toc-h3"><a href="#zigbee-interference-avoidance-and-network-rangecoverage-optimization">Zigbee interference avoidance and network range/coverage optimization</a></li>
+<li class="toc-entry toc-h3"><a href="#problems-upgrading-zigbee-device-firmware-via-ota">Problems upgrading Zigbee device firmware via OTA</a></li>
+<li class="toc-entry toc-h3"><a href="#visualization-of-the-zigbee-network-topology-and-device-links">Visualization of the Zigbee network topology and device links</a></li>
+<li class="toc-entry toc-h3"><a href="#reporting-issues">Reporting issues</a></li>
+<li class="toc-entry toc-h3"><a href="#debug-logging">Debug logging</a></li>
+<li class="toc-entry toc-h3"><a href="#add-philips-hue-bulbs-that-have-previously-been-added-to-another-bridge">Add Philips Hue bulbs that have previously been added to another bridge</a></li>
+<li class="toc-entry toc-h3"><a href="#zha-start-up-issue-with-home-assistant-or-home-assistant-container">ZHA Start up issue with Home Assistant or Home Assistant Container</a></li>
+<li class="toc-entry toc-h3"><a href="#cant-connect-to-usb-device-and-using-docker">Can’t connect to USB device and using Docker</a></li>
+<li class="toc-entry toc-h3"><a href="#ezsp-error-and-other-log-messages">EZSP error and other log messages</a></li>
+<li class="toc-entry toc-h3"><a href="#zigbee-30-support">Zigbee 3.0 support</a></li>
+</ul>
+</li>
+</ul>
+        </div>
+      </section>
+</div>
+
+          </aside>
+          
+        </div>
+      </div>
+
+      
+        <button id="back-to-top-button" type="button" aria-label="Back to top" aria-describedby="back-to-top-tooltip">
+          <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+            <g id="back-to-top">
+              <circle id="background" cx="20" cy="20" r="20" fill="#18BCF2"/>
+              <path id="arrow" d="M20 18.8L15.4 23.4L14 22L20 16L26 22L24.6 23.4L20 18.8Z" fill="white"/>
+              <circle id="depth" cx="20" cy="20.0098" r="17" transform="rotate(-90 20 20.0098)" stroke="white" stroke-width="2"/>
+            </g>
+          </svg>
+
+          <div id="back-to-top-tooltip" class="back-to-top-btn-tooltip">Back to top</div>
+        </button>
+      
+
+      <footer>
+        <div class="grid-wrapper">
+  <div class="grid">
+    <div class="grid__item">
+      <div class="skyline grid">
+        <div class="skyline grid__item one-whole">
+          <div class="footer-skyline">
+          </div>
+        </div>
+      </div>
+      <div class="footer-nav grid">
+        <div class="company grid__item one-quarter lap-one-half palm-one-whole">
+          <div class="title">
+            <img
+              src="/images/footer-logo-text.svg"
+              height="72"
+              alt="Home Assistant"
+            />
+          </div>
+          <p>
+            Home Assistant is a project from the <a href="https://www.openhomefoundation.org/">Open Home Foundation</a>.
+          </p>
+        </div>
+
+        <div class="grid__item one-quarter lap-one-half palm-one-whole">
+          <h3>Join us and contribute!</h3>
+          <ul>
+            <li><a class="external-link" href="https://github.com/home-assistant/">GitHub repo</a></li>
+            <li><a class="external-link" href="https://developers.home-assistant.io">Developers Portal</a></li>
+            <li><a class="external-link" href="https://design.home-assistant.io">Design Portal</a></li>
+            <li><a class="external-link" href="https://data.home-assistant.io">Data Science Portal</a></li>
+            <li><a class="external-link" href="https://community.home-assistant.io">Community Forum</a></li>
+            <li><a class="external-link" href="https://creators.home-assistant.io/">Creator Network</a></li>
+            <li><a class="external-link" href="https://works-with.home-assistant.io/">Works with Home Assistant</a></li>
+            <li><a href="/community">Our community</a></li>
+            <li><a href="/help/reporting_issues/">Reporting issues</a></li>
+          </ul>
+          <h3>System status</h3>
+          <ul>
+            <li>
+              <a class="external-link"  href="https://alerts.home-assistant.io">Integration Alerts</a>
+            </li>
+            <li><a href="/security/">Security Alerts</a></li>
+            <li>
+              <a class="external-link" href="https://status.home-assistant.io">System Status</a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="grid__item one-quarter lap-one-half palm-one-whole">
+          <h3>Companion apps</h3>
+          <ul>
+            <li><a class="external-link" href="https://apps.apple.com/app/id1099568401">iOS and Apple devices</a></li>
+            <li><a class="external-link" href="https://play.google.com/store/apps/details?id=io.homeassistant.companion.android">Android and Wear OS</a></li>
+            <li><a class="external-link" href="https://companion.home-assistant.io/">...and more!</a></li>
+          </ul>
+
+          <h3>Support us</h3>
+          <ul>
+            <li><a href="https://store.openhomefoundation.org" target="_blank">Merch store</a></li>
+            <li><a href="/cloud/">Home Assistant Cloud</a></li>
+          </ul>
+
+          <h3>Governance</h3>
+          <ul>
+            <li><a href="/privacy/">Privacy Notices</a></li>
+            <li><a href="/developers/cla/">Contributor License Agreement</a></li>
+            <li><a href="/tos/">Terms of Service</a></li>
+            <li><a href="/code_of_conduct/">Code of Conduct</a></li>
+            <li><a href="/developers/credits/">Credits</a></li>
+            <li><a href="/developers/license/">License</a></li>
+          </ul>
+        </div>
+
+        <div class="socials grid__item one-quarter lap-one-half palm-one-whole">
+
+          <h3>Follow us</h3>
+          <p><a class="external-link" href='https://newsletter.openhomefoundation.org/#/portal'>Sign up for our newsletter</a></p>
+          <ul class="icons">
+            
+            <li>
+              <a
+                rel="me noopener noreferrer"
+                href="https://youtube.com/@home_assistant"
+                title="YouTube"
+                target="_blank"
+              ><iconify-icon icon="simple-icons:youtube"></iconify-icon></a>
+            </li>
+            
+            <li>
+              <a
+                rel="me noopener noreferrer"
+                href="https://reddit.com/r/homeassistant"
+                title="Reddit"
+                target="_blank"
+              ><iconify-icon icon="simple-icons:reddit"></iconify-icon></a>
+            </li>
+            
+            <li>
+              <a
+                rel="me noopener noreferrer"
+                href="https://github.com/home-assistant"
+                title="GitHub"
+                target="_blank"
+              ><iconify-icon icon="simple-icons:github"></iconify-icon></a>
+            </li>
+            
+            <li>
+              <a
+                rel="me noopener noreferrer"
+                href="https://fosstodon.org/@homeassistant"
+                title="Mastodon"
+                target="_blank"
+              ><iconify-icon icon="simple-icons:mastodon"></iconify-icon></a>
+            </li>
+            
+            <li>
+              <a
+                rel="me noopener noreferrer"
+                href="https://bsky.app/profile/home-assistant.io"
+                title="Bluesky"
+                target="_blank"
+              ><iconify-icon icon="simple-icons:bluesky"></iconify-icon></a>
+            </li>
+            
+            <li>
+              <a
+                rel="me noopener noreferrer"
+                href="https://x.com/home_assistant"
+                title="X (formerly Twitter)"
+                target="_blank"
+              ><iconify-icon icon="simple-icons:x"></iconify-icon></a>
+            </li>
+            
+            <li>
+              <a
+                rel="me noopener noreferrer"
+                href="https://www.facebook.com/homeassistantio"
+                title="Facebook"
+                target="_blank"
+              ><iconify-icon icon="simple-icons:facebook"></iconify-icon></a>
+            </li>
+            
+            <li>
+              <a
+                rel="me noopener noreferrer"
+                href="https://www.instagram.com/homeassistant/"
+                title="Instagram"
+                target="_blank"
+              ><iconify-icon icon="simple-icons:instagram"></iconify-icon></a>
+            </li>
+            
+            <li>
+              <a
+                rel="me noopener noreferrer"
+                href="https://www.linkedin.com/company/home-assistant"
+                title="LinkedIn"
+                target="_blank"
+              ><iconify-icon icon="simple-icons:linkedin"></iconify-icon></a>
+            </li>
+            
+          </ul>
+
+          <div class="web-notice">
+            <p>
+              For partnership inquiries please check out <a href="https://works-with.home-assistant.io/">Works with Home Assistant</a>. For media, <a href="/cdn-cgi/l/email-protection#91fcf4f5f8f0d1fee1f4fff9fefcf4f7fee4fff5f0e5f8feffbffee3f6">email our team</a>. For other questions, you can <a href="/cdn-cgi/l/email-protection#325a575e5e5d725a5d5f571f5341415b4146535c461c5b5d">contact support</a> (No technical support!)
+            </p>
+            <p class="analytics-notice">
+              This website uses <a href="https://www.openhomefoundation.org/blog/making-our-web-analytics-open-source-with-plausible/" rel="noopener">privacy-first analytics</a> to help us improve the site. You can view all data in our <a href="https://plausible.openhomefoundation.org/home-assistant.io" rel="noopener">public dashboard</a>.
+            </p>
+            <p>
+              Website powered by <a href="https://jekyllrb.com/">Jekyll</a><br />
+              Originally based on the <a href="https://github.com/coogie/oscailte">Oscailte theme</a>
+            </p>
+            <a href="https://www.netlify.com">
+              <img
+                src="/images/frontpage/netlify.svg"
+                alt="Deploys by Netlify Badge"
+              />
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      </footer>
+
+    </div>
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script type="module" src="https://cdn.jsdelivr.net/npm/@justinribeiro/lite-youtube@1.3.1/lite-youtube.js" integrity="sha384-7o3d1sg8jSS1LMKzzIEucWtWFI1X4lFCC5gu2ylAgH3KmHcJgjTqp6LWfIvbbmf9" crossorigin="anonymous"></script>
+
+<script src="/javascripts/terminology_tooltip.js?e20ec01246c34f18bd926ceed25bc742" type="text/javascript" defer></script>
+<script src="/javascripts/image-lightbox.js?00347598e26ce4610a1fab8a6ee3ffb4" type="text/javascript" defer></script>
+
+<script src="/javascripts/prism.js?5d6619066a1fc5cd819a93c132b539ac" type="text/javascript" defer></script>
+<script src="/javascripts/prism-signature.js?c46f2dc6f8d4fd987db580bda61368b5" type="text/javascript" defer></script>
+<script src="/javascripts/prism-jinja2.js?b7346561200c43c055e61149a77b3187" type="text/javascript" defer></script>
+<script src="/static/doc-data-80b7eb690200.js" type="text/javascript" defer></script>
+<script src="/javascripts/prism-template-links.js?7bedbf54ec266241edb843530c111903" type="text/javascript" defer></script>
+<script src="/javascripts/prism-doc-links.js?aecc2ca96596f960444d87dad9394ee3" type="text/javascript" defer></script>
+<script src="/javascripts/docsearch-options.js?e5a07874723ea642e221f06a88902a18" type="text/javascript"></script>
+<script src="https://cdn.jsdelivr.net/npm/@docsearch/js@3/dist/umd/index.min.js" integrity="sha384-f/IEhh8fvOc2ALU79emLlUqAYXyqlA/zYhM+g5GlWMk15QBjTXy05TtmfT1TbtV6" crossorigin="anonymous"></script>
+<script type="text/javascript">
+  docsearch({
+    container: '#docsearch',
+    appId: 'FBHBYS3J0U',
+    indexName: 'home-assistant',
+    apiKey: "fcd41bf156f5ee0e390f8b860e3a2489",
+    transformItems(items) {
+      return items.map((item) => ({
+        ...item,
+        url: rewriteDocSearchPreviewUrl(item.url),
+        url_without_anchor: rewriteDocSearchPreviewUrl(item.url_without_anchor),
+      }));
+    },
+  });
+  document.querySelector('.site-title').addEventListener('contextmenu', function (ev) {
+    ev.preventDefault();
+    document.location.assign("https://design.home-assistant.io/#brand/logo")
+  });
+</script>
+
+
+
+
+<script type="text/javascript">
+  {
+    const article = document.querySelector("article.post");
+    if (article) {
+      const iframes = article.querySelectorAll("iframe[data-src]");
+      let loaded = false;
+      if (iframes) {
+        document.addEventListener('mousemove', loadLazyFrames, { passive: true, once: true });
+        document.addEventListener('touchmove', loadLazyFrames, { passive: true, once: true });
+        document.addEventListener('scroll', loadLazyFrames, { passive: true, once: true });
+
+        function loadLazyFrames() {
+          if (loaded) return;
+          loaded = true;
+
+          iframes.forEach((iframe) => {
+            const src = iframe.getAttribute("data-src");
+            if (src) {
+              iframe.setAttribute("src", src);
+              iframe.removeAttribute("data-src");
+            }
+          });
+        }
+      }
+    }
+  }
+</script>
+
+
+<script type="text/javascript">
+  {
+    const scrollButton = document.getElementById("back-to-top-button");
+    const depthCircle = document.getElementById("depth");
+    const footer = document.querySelector("footer");
+
+    if (scrollButton && depthCircle && footer) {
+      const circumference = depthCircle.getTotalLength();
+
+      depthCircle.style.strokeDasharray = circumference;
+      depthCircle.style.strokeDashoffset = circumference;
+
+      const handleScroll = () => {
+        const scrollY = window.scrollY;
+
+        const footerTop = footer.offsetTop;
+        const windowHeight = window.innerHeight;
+
+        const scrollStart = 0;
+        const scrollEnd = footerTop - windowHeight;
+        let scrollProgress;
+
+        if (scrollEnd <= scrollStart) {
+          scrollProgress = 1;
+        } else {
+          scrollProgress = Math.min(
+            Math.max((scrollY - scrollStart) / (scrollEnd - scrollStart), 0),
+            1
+          );
+        }
+
+        const footerOffset = -50;
+        const footerIsVisible = scrollY + windowHeight >= footerTop - footerOffset;
+
+        if (scrollY > 100 && !footerIsVisible) {
+          scrollButton.classList.add("visible");
+        } else {
+          scrollButton.classList.remove("visible");
+        }
+
+        const offset = circumference - (scrollProgress * circumference);
+        depthCircle.style.strokeDashoffset = offset;
+      };
+
+      scrollButton.addEventListener("click", () => {
+        window.scrollTo({
+          top: 0,
+          behavior: "smooth"
+        });
+      });
+
+      window.addEventListener("scroll", handleScroll, { passive: true });
+
+      handleScroll();
+    }
+  }
+</script>
+
+<script type="text/javascript">
+  // Re-scroll to the hash anchor after page layout has settled.
+  // Browsers attempt the initial scroll before fonts, icons, and deferred
+  // scripts finish loading, so the target position is often wrong.
+  if (window.location.hash) {
+    window.addEventListener("load", function () {
+      requestAnimationFrame(function () {
+        var el = document.querySelector(window.location.hash);
+        if (el) el.scrollIntoView();
+      });
+    });
+  }
+</script>
+
+<script type="text/javascript">
+  {
+    const tocCurrent = document.querySelector(".toc-current");
+    const blogTocList = document.querySelector("#toc-module #toc");
+
+    if (tocCurrent || blogTocList) {
+      const headings = Array.from(
+        document.querySelectorAll("article h2, article h3")
+      );
+
+      if (headings.length > 0) {
+        const getHeadingText = (heading) =>
+          heading.childNodes[0].textContent.trim();
+
+        if (tocCurrent) {
+          tocCurrent.textContent = getHeadingText(headings[0]);
+        }
+
+        const siteHeader = document.querySelector(".site-header");
+        const tocBar = document.getElementById("toc-bar");
+
+        const getScrollOffset = () => {
+          if (siteHeader && (window.innerWidth > 1280)) {
+            return siteHeader.offsetHeight + 58;
+          } else if (siteHeader && tocBar) {
+            return siteHeader.offsetHeight + tocBar.offsetHeight + 20;
+          }
+
+          return 140;
+        };
+
+        const updateTocCurrent = () => {
+          const scrollY = window.scrollY + getScrollOffset();
+          let current = headings[0];
+
+          for (const heading of headings) {
+            if (heading.offsetTop <= scrollY) {
+              current = heading;
+            } else {
+              break;
+            }
+          }
+
+          if (tocCurrent) {
+            tocCurrent.textContent = getHeadingText(current);
+          }
+
+          const titleLink = current.querySelector("a.title-link");
+          const slug = titleLink && titleLink.getAttribute("name");
+
+          const tocLists = [
+            document.querySelector("#toc-bar #toc"),
+            blogTocList,
+          ].filter(Boolean);
+
+          for (const tocList of tocLists) {
+            tocList.querySelectorAll("a[aria-current]").forEach((a) => {
+              a.removeAttribute("aria-current");
+            });
+            if (slug) {
+              const activeLink = tocList.querySelector(`a[href="#${slug}"]`);
+              if (activeLink) {
+                activeLink.setAttribute("aria-current", "true");
+              }
+            }
+          }
+        };
+
+        window.addEventListener("scroll", updateTocCurrent, { passive: true });
+        updateTocCurrent();
+      }
+
+      const tocToggle = document.getElementById("toc-toggle");
+      const tocList = document.getElementById("toc");
+      if (tocToggle && tocList) {
+        tocList.addEventListener("click", (e) => {
+          if (e.target.closest("a")) {
+            tocToggle.checked = false;
+          }
+        });
+      }
+    }
+  }
+</script>
+
+
+  <script>window.__CF$cv$params={r:'a3805059ace660d0',t:'MTc4ODg5NTI2MQ==',u:'01a0827774657482b950f4ba01a47ea5',ut:'WwC0gi9tBFjzHpe9LUstx8k5INdod0HyolQ4h.gmCCU-1788895261-1.2.1.1-NKrVyRBfaE_JRPslRlKHdBRcOhhHZOA1w12jDQdun2UgOSRF4atMEiZzHCzI5Tl52D.M0f9mYmnWsRSJ8.sLH3WANjQZKl25yCph7kPbC5A',i:60};(function(){if(!document.body)return;var s=document.createElement('script');s.src='/cdn-cgi/challenge-platform/scripts/precursor/main.js';document.head.appendChild(s);})();</script></body>
+</html>

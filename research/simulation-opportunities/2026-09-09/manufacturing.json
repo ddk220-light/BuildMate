@@ -1,0 +1,537 @@
+{
+  "domain": "manufacturing",
+  "summary": "Manufacturing offers direct operational B2B decisions with customer-owned inputs and inspectable arithmetic. Prioritize supplier MOQ/quote comparison (MFG-01), shared-component shortage allocation (MFG-03), and rush-order capacity checks (MFG-06). These recommendations are analyst judgments, not measured market demand. Existing MRPeasy, Katana and PlanetTogether capabilities create strong competition. The initial product should be a bounded before-commitment scenario workspace, using customer-supplied quotes, stock, BOMs and operation times, not a full ERP, autonomous buyer or forecasting guarantee. Demand, lead times, yield and uptime remain explicit external assumptions.",
+  "sources": [
+    {
+      "id": "MFG-S01",
+      "title": "Purchase Terms",
+      "publisher": "MRPeasy",
+      "url": "https://www.mrpeasy.com/resources/user-manual/stock/items/details/purchase-terms/",
+      "published_or_updated": "Not displayed",
+      "accessed": "2026-09-09",
+      "claim_supported": "Multiple suppliers, vendor units, minimum quantities and price tiers are existing structured procurement capabilities.",
+      "access_notes": "Opened and read public official HTML documentation or product page. Publication date is not inferred from crawl date. Documentation is evidence of workflow, not permission to copy product data/code; reuse terms and API rights were not established."
+    },
+    {
+      "id": "MFG-S02",
+      "title": "Create a New Manufacturing Order",
+      "publisher": "MRPeasy",
+      "url": "https://www.mrpeasy.com/resources/user-manual/production-planning/manufacturing-orders/add/",
+      "published_or_updated": "Not displayed",
+      "accessed": "2026-09-09",
+      "claim_supported": "Finite resource scheduling, routings, material lead times and editable proposed schedules are established product capabilities; incomplete lead times affect scheduling.",
+      "access_notes": "Opened and read public official HTML documentation or product page. Publication date is not inferred from crawl date. Documentation is evidence of workflow, not permission to copy product data/code; reuse terms and API rights were not established."
+    },
+    {
+      "id": "MFG-S03",
+      "title": "Purchase Order Details",
+      "publisher": "MRPeasy",
+      "url": "https://www.mrpeasy.com/resources/user-manual/procurement/purchase-orders/details/",
+      "published_or_updated": "Not displayed",
+      "accessed": "2026-09-09",
+      "claim_supported": "Purchase orders support invoice, prepayment and payment records, establishing the operational inputs for a purchasing cash calendar.",
+      "access_notes": "Opened and read public official HTML documentation or product page. Publication date is not inferred from crawl date. Documentation is evidence of workflow, not permission to copy product data/code; reuse terms and API rights were not established."
+    },
+    {
+      "id": "MFG-S04",
+      "title": "Stock Lots",
+      "publisher": "MRPeasy",
+      "url": "https://www.mrpeasy.com/resources/user-manual/stock/lots/",
+      "published_or_updated": "Not displayed",
+      "accessed": "2026-09-09",
+      "claim_supported": "Bookings connect lots to manufacturing/customer orders and prevent double allocation; manual and automatic booking are supported.",
+      "access_notes": "Opened and read public official HTML documentation or product page. Publication date is not inferred from crawl date. Documentation is evidence of workflow, not permission to copy product data/code; reuse terms and API rights were not established."
+    },
+    {
+      "id": "MFG-S05",
+      "title": "How to use the Make screen (Schedule)",
+      "publisher": "Katana",
+      "url": "https://support.katanamrp.com/en/articles/5914378-how-to-use-the-make-screen-schedule",
+      "published_or_updated": "2025-05-29",
+      "accessed": "2026-09-09",
+      "claim_supported": "Drag-and-drop order priorities, ingredient availability and production/customer deadlines are already offered; done orders can be exported as CSV.",
+      "access_notes": "Opened and read public official HTML documentation or product page. Publication date is not inferred from crawl date. Documentation is evidence of workflow, not permission to copy product data/code; reuse terms and API rights were not established."
+    },
+    {
+      "id": "MFG-S06",
+      "title": "Expiry Date",
+      "publisher": "MRPeasy",
+      "url": "https://www.mrpeasy.com/demo-videos/expiry-date/",
+      "published_or_updated": "Not displayed",
+      "accessed": "2026-09-09",
+      "claim_supported": "Lot shelf-life tracking, editable expiry dates and FEFO bookings exist; manufacturer-specific dates can replace default estimates.",
+      "access_notes": "Opened and read public official HTML documentation or product page. Publication date is not inferred from crawl date. Documentation is evidence of workflow, not permission to copy product data/code; reuse terms and API rights were not established."
+    },
+    {
+      "id": "MFG-S07",
+      "title": "Subcontracting",
+      "publisher": "MRPeasy",
+      "url": "https://www.mrpeasy.com/demo-videos/subcontracting/",
+      "published_or_updated": "Not displayed",
+      "accessed": "2026-09-09",
+      "claim_supported": "The product supports purchased outsourced operations and complete subcontract production with customer-supplied materials.",
+      "access_notes": "Opened and read public official HTML documentation or product page. Publication date is not inferred from crawl date. Documentation is evidence of workflow, not permission to copy product data/code; reuse terms and API rights were not established."
+    },
+    {
+      "id": "MFG-S08",
+      "title": "APS for Printing & Packaging",
+      "publisher": "PlanetTogether",
+      "url": "https://www.planettogether.com/aps/industries/printing-packaging/all",
+      "published_or_updated": "Not displayed",
+      "accessed": "2026-09-09",
+      "claim_supported": "Vendor describes setup matrices, tooling constraints, interactive Gantt rescheduling and rush-order scenarios, establishing direct advanced-planning competition.",
+      "access_notes": "Opened and read public official HTML documentation or product page. Publication date is not inferred from crawl date. Documentation is evidence of workflow, not permission to copy product data/code; reuse terms and API rights were not established."
+    },
+    {
+      "id": "MFG-S09",
+      "title": "The Job Shop Problem",
+      "publisher": "Google for Developers",
+      "url": "https://developers.google.com/optimization/scheduling/job_shop?hl=en",
+      "published_or_updated": "2024-08-28",
+      "accessed": "2026-09-09",
+      "claim_supported": "OR-Tools example models operation precedence and machine non-overlap and minimizes makespan; exposes a concrete implementable scheduling formulation.",
+      "access_notes": "Opened and read. Page states CC BY 4.0 for content and Apache 2.0 for code samples; implementation dependency license must also be checked when selected."
+    },
+    {
+      "id": "MFG-S10",
+      "title": "Critical On-hand",
+      "publisher": "MRPeasy",
+      "url": "https://www.mrpeasy.com/resources/user-manual/stock/critical-on-hand/",
+      "published_or_updated": "Not displayed",
+      "accessed": "2026-09-09",
+      "claim_supported": "Existing replenishment workflow identifies below-reorder-point stock and groups supplier purchases with saved minimum quantities and delivery dates.",
+      "access_notes": "Opened and read public official HTML documentation or product page. Publication date is not inferred from crawl date. Documentation is evidence of workflow, not permission to copy product data/code; reuse terms and API rights were not established."
+    },
+    {
+      "id": "MFG-S11",
+      "title": "Automation ROI Calculator",
+      "publisher": "Graco",
+      "url": "https://www.graco.com/us/en/in-plant-manufacturing/support/tools/automation-roi.html",
+      "published_or_updated": "Not displayed",
+      "accessed": "2026-09-09",
+      "claim_supported": "Manufacturer offers paint automation comparison using labor, throughput, material, reject and equipment inputs and reports cost per part and breakeven.",
+      "access_notes": "Opened and read public official HTML documentation or product page. Publication date is not inferred from crawl date. Documentation is evidence of workflow, not permission to copy product data/code; reuse terms and API rights were not established."
+    },
+    {
+      "id": "MFG-S12",
+      "title": "Getting Started",
+      "publisher": "MRPeasy",
+      "url": "https://www.mrpeasy.com/resources/user-manual/getting-started/",
+      "published_or_updated": "Not displayed",
+      "accessed": "2026-09-09",
+      "claim_supported": "Implementation requires procured item terms plus manufactured-item BOMs and routings; demo uses a small wooden-table example.",
+      "access_notes": "Opened and read public official HTML documentation or product page. Publication date is not inferred from crawl date. Documentation is evidence of workflow, not permission to copy product data/code; reuse terms and API rights were not established."
+    }
+  ],
+  "ideas": [
+    {
+      "id": "MFG-01",
+      "title": "Supplier quote, pack-size and MOQ comparison",
+      "goal": "Choose the purchase quantity and approved supplier that cover a dated requirement without hiding excess inventory behind a low unit price.",
+      "buyer": "Purchasing lead at a small assembler or fabricator; triggered by two or three supplier quotes for a replenishment or customer job.",
+      "payer": "Owner or operations manager controlling the materials budget.",
+      "inputs": [
+        "Pasted quote emails/PDF text",
+        "Required item and usable quantity/date",
+        "Approved supplier/item matches",
+        "Pack conversion, MOQ, price tiers, fixed order fees",
+        "Opening stock and agreed consumption schedule"
+      ],
+      "engine": "Normalize quoted units to internal units; enumerate valid pack multiples and all-units or incremental price tiers exactly as quoted. Compute order cash = quantity × applicable price + explicit fees, dated stock balance, excess quantity and user-entered holding cost. Compare only technically approved items.",
+      "visual": "Drag a quantity control across price-break boundaries; synchronized cash bars and an inventory runway expose sudden excess-stock jumps.",
+      "decision_changed": "Whether a discount justifies buying more, paying a premium for a smaller lot, or splitting the order.",
+      "agent_role": "Turns inconsistent units, tier tables and verbal delivery promises into a shared editable quote model with source spans. Flags unspecified tier basis rather than guessing.",
+      "uncertainty": "Quoted terms and arrival dates are inputs, not supplier guarantees. Future consumption and carrying cost are assumptions. No technical-equivalence inference or carrier selection.",
+      "data_access": "Customer-owned quotes and stock/order CSV or manual entry suffice. No public pricing catalog or ERP API is required; rights to process confidential quotes remain customer-controlled.",
+      "setup_burden": "Low: one item family, a few quotes, and explicit unit confirmation.",
+      "competition": "MRPeasy already stores vendor units, MOQs and tiers (S01). Differentiation is an unproven conversational, before-commitment comparison across cash and excess stock, not unique purchasing arithmetic.",
+      "mvp": "One approved component, three suppliers, three tiers each, one required-by date and one consumption schedule.",
+      "validation": "Reconcile order totals against the original quotes and an independent buyer calculation; measure time to a justified supplier/quantity choice and changed decisions.",
+      "source_ids": [
+        "MFG-S01",
+        "MFG-S12"
+      ],
+      "scores": {
+        "decision_value": 5,
+        "fidelity": 5,
+        "data": 5,
+        "visual": 3,
+        "scope": 5,
+        "commercial": 4,
+        "trust": 5
+      },
+      "gate": "pass",
+      "gate_reason": "Bounded arithmetic, immediately available documents and a clear materials commitment; commercial demand still needs a paid pilot.",
+      "confidence": "high"
+    },
+    {
+      "id": "MFG-02",
+      "title": "Cash-constrained purchase release calendar",
+      "goal": "Decide which material orders to release this week while preserving an explicit cash floor and covering committed production.",
+      "buyer": "Purchasing manager working with a bookkeeper at a small manufacturer; triggered by a weekly PO approval round or large supplier deposit.",
+      "payer": "Owner or finance lead controlling working capital.",
+      "inputs": [
+        "Draft POs and supplier payment/deposit terms",
+        "Available purchasing cash envelope and reserve floor",
+        "Dated non-purchasing cash commitments entered by finance",
+        "Customer-approved receipt dates or cash scenarios",
+        "Material demand dates and opening stock"
+      ],
+      "engine": "Dated ledger: cash[t] = cash[t-1] + assumed receipts[t] - scheduled payments[t]. Map release dates to deposit/balance milestones and material arrival; compute shortages from stock recurrence. Enumerate a small set of release-date choices under cash-floor and material constraints.",
+      "visual": "Move PO cards between weeks; cash troughs and material-shortage intervals update together.",
+      "decision_changed": "Whether to release all orders, stagger them, negotiate a deposit, or accept a production delay.",
+      "agent_role": "Extracts '30% now, balance before dispatch' and similar prose into editable dated payment events, linking them to the same purchase scenario.",
+      "uncertainty": "This is a scoped purchasing envelope, not a complete cash forecast or financial advice. Customer payments, shipment timing and negotiated concessions remain assumptions.",
+      "data_access": "Customer PO drafts, invoice terms and a finance-provided cash envelope; no bank connection. Accounting exports require permission and reconciliation.",
+      "setup_burden": "Medium: finance must supply the envelope and avoid omitted/double-counted commitments.",
+      "competition": "MRPeasy records vendor prepayments and PO payment status (S03). The hypothesis is that coupling proposed payment dates with production coverage adds value beyond accounting and spreadsheets.",
+      "mvp": "Ten draft POs over eight weeks with deposits and one balance payment per order.",
+      "validation": "Reconcile every event to finance's approved payment calendar and check the minimum cash balance independently; measure fewer manual iterations in a purchasing review.",
+      "source_ids": [
+        "MFG-S03",
+        "MFG-S10"
+      ],
+      "scores": {
+        "decision_value": 4,
+        "fidelity": 5,
+        "data": 3,
+        "visual": 4,
+        "scope": 4,
+        "commercial": 3,
+        "trust": 4
+      },
+      "gate": "conditional",
+      "gate_reason": "A complete agreed purchasing envelope is required; incomplete business cash data could make an attractive chart misleading.",
+      "confidence": "medium"
+    },
+    {
+      "id": "MFG-03",
+      "title": "Shared-component shortage allocation",
+      "goal": "Allocate scarce components to customer jobs and see which additional purchase unlocks the most complete orders.",
+      "buyer": "Production planner or owner of a small assembly business; triggered by a short receipt, rejected lot or competing urgent jobs.",
+      "payer": "Operations owner responsible for fulfillment and expedite spending.",
+      "inputs": [
+        "Ten open jobs with quantities and due dates",
+        "Single-level BOMs",
+        "Available stock and existing reservations",
+        "Expected receipts",
+        "User-assigned order priority or contribution values",
+        "Approved replacement/expedite quote where applicable"
+      ],
+      "engine": "Integer material allocation: sum_j BOM[i,j] × build[j] ≤ available[i] + dated receipts[i]. Respect locked reservations, due dates and complete-kit requirements; compare user-priority allocation and small exhaustive alternatives. Show marginal complete jobs unlocked per extra component.",
+      "visual": "Editable component-to-job flow diagram plus completion bars; moving a reservation immediately exposes displaced jobs and the next binding component.",
+      "decision_changed": "Which jobs to finish first and whether expediting a particular component actually unlocks deliverable work.",
+      "agent_role": "Maps order emails and BOM spreadsheets to a shared component dictionary; resolves ambiguous part aliases with customer confirmation and proposes explicit priority patches.",
+      "uncertainty": "Buildability is based on an approved BOM and supplied stock; it does not establish production completion time, quality, customer acceptance or realized margin.",
+      "data_access": "Customer BOM, stock and open-order exports, or manual entry. MRPeasy/Katana documentation establishes these objects; bulk API access and licenses are not assumed.",
+      "setup_burden": "Medium: part identity, units and existing reservations must be reconciled once for the small scenario.",
+      "competition": "MRPeasy lot bookings and Katana priority-driven order commitments already address allocations (S04/S05). The proposed wedge explains counterfactual displacement and incremental purchase value.",
+      "mvp": "Five assembled SKUs sharing up to twenty components, ten jobs, one planning week; no multi-level BOM or automatic substitutions.",
+      "validation": "Check material conservation and compare complete-kit counts with a planner's manual allocation; measure whether the first proposed expedite changes after seeing the next bottleneck.",
+      "source_ids": [
+        "MFG-S04",
+        "MFG-S05"
+      ],
+      "scores": {
+        "decision_value": 5,
+        "fidelity": 5,
+        "data": 4,
+        "visual": 5,
+        "scope": 4,
+        "commercial": 4,
+        "trust": 4
+      },
+      "gate": "pass",
+      "gate_reason": "Strong causal visual and consequential allocation; requires usable BOM/stock but can stay much smaller than a full MRP installation.",
+      "confidence": "high"
+    },
+    {
+      "id": "MFG-04",
+      "title": "Reorder-point and order-up-to policy sandbox",
+      "goal": "Choose replenishment settings with visible cash, stockout and order-frequency consequences under specified demand traces.",
+      "buyer": "Inventory controller or owner with recurring purchased parts; triggered by frequent stockouts or a proposed higher buffer.",
+      "payer": "Operations manager owning inventory investment.",
+      "inputs": [
+        "Daily or weekly historical consumption CSV",
+        "Opening stock and open POs",
+        "Lead-time assumptions",
+        "MOQ and pack size",
+        "Candidate reorder points and target stocks",
+        "Customer-provided unit and order costs"
+      ],
+      "engine": "Deterministic event replay: subtract consumption, add scheduled arrivals, compute inventory position, place a simulated pack-rounded order when the selected policy triggers. Report stockout days/units, average on-hand, cash committed and order count for each stated trace.",
+      "visual": "Overlay inventory paths while changing reorder point and supplier lead time; a heatmap identifies the smallest tested buffer that avoids shortages in the selected trace.",
+      "decision_changed": "How much buffer to fund and whether fewer larger orders save enough to justify extra inventory.",
+      "agent_role": "Converts explanations such as 'we review every Friday and buy full boxes' into review cadence and pack constraints; maps messy usage exports to units.",
+      "uncertainty": "A replay is not a service-level guarantee. Future demand and supplier lead times may differ; do not label a historical no-stockout result '99% reliable'.",
+      "data_access": "Customer usage and PO records; manual planned consumption can replace history but must be labeled a scenario. No third-party forecasting dataset is necessary.",
+      "setup_burden": "Medium: usable consumption history is often harder than sales history, and open orders must be included.",
+      "competition": "MRPeasy already supports reorder-point alerts and grouped purchasing (S10). The product must prove that interactive policy comparison improves a decision beyond editing a reorder field.",
+      "mvp": "Ten nonperishable purchased parts, one location, three deterministic consumption traces and fixed lead times.",
+      "validation": "Reproduce a hand-worked policy replay on one SKU and compare historical simulation to known transactions; assess whether a planner changes a funded stock target.",
+      "source_ids": [
+        "MFG-S10",
+        "MFG-S01"
+      ],
+      "scores": {
+        "decision_value": 4,
+        "fidelity": 4,
+        "data": 4,
+        "visual": 4,
+        "scope": 4,
+        "commercial": 4,
+        "trust": 4
+      },
+      "gate": "pass",
+      "gate_reason": "Feasible replay with recurring usage, but willingness to pay and differentiation from inventory planning incumbents are unproven.",
+      "confidence": "medium"
+    },
+    {
+      "id": "MFG-05",
+      "title": "Production campaign and changeover tradeoff",
+      "goal": "Choose job grouping and lot sizes that balance setup time against due dates and early inventory.",
+      "buyer": "Scheduler at a small coating, labeling or packaging shop; triggered by a weekly campaign plan or many short runs.",
+      "payer": "Plant manager responsible for overtime and work-in-process.",
+      "inputs": [
+        "Short job list with due dates and quantities",
+        "Product family or color",
+        "Operator-approved from/to setup minutes",
+        "Run rates and shift calendar",
+        "Holding-cost assumption",
+        "Locked jobs and prohibited sequences"
+      ],
+      "engine": "Deterministic list scheduling with sequence-dependent setup matrix. For a bounded job set enumerate allowed groupings and small lot splits; compute setup/run hours, lateness and early finished-goods unit-days. Objective weights are editable and visible.",
+      "visual": "Color-coded Gantt with explicit changeover blocks; regrouping like jobs reveals the deadlines and inventory it sacrifices.",
+      "decision_changed": "Whether batching saves enough setup effort to justify earlier production or delaying a different job.",
+      "agent_role": "Turns supervisor notes such as color-order restrictions and cleaning requirements into named transition rules with provenance.",
+      "uncertainty": "Setup durations, cleaning rules and run rates must be supplied and approved. No prediction of contamination, defect rates or safe process changes.",
+      "data_access": "Customer job board and small setup matrix; no machine telemetry required. Public vendor workflow is reference only.",
+      "setup_burden": "Medium to high: tacit setup knowledge must become a compact approved matrix.",
+      "competition": "PlanetTogether explicitly offers setup-matrix grouping and interactive Gantt planning (S08). A smaller one-cell setup and conversational rule entry are hypotheses, not demonstrated whitespace.",
+      "mvp": "One label press, eight jobs, three setup families and one week; preserve all approved process restrictions.",
+      "validation": "Manually audit every setup transition and total machine minutes; compare accepted schedule to the supervisor's baseline for setup hours and late jobs.",
+      "source_ids": [
+        "MFG-S08",
+        "MFG-S09"
+      ],
+      "scores": {
+        "decision_value": 4,
+        "fidelity": 4,
+        "data": 3,
+        "visual": 5,
+        "scope": 3,
+        "commercial": 4,
+        "trust": 4
+      },
+      "gate": "conditional",
+      "gate_reason": "Strong visual, but setup data and incumbent scenario planning raise the implementation and differentiation burden.",
+      "confidence": "medium"
+    },
+    {
+      "id": "MFG-06",
+      "title": "Rush-order acceptance and overtime simulator",
+      "goal": "Decide whether to accept an urgent job, add overtime or offer a later date without silently displacing existing commitments.",
+      "buyer": "Owner-estimator and production scheduler at a small job shop; triggered by an urgent customer RFQ.",
+      "payer": "Owner or operations manager approving overtime and order commitments.",
+      "inputs": [
+        "Current queue for up to three work centers",
+        "New job routing and estimated operation times",
+        "Material-ready dates",
+        "Shift availability and proposed extra hours",
+        "Existing deadlines and locked work",
+        "Overtime rate and quoted job contribution"
+      ],
+      "engine": "Finite-capacity schedule with precedence, non-overlap and calendar availability. Start with a deterministic stable-priority scheduler for baseline/insert/overtime scenarios; OR-Tools supplies a verified job-shop formulation for a later optional optimizer. Compare completion dates, displaced jobs and incremental overtime cost.",
+      "visual": "Before/after Gantt linked by displaced-job highlights; an overtime slider shows when a deadline becomes feasible under the entered times.",
+      "decision_changed": "Accept at the requested date, price an overtime option, or negotiate delivery based on identified displaced work.",
+      "agent_role": "Converts an RFQ and shop-floor notes into operations, material dates and protected commitments, keeping estimates editable in both chat and controls.",
+      "uncertainty": "Feasibility is conditional on supplied processing times, attendance, materials and uptime. No on-time-delivery guarantee; estimated contribution is not recognized profit.",
+      "data_access": "Customer queue CSV or photographed/text-transcribed board plus estimates; no MES integration for the initial scope. Customer must approve transcription.",
+      "setup_burden": "Medium: a few work centers and routings; enough timing accuracy is the critical qualification criterion.",
+      "competition": "MRPeasy schedules finite resources and editable routings; PlanetTogether markets rush-order scenarios (S02/S08). Proposed advantage is RFQ-to-review speed for small shops.",
+      "mvp": "One rush RFQ, ten existing jobs, three machines, a five-day horizon and one optional overtime block.",
+      "validation": "Verify precedence, non-overlap and calendar arithmetic independently; have the planner compare displaced jobs and decision time against their current quote process.",
+      "source_ids": [
+        "MFG-S02",
+        "MFG-S08",
+        "MFG-S09"
+      ],
+      "scores": {
+        "decision_value": 5,
+        "fidelity": 4,
+        "data": 4,
+        "visual": 5,
+        "scope": 4,
+        "commercial": 4,
+        "trust": 4
+      },
+      "gate": "pass",
+      "gate_reason": "Clear commitment trigger and valuable causal visual; constrain to shops with credible operation-time estimates.",
+      "confidence": "high"
+    },
+    {
+      "id": "MFG-07",
+      "title": "Machine or automation investment under capped demand",
+      "goal": "Compare a quoted equipment investment with current production and subcontracting at realistic workload levels.",
+      "buyer": "Small manufacturer owner evaluating a paint-cell or other scoped machine upgrade; triggered by an equipment quotation.",
+      "payer": "Owner or finance lead controlling capital expenditure.",
+      "inputs": [
+        "Equipment quote with installation/tooling/training",
+        "Current and proposed cycle times confirmed by a trial or estimate",
+        "Available production calendar",
+        "Committed and assumed demand scenarios",
+        "Existing costs and actually avoidable costs",
+        "Maintenance, energy and subcontract cost assumptions"
+      ],
+      "engine": "Cap output by min(demand, bottleneck capacity); compute incremental avoidable operating cost and supplied contribution for fulfilled extra demand. Build undiscounted cumulative cash and break-even volume/time; exclude non-avoidable allocated overhead from cash savings.",
+      "visual": "Demand slider moves two cumulative-cost curves and a capacity waterfall; highlight when a downstream bottleneck prevents the quoted speed increase from generating usable output.",
+      "decision_changed": "Buy now, choose a smaller upgrade, continue subcontracting or defer until demand/validation justifies the investment.",
+      "agent_role": "Normalizes quote scope and salesperson claims into separate investment, measured capability and unverified assumptions; maps costs to avoidable versus unchanged.",
+      "uncertainty": "Future demand, cycle performance, yield and labor savings require validation. Freed labor hours are not automatically payroll savings. No guaranteed ROI or default vendor productivity uplift.",
+      "data_access": "Customer quotes, cycle trials and cost records. Graco's public calculator is precedent, not a reusable benchmark or licensed machine catalog.",
+      "setup_burden": "High relative to a quote comparison: owner must validate demand, all-in investment and avoidable costs.",
+      "competition": "Graco offers automation ROI calculations covering costs, throughput and rejects (S11); free manufacturer calculators create strong competition and potential biased embedded distribution.",
+      "mvp": "One paint-cell quote, current process and outsourced alternative, three demand cases; no tax, financing or depreciation advice.",
+      "validation": "Reconcile capital scope to the quote, cash costs to finance and cycle times to a supplier trial; test whether demand-capped economics change the purchase decision.",
+      "source_ids": [
+        "MFG-S11",
+        "MFG-S02"
+      ],
+      "scores": {
+        "decision_value": 5,
+        "fidelity": 4,
+        "data": 3,
+        "visual": 4,
+        "scope": 3,
+        "commercial": 3,
+        "trust": 3
+      },
+      "gate": "conditional",
+      "gate_reason": "High stakes and clear purchase, but realized benefits are assumption-heavy and supplier calculators are plentiful.",
+      "confidence": "medium"
+    },
+    {
+      "id": "MFG-08",
+      "title": "Approved dual-source allocation and delay stress test",
+      "goal": "Decide whether a second approved supplier is worth its price premium for a critical component.",
+      "buyer": "Purchasing lead at a small manufacturer with a single critical source; triggered by a long lead-time quote or delayed delivery notice.",
+      "payer": "Operations owner controlling sourcing premium and buffer stock.",
+      "inputs": [
+        "Two technically approved suppliers",
+        "Quoted prices, MOQs and available quantities",
+        "Current stock and dated consumption",
+        "Baseline and explicitly imposed arrival-delay scenarios",
+        "Split-order constraints",
+        "Customer-defined cost or priority of shortages"
+      ],
+      "engine": "Enumerate feasible split quantities and buffer purchases. For each named delay scenario run dated inventory conservation and calculate shortages, coverage dates and extra committed cash. Report scenario dominance or worst-case shortage across the finite specified set, without implied scenario probabilities.",
+      "visual": "Supplier split slider feeds parallel stock runways for on-time, supplier-A-late and both-late scenarios.",
+      "decision_changed": "How much to allocate to the backup supplier and how much simultaneous delay the chosen plan can absorb.",
+      "agent_role": "Extracts delivery caveats and minimum commitments from quotes; converts 'what if this is two weeks late?' into a named, editable external scenario.",
+      "uncertainty": "No prediction of disruptions, supplier default or independence of suppliers. Technical qualification and recovery capabilities remain outside the engine.",
+      "data_access": "Customer-approved supplier terms and demand schedule. No supplier-risk database or proprietary lead-time feed is assumed.",
+      "setup_burden": "Low to medium for one critical part; approval of substitute sourcing is a prerequisite.",
+      "competition": "MRPeasy supports multiple purchase terms and vendor priorities (S01). The proposed differentiator is explicit side-by-side disruption consequences; actual whitespace versus larger sourcing suites is unverified.",
+      "mvp": "One critical part, two approved suppliers, eight weeks and three manually specified delay cases.",
+      "validation": "Audit supplier split totals and shortage dates by hand; ask buyers whether their preferred premium changes when both suppliers are delayed together.",
+      "source_ids": [
+        "MFG-S01",
+        "MFG-S10"
+      ],
+      "scores": {
+        "decision_value": 4,
+        "fidelity": 4,
+        "data": 4,
+        "visual": 4,
+        "scope": 4,
+        "commercial": 3,
+        "trust": 4
+      },
+      "gate": "conditional",
+      "gate_reason": "Technically simple, but premium value depends on subjective disruption cases and already-approved alternatives.",
+      "confidence": "medium"
+    },
+    {
+      "id": "MFG-09",
+      "title": "Expiry-aware ingredient purchase sizing",
+      "goal": "Choose a supplier lot size or staged delivery that covers production without purchasing stock the plan cannot use before expiry.",
+      "buyer": "Ingredient buyer at a small non-medical batch manufacturer; triggered by a bulk discount or near-expiry supplier offer.",
+      "payer": "Owner or plant manager controlling ingredients and write-offs.",
+      "inputs": [
+        "Lot quantities and actual stated expiration dates",
+        "Production consumption dates",
+        "Supplier offer sizes/prices",
+        "Usable shelf-life required at production",
+        "Storage quantity limit",
+        "Opening stock and fixed receipt dates"
+      ],
+      "engine": "Deterministic FEFO depletion with lot eligibility dates; combine material balance and pack/MOQ rounding to calculate consumed, remaining, expired and unfilled quantities. Compare purchase cash and user-entered disposal cost; no inferred biological degradation.",
+      "visual": "Lot bars shrink along a production calendar and stop at expiry; quantity/delivery controls reveal the exact units that remain unusable.",
+      "decision_changed": "Whether the bulk discount survives expiry waste, or smaller/staged deliveries are preferable.",
+      "agent_role": "Turns lot certificates, quote terms and production notes into dated lot records and customer-approved usable-life constraints.",
+      "uncertainty": "Manufacturer/user-approved dates are inputs. The engine cannot certify freshness, food safety, stability or suitability and must not suggest extending expiry.",
+      "data_access": "Customer lot/receipt records and supplier dates; manual import is sufficient. No public shelf-life database or safety inference.",
+      "setup_burden": "Medium: dependable lot-level inventory and dates are necessary; item-total stock is insufficient.",
+      "competition": "MRPeasy supports editable lot expiry and FEFO reservations (S06). Proposed purchase counterfactual is adjacent to mature inventory functionality.",
+      "mvp": "One ingredient, three supplier lot offers and four weeks of fixed production consumption.",
+      "validation": "Compare FEFO allocation and residual units to a lot-by-lot manual ledger; measure whether the chosen offer changes after expiry waste is shown.",
+      "source_ids": [
+        "MFG-S06",
+        "MFG-S01"
+      ],
+      "scores": {
+        "decision_value": 4,
+        "fidelity": 4,
+        "data": 4,
+        "visual": 5,
+        "scope": 4,
+        "commercial": 3,
+        "trust": 4
+      },
+      "gate": "conditional",
+      "gate_reason": "Good visual economics only when verified expiry and lot data exist; no safety or stability claims.",
+      "confidence": "medium"
+    },
+    {
+      "id": "MFG-10",
+      "title": "Bottleneck operation subcontract split",
+      "goal": "Choose which production lots to outsource to clear a temporary bottleneck at the lowest explicit added cost.",
+      "buyer": "Production manager at a small fabrication or finishing business; triggered by machine downtime or an overloaded process.",
+      "payer": "Owner or operations lead authorizing subcontract purchases.",
+      "inputs": [
+        "Lots requiring one approved operation",
+        "Internal queue, calendar and measured duration",
+        "Approved subcontract quote and turnaround",
+        "Material-ready dates and external capacity",
+        "Fixed transfer time/cost supplied by customer",
+        "Return inspection time and required-by dates"
+      ],
+      "engine": "Enumerate internal/external assignment of a bounded lot set; schedule internal work with finite capacity and external returns using quoted turnaround plus supplied transfer/inspection time. Calculate late lots, freed internal hours and incremental cash. Avoid double counting material costs shared by both routes.",
+      "visual": "Drag lots between internal and subcontract lanes; downstream readiness, added cost and remaining bottleneck load update together.",
+      "decision_changed": "Which lots to subcontract, whether the premium rescues the due date and whether outsourced returns merely create a downstream queue.",
+      "agent_role": "Converts subcontractor quote scope, minimum charges and shop notes into an approved route alternative; keeps service inclusions and responsibility for materials explicit.",
+      "uncertainty": "Turnaround, quality acceptance, yields and downtime duration are assumptions. No vendor qualification, carrier recommendation or automatic PO submission.",
+      "data_access": "Customer queue and approved subcontract terms; one routing export or manual entry is enough. Public MRPeasy workflow is precedent; integration terms remain unverified.",
+      "setup_burden": "Medium: external scope and material responsibility require confirmation, but whole-factory data is unnecessary.",
+      "competition": "MRPeasy explicitly supports subcontracted operations and free-issued materials (S07). Differentiation would be before-purchase assignment comparison across due dates and cost.",
+      "mvp": "One finishing operation, eight lots, one internal work center and one approved subcontractor.",
+      "validation": "Reconcile subcontract charges to the quote and audit internal/external completion dates; compare selected lots to the production manager's baseline.",
+      "source_ids": [
+        "MFG-S07",
+        "MFG-S02"
+      ],
+      "scores": {
+        "decision_value": 4,
+        "fidelity": 4,
+        "data": 4,
+        "visual": 5,
+        "scope": 4,
+        "commercial": 4,
+        "trust": 4
+      },
+      "gate": "pass",
+      "gate_reason": "A concrete service purchase and bounded routing decision; value depends on reliable external turnaround and internal queue.",
+      "confidence": "medium"
+    }
+  ]
+}

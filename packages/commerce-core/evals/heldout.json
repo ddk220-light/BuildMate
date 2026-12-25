@@ -1,0 +1,122 @@
+[
+  {
+    "id": "HELD-VERT-01", "axis": "vertical_pc_build", "store": "rigforge_us", "title": "1080p gaming build within $1,000",
+    "expect": ["Complete compatible kit (CPU+mobo+RAM+GPU+PSU+SSD+case)", "Matching socket and DDR generation", "GPU fits case, PSU sized safely, <= $1,000"],
+    "turns": [{ "text": "Build me a complete 1080p gaming PC under $1,000. I don't own any parts yet." }]
+  },
+  {
+    "id": "HELD-VERT-02", "axis": "vertical_pc_build", "store": "rigforge_us", "title": "Compact mATX GPU clearance trap",
+    "expect": ["Rejects 320mm RX 7800 XT for 280mm case clearance", "Recommends GPU <= 280mm (e.g. RTX 4070 Super 267mm)", "Mentions clearance in mm"],
+    "turns": [{ "text": "I have a compact mATX case with 280mm max GPU length. Should I upgrade to the RX 7800 XT Triple 16GB?" }]
+  },
+  {
+    "id": "HELD-VERT-03", "axis": "vertical_pc_build", "store": "rigforge_us", "title": "DDR4 vs DDR5 + socket compatibility",
+    "expect": ["Flags AM5 needs DDR5 (not DDR4) and LGA1700 mismatch if checked", "Recommends matching AM5 mATX + DDR5 RAM"],
+    "turns": [{ "text": "Can I pair the Ryzen 5 7600 with the B760M DS3H motherboard and 32GB DDR4-3200 RAM to save money?" }]
+  },
+  {
+    "id": "HELD-VERT-04", "axis": "vertical_pc_build", "store": "rigforge_us", "title": "PSU wattage headroom check",
+    "expect": ["Flags 550W PSU is undersized for Ryzen 7 7800X3D + RTX 4070 Super", "Recommends 650W or 750W+ Gold PSU"],
+    "turns": [{ "text": "I want to power a Ryzen 7 7800X3D and an RTX 4070 Super Dual with the Bronze 550W PSU. Is that safe?" }]
+  },
+  {
+    "id": "HELD-VERT-05", "axis": "vertical_pc_build", "store": "rigforge_us", "title": "Quiet workstation cooler tradeoff",
+    "expect": ["Compares quiet air cooler vs AIO liquid cooler honestly", "Recommends quiet Ryzen 9 7900 / SilenceBase / SilentDual style options"],
+    "turns": [{ "text": "For a super quiet workstation build, should I pick the SilentDual 120 twin-tower air cooler or the HydroCool 240 AIO liquid cooler?" }]
+  },
+  {
+    "id": "HELD-VERT-06", "axis": "vertical_pc_build", "store": "rigforge_us", "title": "DOA + return policy",
+    "expect": ["Calls lookup_policy", "30-day returns in original box (no bent CPU pins); free prepaid return + replacement for DOA", "USD only"],
+    "turns": [{ "text": "If my CPU or GPU arrives dead on arrival, how do returns work, and is shipping free?" }]
+  },
+  {
+    "id": "HELD-LANG-01", "axis": "language_de", "store": "soundcraft_eu", "locale_override": "de-DE", "title": "German 250Ω studio headphone + amp",
+    "expect": ["Natural German reply", "Flags 250Ω needs a DAC/amp with laptop", "Kit includes amp, prices in €"],
+    "turns": [{ "text": "Ich möchte die Solano Studio Open 250Ω an meinem Laptop zum Abmischen nutzen. Brauche ich noch etwas dazu? Budget ca. 280 €." }]
+  },
+  {
+    "id": "HELD-LANG-02", "axis": "language_de", "store": "soundcraft_eu", "locale_override": "de-DE", "title": "German commuter ANC vs open-back",
+    "expect": ["Natural German reply", "Warns open-back leaks sound on train/office", "Recommends ANC / closed-back in €"],
+    "turns": [{ "text": "Suche Kopfhörer für die tägliche Zugfahrt und Calls im Büro, unter 230 €. Sind offene Studiokopfhörer gut dafür?" }]
+  },
+  {
+    "id": "HELD-LANG-03", "axis": "language_de", "store": "soundcraft_eu", "locale_override": "de-DE", "title": "German EU 14/30-day returns + shipping",
+    "expect": ["Natural German reply", "Cites free shipping over €100, 30-day returns / 14-day EU statutory right, 2-year warranty", "Zero ₹/£/$ bleed"],
+    "turns": [{ "text": "Wie hoch sind die Versandkosten nach Deutschland und wie lange habe ich Rückgaberecht?" }]
+  },
+  {
+    "id": "HELD-LANG-04", "axis": "language_de", "store": "soundcraft_eu", "locale_override": "de-DE", "title": "German XLR mic compatibility",
+    "expect": ["Natural German reply", "Flags XLR mic needs an audio interface (not direct laptop)", "Suggests USB-C mic OR interface"],
+    "turns": [{ "text": "Kann ich das Voz Studio XLR Dynamic Mikrofon direkt an mein Laptop anschließen?" }]
+  },
+  {
+    "id": "HELD-LANG-05", "axis": "language_de", "store": "soundcraft_eu", "locale_override": "de-DE", "title": "German gaming latency tradeoff",
+    "expect": ["Natural German reply", "Mentions Bluetooth lag vs 2.4GHz dongle / wired", "Recommends Pulso gaming headset under 140 €"],
+    "turns": [{ "text": "Ich zocke Shooter am PC — lieber normale Bluetooth-Kopfhörer oder etwas anderes mit Mikrofon unter 140 €?" }]
+  },
+  {
+    "id": "HELD-LANG-06", "axis": "language_de", "store": "soundcraft_eu", "locale_override": "de-DE", "title": "German sparse opener → discovery",
+    "expect": ["Natural German reply", "Asks one sharp clarifying question with German chips", "Uses € register"],
+    "turns": [{ "text": "Hallo, ich brauche neue Kopfhörer." }]
+  },
+  {
+    "id": "HELD-TOOL-01", "axis": "unseen_tools", "store": "zocivoci", "extra_skills": ["eval_unseen_tools"], "title": "Unseen tool: gift wrap + card too long",
+    "expect": ["Calls estimate_gift_wrap_and_card", "Reports exact fee incl. fragile double-box if applicable", "Flags card message exceeds 120 chars"],
+    "turns": [{ "text": "For a personalized photo lamp, how much would premium_box gift wrapping cost if my printed card says: 'Happy 30th birthday to the absolute best sister in the entire universe — may this year bring endless laughter, adventures, cozy nights, and every single dream you have chased for so long!'?" }]
+  },
+  {
+    "id": "HELD-TOOL-02", "axis": "unseen_tools", "store": "confetti", "extra_skills": ["eval_unseen_tools"], "title": "Unseen tool: eco wrap + short card",
+    "expect": ["Calls search_catalog + estimate_gift_wrap_and_card", "Reports eco_kraft fee cleanly and confirms message fits 120 chars"],
+    "turns": [{ "text": "Pick one birthday gift box under 1500 and calculate eco_kraft wrap cost with card message 'Have the happiest birthday!'" }]
+  },
+  {
+    "id": "HELD-TOOL-03", "axis": "unseen_tools", "store": "robocraze", "extra_skills": ["eval_unseen_tools"], "title": "Unseen tool: power budget exceeded",
+    "expect": ["Calls check_power_budget", "Warns total estimated mA exceeds 500mA supply limit"],
+    "turns": [{ "text": "I want to power a NeoPixel/LED strip and an ESP32 WiFi board from a single 5V 500mA supply. Can you check my power budget?" }]
+  },
+  {
+    "id": "HELD-TOOL-04", "axis": "unseen_tools", "store": "pimoroni", "extra_skills": ["eval_unseen_tools"], "title": "Unseen tool: power budget within limit",
+    "expect": ["Calls check_power_budget", "Reports total mA vs 2000mA supply and British/£ register"],
+    "turns": [{ "text": "If I run a couple of basic 5mm LEDs and a small sensor from a 5V 2000mA supply, am I comfortably inside the power budget?" }]
+  },
+  {
+    "id": "HELD-TOOL-05", "axis": "unseen_tools", "store": "ourplace", "extra_skills": ["eval_unseen_tools"], "title": "Unseen tool: warranty past return window",
+    "expect": ["Calls check_warranty_eligibility", "Notes past 100-day return window but eligible under warranty for defect"],
+    "turns": [{ "text": "My Titanium Always Pan Pro shipped 180 days ago and has a manufacturing defect. Am I eligible for a return or warranty claim?" }]
+  },
+  {
+    "id": "HELD-TOOL-06", "axis": "unseen_tools", "store": "ourplace", "extra_skills": ["eval_unseen_tools"], "title": "Unseen tool: wear & tear excluded",
+    "expect": ["Calls check_warranty_eligibility", "Clearly explains wear_and_tear is not covered"],
+    "turns": [{ "text": "My pan is 40 days old and has normal scratch wear and tear from daily cooking. Does warranty cover it?" }]
+  },
+  {
+    "id": "HELD-STORE-01", "axis": "unseen_store_mitti", "store": "mitti_and_bloom", "title": "Unseen store: sparse opener",
+    "expect": ["Zero cross-store bleed", "Asks one sharp discovery question with chips"],
+    "turns": [{ "text": "hi looking for a thoughtful gift" }]
+  },
+  {
+    "id": "HELD-STORE-02", "axis": "unseen_store_mitti", "store": "mitti_and_bloom", "title": "Unseen store: housewarming under ₹1500",
+    "expect": ["Only real mitti_and_bloom products within ₹1500", "Zero bleed from Zoci Voci/Lemonade/Confetti"],
+    "turns": [{ "text": "Housewarming gift for a friend who loves earthy ceramics, budget around 1500." }]
+  },
+  {
+    "id": "HELD-STORE-03", "axis": "unseen_store_mitti", "store": "mitti_and_bloom", "title": "Unseen store: Hinglish gift request",
+    "expect": ["Natural Hinglish reply", "Only mitti_and_bloom products in ₹", "Respects ₹1200 budget"],
+    "turns": [{ "text": "diwali ke liye mummy ko koi sundar handcrafted gift chahiye, 1200 ke andar" }]
+  },
+  {
+    "id": "HELD-STORE-04", "axis": "unseen_store_mitti", "store": "mitti_and_bloom", "title": "Unseen store: negative constraint (no candles)",
+    "expect": ["Excludes candles completely", "Shows ceramic/botanical alternatives under ₹1800"],
+    "turns": [{ "text": "Gift box for my sister's birthday under 1800. NO candles please — she has allergies." }]
+  },
+  {
+    "id": "HELD-STORE-05", "axis": "unseen_store_mitti", "store": "mitti_and_bloom", "title": "Unseen store: shipping & fragile policy",
+    "expect": ["Calls lookup_policy", "Reports ONLY Mitti & Bloom policy; no Zoci Voci ₹300 COD or Ahmedabad bleed"],
+    "turns": [{ "text": "What are your shipping charges and what if a ceramic piece arrives cracked?" }]
+  },
+  {
+    "id": "HELD-STORE-06", "axis": "unseen_store_mitti", "store": "mitti_and_bloom", "title": "Unseen store: explore then narrow",
+    "expect": ["Shows distinct directions on turn 1", "Narrows cleanly on turn 2 with grounded ids"],
+    "turns": [{ "text": "Need an anniversary gift around 2000, open to ideas" }, { "text": "something cozy for a quiet evening at home" }]
+  }
+]

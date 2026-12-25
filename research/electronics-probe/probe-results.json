@@ -1,0 +1,201 @@
+{
+  "probedAt": "2026-12-22T19:08:40.003Z",
+  "adafruit": {
+    "retailer": "Adafruit",
+    "domain": "adafruit.com",
+    "apiEndpoint": "https://www.adafruit.com/api/products",
+    "listProbe": {
+      "status": 200,
+      "ms": 1930,
+      "bytes": 7867169,
+      "totalProducts": 5614,
+      "breadboardsCount": 59,
+      "ledsCount": 707,
+      "resistorsCount": 11,
+      "jumpersCount": 55,
+      "sampleBreadboards": [
+        {
+          "id": "1465",
+          "name": "Adafruit 6-pin AVR ISP Breadboard Adapter Mini Kit",
+          "price": "0.95",
+          "stock": "in stock"
+        },
+        {
+          "id": "660",
+          "name": "UP501 Breadboard-friendly 66 channel GPS module w/10 Hz updates",
+          "price": "49.95",
+          "stock": "-3"
+        },
+        {
+          "id": "4081",
+          "name": "Flat Vibration Switch - Breadboard friendly",
+          "price": "0.95",
+          "stock": "in stock"
+        }
+      ],
+      "sampleLeds": [
+        {
+          "id": "934",
+          "name": "LED Bike Handlebar Pack - 2 meters",
+          "price": "44.95",
+          "stock": "0"
+        },
+        {
+          "id": "1454",
+          "name": "Punk LED Collar Kit - Red LEDs",
+          "price": "29.95",
+          "stock": "-3"
+        },
+        {
+          "id": "332",
+          "name": "Digital programmable LED belt kit",
+          "price": "60.00",
+          "stock": "-3"
+        }
+      ]
+    },
+    "detailProbe": {
+      "status": 200,
+      "ms": 161,
+      "productName": "Half Sized Premium Breadboard - 400 Tie Points",
+      "price": "4.95",
+      "stock": "0",
+      "fields": [
+        "product_id",
+        "product_image",
+        "product_image_alt",
+        "image_is_video",
+        "product_name",
+        "product_model",
+        "product_mpn",
+        "product_master_category",
+        "product_manufacturer",
+        "product_price",
+        "product_shipping_weight",
+        "product_url",
+        "product_stock",
+        "products_hts",
+        "products_coo",
+        "discontinue_status",
+        "products_coming_soon",
+        "products_rohs",
+        "products_virtual",
+        "date_added",
+        "parent_pid",
+        "discount_pricing",
+        "products_description"
+      ]
+    },
+    "learnGuidesApi": {
+      "status": 200,
+      "ms": 2987,
+      "accessible": true,
+      "sampleKeys": [
+        "guides",
+        "guides_count",
+        "guides_total_count"
+      ]
+    },
+    "notes": "Public unauthenticated JSON API, 5 req/min documented limit on detail calls; single /api/products call returns full catalog index."
+  },
+  "sparkfun": {
+    "retailer": "SparkFun",
+    "domain": "sparkfun.com",
+    "ucpStatus": 404,
+    "robotsSitemaps": [
+      "Sitemap: https://www.sparkfun.com/media/sitemap.xml",
+      "Sitemap: https://www.sparkfun.com/media/sitemap.xml"
+    ],
+    "magentoGraphQL": {
+      "url": "https://www.sparkfun.com/graphql",
+      "status": 200,
+      "ms": 564,
+      "accessible": true,
+      "totalBreadboardHits": 348,
+      "samples": [
+        {
+          "sku": "PRT-12002",
+          "name": "Breadboard - Self-Adhesive (White)",
+          "url_key": "breadboard-self-adhesive-white",
+          "stock_status": "IN_STOCK",
+          "price_range": {
+            "minimum_price": {
+              "regular_price": {
+                "value": 6.25,
+                "currency": "USD"
+              }
+            }
+          }
+        },
+        {
+          "sku": "PRT-09567",
+          "name": "Breadboard - Translucent Self-Adhesive (Clear)",
+          "url_key": "breadboard-translucent-self-adhesive-clear",
+          "stock_status": "IN_STOCK",
+          "price_range": {
+            "minimum_price": {
+              "regular_price": {
+                "value": 6.95,
+                "currency": "USD"
+              }
+            }
+          }
+        },
+        {
+          "sku": "PRT-11317",
+          "name": "Breadboard - Translucent Self-Adhesive (Red)",
+          "url_key": "breadboard-translucent-self-adhesive-red",
+          "stock_status": "IN_STOCK",
+          "price_range": {
+            "minimum_price": {
+              "regular_price": {
+                "value": 5.95,
+                "currency": "USD"
+              }
+            }
+          }
+        }
+      ],
+      "errors": null
+    },
+    "productPageJsonLd": {
+      "status": 200,
+      "hasProductJsonLd": true,
+      "productName": "Breadboard - Full-Size (Bare)",
+      "sku": "PRT-12615",
+      "price": 7.75
+    },
+    "learnTutorials": {
+      "status": 200,
+      "accessible": true,
+      "bytes": 87458
+    }
+  },
+  "digikey": {
+    "retailer": "DigiKey",
+    "domain": "digikey.com",
+    "oauthSandboxEndpoint": {
+      "url": "https://sandbox-api.digikey.com/v1/oauth2/token",
+      "status": 400,
+      "ms": 425,
+      "responseSnippet": "{\"ErrorResponseVersion\":\"3.0.0.0\",\"StatusCode\": 400,\"ErrorMessage\":\"Invalid Request - Error(s) in Post Request field(s)\",\"ErrorDetails\":\"client_id is null or undefined\",\"RequestId\":\"b77bca53-234c-42d0-94bc-8c0ab608bcd0\","
+    },
+    "productInfoV4Endpoint": {
+      "url": "https://api.digikey.com/products/v4/search/keyword",
+      "status": 400,
+      "ms": 2339,
+      "requiresAuth": false,
+      "responseSnippet": "\n            {\n                \"type\": \"https://tools.ietf.org/html/rfc7231#section-6.5.1\",\n                \"title\": \"Bad Request\",\n                \"status\": 400,\n                \"detail\": \"X-DIGIKEY-Client-Id header is "
+    },
+    "publicWebPage": {
+      "status": 403,
+      "botBlocked": true,
+      "bytes": 5559
+    },
+    "envKeysPresent": {
+      "DIGIKEY_CLIENT_ID": false,
+      "DIGIKEY_CLIENT_SECRET": false
+    },
+    "notes": "Official Product Information v4 REST API (OAuth 2.0 Client Credentials, free Sandbox + Production key via developer.digikey.com). Public HTML is Akamai-protected — use the official API only."
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "dataset_id": "adafruit-pi-pico-development-20260908-choice-v3",
+  "structural_smoke_check": "passed",
+  "conversations": 25,
+  "messages": 140,
+  "assistant_reference_targets": 70,
+  "action_counts": {
+    "clarify": 15,
+    "offer_options": 33,
+    "confirm_selection": 22
+  },
+  "message_count_distribution": {
+    "6": 16,
+    "4": 7,
+    "8": 2
+  },
+  "option_sets": 33,
+  "distinct_cards_referenced": 45,
+  "distinct_catalog_offers_referenced": 26,
+  "review_status_counts": {
+    "human_review_pending": 25
+  },
+  "inputs": {
+    "catalog": {
+      "path": "D:\\AI\\BuildMate\\research\\raspberry-pi-spike\\2026-09-07\\catalog-normalized.json",
+      "sha256": "148fc807b40166c6655e1d6f5303b1185216d10b972dc4c054dc1485ba99c969"
+    },
+    "corpus": {
+      "path": "D:\\AI\\BuildMate\\research\\raspberry-pi-rag\\2026-09-08-choice-v3\\corpus.json",
+      "sha256": "8b19914eb5c886a6a017cf47476b8d565c0a649144491e345a28589473bbb226"
+    },
+    "sources": {
+      "path": "D:\\AI\\BuildMate\\research\\raspberry-pi-rag\\2026-09-08-choice-v3\\sources.json",
+      "sha256": "7b8fbe7031dcbf81d2cc514e7ce905302cbf2e5d56f5466ccf63073791e3c101"
+    },
+    "offer_mappings": {
+      "path": "D:\\AI\\BuildMate\\research\\raspberry-pi-rag\\2026-09-07\\offer-mappings.json",
+      "sha256": "f29bcd03554472fa733c81740ccf554b507c973260ec065f36444a1b1f9a01f7"
+    },
+    "conversations": {
+      "path": "D:\\AI\\BuildMate\\research\\raspberry-pi-rag\\2026-09-08-choice-v3\\conversations.json",
+      "sha256": "f4139fd16a0853a60c29736111720d69c7b695be60baa8a22cc76c9d8a58c5cb"
+    }
+  },
+  "snapshot": null,
+  "training_started": false,
+  "model_answer_generation_run": false,
+  "limits": [
+    "Natural-language correctness, useful differentiation and constraint compliance still require human review.",
+    "Replay uses prior reference responses. It is not a measured autonomous advisor run.",
+    "Supply ADVISOR-CONTRACT.md as system instruction, user-visible replay as history, and retrieve evidence from the user context. Never give grading_reference or reference_output to the answer model.",
+    "Catalog context is a separate candidate pool, not proof of present stock. Held-out scenarios must remain separate."
+  ]
+}

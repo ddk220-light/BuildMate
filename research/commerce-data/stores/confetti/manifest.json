@@ -1,0 +1,48 @@
+{
+  "slug": "confetti",
+  "name": "Confetti Gifts",
+  "domain": "confettigifts.in",
+  "locale": "en-IN",
+  "currency": "INR",
+  "currency_symbol": "₹",
+  "tagline": "Curated gift boxes & hampers for every occasion",
+  "brand_voice": "Joyful, upbeat curator of thoughtful gift boxes.",
+  "skills": [
+    "gifting"
+  ],
+  "mode_weights": {
+    "taste": 0.85,
+    "tradeoff": 0.05,
+    "compatibility": 0.1
+  },
+  "fulfillment": {
+    "ship_from_country": "IN",
+    "domestic": {
+      "standard_days": 5,
+      "express_days": null,
+      "express_fee": null,
+      "shipping_fee": 0,
+      "free_shipping_over": null
+    },
+    "cod": null,
+    "international": null,
+    "postal_table": null,
+    "same_day": {
+      "cities": [
+        "bangalore",
+        "bengaluru",
+        "delhi",
+        "new delhi"
+      ],
+      "fee": null,
+      "cutoff": null,
+      "label": "24-hour city delivery (selected products)"
+    }
+  },
+  "data": {
+    "offers": "research/studio-data/confetti/offers.json",
+    "specs": "research/commerce-data/stores/confetti/specs.json",
+    "policies": "research/commerce-data/stores/confetti/policy_chunks.json"
+  },
+  "adapter": null
+}

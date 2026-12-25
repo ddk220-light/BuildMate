@@ -1,0 +1,110 @@
+{
+  "status": "proposed_source_registry_not_ingested",
+  "checked_on": "2026-09-07",
+  "publisher": "Raspberry Pi",
+  "purpose": "Map current offer families to official evidence for RAG and reviewed training examples. Prices and stock stay in retailer offers.",
+  "sources": [
+    {
+      "id": "rpi-hardware",
+      "url": "https://www.raspberrypi.com/documentation/computers/raspberry-pi.html",
+      "title": "Raspberry Pi hardware",
+      "topics": [
+        "families",
+        "memory",
+        "interfaces",
+        "power"
+      ],
+      "families": [
+        "Pi 1",
+        "Pi 3",
+        "Pi 4",
+        "Pi 5",
+        "Zero"
+      ],
+      "license_note": "Documentation site states CC BY-SA 4.0 with some originating content under CC BY-SA 3.0; retain page attribution."
+    },
+    {
+      "id": "rpi-pi5",
+      "url": "https://www.raspberrypi.com/products/raspberry-pi-5/",
+      "title": "Raspberry Pi 5",
+      "topics": [
+        "cpu",
+        "memory",
+        "power",
+        "cooling",
+        "interfaces"
+      ],
+      "families": [
+        "Pi 5"
+      ],
+      "license_note": "Check this product page's own reuse terms before corpus inclusion."
+    },
+    {
+      "id": "rpi-zero2",
+      "url": "https://www.raspberrypi.com/products/raspberry-pi-zero-2-w/",
+      "title": "Raspberry Pi Zero 2 W",
+      "topics": [
+        "memory",
+        "wireless",
+        "size",
+        "interfaces"
+      ],
+      "families": [
+        "Zero 2 W"
+      ],
+      "license_note": "Check this product page's own reuse terms before corpus inclusion."
+    },
+    {
+      "id": "rpi-keyboard",
+      "url": "https://www.raspberrypi.com/documentation/computers/keyboard-computers.html",
+      "title": "Keyboard computers",
+      "topics": [
+        "400",
+        "500",
+        "500+",
+        "storage",
+        "memory"
+      ],
+      "families": [
+        "Pi 400",
+        "Pi 500",
+        "Pi 500+"
+      ],
+      "license_note": "Documentation attribution/license notice applies; check per-page notices."
+    },
+    {
+      "id": "rpi-cm",
+      "url": "https://www.raspberrypi.com/documentation/computers/compute-module.html",
+      "title": "Compute Module hardware",
+      "topics": [
+        "carrier",
+        "emmc",
+        "wireless",
+        "embedded"
+      ],
+      "families": [
+        "Compute Module 4"
+      ],
+      "license_note": "Documentation attribution/license notice applies; check per-page notices."
+    },
+    {
+      "id": "rpi-pico",
+      "url": "https://www.raspberrypi.com/documentation/microcontrollers/pico-series.html",
+      "title": "Pico microcontroller series",
+      "topics": [
+        "microcontroller",
+        "wireless",
+        "headers",
+        "memory",
+        "programming"
+      ],
+      "families": [
+        "Pico",
+        "Pico W",
+        "Pico 2",
+        "Pico 2 W"
+      ],
+      "license_note": "Documentation attribution/license notice applies; check per-page notices."
+    }
+  ]
+}

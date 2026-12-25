@@ -1,0 +1,92 @@
+## MicroPython / What is MicroPython?
+MicroPython is a full implementation of the Python 3 programming language that runs directly on embedded hardware like Raspberry Pi Pico. You get an interactive prompt (the REPL) to execute commands immediately through USB Serial, and a built-in filesystem. The Pico port of MicroPython includes modules for accessing low-level chip-specific hardware.
+
+## MicroPython / What is MicroPython?
+The MicroPython Wiki
+
+## MicroPython / What is MicroPython?
+The MicroPython Forums
+
+## MicroPython / Drag-and-Drop MicroPython
+You can program your Pico by connecting it to a computer through USB, then dragging and dropping a file onto it so we’ve put together a downloadable UF2 file to let you install MicroPython more easily.
+
+## MicroPython / Drag-and-Drop MicroPython
+Your browser does not support the video tag.
+
+## MicroPython / Drag-and-Drop MicroPython
+Download the correct MicroPython UF2 file for your board:
+
+## MicroPython / Drag-and-Drop MicroPython
+Pico
+
+## MicroPython / Drag-and-Drop MicroPython
+Pico W
+
+## MicroPython / Drag-and-Drop MicroPython
+Pico 2
+
+## MicroPython / Drag-and-Drop MicroPython
+Pico 2 W
+
+## MicroPython / Drag-and-Drop MicroPython
+For more information about using Wi-Fi and Bluetooth on Raspberry Pi Pico W-series devices with C/C++ or MicroPython, see Wi-Fi and Bluetooth connectivity on Pico W-series devices.
+
+## MicroPython / Drag-and-Drop MicroPython
+For more information about supported Bluetooth protocols and profiles, see the Blue Kitchen BTStack Github repository.
+
+## MicroPython / Drag-and-Drop MicroPython
+Note MicroPython distributions for other RP2040- and RP2350-based boards are available on the MicroPython download page.
+
+## MicroPython / Drag-and-Drop MicroPython
+To program your device, follow these steps:
+
+## MicroPython / Drag-and-Drop MicroPython
+Push and hold the BOOTSEL button while connecting your Pico with a USB cable to a computer. Release the BOOTSEL button when your Pico appears as a Mass Storage Device called RPI-RP2 (Pico) or RP2350 (Pico 2).
+
+## MicroPython / Drag-and-Drop MicroPython
+Drag and drop the MicroPython UF2 file onto the mounted volume. Your Pico reboots. You are now running MicroPython.
+
+## MicroPython / Drag-and-Drop MicroPython
+Access the REPL through USB Serial.
+
+## MicroPython / Drag-and-Drop MicroPython
+The Raspberry Pi Pico-series Python SDK book contains step-by-step instructions for connecting to your Pico and programming it in MicroPython using both the command line and the Thonny IDE.
+
+## MicroPython / Where can I find documentation?
+You can find information about the MicroPython port to Raspberry Pi Microcontrollers at:
+
+## MicroPython / Where can I find documentation?
+Raspberry Pi Pico Python SDK
+
+## MicroPython / Where can I find documentation?
+Wi-Fi and Bluetooth connectivity on Pico W-series devices
+
+## MicroPython / Where can I find documentation?
+RP2 Quick Reference
+
+## MicroPython / Where can I find documentation?
+RP2 Library
+
+## MicroPython / Where can I find documentation?
+The pico-micropython-examples repository
+
+## MicroPython / Which hardware am I running on?
+There is no direct method for software written in MicroPython to discover whether it is running on a Raspberry Pi Pico or a Pico W by looking at the hardware. However, you can tell indirectly by looking to see if network functionality is included in your particular MicroPython firmware:
+
+## MicroPython / Which hardware am I running on?
+Copy to Clipboard
+
+## MicroPython / Which hardware am I running on?
+import network if hasattr(network, "WLAN"): # the board has WLAN capabilities
+
+## MicroPython / Which hardware am I running on?
+Alternatively, you can inspect the MicroPython firmware version to check whether it was compiled for Raspberry Pi Pico or for Pico W using the sys module.
+
+## MicroPython / Which hardware am I running on?
+Copy to Clipboard
+
+## MicroPython / Which hardware am I running on?
+>>> import sys >>> sys.implementation (name='micropython', version=(1, 19, 1), _machine='Raspberry Pi Pico W with RP2040', _mpy=4102)
+
+## MicroPython / Which hardware am I running on?
+If the 'Pico W' string is present and in sys.implementation._machine, your firmware was compiled for Pico W.

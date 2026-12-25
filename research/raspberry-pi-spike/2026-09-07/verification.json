@@ -1,0 +1,47 @@
+{
+  "checked_at": "2026-09-07T18:52:19.1559853Z",
+  "expected_count": 47,
+  "exported_count": 47,
+  "unique_id_count": 47,
+  "raw_file_count": 47,
+  "missing_description_ids": [],
+  "availability_counts": [
+    {
+      "Name": "in_stock",
+      "Count": 16
+    },
+    {
+      "Name": "out_of_stock",
+      "Count": 21
+    },
+    {
+      "Name": "unresolved_negative_code",
+      "Count": 10
+    }
+  ],
+  "raw_field_union": [
+    "date_added",
+    "discontinue_status",
+    "discount_pricing",
+    "image_is_video",
+    "parent_pid",
+    "product_id",
+    "product_image",
+    "product_image_alt",
+    "product_manufacturer",
+    "product_master_category",
+    "product_model",
+    "product_mpn",
+    "product_name",
+    "product_price",
+    "product_shipping_weight",
+    "product_stock",
+    "product_url",
+    "products_coming_soon",
+    "products_coo",
+    "products_description",
+    "products_hts",
+    "products_rohs",
+    "products_virtual"
+  ]
+}

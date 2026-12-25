@@ -1,0 +1,485 @@
+{
+  "domain": "home_automation",
+  "summary": "Recommend a direct B2B pilot with residential network installers: a home camera/AP/hub PoE equipment quote checker (HA-04), followed by camera-retention purchasing (HA-05) and required-feature hub/bundle auditing (HA-01). These combine concrete quote inputs with inspectable constraints; consumer and retailer-embedded routes remain secondary hypotheses. Eleven retained primary sources were opened/read; failed Lutron support and CyberPower opens were replaced with accessible manufacturer sources and limitations are explicit. Scores are analyst judgments, not commercial measurements. Use local customer quotes, approved site facts, finite event traces and documented model rules; do not infer radio coverage, detection, safety, security, availability or occupant behavior. Exact product/firmware/region matters. No application changes, live system connections, deployments or training were performed.",
+  "sources": [
+    {
+      "id": "HA-S01",
+      "title": "Matter integration",
+      "publisher": "Home Assistant / Open Home Foundation",
+      "url": "https://www.home-assistant.io/integrations/matter",
+      "published_or_updated": "No page date; documentation header 2026.9.1 at access",
+      "accessed": "2026-09-09",
+      "claim_supported": "Matter control is local; Thread and Matter are distinct; native versus bridged features differ; local IPv6/mDNS and topology affect integration.",
+      "access_notes": "Opened and read current official documentation, including Hue example and network prerequisites. Version-specific limitations need refresh. Public text is not a universal product capability feed; code/data reuse licenses were not audited."
+    },
+    {
+      "id": "HA-S02",
+      "title": "Matter FAQs",
+      "publisher": "Connectivity Standards Alliance",
+      "url": "https://csa-iot.org/all-solutions/matter/matter-faq/",
+      "published_or_updated": "Not stated",
+      "accessed": "2026-09-09",
+      "claim_supported": "Multi-admin permits devices on multiple platforms; away-from-home control of Matter-only devices needs an internet-connected controller.",
+      "access_notes": "Opened/read official FAQ. Certification/DCL references do not establish a complete feature-compatibility dataset, API permission or security guarantee for a proposed installation."
+    },
+    {
+      "id": "HA-S03",
+      "title": "Automations in YAML",
+      "publisher": "Home Assistant / Open Home Foundation",
+      "url": "https://www.home-assistant.io/docs/automation/yaml/",
+      "published_or_updated": "No page date; documentation header 2026.9.1 at access",
+      "accessed": "2026-09-09",
+      "claim_supported": "Automation configurations include triggers, conditions and actions; single/restart/queued/parallel modes have documented semantics.",
+      "access_notes": "Opened/read official configuration reference. Useful basis for a small deterministic replay engine, not proof a separate engine matches every template, integration or event ordering."
+    },
+    {
+      "id": "HA-S04",
+      "title": "Testing and troubleshooting automations",
+      "publisher": "Home Assistant / Open Home Foundation",
+      "url": "https://www.home-assistant.io/docs/automation/troubleshooting/",
+      "published_or_updated": "No page date; documentation header 2026.9.1 at access",
+      "accessed": "2026-09-09",
+      "claim_supported": "Native traces show executed paths, actions, timing and configuration; Run actions skips triggers and conditions.",
+      "access_notes": "Opened/read official guide. Establishes an existing visual competitor and validation reference; traces describe specific observed executions, not all future events."
+    },
+    {
+      "id": "HA-S05",
+      "title": "PoE Availability and Modes",
+      "publisher": "Ubiquiti",
+      "url": "https://help.ui.com/hc/en-us/articles/115000263008-PoE-Availability-and-Modes",
+      "published_or_updated": "Not stated",
+      "accessed": "2026-09-09",
+      "claim_supported": "PoE port types and source/device power limits differ; switch-wide available power is a separate constraint; model-specific specifications are required.",
+      "access_notes": "Opened/read full mode and power tables. Keep PSE/source budgets separate from delivered PD/device power. Page links Tech Specs and UniFi Design Center; no API/embedding/catalog redistribution rights established."
+    },
+    {
+      "id": "HA-S06",
+      "title": "Managing Storage and Retention in UniFi Protect",
+      "publisher": "Ubiquiti",
+      "url": "https://help.ui.com/hc/en-us/articles/29393161732119-Managing-Storage-and-Retention-in-UniFi-Protect",
+      "published_or_updated": "Not stated",
+      "accessed": "2026-09-09",
+      "claim_supported": "Protect includes storage/retention visualization and quality-tier retention; recording settings and usable capacity affect retained footage.",
+      "access_notes": "Opened/read vendor guide. Do not adopt vendor compliance or compression claims as guarantees. No scene-to-bitrate model, recording-duty dataset or reusable storage-calculator API was established."
+    },
+    {
+      "id": "HA-S07",
+      "title": "Nest thermostat compatibility",
+      "publisher": "Google Home and Nest Help",
+      "url": "https://support.google.com/googlehome/answer/9246656?hl=en",
+      "published_or_updated": "Not stated",
+      "accessed": "2026-09-09",
+      "claim_supported": "An existing pre-purchase compatibility checker distinguishes thermostat/system configurations and possible C-wire/Power Connector needs; terminal labels matter, not wire colors.",
+      "access_notes": "Opened/read U.S.-English official compatibility reference. Not a basis for remote electrical diagnosis; final eligibility and installation require the official checker and qualified confirmation where needed."
+    },
+    {
+      "id": "HA-S08",
+      "title": "Design Your Custom Smart Shade",
+      "publisher": "Serena Shades by Lutron",
+      "url": "https://www.serenashades.com/design-your-shade/",
+      "published_or_updated": "Not stated",
+      "accessed": "2026-09-09",
+      "claim_supported": "Existing configurator covers shade type, dimensions, mounting, power/control accessories and priced bundles; Claro switch lists neutral requirement and accessory switch is not standalone.",
+      "access_notes": "Opened/read current configurator text. Extraction exposes mutually exclusive hidden shade rules together; never combine numeric deductions across styles. Prices/lead times are not treated as current quotes. Several Lutron support articles failed open, so this accessible source supplies limited product facts."
+    },
+    {
+      "id": "HA-S09",
+      "title": "Caséta Smart Home Lighting Control System",
+      "publisher": "Lutron",
+      "url": "https://www.lutron.com/us/en/controls/systems/caseta",
+      "published_or_updated": "Not stated",
+      "accessed": "2026-09-09",
+      "claim_supported": "Lutron directly addresses customer/installer room projects and wireless Pico control points alongside dimmers, switches and shades.",
+      "access_notes": "Opened/read official product overview. It supports installer-channel plausibility, not willingness to pay for a third-party planner. Do not infer installation time, radio range or product electrical ratings from marketing."
+    },
+    {
+      "id": "HA-S10",
+      "title": "Smart Hub Advantage",
+      "publisher": "Caséta by Lutron",
+      "url": "https://www.casetawireless.com/us/en/caseta-advantage/smart-hub-advantage",
+      "published_or_updated": "Not stated",
+      "accessed": "2026-09-09",
+      "claim_supported": "Caséta hub uses an Ethernet connection and Clear Connect; Lutron states lighting controls/scenes/schedules continue during Wi-Fi loss.",
+      "access_notes": "Opened/read manufacturer page. Wi-Fi failure is different from hub power, whole-LAN or internet loss. Vendor claims require controlled validation for exact topology and firmware; no radio-speed/reliability inference."
+    },
+    {
+      "id": "HA-S11",
+      "title": "Desktop UPS buyers guide",
+      "publisher": "Eaton",
+      "url": "https://www.eaton.com/us/en-us/products/backup-power-ups-surge-it-power-distribution/backup-power-ups/desktop-ups-buying-guide.html",
+      "published_or_updated": "Not stated",
+      "accessed": "2026-09-09",
+      "claim_supported": "UPS sizing involves device watts, VA, receptacles and load-dependent runtime; Eaton offers a selection workflow.",
+      "access_notes": "Opened/read official guide. Specific runtime curves and their reuse rights were not obtained; require buyer-supplied documented points or measured scenarios. CyberPower product pages were searched but failed direct opening and are not used as retained evidence."
+    }
+  ],
+  "ideas": [
+    {
+      "id": "HA-01",
+      "title": "Installer quote audit for required smart-home features",
+      "goal": "Choose a hub/device bundle that actually exposes the household's requested functions in its chosen control platform.",
+      "buyer": "Residential smart-home installer or technically involved homeowner; trigger: comparing a mixed-brand shopping list or client proposal before purchase.",
+      "payer": "Installer owner from quoting/design software budget for repeated operational use; homeowner pays project hardware. Retailer-embedded assistance is a separate unvalidated B2B2C route.",
+      "inputs": [
+        "Customer goals and quoted exact model/SKU/firmware",
+        "Existing controller, bridge and Thread-border-router models",
+        "Required controls such as dimming, scenes or remote access, with source-confirmed platform support"
+      ],
+      "engine": "Versioned typed capability/dependency graph: each requested function needs a documented path through device, transport, bridge and controller. Three-valued rules return supported/unsupported/unknown. Enumerate small proposed bundles and add actual quote prices; no feature inferred from a logo.",
+      "visual": "Click a desired scene/function to illuminate its complete control path; swap a bridge or platform and show lost features and missing purchase components.",
+      "decision_changed": "Whether a cheaper universal-looking bundle preserves a required advanced feature and whether an extra hub is actually necessary.",
+      "agent_role": "Extract model generations, platform names and feature words from listings and customer notes into an editable requirements matrix with source links.",
+      "uncertainty": "Firmware, region and platform support change. Protocol compatibility is not complete feature support, successful radio communication or reliability. Unknown features block an affirmative recommendation.",
+      "data_access": "Use customer quote snapshots and a small manually verified product set. Official Home Assistant and CSA documents expose important distinctions; no comprehensive licensed feature feed or vendor API established.",
+      "competition": "Home Assistant's integration documentation already contrasts native and Matter paths; CSA explains multi-admin. Proposed value is pre-purchase interpretation across a concrete quote, not new device integration.",
+      "mvp": "One installer, one existing platform and a lighting-only basket of up to ten reviewed SKUs. Setup: confirm exact product generations and three customer-required functions.",
+      "validation": "Review ten historical proposals with installer-confirmed feature results, then bench-check three candidate bundles. Measure omitted accessories, unsupported promises caught and quote-review time.",
+      "source_ids": [
+        "HA-S01",
+        "HA-S02"
+      ],
+      "scores": {
+        "decision_value": 5,
+        "fidelity": 4,
+        "data": 3,
+        "visual": 5,
+        "scope": 3,
+        "commercial": 3,
+        "trust": 4
+      },
+      "gate": "conditional",
+      "gate_reason": "Strong business-facing uncertainty, but a trustworthy maintained feature table is essential and market demand is untested.",
+      "confidence": "medium"
+    },
+    {
+      "id": "HA-02",
+      "title": "Offline lighting package dependency comparison",
+      "goal": "Choose controls that retain the household's specified lighting functions under explicit network or hub outage scenarios.",
+      "buyer": "Homeowner comparing lighting packages, assisted by a residential installer; trigger: a quote promises local operation or the customer reports frequent Wi-Fi interruption.",
+      "payer": "Installer design/service budget for repeated project comparisons, or homeowner for a one-off report; direct installer B2B is hypothetical.",
+      "inputs": [
+        "Desired physical-switch, remote, app, schedule and voice functions",
+        "Exact controller/device paths confirmed from manuals or observed tests",
+        "Explicit scenarios: Wi-Fi unavailable, internet unavailable, hub unavailable; power assumptions separately stated"
+      ],
+      "engine": "Boolean directed dependency graph evaluated for each explicit node-loss scenario. A function remains modeled-available only if at least one complete documented path survives. No outage probabilities, auto failover or latency invented.",
+      "visual": "Toggle a Wi-Fi, internet or hub node and see which labeled control paths disappear; compare package cost with preserved functions.",
+      "decision_changed": "Whether a local remote, different hub or alternative lighting architecture is worth buying for the required control method.",
+      "agent_role": "Disambiguate 'works offline' into specific functions and unavailable components, then turn vague reliability preferences into user-selected scenarios.",
+      "uncertainty": "Wi-Fi loss does not imply power loss; surviving logical paths do not prove actual availability. Account, clock and restart behavior require separate evidence. Exclude alarms, locks and life-safety automation.",
+      "data_access": "Customer device list and exact vendor documentation are sufficient for a small model. Lutron documents a Wi-Fi-loss claim; validate it rather than generalizing to other outage types. No commercial data rights established.",
+      "competition": "Lutron already sells/explains this local-control distinction; Home Assistant supports local integrations. Hypothesis: package comparison and explicit dependencies improve client understanding before purchase.",
+      "mvp": "Two lighting packages and three documented outage cases, with no real home control. Setup: installer confirms topology and manual-control behavior.",
+      "validation": "On an isolated demonstration kit, reproduce each modeled outage and record which functions still operate; compare customer understanding before/after the graph.",
+      "source_ids": [
+        "HA-S10",
+        "HA-S02"
+      ],
+      "scores": {
+        "decision_value": 4,
+        "fidelity": 4,
+        "data": 3,
+        "visual": 5,
+        "scope": 3,
+        "commercial": 3,
+        "trust": 4
+      },
+      "gate": "conditional",
+      "gate_reason": "Useful inspection model once exact outage claims are tested; never market it as an availability guarantee.",
+      "confidence": "medium"
+    },
+    {
+      "id": "HA-03",
+      "title": "Sensor purchase by routine replay",
+      "goal": "Decide whether a proposed sensor or wall button supplies the events required for a desired lighting routine.",
+      "buyer": "Homeowner or installer specifying a room automation; trigger: choosing between a timer-only setup, motion sensor and explicit control button.",
+      "payer": "Installer owner from configuration/design budget for repeated jobs; homeowner hardware budget. Consumer subscription demand is unverified.",
+      "inputs": [
+        "Plain-language desired routine and explicitly chosen exceptions",
+        "Candidate device's documented event/state capabilities and approved existing automation subset",
+        "User-authored event sequence or consented local trace, delays and manual override choices"
+      ],
+      "engine": "Deterministic finite-state/discrete-event interpreter for a small versioned trigger-condition-action subset with defined event ordering and single/restart/queued modes. Candidate sensors provide only specified events; no simulated human behavior or detection accuracy.",
+      "visual": "Scrub a timeline of entered arrivals, button presses and timeouts while a room diagram shows the resulting light state and unmet requested actions.",
+      "decision_changed": "Whether buying another sensor solves an information gap, or the desired result only needs a different routine or button.",
+      "agent_role": "Convert 'keep the lights on while I read, but turn them off after I leave' into editable events, timeout and override controls; expose that absence of motion is not proven absence of a person.",
+      "uncertainty": "Replay establishes behavior for the given trace and interpreter subset only. Actual sensor misses, radio delay and future occupancy are not modeled unless explicit observed events are supplied.",
+      "data_access": "Home Assistant YAML/trace exports are realistic local inputs but may reveal household routines; synthetic user-authored events are the default. Code/trace-format redistribution and API integration not audited.",
+      "competition": "Home Assistant already has visual automation traces and tests. Proposed advantage is comparing hypothetical hardware inputs before installation rather than visualizing a past run.",
+      "mvp": "One room, on/off light, motion event and button, with fixed user-entered event times. Setup: confirm the requested exception and timer behavior.",
+      "validation": "Run identical synthetic events against an isolated Home Assistant reference and replay engine; compare complete action traces, then ask installers whether a device purchase changed.",
+      "source_ids": [
+        "HA-S03",
+        "HA-S04"
+      ],
+      "scores": {
+        "decision_value": 4,
+        "fidelity": 4,
+        "data": 4,
+        "visual": 5,
+        "scope": 3,
+        "commercial": 3,
+        "trust": 4
+      },
+      "gate": "pass",
+      "gate_reason": "Small event-replay model can be checked against existing traces without forecasting sensor or occupant behavior.",
+      "confidence": "medium"
+    },
+    {
+      "id": "HA-04",
+      "title": "Home camera and hub PoE quote checker",
+      "goal": "Choose a switch and port assignment that cover a residential camera/AP/hub shopping list under documented power requirements.",
+      "buyer": "Residential low-voltage/network installer; trigger: a client adds cameras or access points to a proposed or existing smart-home network.",
+      "payer": "Installer owner from estimating/software budget; homeowner funds hardware. Direct operational B2B quote-preparation route.",
+      "inputs": [
+        "Quoted endpoint SKUs/counts and confirmed required PoE types",
+        "Candidate switches with model-specific per-port modes, available PSE budget and supply configuration",
+        "Existing connected loads, uplink/port allocation, documented reserve/allocation rules and quote prices"
+      ],
+      "engine": "Constraint assignment of endpoints to compatible ports; separately enforce port count, port type and total PSE/source allocation budget. Distinguish delivered PD/device watts from source-side allocation and cable losses; use only documented model allocation rules, not guessed conversion efficiency.",
+      "visual": "Port diagram with device labels and a shared power bar; add one camera and show whether the constraint is a port, a required PoE type or total budget.",
+      "decision_changed": "Whether to buy a larger switch or a different documented topology and whether a quote omitted the needed supply/port capability.",
+      "agent_role": "Extract abbreviated PoE labels, SKU quantities and 'power adapter sold separately' style conditions from quotes into explicit components and controlled assumptions.",
+      "uncertainty": "A budget check does not establish cable condition, heat performance, link quality or security. Model-specific source budgets must be available; measured average consumption cannot silently replace design requirements.",
+      "data_access": "Customer bills of materials plus official specs are practical inputs. Ubiquiti supplies power mode/budget distinctions and points to model sheets; no bulk feed, guaranteed availability or embedding rights established.",
+      "competition": "UniFi Tech Specs, vendor PoE tables and UniFi Design Center are existing selection/design resources. Hypothesis: quote ingestion and an auditable exact port assignment reduce installer preparation.",
+      "mvp": "One manufacturer family, one home, two candidate switches and up to eight endpoints. Setup: confirm source-side budget basis and endpoint power modes; no network connection or configuration write.",
+      "validation": "Replay ten approved installer bills of materials, reconcile every constraint with model sheets and bench-check one representative port assignment. Measure quote correction and preparation time.",
+      "source_ids": [
+        "HA-S05"
+      ],
+      "scores": {
+        "decision_value": 5,
+        "fidelity": 5,
+        "data": 4,
+        "visual": 4,
+        "scope": 4,
+        "commercial": 3,
+        "trust": 4
+      },
+      "gate": "pass",
+      "gate_reason": "Concrete recurring installer purchase decision with inspectable constraints; use source-side power data correctly.",
+      "confidence": "high"
+    },
+    {
+      "id": "HA-05",
+      "title": "Home camera recording-retention purchase planner",
+      "goal": "Choose NVR storage and recording settings that support a stated footage-retention scenario.",
+      "buyer": "Homeowner working with a camera installer; trigger: buying drives/NVR capacity or adding cameras while requesting a specific history length.",
+      "payer": "Installer estimation/design budget for recurring project use; homeowner pays drives or service. Direct B2B tool, with consumer use secondary.",
+      "inputs": [
+        "Camera count and measured or documented bitrate by stream/settings",
+        "Continuous recording schedule or explicit user-entered event-duty scenario",
+        "Usable recording capacity after actual recorder allocation, target high/low-quality days and quoted drive/NVR prices"
+      ],
+      "engine": "Bytes = sum(bitrate_bits_per_second × recorded_seconds / 8); integrate each stream over the selected schedule and retention tiers. Compare cumulative bytes with usable capacity, rounding purchases to supported drive configurations. No inferred scene bitrate or motion frequency.",
+      "visual": "Timeline bands show how far full-quality and optional lower-quality history reach; change camera count or capacity and watch old days fall outside the retained window.",
+      "decision_changed": "Whether buying more storage or accepting shorter/lower-quality history meets the household's explicit requirement.",
+      "agent_role": "Turn 'keep a month of driveway video' and an installer quote into days, stream assumptions and usable capacity, exposing the ambiguity between continuous and event-only recording.",
+      "uncertainty": "Variable bitrate, scene complexity, metadata and real motion duty affect consumption. Use observed rates or clearly bounded scenarios; no guarantee of incident capture, evidentiary adequacy or legal compliance.",
+      "data_access": "User's recorder statistics and quotes can stay local; no actual footage is required. Protect documents retention controls but no broadly reusable sizing API or compression performance dataset was verified.",
+      "competition": "UniFi Protect Storage Manager already visualizes storage and retention. Proposed opportunity is pre-purchase hardware/settings comparison using the client's requirements.",
+      "mvp": "One recorder family, two to four continuous streams and two storage offers. Setup: supply observed bitrate or confirmed bounds and usable capacity; event-only forecasting excluded.",
+      "validation": "Reconcile arithmetic with seven days of recorder byte growth and retention history at fixed settings; review an actual upgrade quote for changed drive choice.",
+      "source_ids": [
+        "HA-S06"
+      ],
+      "scores": {
+        "decision_value": 4,
+        "fidelity": 5,
+        "data": 4,
+        "visual": 4,
+        "scope": 4,
+        "commercial": 3,
+        "trust": 4
+      },
+      "gate": "conditional",
+      "gate_reason": "Storage arithmetic is strong but bitrate and usable-capacity evidence are mandatory for a credible duration claim.",
+      "confidence": "medium"
+    },
+    {
+      "id": "HA-06",
+      "title": "Multi-location smart-lighting retrofit purchase plan",
+      "goal": "Choose a complete room-by-room switch, remote and accessory bill of materials from an installer's verified site survey.",
+      "buyer": "Residential electrician or lighting installer; trigger: retrofit quote must cover existing control points while adding smart functions.",
+      "payer": "Contractor owner from estimating/software budget; homeowner project budget pays material/labor. Direct operational B2B.",
+      "inputs": [
+        "Installer-confirmed circuit/load classification, neutral availability and existing control-point count",
+        "Desired dimming, local wall control and app/schedule functions",
+        "Exact approved switch/accessory/hub product rules, included kit contents and supplier prices"
+      ],
+      "engine": "Rule-based constraint graph and integer bill-of-material expansion: each load/control point maps to a supported main device or compatible accessory, kit contents are de-duplicated, required hub is added only for requested functions. Electrical eligibility remains installer-confirmed input.",
+      "visual": "Room-control graph shows primary load controls versus additional remote/accessory locations; switching a kit reveals missing wallplates, hub or duplicate components.",
+      "decision_changed": "Whether a quoted retrofit package covers all desired control points without ordering a standalone accessory incorrectly or choosing an ineligible main device.",
+      "agent_role": "Normalize survey shorthand, kit descriptions and customer requests into explicit load/control-point quantities and source-backed accessory dependencies.",
+      "uncertainty": "Do not infer circuit type, safe installation, wire purpose or dimmer/load suitability from color or a photo. Product-specific electrical approvals come from the installer and manufacturer; no wiring instructions.",
+      "data_access": "Customer/contractor-owned survey and quotes are realistic inputs. Serena's official configurator exposes a neutral requirement and non-standalone accessory dependency; detailed Lutron support pages failed retrieval, so full eligibility tables must be supplied in a pilot.",
+      "competition": "Lutron sells coordinated devices and addresses professional room projects; its configurator already offers kits. Added value is survey-to-complete-quote interpretation, not replacing a qualified electrical selection.",
+      "mvp": "One room with two control points, one manufacturer family and two approved kits. Setup: electrician enters the site facts and approved load/device match.",
+      "validation": "Compare ten installer-approved room bills of materials with generated quantities and dependencies; measure missed components and review time, with no live electrical work.",
+      "source_ids": [
+        "HA-S08",
+        "HA-S09"
+      ],
+      "scores": {
+        "decision_value": 4,
+        "fidelity": 4,
+        "data": 3,
+        "visual": 4,
+        "scope": 3,
+        "commercial": 3,
+        "trust": 3
+      },
+      "gate": "conditional",
+      "gate_reason": "Useful contractor workflow only when professional site/eligibility facts are supplied; retrieved catalog detail is incomplete.",
+      "confidence": "medium"
+    },
+    {
+      "id": "HA-07",
+      "title": "Thermostat and power-accessory quote eligibility",
+      "goal": "Understand which offered thermostat package is compatible with an installer-confirmed HVAC system and which extra service/component is required.",
+      "buyer": "HVAC service estimator or homeowner reviewing thermostat replacement quotes; trigger: choosing a thermostat model and possible power accessory.",
+      "payer": "HVAC contractor owner from quoting budget; homeowner pays thermostat and service. Direct operational B2B hypothesis.",
+      "inputs": [
+        "Qualified installer-confirmed system type, stages and terminal labels",
+        "Exact regional thermostat model and official compatibility-checker result",
+        "Quoted C-wire/Power Connector/service alternatives and user-required control features"
+      ],
+      "engine": "Versioned decision table based on official checker output and verified model constraints, plus accessory dependency graph and explicit quote totals. Return eligible/ineligible/needs professional confirmation; no electrical diagnosis or energy-savings model.",
+      "visual": "A requirements-to-package diagram highlights why one quote includes a power accessory or professional service and another does not.",
+      "decision_changed": "Whether the cheaper thermostat-only offer is a complete eligible purchase for the known system.",
+      "agent_role": "Translate conflicting quote terminology and product generations into comparable packages; preserve terminal-label evidence and route ambiguous eligibility to confirmation.",
+      "uncertainty": "A screenshot or wire color is not reliable system identification. Proprietary, multi-transformer and unusual systems lie outside MVP. No promised comfort, energy savings or safe installation outcome.",
+      "data_access": "Google provides a public compatibility checker/reference; no integration API or redistribution permission established. Use installer-owned notes and checker results, not a scraped universal HVAC database.",
+      "competition": "Google's existing Compatibility Checker addresses much of the decision directly. A third-party visual layer must prove value in complete quote comparison, especially where service is omitted.",
+      "mvp": "One ordinary system already confirmed by an installer, two Nest-model quotes and their official eligibility outcomes. Setup: customer supplies completed assessment, not raw wiring photos.",
+      "validation": "Review ten anonymized contractor quotes against official checker results and signed-off component needs; measure whether the extra comparison changes a real selection.",
+      "source_ids": [
+        "HA-S07"
+      ],
+      "scores": {
+        "decision_value": 4,
+        "fidelity": 3,
+        "data": 3,
+        "visual": 3,
+        "scope": 3,
+        "commercial": 3,
+        "trust": 3
+      },
+      "gate": "defer",
+      "gate_reason": "Incumbent checker is strong and professional system identification dominates; limited independent simulation value.",
+      "confidence": "medium"
+    },
+    {
+      "id": "HA-08",
+      "title": "Smart-shade measurement and control bundle comparison",
+      "goal": "Choose a motorized shade's documented mount/configuration and a complete control package before a custom order.",
+      "buyer": "Window-treatment installer or homeowner; trigger: comparing custom shade quotes for several windows and desired shared controls.",
+      "payer": "Installer owner from measurement/design software budget; homeowner buys shades. Direct B2B workflow, separate from retailer-funded consumer display.",
+      "inputs": [
+        "Installer-verified window dimensions, depth, obstructions and selected shade family/style",
+        "Inside/outside mount choice and exact style-specific manufacturer sizing rules",
+        "Requested per-room/group controls, compatible remote/hub/power choices and quoted prices"
+      ],
+      "engine": "2D measured-envelope checks with the selected product's explicit dimension transformations, plus a control dependency graph and package counts. Never mix hidden configurator rules from different shade families. Animation uses a user-specified normalized position, not predicted motor speed.",
+      "visual": "Scaled window section shows coverage/headrail clearance and dimension provenance; group controls highlight which shades require an additional compatible hub or remote.",
+      "decision_changed": "Whether an attractive quote actually fits the measured opening and includes the requested group/app control capability.",
+      "agent_role": "Turn measurement notes and style descriptions into confirmed per-window fields, separate nominal order width from fabric coverage, and expose omitted accessories.",
+      "uncertainty": "No automatic measurement from photos, blackout/thermal prediction or radio-coverage claim. Actual free movement and mounting feasibility remain professional checks; custom-order tolerances are product-specific.",
+      "data_access": "Serena's current configurator is verified precedent. Retrieved HTML mixes inactive rules, so MVP requires style-specific approved rule entries and user quotes. Product imagery/configurator copying or pricing API rights not established.",
+      "competition": "Serena already has a detailed buying configurator. Proposed advantage is comparing a customer's multi-window quotes and control requirements together with transparent geometry.",
+      "mvp": "One shade family, two measured windows and one control group; compare two approved mount packages. Setup: installer supplies final measurements and confirms exact style rules.",
+      "validation": "Compare five past custom orders with vendor-confirmed dimensions/accessories and installer measurements; measure whether the comparison exposes a quote discrepancy before ordering.",
+      "source_ids": [
+        "HA-S08",
+        "HA-S10"
+      ],
+      "scores": {
+        "decision_value": 4,
+        "fidelity": 4,
+        "data": 3,
+        "visual": 5,
+        "scope": 3,
+        "commercial": 3,
+        "trust": 4
+      },
+      "gate": "conditional",
+      "gate_reason": "Visual fit and bundle completeness matter, but site measurement and reliable style-specific rules impose setup burden.",
+      "confidence": "medium"
+    },
+    {
+      "id": "HA-09",
+      "title": "Matter network-topology purchase preflight",
+      "goal": "Decide whether a proposed router/AP/border-router arrangement meets documented connectivity prerequisites for a chosen home-automation platform.",
+      "buyer": "Residential network installer or advanced homeowner; trigger: adding Matter/Thread devices while buying networking equipment or using an isolated IoT network.",
+      "payer": "Installer owner from design/troubleshooting budget; homeowner equipment budget. Direct B2B workflow is plausible but unvalidated.",
+      "inputs": [
+        "User-owned diagram of router, AP, controller and border-router nodes with subnet/VLAN placement",
+        "Confirmed IPv6/mDNS reachability capabilities and relevant configuration facts",
+        "Proposed device transport types, exact platform/version and alternative equipment/service quote"
+      ],
+      "engine": "Directed logical reachability and policy constraints for documented commissioning/control paths; evaluate known/blocked/unknown edges. A platform-specific supported-topology rule set identifies unmet prerequisites without computing RF range or recommending firewall changes.",
+      "visual": "Animate a commissioning request across the logical network; mark the specific unknown/blocked dependency and compare a proposed topology against documented supported conditions.",
+      "decision_changed": "Whether more radio hardware is actually the unresolved need, or whether the purchase should wait for network configuration/service verification.",
+      "agent_role": "Translate router marketing terms and installer notes into the distinct concepts of Thread border routing, IP routing, local multicast and commissioning device placement.",
+      "uncertainty": "Passing a logical diagram does not prove packet delivery, firmware behavior, coverage or network security. No universal cross-VLAN support claimed. Unknown policies need a read-only onsite check.",
+      "data_access": "Home Assistant publishes concrete local IPv6/mDNS and topology prerequisites. Customer network diagrams can be entered manually; automatic configuration imports and vendor API rights not established.",
+      "competition": "Home Assistant documentation and network vendor tools already help diagnose these issues. The added pre-purchase explanation is a hypothesis; broad configuration emulation is excluded.",
+      "mvp": "One Home Assistant OS version, one controller and one Thread border router; compare a documented flat LAN with a customer-proposed segmented diagram. Setup: installer confirms network facts.",
+      "validation": "Evaluate five lab topologies with independently observed discovery/reachability results; check whether the tool correctly identifies unknowns and avoids promising support.",
+      "source_ids": [
+        "HA-S01",
+        "HA-S02"
+      ],
+      "scores": {
+        "decision_value": 4,
+        "fidelity": 3,
+        "data": 3,
+        "visual": 5,
+        "scope": 2,
+        "commercial": 3,
+        "trust": 3
+      },
+      "gate": "defer",
+      "gate_reason": "Topology abstraction is helpful but device-specific policy and firmware complexity makes a universal simulator a poor first MVP.",
+      "confidence": "medium"
+    },
+    {
+      "id": "HA-10",
+      "title": "Smart-home gateway UPS purchase and load allocation",
+      "goal": "Choose a UPS/load allocation that covers the complete local control chain for a stated outage-duration scenario.",
+      "buyer": "Homeowner or residential network installer; trigger: purchasing backup power for router, automation hub, border router and essential local cameras.",
+      "payer": "Homeowner equipment budget; installer can pay for repeated design/quote assistance. Direct installer B2B route remains hypothetical.",
+      "inputs": [
+        "Required local functions and actual power/dependency chain",
+        "Measured/verified watts and VA, outlet/adapter footprints, backup versus surge-only receptacles",
+        "Candidate exact UPS configurations, quoted prices, documented or measured runtime points at stated loads and user target duration"
+      ],
+      "engine": "Sum watts and VA separately, enforce output/receptacle constraints and propagate unpowered nodes through the control graph. Runtime is a lookup of supplied documented points or explicit bounded scenarios; no Wh/W estimate, unspecified efficiency or extrapolation from VA rating.",
+      "visual": "Select which adapters go on backup outlets; a dependency diagram shows why keeping only the hub powered can still lose the control path, while a conditional time bar compares sourced runtime points.",
+      "decision_changed": "Whether to purchase a different UPS/outlet configuration, back up another network component or reduce selected loads.",
+      "agent_role": "Convert a 'keep the smart home working' goal and equipment labels into the specific function chain, distinguishing power capacity from runtime and local function from internet service.",
+      "uncertainty": "Battery age, load variation and upstream ISP power affect actual outcomes. No outage-frequency, uninterrupted-operation or remote-access guarantee; runtime remains unknown if a relevant load point is unavailable.",
+      "data_access": "Eaton's official guide establishes watt/load/outlet selection and a vendor selector. Specific product runtime curves/API reuse rights were not obtained. Customer measurements and supplier runtime reports are needed for MVP.",
+      "competition": "Eaton's UPS selector and vendor buying guides already perform sizing. Added value is identifying the whole automation dependency chain and showing the cost of omitted powered components.",
+      "mvp": "One network cabinet, three to five low-power devices and two UPS quotes with supplied runtime evidence. Setup: record load measurements and exact battery-backed receptacles.",
+      "validation": "Reconcile capacity/outlet checks with product sheets and compare one supplied runtime scenario with an owner-authorized bench measurement; test whether component selection changes.",
+      "source_ids": [
+        "HA-S11",
+        "HA-S02"
+      ],
+      "scores": {
+        "decision_value": 4,
+        "fidelity": 4,
+        "data": 3,
+        "visual": 4,
+        "scope": 3,
+        "commercial": 3,
+        "trust": 4
+      },
+      "gate": "conditional",
+      "gate_reason": "Useful small power-dependency scenario only with product/load-specific runtime evidence; no generic backup-duration prediction.",
+      "confidence": "medium"
+    }
+  ]
+}

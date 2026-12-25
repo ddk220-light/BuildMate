@@ -1,0 +1,231 @@
+{
+  "verified_at": "2026-09-08T19:42:46.894985+00:00",
+  "scope": "Structural/provenance smoke checks; no independent factual review, hardware trial, answer-model evaluation or training.",
+  "counts": {
+    "cards": 44,
+    "sources": 59,
+    "categories": 6,
+    "conversations": 25,
+    "messages": 150,
+    "reference_answers": 75,
+    "catalog_acceptances_preserved": 47,
+    "chunks": {
+      "source": 811,
+      "card": 53
+    }
+  },
+  "before_after_words": {
+    "card_prose": [
+      2151,
+      11190
+    ],
+    "conversation_content": [
+      4647,
+      15635
+    ]
+  },
+  "conversation_word_range": [
+    522,
+    729
+  ],
+  "all_references_resolve": true,
+  "all_source_records_have_indexed_passages": true,
+  "original_fingerprints_unchanged": 98,
+  "workspace_version": 184,
+  "training_started": false,
+  "capture_limits": [
+    {
+      "source_id": "v2-c-cm4",
+      "metadata": {
+        "source_url": "https://www.raspberrypi.com/products/compute-module-4/",
+        "requested_url": "https://www.raspberrypi.com/products/compute-module-4/",
+        "captured_at": "2026-09-07T19:21:10.672233+00:00",
+        "license_note": "Retain publisher attribution and source notices. No blanket redistribution or training rights asserted; licensing not independently audited.",
+        "partial": false,
+        "fetch_error": "HTTP Error 403: Forbidden",
+        "http_status": 403,
+        "extraction": "Reused previous local capture; refresh failed. HTML text; scripts/styles removed; navigation may remain; only authored cards enter retrieval",
+        "original_capture_path": "D:\\AI\\BuildMate\\research\\raspberry-pi-rag\\2026-09-07\\source-snapshots\\rpi-cm4.txt",
+        "original_capture_metadata": {
+          "source_id": "rpi-cm4",
+          "requested_url": "https://www.raspberrypi.com/products/compute-module-4/",
+          "resolved_url": "https://www.raspberrypi.com/products/compute-module-4/",
+          "fetched_at": "2026-09-07T19:21:10.672233+00:00",
+          "http_status": 200,
+          "content_type": "text/html",
+          "last_modified": "Fri, 04 Sep 2026 09:11:44 GMT",
+          "response_sha256": "eb86ba639f506e8fcf97fade7bccc07c974c96b133641fb7b3ebfbc6d36f599a",
+          "text_sha256": "7843a98a04116a3f1b0f1eb23b2718b60b058c96515a25909a38ad1d6afd1314",
+          "text_characters": 3764,
+          "extraction": "HTML text; scripts/styles removed; navigation may remain; only authored cards enter retrieval"
+        },
+        "text_characters": 3764,
+        "words": 557,
+        "text_sha256": "7843a98a04116a3f1b0f1eb23b2718b60b058c96515a25909a38ad1d6afd1314",
+        "cache_key": "38e919f9770a4d8b"
+      }
+    },
+    {
+      "source_id": "v2-c-pi4",
+      "metadata": {
+        "source_url": "https://www.raspberrypi.com/products/raspberry-pi-4-model-b/specifications/",
+        "requested_url": "https://www.raspberrypi.com/products/raspberry-pi-4-model-b/specifications/",
+        "captured_at": "2026-09-07T19:21:03.009560+00:00",
+        "license_note": "Retain publisher attribution and source notices. No blanket redistribution or training rights asserted; licensing not independently audited.",
+        "partial": false,
+        "fetch_error": "HTTP Error 403: Forbidden",
+        "http_status": 403,
+        "extraction": "Reused previous local capture; refresh failed. HTML text; scripts/styles removed; navigation may remain; only authored cards enter retrieval",
+        "original_capture_path": "D:\\AI\\BuildMate\\research\\raspberry-pi-rag\\2026-09-07\\source-snapshots\\rpi-pi4.txt",
+        "original_capture_metadata": {
+          "source_id": "rpi-pi4",
+          "requested_url": "https://www.raspberrypi.com/products/raspberry-pi-4-model-b/specifications/",
+          "resolved_url": "https://www.raspberrypi.com/products/raspberry-pi-4-model-b/specifications/",
+          "fetched_at": "2026-09-07T19:21:03.009560+00:00",
+          "http_status": 200,
+          "content_type": "text/html",
+          "last_modified": "Fri, 04 Sep 2026 09:11:44 GMT",
+          "response_sha256": "846bd52eb6ace28cbd81ffb19c52005c1b240bb30f042c0c5c83d42e03ad3623",
+          "text_sha256": "e5ec9ba15814947842bdecdeae25644f33df8122fe2b89cddcb00e4136145afd",
+          "text_characters": 4389,
+          "extraction": "HTML text; scripts/styles removed; navigation may remain; only authored cards enter retrieval"
+        },
+        "text_characters": 4389,
+        "words": 686,
+        "text_sha256": "e5ec9ba15814947842bdecdeae25644f33df8122fe2b89cddcb00e4136145afd",
+        "cache_key": "e17d168b5b8483d2"
+      }
+    },
+    {
+      "source_id": "v2-c-zero2",
+      "metadata": {
+        "source_url": "https://www.raspberrypi.com/products/raspberry-pi-zero-2-w/",
+        "requested_url": "https://www.raspberrypi.com/products/raspberry-pi-zero-2-w/",
+        "captured_at": "2026-09-07T19:21:09.074551+00:00",
+        "license_note": "Retain publisher attribution and source notices. No blanket redistribution or training rights asserted; licensing not independently audited.",
+        "partial": false,
+        "fetch_error": "HTTP Error 403: Forbidden",
+        "http_status": 403,
+        "extraction": "Reused previous local capture; refresh failed. HTML text; scripts/styles removed; navigation may remain; only authored cards enter retrieval",
+        "original_capture_path": "D:\\AI\\BuildMate\\research\\raspberry-pi-rag\\2026-09-07\\source-snapshots\\rpi-zero2.txt",
+        "original_capture_metadata": {
+          "source_id": "rpi-zero2",
+          "requested_url": "https://www.raspberrypi.com/products/raspberry-pi-zero-2-w/",
+          "resolved_url": "https://www.raspberrypi.com/products/raspberry-pi-zero-2-w/",
+          "fetched_at": "2026-09-07T19:21:09.074551+00:00",
+          "http_status": 200,
+          "content_type": "text/html",
+          "last_modified": "Fri, 04 Sep 2026 09:11:43 GMT",
+          "response_sha256": "52a472d7b5228d12772b17b39ceb749a90ade39b36dce216981cd86b3627d1ae",
+          "text_sha256": "bda7b0eeab44391c3f29ff5d5fd2cd081185064cbac4be5982406b36ed4c499b",
+          "text_characters": 4688,
+          "extraction": "HTML text; scripts/styles removed; navigation may remain; only authored cards enter retrieval"
+        },
+        "text_characters": 4688,
+        "words": 746,
+        "text_sha256": "bda7b0eeab44391c3f29ff5d5fd2cd081185064cbac4be5982406b36ed4c499b",
+        "cache_key": "e12911dd4347d8d7"
+      }
+    },
+    {
+      "source_id": "v2-c-pi1bplus",
+      "metadata": {
+        "source_url": "https://www.raspberrypi.com/products/raspberry-pi-1-model-b-plus/",
+        "requested_url": "https://www.raspberrypi.com/products/raspberry-pi-1-model-b-plus/",
+        "captured_at": "2026-09-07T19:21:05.081385+00:00",
+        "license_note": "Retain publisher attribution and source notices. No blanket redistribution or training rights asserted; licensing not independently audited.",
+        "partial": false,
+        "fetch_error": "HTTP Error 403: Forbidden",
+        "http_status": 403,
+        "extraction": "Reused previous local capture; refresh failed. HTML text; scripts/styles removed; navigation may remain; only authored cards enter retrieval",
+        "original_capture_path": "D:\\AI\\BuildMate\\research\\raspberry-pi-rag\\2026-09-07\\source-snapshots\\rpi-pi1bplus.txt",
+        "original_capture_metadata": {
+          "source_id": "rpi-pi1bplus",
+          "requested_url": "https://www.raspberrypi.com/products/raspberry-pi-1-model-b-plus/",
+          "resolved_url": "https://www.raspberrypi.com/products/raspberry-pi-1-model-b-plus/",
+          "fetched_at": "2026-09-07T19:21:05.081385+00:00",
+          "http_status": 200,
+          "content_type": "text/html",
+          "last_modified": "Fri, 04 Sep 2026 09:11:44 GMT",
+          "response_sha256": "d9b4ab7e42d1ef0f870465be42ef73e9a29f061288ab18368b5b67db94645b40",
+          "text_sha256": "7a8c87e9ce4c5b1ec835dacbb31767f935577335752d3edb398637e0678d25f6",
+          "text_characters": 3293,
+          "extraction": "HTML text; scripts/styles removed; navigation may remain; only authored cards enter retrieval"
+        },
+        "text_characters": 3293,
+        "words": 512,
+        "text_sha256": "7a8c87e9ce4c5b1ec835dacbb31767f935577335752d3edb398637e0678d25f6",
+        "cache_key": "f2b929eccc9075e8"
+      }
+    },
+    {
+      "source_id": "v2-b-weather",
+      "metadata": {
+        "source_url": "https://github.com/outofcoffee/pico-weather",
+        "requested_url": "https://raw.githubusercontent.com/outofcoffee/pico-weather/refs/heads/main/README.md",
+        "captured_at": "2026-09-08T19:27:51.757734+00:00",
+        "license_note": "Primary reference checked for factual grounding. No redistribution or training licence is asserted; review source terms and any bundled code/assets separately.",
+        "partial": true,
+        "http_status": 200,
+        "resolved_url": "https://raw.githubusercontent.com/outofcoffee/pico-weather/refs/heads/main/README.md",
+        "content_type": "text/plain; charset=utf-8",
+        "response_sha256": "bc313bb7e772234ec477dc801fcd3a19c7b4cb739366b9b9737bba91f167ebab",
+        "extraction": "HTML main text with heading paths; navigation/scripts/footer excluded. Text capture, not a rendered archive.",
+        "text_characters": 4947,
+        "words": 293,
+        "text_sha256": "d73258b8d001dd0ada8ada5fc5b511bc045a7fb5ae426f52447d1acb815bb8e8",
+        "cache_key": "7e376f8774f6308e"
+      }
+    },
+    {
+      "source_id": "v2-b-weather-config",
+      "metadata": {
+        "source_url": "https://github.com/outofcoffee/pico-weather/blob/main/config.txt.example",
+        "requested_url": "https://raw.githubusercontent.com/outofcoffee/pico-weather/refs/heads/main/config.txt.example",
+        "captured_at": "2026-09-08T19:27:52.091948+00:00",
+        "license_note": "Primary reference for factual grounding; redistribution and training permission not asserted.",
+        "partial": true,
+        "http_status": 200,
+        "resolved_url": "https://raw.githubusercontent.com/outofcoffee/pico-weather/refs/heads/main/config.txt.example",
+        "content_type": "text/plain; charset=utf-8",
+        "response_sha256": "36eea329855c348c3c830c4e82b95b91d331cff0e1c2527bf55da814427690a0",
+        "extraction": "Text/Markdown source file; includes only this document, not linked includes.",
+        "text_characters": 974,
+        "words": 84,
+        "text_sha256": "bfda69a405e7cc51040ed71df2a07446c77adeab7d5766aab95b1b111cd83f59",
+        "cache_key": "e242beb6d43ef8cd"
+      }
+    },
+    {
+      "source_id": "v2-a-rpi-cooler",
+      "metadata": {
+        "source_url": "https://www.raspberrypi.com/products/active-cooler/",
+        "requested_url": "https://www.raspberrypi.com/products/active-cooler/",
+        "captured_at": "2026-09-07T19:21:21.631260+00:00",
+        "license_note": "Primary documentation consulted and paraphrased. Original notices apply; a blanket redistribution or training license has not been verified.",
+        "partial": false,
+        "fetch_error": "HTTP Error 403: Forbidden",
+        "http_status": 403,
+        "extraction": "Reused previous local capture; refresh failed. HTML text; scripts/styles removed; navigation may remain; only authored cards enter retrieval",
+        "original_capture_path": "D:\\AI\\BuildMate\\research\\raspberry-pi-rag\\2026-09-07\\source-snapshots\\rpi-cooler.txt",
+        "original_capture_metadata": {
+          "source_id": "rpi-cooler",
+          "requested_url": "https://www.raspberrypi.com/products/active-cooler/",
+          "resolved_url": "https://www.raspberrypi.com/products/active-cooler/",
+          "fetched_at": "2026-09-07T19:21:21.631260+00:00",
+          "http_status": 200,
+          "content_type": "text/html",
+          "last_modified": "Fri, 04 Sep 2026 09:11:44 GMT",
+          "response_sha256": "872d471ffa416d0bc644934deb219f41919719cdc7ddd7d90a182ef47dcfb114",
+          "text_sha256": "e09fca2042fcf957c3818152550beb7e0d2b029c2759d843fdd111482584087c",
+          "text_characters": 2796,
+          "extraction": "HTML text; scripts/styles removed; navigation may remain; only authored cards enter retrieval"
+        },
+        "text_characters": 2796,
+        "words": 417,
+        "text_sha256": "e09fca2042fcf957c3818152550beb7e0d2b029c2759d843fdd111482584087c",
+        "cache_key": "471efee620a391a8"
+      }
+    }
+  ]
+}

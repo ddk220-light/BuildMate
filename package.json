@@ -12,7 +12,11 @@
         "build": "npm run build:client && npm run build:server",
         "start": "node dist/server/index.js",
         "lint": "eslint .",
-        "preview": "vite preview"
+        "preview": "vite preview",
+        "review:build": "powershell -NoProfile -ExecutionPolicy Bypass -File review-studio/run.ps1 -Mode build",
+        "review:start": "powershell -NoProfile -ExecutionPolicy Bypass -File review-studio/run.ps1 -Mode start",
+        "review:stop": "powershell -NoProfile -ExecutionPolicy Bypass -File review-studio/run.ps1 -Mode stop",
+        "review:test": "powershell -NoProfile -ExecutionPolicy Bypass -File review-studio/run.ps1 -Mode test"
     },
     "dependencies": {
         "@hono/node-server": "^1.13.7",

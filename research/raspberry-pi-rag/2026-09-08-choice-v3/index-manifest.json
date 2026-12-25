@@ -1,0 +1,21 @@
+{
+  "cards": 45,
+  "sources": 59,
+  "chunks": {
+    "source": 811,
+    "card": 56
+  },
+  "capture_words": 189408,
+  "indexed_source_words": 81203,
+  "collection": "pi_pico_choice_evidence_v3",
+  "built_at": "2026-09-08T21:19:00.338348+00:00",
+  "model": "nomic-embed-text:latest",
+  "model_digest": "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f",
+  "dimensions": 768,
+  "chunks_sha256": "0db318a5ddb6c42aa30706ec14427602490f56a2c75369e7bca739c53231c20f",
+  "corpus_sha256": "8b19914eb5c886a6a017cf47476b8d565c0a649144491e345a28589473bbb226",
+  "sources_sha256": "7b8fbe7031dcbf81d2cc514e7ce905302cbf2e5d56f5466ccf63073791e3c101",
+  "chroma_version": "1.5.9",
+  "seconds": 4.96,
+  "training_started": false
+}

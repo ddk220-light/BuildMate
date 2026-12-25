@@ -1,0 +1,37 @@
+[
+  {
+    "heading": "WiFi settings",
+    "anchor": "",
+    "text": "# WiFi settings\nssid=yourssid\npassword=yourpassword"
+  },
+  {
+    "heading": "Your location in lat/lon",
+    "anchor": "",
+    "text": "# Your location in lat/lon\nlat=50.819767\nlon=3.257726"
+  },
+  {
+    "heading": "API key for openweathermap",
+    "anchor": "",
+    "text": "# API key for openweathermap\nopenweathermap_key=yourapikey"
+  },
+  {
+    "heading": "Refresh frequency and API cache",
+    "anchor": "",
+    "text": "# Refresh frequency and API cache\nrefresh_mins=60\ncache_mins=10"
+  },
+  {
+    "heading": "Display size can be 'small' or 'large'",
+    "anchor": "",
+    "text": "# Display size can be 'small' or 'large'\ndisplay_size=small\n# display_size=large"
+  },
+  {
+    "heading": "Optional: Text renderer - 'basic' (8x8 built-in font, faster) or 'rich' (bitmap fonts, better quality)",
+    "anchor": "",
+    "text": "# Optional: Text renderer - 'basic' (8x8 built-in font, faster) or 'rich' (bitmap fonts, better quality)\n# If not specified, defaults to 'basic'\n# text_renderer=basic\n# text_renderer=rich"
+  },
+  {
+    "heading": "Optional: Display padding in pixels (top,right,bottom,left)",
+    "anchor": "",
+    "text": "# Optional: Display padding in pixels (top,right,bottom,left)\n# If not specified, defaults to (0,2,0,0) i.e. small right margin\n# padding=10,10,10,10"
+  }
+]

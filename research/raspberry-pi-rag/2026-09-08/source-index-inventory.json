@@ -1,0 +1,533 @@
+[
+  {
+    "source_id": "v2-c-keyboard",
+    "url": "https://www.raspberrypi.com/documentation/computers/keyboard-computers.html",
+    "capture_words": 6061,
+    "indexed_words": 1787,
+    "chunks": 12,
+    "heading_filter": "Features|Keyboard computer kits|Getting started",
+    "partial_capture": false
+  },
+  {
+    "source_id": "v2-c-cm-hardware",
+    "url": "https://www.raspberrypi.com/documentation/computers/compute-module.html",
+    "capture_words": 8514,
+    "indexed_words": 1945,
+    "chunks": 17,
+    "heading_filter": "Memory, storage|Compute Modules / Models$|Compute Modules / Compute Module 4$|IO Boards / (IO Boards and compatibility|Compute Module 4 IO Board)|Flash an image|Specifications / Compute Module 4",
+    "partial_capture": false
+  },
+  {
+    "source_id": "v2-c-camera-hardware",
+    "url": "https://www.raspberrypi.com/documentation/accessories/camera.html",
+    "capture_words": 5296,
+    "indexed_words": 2530,
+    "chunks": 14,
+    "heading_filter": "About the Camera Modules|Install a Raspberry Pi camera|Camera Module [23]|Hardware specifications|Camera connector pinout",
+    "partial_capture": false
+  },
+  {
+    "source_id": "v2-c-camera-software",
+    "url": "https://www.raspberrypi.com/documentation/computers/camera_software.html",
+    "capture_words": 21462,
+    "indexed_words": 3825,
+    "chunks": 30,
+    "heading_filter": "^Camera software$|rpicam-apps(?: / (?:libcamera$|rpicam-hello|rpicam-jpeg|rpicam-still|rpicam-vid|Install libcamera)|$)|Use libcamera from Python",
+    "partial_capture": false
+  },
+  {
+    "source_id": "v2-c-libreelec-hardware",
+    "url": "https://wiki.libreelec.tv/hardware/raspberry-pi",
+    "capture_words": 708,
+    "indexed_words": 708,
+    "chunks": 4,
+    "heading_filter": null,
+    "partial_capture": false
+  },
+  {
+    "source_id": "v2-c-libreelec-downloads",
+    "url": "https://libreelec.tv/downloads/raspberry/",
+    "capture_words": 118,
+    "indexed_words": 118,
+    "chunks": 16,
+    "heading_filter": null,
+    "partial_capture": false
+  },
+  {
+    "source_id": "v2-c-os",
+    "url": "https://www.raspberrypi.com/documentation/computers/os.html",
+    "capture_words": 5152,
+    "indexed_words": 5152,
+    "chunks": 61,
+    "heading_filter": null,
+    "partial_capture": false
+  },
+  {
+    "source_id": "v2-c-getting-started",
+    "url": "https://www.raspberrypi.com/documentation/computers/getting-started.html",
+    "capture_words": 7986,
+    "indexed_words": 7986,
+    "chunks": 70,
+    "heading_filter": null,
+    "partial_capture": false
+  },
+  {
+    "source_id": "v2-c-hardware",
+    "url": "https://www.raspberrypi.com/documentation/computers/raspberry-pi.html",
+    "capture_words": 28501,
+    "indexed_words": 7441,
+    "chunks": 62,
+    "heading_filter": "Introduction|Power supply|Frequency management and thermal control|GPIO",
+    "partial_capture": false
+  },
+  {
+    "source_id": "v2-c-picamera2",
+    "url": "https://github.com/raspberrypi/picamera2",
+    "capture_words": 826,
+    "indexed_words": 756,
+    "chunks": 9,
+    "heading_filter": null,
+    "partial_capture": false
+  },
+  {
+    "source_id": "v2-c-pi5",
+    "url": "https://www.raspberrypi.com/products/raspberry-pi-5/",
+    "capture_words": 684,
+    "indexed_words": 669,
+    "chunks": 18,
+    "heading_filter": null,
+    "partial_capture": false
+  },
+  {
+    "source_id": "v2-c-cm4",
+    "url": "https://www.raspberrypi.com/products/compute-module-4/",
+    "capture_words": 557,
+    "indexed_words": 511,
+    "chunks": 2,
+    "heading_filter": null,
+    "partial_capture": false
+  },
+  {
+    "source_id": "v2-c-pi4",
+    "url": "https://www.raspberrypi.com/products/raspberry-pi-4-model-b/specifications/",
+    "capture_words": 686,
+    "indexed_words": 686,
+    "chunks": 3,
+    "heading_filter": null,
+    "partial_capture": false
+  },
+  {
+    "source_id": "v2-c-zero2",
+    "url": "https://www.raspberrypi.com/products/raspberry-pi-zero-2-w/",
+    "capture_words": 746,
+    "indexed_words": 741,
+    "chunks": 3,
+    "heading_filter": null,
+    "partial_capture": false
+  },
+  {
+    "source_id": "v2-c-zero",
+    "url": "https://www.raspberrypi.com/products/raspberry-pi-zero/",
+    "capture_words": 393,
+    "indexed_words": 391,
+    "chunks": 11,
+    "heading_filter": null,
+    "partial_capture": false
+  },
+  {
+    "source_id": "v2-c-zerow",
+    "url": "https://www.raspberrypi.com/products/raspberry-pi-zero-w/",
+    "capture_words": 271,
+    "indexed_words": 269,
+    "chunks": 7,
+    "heading_filter": null,
+    "partial_capture": false
+  },
+  {
+    "source_id": "v2-c-pi3bplus",
+    "url": "https://www.raspberrypi.com/products/raspberry-pi-3-model-b-plus/",
+    "capture_words": 528,
+    "indexed_words": 526,
+    "chunks": 13,
+    "heading_filter": null,
+    "partial_capture": false
+  },
+  {
+    "source_id": "v2-c-pi3b",
+    "url": "https://www.raspberrypi.com/products/raspberry-pi-3-model-b/",
+    "capture_words": 280,
+    "indexed_words": 278,
+    "chunks": 8,
+    "heading_filter": null,
+    "partial_capture": false
+  },
+  {
+    "source_id": "v2-c-pi3aplus",
+    "url": "https://www.raspberrypi.com/products/raspberry-pi-3-model-a-plus/",
+    "capture_words": 450,
+    "indexed_words": 448,
+    "chunks": 12,
+    "heading_filter": null,
+    "partial_capture": false
+  },
+  {
+    "source_id": "v2-c-pi1bplus",
+    "url": "https://www.raspberrypi.com/products/raspberry-pi-1-model-b-plus/",
+    "capture_words": 512,
+    "indexed_words": 510,
+    "chunks": 2,
+    "heading_filter": null,
+    "partial_capture": false
+  },
+  {
+    "source_id": "v2-c-arm-architecture",
+    "url": "https://www.raspberrypi.com/news/raspberry-pi-os-64-bit/",
+    "capture_words": 6877,
+    "indexed_words": 455,
+    "chunks": 2,
+    "heading_filter": null,
+    "partial_capture": false
+  },
+  {
+    "source_id": "v2-c-pi3aplus-brief",
+    "url": "https://datasheets.raspberrypi.com/rpi3/raspberry-pi-3-a-plus-product-brief.pdf",
+    "capture_words": 585,
+    "indexed_words": 585,
+    "chunks": 6,
+    "heading_filter": null,
+    "partial_capture": false
+  },
+  {
+    "source_id": "v2-b-pico-series",
+    "url": "https://www.raspberrypi.com/documentation/microcontrollers/pico-series.html",
+    "capture_words": 4282,
+    "indexed_words": 4282,
+    "chunks": 30,
+    "heading_filter": null,
+    "partial_capture": false
+  },
+  {
+    "source_id": "v2-b-micropython",
+    "url": "https://www.raspberrypi.com/documentation/microcontrollers/micropython.html",
+    "capture_words": 434,
+    "indexed_words": 434,
+    "chunks": 4,
+    "heading_filter": null,
+    "partial_capture": false
+  },
+  {
+    "source_id": "v2-b-rp2-quickref",
+    "url": "https://docs.micropython.org/en/latest/rp2/quickref.html",
+    "capture_words": 2247,
+    "indexed_words": 2247,
+    "chunks": 21,
+    "heading_filter": null,
+    "partial_capture": false
+  },
+  {
+    "source_id": "v2-b-framebuf",
+    "url": "https://www.micropython.org/resources/docs/en/latest/library/framebuf.html",
+    "capture_words": 1208,
+    "indexed_words": 1208,
+    "chunks": 8,
+    "heading_filter": null,
+    "partial_capture": false
+  },
+  {
+    "source_id": "v2-b-c-sdk",
+    "url": "https://www.raspberrypi.com/documentation/microcontrollers/c_sdk.html",
+    "capture_words": 1026,
+    "indexed_words": 1026,
+    "chunks": 6,
+    "heading_filter": null,
+    "partial_capture": false
+  },
+  {
+    "source_id": "v2-b-examples",
+    "url": "https://github.com/raspberrypi/pico-examples/blob/master/README.md",
+    "capture_words": 4029,
+    "indexed_words": 3968,
+    "chunks": 46,
+    "heading_filter": null,
+    "partial_capture": false
+  },
+  {
+    "source_id": "v2-b-projects",
+    "url": "https://www.raspberrypi.com/news/raspberry-pi-pico-projects/",
+    "capture_words": 2085,
+    "indexed_words": 1955,
+    "chunks": 10,
+    "heading_filter": null,
+    "partial_capture": false
+  },
+  {
+    "source_id": "v2-b-weather",
+    "url": "https://github.com/outofcoffee/pico-weather",
+    "capture_words": 293,
+    "indexed_words": 293,
+    "chunks": 18,
+    "heading_filter": null,
+    "partial_capture": true
+  },
+  {
+    "source_id": "v2-b-soil",
+    "url": "https://learn.adafruit.com/adafruit-stemma-soil-sensor-i2c-capacitive-moisture-sensor?view=all",
+    "capture_words": 882,
+    "indexed_words": 650,
+    "chunks": 6,
+    "heading_filter": null,
+    "partial_capture": false
+  },
+  {
+    "source_id": "v2-b-mosfet",
+    "url": "https://learn.adafruit.com/adafruit-mosfet-driver?view=all",
+    "capture_words": 773,
+    "indexed_words": 614,
+    "chunks": 8,
+    "heading_filter": null,
+    "partial_capture": false
+  },
+  {
+    "source_id": "v2-b-sprinkler",
+    "url": "https://esphome.io/components/sprinkler/",
+    "capture_words": 6640,
+    "indexed_words": 3334,
+    "chunks": 18,
+    "heading_filter": "^Sprinkler Controller$|Configuration variables|An Important Note|shutdown Action|start_single_valve Action|set_valve_run_duration Action|Pump and Distribution|Single Controller, Single Valve",
+    "partial_capture": false
+  },
+  {
+    "source_id": "v2-b-neopixel-power",
+    "url": "https://learn.adafruit.com/adafruit-neopixel-uberguide/powering-neopixels",
+    "capture_words": 2140,
+    "indexed_words": 1877,
+    "chunks": 11,
+    "heading_filter": null,
+    "partial_capture": false
+  },
+  {
+    "source_id": "v2-b-pir",
+    "url": "https://learn.adafruit.com/pir-passive-infrared-proximity-motion-sensor/overview",
+    "capture_words": 763,
+    "indexed_words": 689,
+    "chunks": 6,
+    "heading_filter": null,
+    "partial_capture": false
+  },
+  {
+    "source_id": "v2-b-picosmars",
+    "url": "https://www.smarsfan.com/bots/pico/picosmars",
+    "capture_words": 121,
+    "indexed_words": 119,
+    "chunks": 8,
+    "heading_filter": null,
+    "partial_capture": false
+  },
+  {
+    "source_id": "v2-b-pico2-firmware",
+    "url": "https://micropython.org/download/RPI_PICO2/",
+    "capture_words": 225,
+    "indexed_words": 225,
+    "chunks": 6,
+    "heading_filter": null,
+    "partial_capture": false
+  },
+  {
+    "source_id": "v2-b-weather-config",
+    "url": "https://github.com/outofcoffee/pico-weather/blob/main/config.txt.example",
+    "capture_words": 84,
+    "indexed_words": 84,
+    "chunks": 7,
+    "heading_filter": null,
+    "partial_capture": true
+  },
+  {
+    "source_id": "v2-b-weather-code",
+    "url": "https://github.com/outofcoffee/pico-weather/blob/main/weather.py",
+    "capture_words": 840,
+    "indexed_words": 33,
+    "chunks": 4,
+    "heading_filter": null,
+    "partial_capture": false
+  },
+  {
+    "source_id": "v2-b-circuitpython-pico2",
+    "url": "https://circuitpython.org/board/raspberry_pi_pico2/",
+    "capture_words": 746,
+    "indexed_words": 746,
+    "chunks": 6,
+    "heading_filter": null,
+    "partial_capture": false
+  },
+  {
+    "source_id": "v2-b-circuitpython-install",
+    "url": "https://learn.adafruit.com/welcome-to-circuitpython/installing-circuitpython",
+    "capture_words": 1157,
+    "indexed_words": 1151,
+    "chunks": 11,
+    "heading_filter": null,
+    "partial_capture": false
+  },
+  {
+    "source_id": "v2-b-soil-pinouts",
+    "url": "https://learn.adafruit.com/adafruit-stemma-soil-sensor-i2c-capacitive-moisture-sensor/pinouts",
+    "capture_words": 916,
+    "indexed_words": 740,
+    "chunks": 7,
+    "heading_filter": null,
+    "partial_capture": false
+  },
+  {
+    "source_id": "v2-b-soil-python",
+    "url": "https://learn.adafruit.com/adafruit-stemma-soil-sensor-i2c-capacitive-moisture-sensor/python-circuitpython-test",
+    "capture_words": 947,
+    "indexed_words": 879,
+    "chunks": 11,
+    "heading_filter": null,
+    "partial_capture": false
+  },
+  {
+    "source_id": "v2-b-soil-faq",
+    "url": "https://learn.adafruit.com/adafruit-stemma-soil-sensor-i2c-capacitive-moisture-sensor/faq",
+    "capture_words": 509,
+    "indexed_words": 444,
+    "chunks": 7,
+    "heading_filter": null,
+    "partial_capture": false
+  },
+  {
+    "source_id": "v2-b-mosfet-pinouts",
+    "url": "https://learn.adafruit.com/adafruit-mosfet-driver/pinouts",
+    "capture_words": 751,
+    "indexed_words": 717,
+    "chunks": 14,
+    "heading_filter": null,
+    "partial_capture": false
+  },
+  {
+    "source_id": "v2-b-mosfet-python",
+    "url": "https://learn.adafruit.com/adafruit-mosfet-driver/circuitpython-python",
+    "capture_words": 1022,
+    "indexed_words": 958,
+    "chunks": 13,
+    "heading_filter": null,
+    "partial_capture": false
+  },
+  {
+    "source_id": "v2-a-ha-pi",
+    "url": "https://www.home-assistant.io/installation/raspberrypi/",
+    "capture_words": 893,
+    "indexed_words": 893,
+    "chunks": 8,
+    "heading_filter": null,
+    "partial_capture": false
+  },
+  {
+    "source_id": "v2-a-ha-install",
+    "url": "https://www.home-assistant.io/installation/",
+    "capture_words": 836,
+    "indexed_words": 836,
+    "chunks": 15,
+    "heading_filter": null,
+    "partial_capture": false
+  },
+  {
+    "source_id": "v2-a-ha-zha",
+    "url": "https://www.home-assistant.io/integrations/zha/",
+    "capture_words": 9032,
+    "indexed_words": 2339,
+    "chunks": 14,
+    "heading_filter": "Compatible hardware|Configuration requirements|Adding devices|interference|network range|^Introduction$",
+    "partial_capture": false
+  },
+  {
+    "source_id": "v2-a-ha-recorder",
+    "url": "https://www.home-assistant.io/integrations/recorder/",
+    "capture_words": 2609,
+    "indexed_words": 2609,
+    "chunks": 17,
+    "heading_filter": null,
+    "partial_capture": false
+  },
+  {
+    "source_id": "v2-a-pihole-prerequisites",
+    "url": "https://docs.pi-hole.net/main/prerequisites/",
+    "capture_words": 794,
+    "indexed_words": 794,
+    "chunks": 10,
+    "heading_filter": null,
+    "partial_capture": false
+  },
+  {
+    "source_id": "v2-a-pihole-install",
+    "url": "https://docs.pi-hole.net/main/basic-install/",
+    "capture_words": 98,
+    "indexed_words": 98,
+    "chunks": 4,
+    "heading_filter": null,
+    "partial_capture": false
+  },
+  {
+    "source_id": "v2-a-pihole-post",
+    "url": "https://docs.pi-hole.net/main/post-install/",
+    "capture_words": 279,
+    "indexed_words": 279,
+    "chunks": 3,
+    "heading_filter": null,
+    "partial_capture": false
+  },
+  {
+    "source_id": "v2-a-rpi-nas",
+    "url": "https://www.raspberrypi.com/tutorials/nas-box-raspberry-pi-tutorial/",
+    "capture_words": 1525,
+    "indexed_words": 1525,
+    "chunks": 22,
+    "heading_filter": null,
+    "partial_capture": false
+  },
+  {
+    "source_id": "v2-a-rpi-remote",
+    "url": "https://www.raspberrypi.com/documentation/computers/remote-access.html",
+    "capture_words": 11005,
+    "indexed_words": 3181,
+    "chunks": 33,
+    "heading_filter": "Samba|SMB|Find the IP address|Access a remote terminal with SSH",
+    "partial_capture": false
+  },
+  {
+    "source_id": "v2-a-rpi-27w",
+    "url": "https://www.raspberrypi.com/products/27w-power-supply/",
+    "capture_words": 232,
+    "indexed_words": 230,
+    "chunks": 7,
+    "heading_filter": null,
+    "partial_capture": false
+  },
+  {
+    "source_id": "v2-a-rpi-cooler",
+    "url": "https://www.raspberrypi.com/products/active-cooler/",
+    "capture_words": 417,
+    "indexed_words": 415,
+    "chunks": 2,
+    "heading_filter": null,
+    "partial_capture": false
+  },
+  {
+    "source_id": "v2-a-pihole-video-limits",
+    "url": "https://discourse.pi-hole.net/t/how-do-i-block-ads-on-youtube/253",
+    "capture_words": 175,
+    "indexed_words": 175,
+    "chunks": 3,
+    "heading_filter": null,
+    "partial_capture": false
+  },
+  {
+    "source_id": "v2-a-rpi-storage",
+    "url": "https://www.raspberrypi.com/documentation/computers/configuration.html",
+    "capture_words": 30200,
+    "indexed_words": 839,
+    "chunks": 5,
+    "heading_filter": "External storage",
+    "partial_capture": false
+  }
+]

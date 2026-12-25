@@ -42,7 +42,14 @@ export function Header() {
               </div>
               <span className="text-xl font-bold text-gray-900">BuildMate</span>
             </Link>
-            <nav className="flex items-center gap-4">
+            <nav className="flex items-center gap-3">
+              <Link
+                to="/zocivoci"
+                className="inline-flex items-center gap-2 rounded-md border border-amber-300 bg-amber-50 px-3.5 py-2 text-sm font-semibold text-amber-950 transition-colors hover:bg-amber-100"
+              >
+                <span className="w-2 h-2 rounded-full bg-amber-500" />
+                Zoci Voci Gift Chat
+              </Link>
               <button
                 onClick={() => setIsDrawerOpen(true)}
                 className="relative inline-flex items-center gap-2 rounded-md border border-gray-200 bg-transparent px-4 py-2 text-sm font-medium text-gray-700 transition-colors hover:bg-gray-50 hover:border-gray-300"

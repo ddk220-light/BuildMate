@@ -1,0 +1,660 @@
+{
+  "cards": [
+    {
+      "id": "F02",
+      "category": "board_facts",
+      "title": "Raspberry Pi 5 compute, memory and connections",
+      "families": [
+        "pi5"
+      ],
+      "facts": "Raspberry Pi 5 uses a 2.4 GHz quad-core 64-bit Cortex-A76 and VideoCore VII GPU. The checked product page lists 1, 2, 4, 8 and 16 GB LPDDR4X RAM. It exposes Gigabit Ethernet, dual-band 802.11ac Wi-Fi, Bluetooth 5.0, two USB 3 ports and two USB 2 ports. Two micro-HDMI outputs support 4K60 with HDR; the specified HEVC decoder also supports 4K60. Two four-lane MIPI connectors can each serve a camera or display. PCIe 2.0 x1 requires a separate adapter, such as an appropriate M.2 HAT. It also has a microSD slot, 40-pin GPIO header, power button and RTC with an external battery connection.",
+      "guidance": "Choose RAM from the actual application footprint, concurrency and future workload: a desktop and browser need a different allowance from one headless daemon. More RAM cannot add a missing codec accelerator or make every ARM package supported. Budget for a suitable 5 V/5 A USB-C supply, boot storage and active cooling for sustained work. Add the exact PCIe adapter and compatible drive only if needed. Pi 4 cases do not fit Pi 5; camera cables also differ. These are component requirements, not a benchmark or complete kit quote.",
+      "clarifying_question": "Which applications run together, what storage and peripherals are connected, and does the budget include power, cooling and adapters?",
+      "limitations": "Do not translate the product's generation-level speed claims into task-specific FPS or latency. Manufacturer family options and the September 7 retailer snapshot are separate records.",
+      "sources": [
+        {
+          "source_id": "v2-c-pi5",
+          "section": "Specification; Your questions answered"
+        },
+        {
+          "source_id": "v2-c-camera-hardware",
+          "section": "Install a Raspberry Pi camera"
+        }
+      ],
+      "checked_on": "2026-09-08",
+      "review_status": "agent_source_checked_human_review_pending"
+    },
+    {
+      "id": "F03",
+      "category": "board_facts",
+      "title": "Raspberry Pi 4 memory and connections",
+      "families": [
+        "pi4"
+      ],
+      "facts": "Pi 4 Model B has a quad-core 64-bit Cortex-A72, dual-band 802.11ac Wi-Fi, Bluetooth 5.0, true Gigabit Ethernet, two USB 3 ports, two USB 2 ports and a fitted 40-pin GPIO header. Its display outputs are micro-HDMI. It has separate two-lane CSI camera and DSI display ports, microSD storage and a four-pole audio/composite connector. The saved manufacturer specification states 1.8 GHz and lists 1, 2, 3, 4 and 8 GB RAM; only 1/2/4/8 GB offers occur in this retailer snapshot. It lists HEVC 4K60 decode, H.264 1080p60 decode and 1080p30 encode.",
+      "guidance": "For a modest Python desktop, 4 GB is a defensible starting selection when the user describes light browsing and a few applications; that is an advisor judgment rather than a measured tab limit. Reuse a working Pi 4 for still-image capture or a supported small service before paying for an upgrade without a workload reason. Required desktop items are a suitable 5 V/3 A USB-C supply, boot storage, a micro-HDMI cable, powered display and input devices. Choose a Pi 4 enclosure and any needed cooling around the actual installation. A larger SD card increases storage, not RAM.",
+      "clarifying_question": "Is this desktop work, a headless service or media capture, and which accessories are already owned?",
+      "limitations": "The captured manufacturer clock specification does not establish the configured clock or firmware of every older owned Pi 4. No 3 GB retailer offer or present stock is inferred.",
+      "sources": [
+        {
+          "source_id": "v2-c-pi4",
+          "section": "Specifications"
+        },
+        {
+          "source_id": "v2-c-getting-started",
+          "section": "Set up your Raspberry Pi"
+        },
+        {
+          "source_id": "v2-c-os",
+          "section": "Editions"
+        }
+      ],
+      "checked_on": "2026-09-08",
+      "review_status": "agent_source_checked_human_review_pending",
+      "evidence_claims": [
+        {
+          "claim": "Current product specification lists 1, 2, 3, 4 and 8 GB RAM; this catalog has no 3 GB offer.",
+          "source_id": "v2-c-pi4",
+          "section": "Specifications",
+          "kind": "documented"
+        },
+        {
+          "claim": "Four gigabytes is a reasonable initial selection for the described light Python desktop, subject to actual workload.",
+          "source_id": "v2-c-pi4",
+          "section": "Specifications used in advisor selection",
+          "kind": "inference"
+        }
+      ]
+    },
+    {
+      "id": "F04",
+      "category": "board_facts",
+      "title": "Zero 2 W compact Linux computer",
+      "families": [
+        "zero2w"
+      ],
+      "facts": "Zero 2 W fits a 65 × 30 mm board with a 1 GHz quad-core 64-bit Cortex-A53 and 512 MB SDRAM. Networking is 2.4 GHz 802.11 b/g/n Wi-Fi plus Bluetooth 4.2/BLE; it has no onboard 5 GHz radio or Ethernet connector. Interfaces include mini-HDMI, one micro-USB OTG data port, a separate micro-USB power input, microSD and a mini CSI camera connector. The bare-board specification describes an unpopulated 40-pin header footprint. The saved retailer separately offers a fitted-header version, which matters for users who cannot solder.",
+      "guidance": "It suits a compact Linux logger or modest capture task when the application and dependencies fit in 512 MB with the OS running. Start with Raspberry Pi OS Lite when no local desktop is needed. Check whether the app needs a 32-bit or 64-bit userland; the 64-bit processor does not increase its fixed memory. Budget for microSD boot media and suitable micro-USB power, then an OTG adapter only for USB peripherals, and a standard-to-mini cable for an official CSI camera. Account for plugs, header height and cable bends in the enclosure. Treat low power or battery endurance as unmeasured until the complete project is tested.",
+      "clarifying_question": "Must the enclosure stay Zero-sized, are fitted headers required, and does the software need USB devices or a particular Wi-Fi band?",
+      "limitations": "Bare SKU 5291 and fitted-header SKU 6008 were both out of stock on September 7; no restock date or full project price is known.",
+      "sources": [
+        {
+          "source_id": "v2-c-zero2",
+          "section": "Specification"
+        },
+        {
+          "source_id": "v2-c-os",
+          "section": "Editions; Architecture"
+        },
+        {
+          "source_id": "v2-c-camera-hardware",
+          "section": "Install a Raspberry Pi camera"
+        }
+      ],
+      "checked_on": "2026-09-08",
+      "review_status": "agent_source_checked_human_review_pending"
+    },
+    {
+      "id": "F05",
+      "category": "board_facts",
+      "title": "Original Zero and Zero W are different from Zero 2 W",
+      "families": [
+        "zero",
+        "zerow"
+      ],
+      "facts": "The original Raspberry Pi Zero and Zero W use a 1 GHz single-core processor and 512 MB RAM. Zero W adds 2.4 GHz Wi-Fi and Bluetooth; the non-W Zero has no onboard wireless. Their BCM2835 generation uses 32-bit ARM instructions. Zero 2 W is a distinct quad-core 64-bit design with the same 512 MB capacity, so the names do not identify interchangeable software targets. Zero-family display output is mini-HDMI; USB data and power use separate micro-USB connectors. The saved non-wireless Zero offer is specifically revision 1.3.",
+      "guidance": "When reusing an original Zero, first inspect the exact board revision and app architecture. A Python source script can still depend on compiled libraries that lack ARMv6 builds. Use a supported 32-bit Raspberry Pi OS image for the original Zero or Zero W, usually Lite for a headless task. A USB Wi-Fi adapter on non-W Zero consumes its only USB data connection and may introduce hub and power costs. A WH/fitted-header offer addresses soldering; it does not add CPU cores, RAM or 5 GHz. For a new compact Linux application, compare Zero 2 W only after checking architecture, actual memory demand and availability.",
+      "clarifying_question": "Which exact Zero model and revision is it, and is your software source code or a prebuilt ARM binary?",
+      "limitations": "Do not infer fitted headers, camera support on an unspecified early revision, modern browser suitability or equal app performance from the shared form factor.",
+      "sources": [
+        {
+          "source_id": "v2-c-zero",
+          "section": "Specification"
+        },
+        {
+          "source_id": "v2-c-zerow",
+          "section": "Specification"
+        },
+        {
+          "source_id": "v2-c-zero2",
+          "section": "Specification"
+        },
+        {
+          "source_id": "v2-c-os",
+          "section": "Architecture"
+        },
+        {
+          "source_id": "v2-c-arm-architecture",
+          "section": "Product architecture table and arm6hf explanation"
+        }
+      ],
+      "checked_on": "2026-09-08",
+      "review_status": "agent_source_checked_human_review_pending"
+    },
+    {
+      "id": "F06",
+      "category": "board_facts",
+      "title": "Pi 3 B+ networking has a USB 2 limit",
+      "families": [
+        "pi3bplus"
+      ],
+      "facts": "Pi 3 Model B+ combines a 1.4 GHz quad-core 64-bit Cortex-A53 with 1 GB RAM, dual-band 2.4/5 GHz 802.11ac Wi-Fi, Bluetooth 4.2/BLE, four USB 2 ports and a 40-pin GPIO header. It provides full-size HDMI, CSI and DSI, microSD storage and micro-USB power. Its Ethernet controller is described as Gigabit Ethernet over USB 2.0, with a manufacturer maximum of 300 Mbps. That is materially different from the Pi 4's network connection and from the Pi 3 B's 100 Base Ethernet.",
+      "guidance": "It is a candidate for an existing B+-specific project or light Linux service that benefits from 1 GB RAM and several USB peripherals. Verify the OS and compiled dependencies before buying for an older tutorial. For desktop use, count the limited RAM and shared USB bandwidth; neither a Gigabit label nor four physical ports establishes full simultaneous device throughput. Required extras include suitable micro-USB power, microSD, and the actual project peripherals; desktop use adds an HDMI cable, display and input devices. A Pi 3 B bundle cannot be relabelled B+ just because it has a similar name. Check the explicit board label and carrier/HAT requirements.",
+      "clarifying_question": "Is B+ an exact hardware requirement, or do you mainly need 5 GHz, wired networking, more USB ports or more memory?",
+      "limitations": "No benchmark is supplied for network shares, USB disks or application responsiveness. Kit identity and contents require offer-specific evidence.",
+      "sources": [
+        {
+          "source_id": "v2-c-pi3bplus",
+          "section": "Specification"
+        },
+        {
+          "source_id": "v2-c-getting-started",
+          "section": "Set up your Raspberry Pi"
+        },
+        {
+          "source_id": "v2-c-os",
+          "section": "Architecture"
+        }
+      ],
+      "checked_on": "2026-09-08",
+      "review_status": "agent_source_checked_human_review_pending"
+    },
+    {
+      "id": "F07",
+      "category": "board_facts",
+      "title": "Pi 3 B legacy board profile",
+      "families": [
+        "pi3b"
+      ],
+      "facts": "Pi 3 Model B has a 1.2 GHz quad-core 64-bit processor, 1 GB RAM, 2.4 GHz Wi-Fi, Bluetooth 4.1/BLE and 100 Base Ethernet. It includes four USB 2 ports, full-size HDMI, a 40-pin GPIO header, camera and display connectors, microSD storage and micro-USB power. Pi 3 B+ changes the CPU clock, wireless capabilities and Ethernet implementation; the model suffix therefore matters. A retailer name saying only Raspberry Pi 3 does not settle whether the kit contains B or B+.",
+      "guidance": "Reusing a known working B is reasonable for a lightweight supported Linux application or older hardware project when its 1 GB memory and network interfaces meet the stated needs. Select an appropriate current Raspberry Pi OS image and check that any vendor binaries and peripherals support it. The 64-bit CPU does not mean an old 32-bit OS installation can run an aarch64-only binary unchanged. For a new purchase, compare the complete build with current alternatives rather than the board price alone: include micro-USB supply, microSD and display/input parts if needed. Where 5 GHz Wi-Fi is mandatory, the B's onboard radio fails that requirement; USB network additions need explicit consideration.",
+      "clarifying_question": "Do you already own a confirmed Pi 3 B, and is 2.4 GHz or 100 Mbps Ethernet sufficient for the application?",
+      "limitations": "This is a hardware profile, not verification of the ambiguous Microsoft IoT bundle SKU 2733 or of a legacy tutorial's software availability.",
+      "sources": [
+        {
+          "source_id": "v2-c-pi3b",
+          "section": "Specification"
+        },
+        {
+          "source_id": "v2-c-pi3bplus",
+          "section": "Specification"
+        },
+        {
+          "source_id": "v2-c-os",
+          "section": "Architecture"
+        }
+      ],
+      "checked_on": "2026-09-08",
+      "review_status": "agent_source_checked_human_review_pending"
+    },
+    {
+      "id": "F08",
+      "category": "board_facts",
+      "title": "Pi 3 A+ compact board profile",
+      "families": [
+        "pi3aplus"
+      ],
+      "facts": "Pi 3 A+ uses a 1.4 GHz quad-core 64-bit Cortex-A53 and 512 MB RAM. It includes dual-band 2.4/5 GHz 802.11ac Wi-Fi, Bluetooth 4.2/BLE, one USB 2 Type-A port, a full-size HDMI port, fitted 40-pin GPIO header, CSI camera and DSI display connections, microSD storage and micro-USB power. It has no Ethernet socket. Its compact 65 × 56 mm footprint is wider than a Zero board. The distinguishing combination is built-in 5 GHz Wi-Fi with a small board and only 512 MB memory.",
+      "guidance": "For a small headless Linux service whose total memory fit is established, the A+ can satisfy 5 GHz networking without an extra USB Wi-Fi adapter. The single Type-A port can directly serve one compatible USB device; a keyboard and USB sensor together would require a hub or temporary setup arrangement. Configure remote access and Wi-Fi when preparing the OS image if the final installation is headless. Add a suitable micro-USB supply, microSD and a case sized for the A+, plus the project's USB device. Compare the B+ only if extra RAM, ports or Ethernet matter enough to change budget or size. Similar model names are not sufficient reason to upgrade.",
+      "clarifying_question": "Is one USB device the complete peripheral list, does the app fit alongside the OS in 512 MB, and will 65 × 56 mm fit?",
+      "limitations": "The September 7 SKU 4027 board price of $25 does not cover peripherals. Wi-Fi throughput, application RAM use and antenna performance in the enclosure are not measured.",
+      "sources": [
+        {
+          "source_id": "v2-c-pi3aplus",
+          "section": "Specifications"
+        },
+        {
+          "source_id": "v2-c-hardware",
+          "section": "Board specifications"
+        },
+        {
+          "source_id": "v2-c-getting-started",
+          "section": "OS customisation"
+        },
+        {
+          "source_id": "v2-c-pi3aplus-brief",
+          "section": "Physical Specification, page 4"
+        }
+      ],
+      "checked_on": "2026-09-08",
+      "review_status": "agent_source_checked_human_review_pending",
+      "evidence_claims": [
+        {
+          "claim": "Pi 3 A+ combines 512 MB RAM, dual-band Wi-Fi and one USB 2 port.",
+          "source_id": "v2-c-pi3aplus",
+          "section": "Specifications",
+          "kind": "documented"
+        },
+        {
+          "claim": "Its board outline is 65 × 56 mm.",
+          "source_id": "v2-c-pi3aplus-brief",
+          "section": "Physical Specification, page 4",
+          "kind": "documented"
+        }
+      ]
+    },
+    {
+      "id": "F09",
+      "category": "board_facts",
+      "title": "Pi 1 B+ legacy board profile",
+      "families": [
+        "pi1bplus"
+      ],
+      "facts": "Pi 1 Model B+ is the older BCM2835/ARM11 generation with a 32-bit ARMv6 processor and 512 MB RAM. It has four USB 2 ports, a 40-pin GPIO connector, microSD boot storage, full-size HDMI and wired Ethernet. It is not Pi 3 Model B+, which has a different processor and architecture. A microSD image provides the operating system and files; it cannot change the instruction set implemented by the CPU or increase soldered RAM.",
+      "guidance": "Inspect the printed model before choosing an image. A lightweight project can reuse the board only if the application, OS and native dependencies support this older architecture and memory limit. Raspberry Pi OS 32-bit/Lite is the relevant starting path for a supported headless program. The label 32-bit alone is insufficient for arbitrary third-party ARM binaries: ARMv7-only code is not the same as ARMv6 support. An aarch64-only application cannot run natively on this CPU. If both the board and that application are fixed, state no supported match rather than prescribe a 64-bit SD image, a bigger card or more swap. For an approved different project, power, microSD and actual peripheral needs still have to be checked.",
+      "clarifying_question": "What model is printed on the board, and does the application publish an ARMv6-compatible 32-bit build?",
+      "limitations": "No application-specific performance is established. A theoretical emulation workaround is not a supported recommendation in this corpus.",
+      "sources": [
+        {
+          "source_id": "v2-c-pi1bplus",
+          "section": "Raspberry Pi 1 Model B+"
+        },
+        {
+          "source_id": "v2-c-hardware",
+          "section": "Board specifications"
+        },
+        {
+          "source_id": "v2-c-os",
+          "section": "Architecture"
+        },
+        {
+          "source_id": "v2-c-arm-architecture",
+          "section": "Product architecture table and arm6hf explanation"
+        }
+      ],
+      "checked_on": "2026-09-08",
+      "review_status": "agent_source_checked_human_review_pending",
+      "evidence_claims": [
+        {
+          "claim": "Pi 1 hardware supports 32-bit ARM architecture, not arm64.",
+          "source_id": "v2-c-arm-architecture",
+          "section": "Product architecture table",
+          "kind": "documented"
+        }
+      ]
+    },
+    {
+      "id": "F10",
+      "category": "board_facts",
+      "title": "Pi 400, 500 and 500+ keyboard computers",
+      "families": [
+        "pi400",
+        "pi500",
+        "pi500plus"
+      ],
+      "facts": "Pi 400 integrates a 1.8 GHz Cortex-A72, 4 GB RAM and keyboard; Pi 500 uses a 2.4 GHz Cortex-A76 and 8 GB; Pi 500+ adds 16 GB, mechanical keys and a replaceable 256 GB M.2 SSD preloaded with Raspberry Pi OS. All three have integrated aluminium heatsinks, two USB 3 ports, one USB 2 port, dual-band Wi-Fi, Gigabit Ethernet and a horizontal 40-pin header. All use micro-HDMI. Pi 400 supports one 4K60 or two 4K30 displays; 500/500+ support two 4K60 displays. Recommended power differs: 5 V/3 A USB-C for 400 versus 5 V/5 A for 500/500+.",
+      "guidance": "For a desk that needs a keyboard anyway, these reduce separate enclosure and keyboard purchases. Select 400 for a modest workload when its lower saved offer price meets budget; select more RAM and newer CPU for a demonstrated need, not an assumed browser-tab benchmark. Check keyboard language/layout before purchase. A computer-only offer still needs appropriate power, a mouse, display cable and boot storage unless explicitly included. The official kits list accessories, but the exact retailer SKU must be reconciled separately. An HDMI monitor is still required.",
+      "clarifying_question": "Which keyboard layout, workload, monitor and accessories do you already have, and is the limit computer-only or complete setup?",
+      "limitations": "Official kit contents do not independently verify a retailer's listing. No measured desktop workload or full kit price comparison is available.",
+      "sources": [
+        {
+          "source_id": "v2-c-keyboard",
+          "section": "Features; Keyboard computer kits; Hardware prerequisites"
+        },
+        {
+          "source_id": "v2-c-os",
+          "section": "Editions"
+        }
+      ],
+      "checked_on": "2026-09-08",
+      "review_status": "agent_source_checked_human_review_pending"
+    },
+    {
+      "id": "F11",
+      "category": "board_facts",
+      "title": "Compute Module 4 variant axes",
+      "families": [
+        "cm4"
+      ],
+      "facts": "CM4 has a quad-core 64-bit Cortex-A72 at 1.5 GHz and variants with 1/2/4/8 GB RAM. The product page lists Lite/no eMMC or 8/16/32 GB eMMC and optional wireless. Wireless variants add dual-band 802.11ac and Bluetooth 5.0 with onboard/external antenna selection. RAM, eMMC and radio are independent purchasing axes: 16 GB eMMC is persistent storage, not 16 GB RAM. Two high-density 100-pin connectors interface to a carrier; they are not the SODIMM form factor of CM4S. On CM4IO, the microSD slot is usable with Lite variants only.",
+      "guidance": "Read all three axes in the offer. In the saved catalog, SKU 4782 is 1 GB/Lite/no Wi-Fi; 4790 is 2 GB/8 GB/Wi-Fi; 4791 is 2 GB/16 GB/Wi-Fi; 4982 is 4 GB/32 GB/Wi-Fi. A project requiring at least 2 GB RAM, 16 GB eMMC and Wi-Fi matches 4791; 4790 fails storage despite equal RAM. Check the named carrier's power, connectors, boot provisioning and radio clearance. More RAM/eMMC can be useful for measured growth, but does not establish that an unspecified carrier works.",
+      "clarifying_question": "What are the minimum RAM, eMMC and wireless requirements, and what exact carrier model/revision is supported?",
+      "limitations": "Current CM hardware documentation lists 64 GB eMMC while the checked CM4 product page lists up to 32 GB. This discrepancy is preserved; no 64 GB offer is added or recommended. Saved CM4 stock codes remain unresolved.",
+      "sources": [
+        {
+          "source_id": "v2-c-cm4",
+          "section": "Specification"
+        },
+        {
+          "source_id": "v2-c-cm-hardware",
+          "section": "Compute Module 4; Compute Module 4 IO Board"
+        }
+      ],
+      "checked_on": "2026-09-08",
+      "review_status": "agent_source_checked_human_review_pending",
+      "evidence_claims": [
+        {
+          "claim": "CM4 hardware guide lists 64 GB eMMC but the product page stops at 32 GB; the sources disagree.",
+          "source_id": "v2-c-cm-hardware",
+          "section": "Compute Module 4; compare v2-c-cm4 Specification",
+          "kind": "documented"
+        }
+      ]
+    },
+    {
+      "id": "T04",
+      "category": "tradeoffs",
+      "title": "Compact Linux: space versus memory and ports",
+      "families": [
+        "zero2w",
+        "pi4",
+        "pi5"
+      ],
+      "facts": "A compact Linux design must fit the board, the connectors and the running software. Zero 2 W is 65 × 30 mm, quad-core and fixed at 512 MB RAM, with 2.4 GHz Wi-Fi and one micro-USB OTG port. Pi 3 A+ is wider at 65 × 56 mm but adds built-in 5 GHz and one USB Type-A port while retaining 512 MB. Pi 4 and Pi 5 offer larger memory choices, several USB ports and wired Ethernet. None of those dimensions includes a tall GPIO header, a USB plug or a camera ribbon's bend.",
+      "guidance": "Ask for the actual logger or service: language, native dependencies, data rate, simultaneous tasks and storage retention. Choose Lite when the user will administer it remotely and needs no desktop. A Zero 2 W with fitted headers is a practical candidate for a 2.4 GHz GPIO logger whose app fits; an A+ is a different candidate when 5 GHz is mandatory and one USB device is sufficient. List microSD, regulated power and connections explicitly. Storage must hold the OS plus the required logs; determine retention from sample record size and interval. An 8 GB card is not an 8 GB RAM upgrade. If the project runs on batteries, measure the whole system rather than infer runtime from CPU specifications.",
+      "clarifying_question": "What must fit inside the enclosure, which network band and devices are fixed, and how much data must remain locally between downloads?",
+      "limitations": "These selections are workload-based inferences. App memory and battery life remain unmeasured unless the user supplies trustworthy measurements.",
+      "sources": [
+        {
+          "source_id": "v2-c-zero2",
+          "section": "Specification"
+        },
+        {
+          "source_id": "v2-c-pi3aplus",
+          "section": "Specifications"
+        },
+        {
+          "source_id": "v2-c-pi4",
+          "section": "Specifications"
+        },
+        {
+          "source_id": "v2-c-os",
+          "section": "Editions"
+        },
+        {
+          "source_id": "v2-c-pi3aplus-brief",
+          "section": "Physical Specification, page 4"
+        }
+      ],
+      "checked_on": "2026-09-08",
+      "review_status": "agent_source_checked_human_review_pending"
+    },
+    {
+      "id": "T06",
+      "category": "tradeoffs",
+      "title": "Compute Module versus ready-to-use board",
+      "families": [
+        "cm4",
+        "pi4",
+        "pi5"
+      ],
+      "facts": "A Compute Module packages CPU, RAM and optional storage/radio for integration through a carrier. A standard Pi board already exposes common desktop connectors. CM4 needs a matching carrier with power, the desired interfaces and a boot path; a cheap Lite module has no onboard eMMC. The official CM4IO has HDMI, USB, Ethernet and a microSD slot for Lite, but a custom compact carrier can expose a different selection. CM4S uses a SODIMM connector, so its similar name does not make it a plug-in substitute for CM4.",
+      "guidance": "Choose the standard board when the user wants to connect a TV, mouse and keyboard without designing hardware. Choose a CM4 when a compatible carrier already exists or the project deliberately calls for an embedded connector layout. Ask for carrier model and revision before specifying cables or power: do not apply Pi 4 USB-C power instructions to every carrier. Compare complete configurations, including carrier, mounting, cooling, boot storage, programming connection and antenna requirements. Reusing an established carrier can justify a CM4 even when a bare SBC looks cheaper; starting from zero can add integration work. That is a practical tradeoff, not a priced savings claim.",
+      "clarifying_question": "Do you already have a compatible carrier and provisioning method, or do you want exposed HDMI and USB connectors with minimal assembly?",
+      "limitations": "CM4IO specifications establish one reference carrier's behavior only. No compatibility certification or cost estimate exists for an unnamed third-party carrier.",
+      "sources": [
+        {
+          "source_id": "v2-c-cm-hardware",
+          "section": "Compute Module 4; Compute Module 4S; IO Boards; Flash an image to a Compute Module"
+        },
+        {
+          "source_id": "v2-c-pi4",
+          "section": "Specifications"
+        }
+      ],
+      "checked_on": "2026-09-08",
+      "review_status": "agent_source_checked_human_review_pending"
+    },
+    {
+      "id": "P04",
+      "category": "reference_projects",
+      "title": "TV media player with LibreELEC",
+      "families": [
+        "pi3b",
+        "pi3bplus",
+        "pi4",
+        "pi5",
+        "pi400",
+        "cm4"
+      ],
+      "facts": "LibreELEC is a dedicated Kodi media-player path. Its Raspberry Pi download page lists a separate Pi 5 image, a Pi 4 image also used by Pi 400 and CM4, and a Pi 2 image for listed Pi 3 devices. LibreELEC's hardware guide documents native HEVC decoding on Pi 4/400 and Pi 5-class hardware, including 4K output; it says 1 GB variants are effectively limited to 1080p for normal 4K media and identifies 2 GB or more for its 4K guidance. Older Pi 2/3 HEVC support is software based and materially limited. These statements are specific to video formats and the LibreELEC software path, not every media file or streaming provider.",
+      "guidance": "Project example: reuse an owned Pi 400 with 4 GB for a local video player connected to an HDMI TV. Its existing RAM clears the maintainer's 2 GB HEVC guidance, so buying a higher-memory board is not justified solely by the word 4K. Required components are the computer, appropriate USB-C supply, dedicated microSD boot media, micro-HDMI-to-HDMI cable, TV and its power, a control method, and either a USB media drive or reachable network share. Keyboard controls can establish the initial test; CEC/other remotes require their own setup and compatibility checks. Use a fresh card if retaining the existing desktop installation.\n\nDownload the image mapped to the exact board, write it to the intended card, boot the first-run setup, connect the network if needed and add a local or shared media source in Kodi. Test a representative file and record codec, resolution, frame rate, bit depth, bitrate, audio format and subtitles. Then check whether hardware decoding is actually used and whether playback is satisfactory in that configuration. Compare local playback and network playback separately if both are intended.\n\nFor paid services, obtain the service names and check their current supported playback methods, DRM, permitted resolution and add-on requirements. A Kodi/LibreELEC image, an HDMI 4K output and an active subscription do not together prove an approved 4K streaming path. Without named services, keep the recommendation limited to the documented local-player baseline.",
+      "clarifying_question": "Which services and sample files matter, and what TV/audio hardware, resolution, frame rate and content storage will you use?",
+      "limitations": "No universal streaming, Dolby format, arbitrary codec/profile or measured playback guarantee is available. The maintainer's minimum RAM guidance is not a promise for every skin, add-on or file.",
+      "sources": [
+        {
+          "source_id": "v2-c-libreelec-downloads",
+          "section": "Raspberry Pi boards and devices"
+        },
+        {
+          "source_id": "v2-c-libreelec-hardware",
+          "section": "HEVC on LibreELEC 9.2.x and 10.x or newer"
+        },
+        {
+          "source_id": "v2-c-keyboard",
+          "section": "Features; Hardware prerequisites"
+        }
+      ],
+      "checked_on": "2026-09-08",
+      "review_status": "agent_source_checked_human_review_pending",
+      "bill_of_materials": [
+        {
+          "item": "Owned Pi 400 4 GB",
+          "requirement": "Candidate computer; reuse before buying"
+        },
+        {
+          "item": "Appropriate USB-C supply and microSD",
+          "requirement": "Power and dedicated LibreELEC boot media"
+        },
+        {
+          "item": "micro-HDMI cable, TV and controls",
+          "requirement": "Display and interaction"
+        },
+        {
+          "item": "USB media storage or network source",
+          "requirement": "Required for the chosen media location"
+        }
+      ],
+      "evidence_claims": [
+        {
+          "claim": "LibreELEC gives 2 GB or more for its Pi 4/400 and Pi 5/500 4K HEVC guidance.",
+          "source_id": "v2-c-libreelec-hardware",
+          "section": "HEVC support table and RAM discussion",
+          "kind": "documented"
+        },
+        {
+          "claim": "Reusing an owned Pi 400 for representative local-file testing is justified before buying a replacement.",
+          "source_id": "v2-c-libreelec-downloads",
+          "section": "Pi 400 image mapping used in advisor selection",
+          "kind": "inference"
+        }
+      ]
+    },
+    {
+      "id": "P08",
+      "category": "reference_projects",
+      "title": "Linux Pi camera capture project",
+      "families": [
+        "zero2w",
+        "pi3b",
+        "pi3bplus",
+        "pi4",
+        "pi5"
+      ],
+      "facts": "Current Raspberry Pi camera software uses libcamera and rpicam-apps. The basic applications include preview, JPEG/still capture, video and raw-frame capture. Picamera2 supplies a Python API over the modern stack. Supported official sensors include Camera Modules 1, 2 and 3, HQ, Global Shutter and AI Camera; their intended capture behavior differs. Official camera modules have a standard 15-pin connector. Pi 4 and earlier flagship boards use a standard 15-pin camera connector, while Pi 5, Zero boards and Compute Module IO boards use a mini 22-pin connector. The latter need the corresponding standard-to-mini camera cable.",
+      "guidance": "Project example: an owned Pi 4 4 GB taking one daylight photo every ten minutes for a plant-growth record. Reuse the Pi 4 as the first candidate because capture frequency and the absence of AI do not establish a need for a new CPU or more RAM. Required items are a supported camera with the appropriate lens, correct cable, camera mounting, Pi power, boot media with space for retained images and an access method for setup/download. An HQ camera additionally requires a suitable lens; a camera with an integrated lens does not automatically need that extra purchase. Choose field of view, focus distance and lighting before a camera SKU. A NoIR option is not itself night illumination.\n\nUse a supported current Raspberry Pi OS image. Power off before connecting the ribbon, insert it in the board's camera connector with the documented orientation, and restart. Verify a preview or one JPEG with rpicam before adding scheduling. For example, the official basic still command is rpicam-jpeg --output test.jpg. Use the documented no-preview option for a headless run. Once a test photo has the required focus/exposure, implement interval capture through the selected application's scheduling approach or Picamera2, with filenames that preserve each image. Estimate storage from a sample JPEG and the planned number of captures; RAW files need a separate estimate.\n\nThe software plan changes for continuous recording or image inference: ask about resolution, frame rate, encoding, model and concurrent streams before deciding CPU/RAM or an accelerator. A connector match and successful still do not establish video or AI throughput.",
+      "clarifying_question": "Which exact camera/lens, focus distance, lighting, capture interval or frame rate, retention and processing steps are required?",
+      "limitations": "Exact camera accessory prices and mounting compatibility are not in the board catalog. No FPS, inference latency, battery endurance or image-size measurement is supplied.",
+      "sources": [
+        {
+          "source_id": "v2-c-camera-hardware",
+          "section": "Install a Raspberry Pi camera; Camera comparison"
+        },
+        {
+          "source_id": "v2-c-camera-software",
+          "section": "rpicam-apps; rpicam-jpeg; nopreview"
+        },
+        {
+          "source_id": "v2-c-picamera2",
+          "section": "Installation"
+        },
+        {
+          "source_id": "v2-c-pi4",
+          "section": "Specifications"
+        }
+      ],
+      "checked_on": "2026-09-08",
+      "review_status": "agent_source_checked_human_review_pending",
+      "bill_of_materials": [
+        {
+          "item": "Pi 4 4 GB",
+          "requirement": "Owned-board candidate for occasional stills"
+        },
+        {
+          "item": "Supported camera and suitable lens",
+          "requirement": "Choose optical needs; lens may be integrated or separate"
+        },
+        {
+          "item": "Standard-standard 15-pin cable for Pi 4",
+          "requirement": "Confirm length and camera assembly"
+        },
+        {
+          "item": "Power, storage and mount",
+          "requirement": "Retain images and hold viewpoint steady"
+        }
+      ],
+      "evidence_claims": [
+        {
+          "claim": "Pi 4 uses a standard 15-pin board connector; Pi 5 and Zero use the mini 22-pin connector.",
+          "source_id": "v2-c-camera-hardware",
+          "section": "Install a Raspberry Pi camera",
+          "kind": "documented"
+        },
+        {
+          "claim": "An owned Pi 4 4 GB is a sensible initial candidate for occasional plant photographs without AI.",
+          "source_id": "v2-c-camera-software",
+          "section": "rpicam-apps used in advisor selection",
+          "kind": "inference"
+        }
+      ]
+    },
+    {
+      "id": "S01",
+      "category": "software_compatibility",
+      "title": "Raspberry Pi OS editions and processor architecture",
+      "families": [
+        "linux_pi"
+      ],
+      "facts": "Raspberry Pi OS offers a desktop edition with basic applications, a Full edition adding recommended applications, and Lite without a graphical desktop. Current documentation lists Chromium, Firefox, VLC and the Thonny Python environment in the basic desktop edition; Full adds applications including LibreOffice, KiCad and Scratch. Architecture is a separate choice from edition. The 32-bit image serves older 32-bit boards and can use less memory; a compatible 64-bit board can run a 64-bit image. Pi 1/Zero BCM2835 hardware cannot execute aarch64 instructions natively.",
+      "guidance": "For a desk-based Python beginner, choose the desktop edition so an editor and browser are available. For a compact logger administered through SSH, Lite avoids an unnecessary local desktop. Match the exact application distribution: arm64/aarch64-only binaries require the suitable CPU and 64-bit userspace; a 64-bit processor running a 32-bit OS is not by itself enough. Check Python native extensions and USB device drivers as well as Python source compatibility. On 512 MB boards, retaining a compatible 32-bit app path may reduce memory demand, but select it only when supported. Use Imager's selected-device options and a current supported image. Preserve existing data before writing an OS image because it replaces the selected boot medium.",
+      "clarifying_question": "Does your application require arm64, a particular OS release or compiled packages, and do you need a local graphical desktop?",
+      "limitations": "No blanket compatibility is claimed for arbitrary old SD images, third-party binaries, Windows x86 applications or every package labelled ARM.",
+      "sources": [
+        {
+          "source_id": "v2-c-os",
+          "section": "OS installation; Editions; Architecture"
+        },
+        {
+          "source_id": "v2-c-getting-started",
+          "section": "Install using Imager"
+        },
+        {
+          "source_id": "v2-c-arm-architecture",
+          "section": "Product architecture table and arm6hf explanation"
+        }
+      ],
+      "checked_on": "2026-09-08",
+      "review_status": "agent_source_checked_human_review_pending"
+    },
+    {
+      "id": "S04",
+      "category": "software_compatibility",
+      "title": "Old camera tutorials may use an unsupported stack",
+      "families": [
+        "linux_pi"
+      ],
+      "facts": "The legacy Raspberry Pi camera stack consists of raspistill, raspivid and the original Picamera Python library. Current official documentation marks it unsupported and limits its camera coverage to Module 1, Module 2 and HQ, with no support for newer modules. Since Bookworm, the supported capture application names are rpicam-*. rpicam-still emulates many old still-capture features but is not an assurance that every old option works. Picamera2 is the modern Python replacement and its maintainers recommend distro APT packages to keep it matched to the underlying libcamera libraries.",
+      "guidance": "Preserve the useful project idea from an old tutorial, then replace its software path deliberately. First identify the camera model and current OS release. Establish one image with the supported rpicam command, then port interval timing, file naming and processing separately. An import picamera script needs an API migration; renaming the executable does not convert that Python code. Legacy annotations, rotation and other features can differ, so check each feature actually used rather than assume command-for-command equivalence. Use current documentation for package presence: the general camera guide and the Picamera2 README differ in how they describe inclusion on Lite images. Install the appropriate documented package if it is missing.",
+      "clarifying_question": "Does the tutorial use shell commands, original Picamera imports or special image effects, and which parts does your project need?",
+      "limitations": "The corpus does not include a tested migration of the user's script. Package inclusion can vary by image version; no automatic compatibility with a newly purchased camera is implied.",
+      "sources": [
+        {
+          "source_id": "v2-c-camera-software",
+          "section": "Camera software; Differences between rpicam and raspicam; Use libcamera from Python with Picamera2"
+        },
+        {
+          "source_id": "v2-c-picamera2",
+          "section": "Installation"
+        }
+      ],
+      "checked_on": "2026-09-08",
+      "review_status": "agent_source_checked_human_review_pending",
+      "evidence_claims": [
+        {
+          "claim": "Current rpicam software is not a command-for-command replacement for every legacy option.",
+          "source_id": "v2-c-camera-software",
+          "section": "Differences between rpicam and raspicam",
+          "kind": "documented"
+        }
+      ]
+    },
+    {
+      "id": "E05",
+      "category": "extras_total_cost",
+      "title": "Compute Module carrier and boot storage",
+      "families": [
+        "cm4"
+      ],
+      "facts": "A usable CM4 system needs a compatible carrier to provide power and physical I/O. Lite variants lack onboard eMMC and need a carrier-supported boot medium. On the official CM4IO the microSD slot serves Lite only; eMMC models use the onboard device attached to that SD interface. Flashing eMMC requires an appropriate carrier/programming connection and another computer. The documented flow enters USB boot mode, exposes storage through rpiboot, writes an OS image, then restores normal boot. This is different from simply inserting a desktop Pi's prepared microSD card.",
+      "guidance": "Build the shopping list around the actual carrier: matching CM4 RAM/eMMC/radio variant; carrier-specified power supply; mounting hardware and thermal solution; programming-capable USB cable and host; storage for Lite or the selected eMMC capacity; required display, USB and sensor cables; enclosure; and antenna arrangement where the design needs it. Ask whether the carrier allows access to the USB boot control and whether wireless clearance is maintained. An external antenna is conditional, not compulsory for every wireless module. Use the carrier documentation for voltage and connector details, because the reference IO board's power socket does not define third-party boards. Count local application data and updates when sizing persistent storage, distinct from RAM.",
+      "clarifying_question": "What exact carrier, boot medium, host computer and power arrangement will the assembled system use?",
+      "limitations": "Third-party carrier compatibility, antenna performance, cooling adequacy and accessory costs remain unverified. A module-only price does not establish complete system cost.",
+      "sources": [
+        {
+          "source_id": "v2-c-cm-hardware",
+          "section": "Compute Module 4 IO Board; Flash an image to a Compute Module"
+        },
+        {
+          "source_id": "v2-c-cm4",
+          "section": "Specification"
+        }
+      ],
+      "checked_on": "2026-09-08",
+      "review_status": "agent_source_checked_human_review_pending",
+      "evidence_claims": [
+        {
+          "claim": "The CM4IO microSD slot is for Lite modules, not independent SD expansion for eMMC variants.",
+          "source_id": "v2-c-cm-hardware",
+          "section": "Compute Module 4 IO Board",
+          "kind": "documented"
+        }
+      ]
+    },
+    {
+      "id": "C02",
+      "category": "constraints",
+      "title": "No exact battery life, game FPS or AI speed from specifications alone",
+      "families": [
+        "all"
+      ],
+      "facts": "This corpus contains manufacturer component specifications, software support documentation and saved retailer offers. It does not contain a reproducible benchmark set for the user's complete logger, game, camera pipeline, desktop workload or storage installation. A CPU clock, RAM capacity, USB link speed, HEVC capability or power-supply rating describes one part of a system. It does not directly measure application response time, usable battery endurance, sustained file-transfer rate or the frame rate of a specific AI model.",
+      "guidance": "Give the supported selection first, then name only the measurements needed to resolve the user's requested guarantee. For battery runtime, obtain usable battery energy and average power for the board, radio, sensors and conversion losses; watts on the supply label are not measured consumption. For camera processing, name model/version, input size, precision, streams and target FPS before citing results. For a logger, check working memory with OS and libraries running, and estimate storage from actual sample records. For media, identify codec/profile, resolution, frame rate, bitrate, audio and software image rather than promise all 4K files. A proportionate project trial can test those particular requirements without implying broad certification.",
+      "clarifying_question": "Which exact outcome needs a number, and is there a representative workload or measurement from the intended setup?",
+      "limitations": "Evidence-boundary guidance authored for this corpus; the proposed measurement questions are advisor reasoning. No benchmarks, completed hardware tests or service guarantees have been fabricated.",
+      "sources": [
+        {
+          "source_id": "v2-c-pi5",
+          "section": "Specification"
+        },
+        {
+          "source_id": "v2-c-zero2",
+          "section": "Specification"
+        },
+        {
+          "source_id": "v2-c-libreelec-hardware",
+          "section": "HEVC on LibreELEC 9.2.x and 10.x or newer"
+        }
+      ],
+      "checked_on": "2026-09-08",
+      "review_status": "agent_source_checked_human_review_pending",
+      "evidence_claims": [
+        {
+          "claim": "Published part specifications do not establish this corpus's unmeasured project-specific outcomes.",
+          "source_id": "v2-c-pi5",
+          "section": "Specification used to define the evidence boundary",
+          "kind": "inference"
+        }
+      ]
+    }
+  ]
+}

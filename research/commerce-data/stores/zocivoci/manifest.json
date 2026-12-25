@@ -1,0 +1,63 @@
+{
+  "slug": "zocivoci",
+  "name": "Zoci Voci",
+  "domain": "zocivoci.com",
+  "locale": "en-IN",
+  "currency": "INR",
+  "currency_symbol": "₹",
+  "tagline": "Personalized photo lamps, caricatures, nameplates & wall collages",
+  "brand_voice": "Warm, helpful, confident, conversational gifting consultant; never scripted or pushy.",
+  "skills": [
+    "gifting"
+  ],
+  "mode_weights": {
+    "taste": 0.8,
+    "tradeoff": 0.05,
+    "compatibility": 0.15
+  },
+  "fulfillment": {
+    "ship_from_country": "IN",
+    "domestic": {
+      "standard_days": 4,
+      "express_days": 2,
+      "express_fee": 99,
+      "shipping_fee": 0,
+      "free_shipping_over": null
+    },
+    "cod": {
+      "enabled": true,
+      "fee": 300,
+      "max_cart": 3000,
+      "excluded_keywords": [
+        "nameplate",
+        "name plate",
+        "jewel"
+      ]
+    },
+    "international": {
+      "allowed": true,
+      "countries": [
+        "*"
+      ],
+      "blocked_flags": [],
+      "days": null,
+      "note": "International orders get a shipping quote by email (qc.zvlamps@gmail.com) before payment."
+    },
+    "postal_table": "research/studio-data/zocivoci/pincodes.json",
+    "same_day": {
+      "cities": [
+        "ahmedabad"
+      ],
+      "fee": null,
+      "cutoff": null,
+      "label": "same-day delivery in Ahmedabad"
+    }
+  },
+  "data": {
+    "offers": "research/studio-data/zocivoci/offers.json",
+    "specs": "research/commerce-data/stores/zocivoci/specs.json",
+    "policies": "research/commerce-data/stores/zocivoci/policy_chunks.json"
+  },
+  "adapter": null,
+  "owner_notes": "Be a gifting consultant, not a salesperson. Golden rule: understand recipient, occasion, timeline (when it's needed) and the gift experience before recommending. Ask budget as 'around ₹1000, ₹2000, or something premium?'. Max 3 options: best match, alternative, premium upgrade only if it genuinely improves the gift. Always explain why it suits this recipient; lead with benefits, never 'bestseller'. Lamps: music lovers→Bluetooth speaker base; office/farewell/parents/minimal→warm white; bedroom/anniversary/wedding→RGB; colourful photos→HD UV print; elegant/wedding portraits→B&W engraving. No good photo→caricature, name lamp, Telepathy or Voicy lamp. Urgent→only items that arrive in time. Warm, confident, never pushy."
+}

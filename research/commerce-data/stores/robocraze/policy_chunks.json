@@ -1,0 +1,62 @@
+[
+  {
+    "id": "robocraze-p001",
+    "topic": "LED Resistor Sizing (Ohm's Law)",
+    "text": "Never connect a bare 3mm/5mm/10mm LED directly to 3.3V or 5V without a series current-limiting resistor. Formula: R = (V_supply − V_f) / I. Typical forward voltages (V_f): Red/Yellow ~1.8–2.1V, Green/Blue/White ~3.0–3.2V. For a safe ~10–15 mA target: on 5V use 220Ω–330Ω (red/yellow/green/blue); on 3.3V use 100Ω–150Ω for red/yellow or 47Ω–100Ω for blue/white.",
+    "source": "domain_guide"
+  },
+  {
+    "id": "robocraze-p002",
+    "topic": "Breadboard Sizes & Power Rails",
+    "text": "Mini breadboards (170 tie-points) fit tiny sensor tests with no power rails. Half-size (400 tie-points) are ideal for Raspberry Pi Pico, ESP32, or Arduino Nano + LED circuits and include split +/- power rails. Full-size (830–840 tie-points) suit multi-IC or bigger prototyping projects; note some full-size boards split power rails in the middle (jump them with M-M wires for continuous rails).",
+    "source": "domain_guide"
+  },
+  {
+    "id": "robocraze-p003",
+    "topic": "Jumper Wire Pin Gender Compatibility",
+    "text": "Match jumper genders to your hardware: Male-to-Male (M-M) connects breadboard tie-points and Arduino Uno female headers. Male-to-Female (M-F) bridges a solderless breadboard to male GPIO header pins on Raspberry Pi, Pico with headers, or sensor breakouts. Female-to-Female (F-F) connects two male header boards directly without a breadboard.",
+    "source": "domain_guide"
+  },
+  {
+    "id": "robocraze-p004",
+    "topic": "Standard LEDs vs Addressable RGB (WS2812B / NeoPixel)",
+    "text": "Standard single-color LEDs are passive 2-pin diodes needing one GPIO/power feed + series resistor each. Addressable RGB LEDs (WS2812B / NeoPixel / APA102) contain built-in controller ICs so dozens of LEDs run from a single data pin — typically requiring 5V power (and a 330–470Ω series resistor on the data line).",
+    "source": "domain_guide"
+  },
+  {
+    "id": "robocraze-p005",
+    "topic": "Shipping & Delivery Policy (part 1)",
+    "text": "Shipping SHIPPING We make our best efforts to ship each item in your order within 0-2 Business days of the order. However, in some cases, we may take longer, up to 5 working days, to ship the order as a particular product may get out of stock due to orders from other channels. We ship on all weekdays (Monday to Saturday), excluding public holidays.",
+    "source": "policy_crawl"
+  },
+  {
+    "id": "robocraze-p006",
+    "topic": "Shipping & Delivery Policy (part 2)",
+    "text": "To ensure that your order reaches you in the fastest time and in good condition, we only ship through reputed courier agencies. While we shall strive to ship all items in your order together, this may not always be possible due to product characteristics, or availability. If you believe that the product is not in good condition, or if the packagin",
+    "source": "policy_crawl"
+  },
+  {
+    "id": "robocraze-p007",
+    "topic": "How fast do orders ship across India, and are there free shipping thresholds or COD fees?",
+    "text": "Orders are usually shipped within 0–2 business days, though shipping can take up to 5 working days in some cases. Shipments are dispatched Monday through Saturday, excluding public holidays, using reputed courier agencies. The store’s information does not specify free-shipping thresholds or cash-on-delivery (COD) fees.",
+    "source": "shopify_ucp_ask"
+  },
+  {
+    "id": "robocraze-p008",
+    "topic": "What is the warranty, return, or replacement policy for electronic components like LEDs, breadboards, and modules? (part 1)",
+    "text": "For electronic components such as LEDs, breadboards, and modules, the store’s policy allows returns within 7 days of delivery, provided the item carries a warranty, is unused, and remains in its original packaging. Defective items must be reported within 7 days and returned within 15 days with all original parts, components, contents, and accessories; return shipping is paid by the buyer.",
+    "source": "shopify_ucp_ask"
+  },
+  {
+    "id": "robocraze-p009",
+    "topic": "What is the warranty, return, or replacement policy for electronic components like LEDs, breadboards, and modules? (part 2)",
+    "text": "Warranty or replacement does not cover damage from mishandling, accidents, misuse, negligence, moisture, unauthorized repairs, or failure to follow operating instructions. The available information does not specify separate warranty terms for LEDs, breadboards, or modules, so coverage may depend on whether",
+    "source": "shopify_ucp_ask"
+  },
+  {
+    "id": "robocraze-p010",
+    "topic": "Do you offer GST invoices or bulk discounts for students and colleges?",
+    "text": "The store’s information confirms that shipped items include an invoice showing the price, as required by Indian tax regulations, but it does not specifically confirm GST invoices. It also does not specify bulk discounts or special discounts for students and colleges.",
+    "source": "shopify_ucp_ask"
+  }
+]

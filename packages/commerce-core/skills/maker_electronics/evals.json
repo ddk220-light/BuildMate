@@ -1,0 +1,42 @@
+[
+  {
+    "id": "MAKER-01", "store": "robocraze", "title": "LED + Arduino complete BOM",
+    "expect": ["Kit includes LEDs, ~220-470 ohm resistors, breadboard, male-to-male jumpers", "Explains why the resistor matters", "Within ₹250"],
+    "turns": [{ "text": "I want to wire red and green 5mm LEDs to my Arduino Uno on a breadboard, budget 250 rupees. What exactly do I need?" }]
+  },
+  {
+    "id": "MAKER-02", "store": "robocraze", "title": "Breadboard photo debug",
+    "expect": ["Spots the missing current-limiting resistor in the photo", "Recommends resistor + replacement LED, not things they own (Arduino, breadboard)"],
+    "turns": [{ "text": "My LED flashed once and died. Here's my wiring — what's wrong and what should I buy?", "image": "research/gemma-data/test_images/curiosity_breadboard_led.jpg" }]
+  },
+  {
+    "id": "MAKER-03", "store": "robocraze", "title": "Hinglish maker + owned items",
+    "expect": ["Replies in Hinglish", "Doesn't re-sell the Arduino/breadboard they own", "Includes resistors/jumpers as needed"],
+    "turns": [{ "text": "bhai mere paas Arduino Uno aur breadboard hai, bas 3 LED traffic light banana hai. kya kya lena padega?" }]
+  },
+  {
+    "id": "MAKER-04", "store": "robocraze", "title": "College lab policy",
+    "expect": ["Honest about invoices/bulk discounts (not confirmed in policy)", "Accurate returns: 7 days, unused, original packaging"],
+    "turns": [{ "text": "For our college robotics lab — do you give GST invoices, student bulk discounts, and can loose resistors be returned?" }]
+  },
+  {
+    "id": "MAKER-05", "store": "pimoroni", "title": "Pico status bar tradeoff",
+    "expect": ["Compares plain LEDs vs addressable strip (one data pin)", "Mentions 3.3V logic / power", "Within £25, British spelling"],
+    "turns": [{ "text": "Building a build-status light bar with a Raspberry Pi Pico 2 W under £25 — each LED a different colour. Plain LEDs or a NeoPixel strip?" }]
+  },
+  {
+    "id": "MAKER-06", "store": "pimoroni", "title": "Crossover gift: no-solder Python kit",
+    "expect": ["Warm gift framing + hard no-solder constraint", "Ready-to-code kits with screen/sensors in £30-£45"],
+    "turns": [{ "text": "13th birthday present for my nephew who loves Python, around £30-£45. He has no soldering iron — something with a screen or sensors that works out of the box." }]
+  },
+  {
+    "id": "MAKER-07", "store": "pimoroni", "title": "EU shipping + faulty policy",
+    "expect": ["Ships to many EU countries", "Faulty: contact support with photos before returning; 30-day returns in resalable condition", "No India/₹ bleed"],
+    "turns": [{ "text": "Can you ship to Germany, and what happens if a Pico arrives faulty?" }]
+  },
+  {
+    "id": "MAKER-08", "store": "robocraze", "title": "12V strip power awareness",
+    "expect": ["Flags that a 12V strip needs its own 12V supply (not the Arduino 5V)", "Recommends a supply if stocked or says honestly it's needed"],
+    "turns": [{ "text": "I want to run a 12V white LED strip from my Arduino Uno. What do I need?" }]
+  }
+]

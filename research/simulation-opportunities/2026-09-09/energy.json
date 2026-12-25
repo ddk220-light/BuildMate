@@ -1,0 +1,644 @@
+{
+  "domain": "energy",
+  "summary": "Recommended first wedge: ENERGY-01, a 72-hour camping-kit simulation combining a dated hourly solar scenario, inspectable appliance schedule and calibrated battery dispatch. ENERGY-02 outage essentials and ENERGY-03 panel compatibility have high decision value but conditional trust/data gates. ENERGY-06 remote-work power is a smaller pass-gated alternative. Weighted scores are analyst judgments, not measurements; weather is scenario input, never a deterministic prediction. No retailer demand, conversion lift or willingness to pay has been established. For a direct small-business emphasis, prioritize ENERGY-08 event power for provider-assisted validation; ENERGY-09 mobile trades and ENERGY-10 shared battery inventory are further candidates. Consumer retailer embedding is a distribution hypothesis, not direct B2B operational use.",
+  "sources": [
+    {
+      "id": "E-S01",
+      "title": "PVWatts V8 API",
+      "publisher": "National Laboratory of the Rockies (NLR, formerly NREL)",
+      "url": "https://developer.nlr.gov/docs/solar/pvwatts/v8/",
+      "published_or_updated": "Undated live page; no publication/update date verified",
+      "accessed": "2026-09-09",
+      "claim_supported": "V8 accepts coordinates, array geometry and losses; exposes hourly DC/AC power and weather metadata, using TMY resources.",
+      "access_notes": "Opened full API documentation. API key required; 1,000 requests/hour stated. Public documentation is not a product catalog license."
+    },
+    {
+      "id": "E-S02",
+      "title": "ModelChain",
+      "publisher": "pvlib contributors",
+      "url": "https://pvlib-python.readthedocs.io/en/stable/user_guide/modeling_topics/modelchain.html",
+      "published_or_updated": "Undated live page; no publication/update date verified",
+      "accessed": "2026-09-09",
+      "claim_supported": "ModelChain combines a PVSystem, Location and selected models with weather input.",
+      "access_notes": "Opened stable documentation displaying version 0.15.2; this is a Python modeling library, not a weather source or calibrated portable-station model."
+    },
+    {
+      "id": "E-S03",
+      "title": "pvlib-python repository and license",
+      "publisher": "pvlib contributors",
+      "url": "https://github.com/pvlib/pvlib-python",
+      "published_or_updated": "Undated live page; no publication/update date verified",
+      "accessed": "2026-09-09",
+      "claim_supported": "pvlib-python is available under BSD-3-Clause.",
+      "access_notes": "Opened repository and license declaration. Preserve applicable notices; upstream data rights remain separate."
+    },
+    {
+      "id": "E-S04",
+      "title": "Battery Storage: Front of Meter",
+      "publisher": "NLR / SAM",
+      "url": "https://samrepo.nlr.gov/help/battery_storage_fom.html",
+      "published_or_updated": "Undated live page; no publication/update date verified",
+      "accessed": "2026-09-09",
+      "claim_supported": "SAM documents converter losses, ancillary consumption and charging/discharging/idle loss modes.",
+      "access_notes": "Opened help page. Reference for loss accounting; utility-oriented defaults do not establish a portable station's efficiency."
+    },
+    {
+      "id": "E-S05",
+      "title": "System Advisor Model repository",
+      "publisher": "NLR / Alliance for Energy Innovation",
+      "url": "https://github.com/NatLabRockies/SAM",
+      "published_or_updated": "README cites System Advisor Model Version 2026.7.3 (2026)",
+      "accessed": "2026-09-09",
+      "claim_supported": "SAM uses SSC compute modules; SAM code has BSD-3-Clause terms and bundled stepwise/LHS binaries have LGPL terms.",
+      "access_notes": "Opened repository. Review selected SSC dependency licenses separately before distributing a build."
+    },
+    {
+      "id": "E-S06",
+      "title": "PVGIS 5 user manual",
+      "publisher": "European Commission Joint Research Centre",
+      "url": "https://joint-research-centre.ec.europa.eu/photovoltaic-geographical-information-system-pvgis/using-pvgis-5/pvgis-5-user-manual_en",
+      "published_or_updated": "Undated live page; no publication/update date verified",
+      "accessed": "2026-09-09",
+      "claim_supported": "PVGIS offers hourly multi-year data and off-grid calculations; manual states unrestricted use of results, and off-grid calculations use fixed whole-system performance ratio 0.67.",
+      "access_notes": "Opened manual; 5.3 described as current default. Useful baseline, not product-specific portable battery calibration."
+    },
+    {
+      "id": "E-S07",
+      "title": "PVGIS API non-interactive service",
+      "publisher": "European Commission Joint Research Centre",
+      "url": "https://joint-research-centre.ec.europa.eu/photovoltaic-geographical-information-system-pvgis/using-pvgis-5/api-non-interactive-service_en",
+      "published_or_updated": "Undated live page; no publication/update date verified",
+      "accessed": "2026-09-09",
+      "claim_supported": "API provides hourly series and off-grid parameters including daily energy and 24-hour load shares; AJAX access is disallowed and rate limit is 30 calls/second/IP.",
+      "access_notes": "Opened API. Fetch through local service and retain data snapshots; inspect chosen database coverage/year availability."
+    },
+    {
+      "id": "E-S08",
+      "title": "Disclaimer: Data and Software",
+      "publisher": "NLR",
+      "url": "https://www.nlr.gov/disclaimer",
+      "published_or_updated": "Undated live page; no publication/update date verified",
+      "accessed": "2026-09-09",
+      "claim_supported": "For covered server data, free use/copy requires retaining the full notice and crediting DOE/NLR/Alliance; endorsement is not granted.",
+      "access_notes": "Opened terms. Do not assume every third-party weather product inherits these terms; chosen NSRDB dataset terms need checking."
+    },
+    {
+      "id": "E-S09",
+      "title": "DELTA 3 Plus User Manual (US)",
+      "publisher": "EcoFlow",
+      "url": "https://manuals.ecoflow.com/us/product/delta-3-plus?lang=en_US",
+      "published_or_updated": "Undated live page; no publication/update date verified",
+      "accessed": "2026-09-09",
+      "claim_supported": "US manual gives solar input and explicit total Voc/Isc limits per setup, with port, output and temperature constraints.",
+      "access_notes": "Search-index text read; opened URL returns limited dynamic content. Cross-checked accessible manufacturer-authored PDF E-S10. No bulk catalog reuse license established."
+    },
+    {
+      "id": "E-S10",
+      "title": "DELTA 3 Plus Portable Power Station User Manual",
+      "publisher": "EcoFlow; PDF hosted by EcoFlow Ireland",
+      "url": "https://www.ecoflow.ie/wp-content/uploads/2025/03/EcoFlow-DELTA-3-Plus-Portable-Power-Station-User-Manual.pdf",
+      "published_or_updated": "PDF copyright 2024; no revision date verified",
+      "accessed": "2026-09-09",
+      "claim_supported": "Manual lists 1024 Wh capacity and region-specific AC specifications; solar input is 11–60 V, 15 A and 500 W per port.",
+      "access_notes": "Opened 29-page PDF, including specifications on pages 27–28. This mirror may lag the US live manual; bind each profile to model, region and revision."
+    },
+    {
+      "id": "E-S11",
+      "title": "MPPT sizing calculator",
+      "publisher": "Victron Energy",
+      "url": "https://mppt.victronenergy.com/?locale=en",
+      "published_or_updated": "What's-new entries include 2026-03-10 and 2026-01-06",
+      "accessed": "2026-09-09",
+      "claim_supported": "Existing calculator accepts panel electrical parameters, series/parallel arrangement, temperatures and cable dimensions; shows voltage/current graphs.",
+      "access_notes": "Search-index interface read; opened application requires JavaScript. Calculator implementation/catalog reuse rights not verified."
+    },
+    {
+      "id": "E-S12",
+      "title": "Matching solar modules to MPPT charge controllers",
+      "publisher": "Victron Energy",
+      "url": "https://www.victronenergy.com/blog/2014/03/28/matching-victron-energy-solar-modules-to-the-new-mppt-charge-regulators/",
+      "published_or_updated": "2014-03-28",
+      "accessed": "2026-09-09",
+      "claim_supported": "Worked examples show voltage changes with temperature and the distinction between startup and operating voltage.",
+      "access_notes": "Opened article. Physics reference; its historical controller values must not be substituted for current product manuals."
+    },
+    {
+      "id": "E-S13",
+      "title": "What can a Yeti power?",
+      "publisher": "Goal Zero",
+      "url": "https://help.goalzero.com/hc/en-us/articles/39082100367003-WHAT-CAN-A-YETI-POWER",
+      "published_or_updated": "Undated live page; no publication/update date verified",
+      "accessed": "2026-09-09",
+      "claim_supported": "Goal Zero offers a Watt Calculator and runtime guidance, establishing existing consumer sizing tools.",
+      "access_notes": "Opened support article. Calculator existence is precedent, not evidence of demand for a new tool or transferable content rights."
+    },
+    {
+      "id": "E-S14",
+      "title": "Starlink Mini specification sheet",
+      "publisher": "Starlink / SpaceX",
+      "url": "https://www.starlink.com/public-files/specification_sheet_mini.pdf",
+      "published_or_updated": "Undated live page; no publication/update date verified",
+      "accessed": "2026-09-09",
+      "claim_supported": "Mini specification sheet lists average power and a separate USB-PD source requirement.",
+      "access_notes": "Opened 8-page PDF. No broad redistribution license established; use linked specifications and user-entered measurements."
+    },
+    {
+      "id": "E-S15",
+      "title": "How do I calculate how much power a CFX3 will draw?",
+      "publisher": "Dometic",
+      "url": "https://support.dometic.com/en/cfx3-coolers/How-do-I-calculate-how-much-power-a-CFX3-will-draw-4b40",
+      "published_or_updated": "Undated live page; no publication/update date verified",
+      "accessed": "2026-09-09",
+      "claim_supported": "Dometic provides approximate battery-runtime arithmetic using usable battery capacity and average cooler consumption.",
+      "access_notes": "Opened support article. Its generic chemistry fractions are not universal measured efficiencies; no thermal/food-safety prediction is supported."
+    },
+    {
+      "id": "E-S16",
+      "title": "800W Alternator Charger",
+      "publisher": "EcoFlow US",
+      "url": "https://us.ecoflow.com/products/800w-alternator-charger",
+      "published_or_updated": "Undated live page; no publication/update date verified",
+      "accessed": "2026-09-09",
+      "claim_supported": "Commercial alternator charger connects vehicle charging to portable batteries; page says vehicle alternator capacity must support draw.",
+      "access_notes": "Opened product page. Advertised maximum is not a measured time-varying charge curve; availability/price and vehicle compatibility must be rechecked per selection."
+    },
+    {
+      "id": "E-S17",
+      "title": "ROLL-ON 7200W/3600W 2.5kWh Power Supply",
+      "publisher": "Milwaukee Tool",
+      "url": "https://www.milwaukeetool.com/products/details/roll-on-7200w-3600w-2-5kwh-power-supply/3300r",
+      "published_or_updated": "Undated live page; no publication/update date verified",
+      "accessed": "2026-09-09",
+      "claim_supported": "Milwaukee sells jobsite battery power for tools and charging, with distinct peak power, continuous power and energy specifications.",
+      "access_notes": "Opened product page and official manufacturer video search result. No public fleet/API or catalog license established."
+    },
+    {
+      "id": "E-S18",
+      "title": "Power and HVAC Equipment Rental Solutions",
+      "publisher": "Sunbelt Rentals",
+      "url": "https://www.sunbeltrentals.com/solutions/power-generation-equipment/",
+      "published_or_updated": "Undated live page; no publication/update date verified",
+      "accessed": "2026-09-09",
+      "claim_supported": "Sunbelt offers temporary battery storage for projects/events and existing load-sizing assistance.",
+      "access_notes": "Opened page. It establishes a rental channel, not demand for proposed software; local stock, quotes and telemetry feeds are unverified."
+    },
+    {
+      "id": "E-S19",
+      "title": "Backup Power Safety",
+      "publisher": "PG&E",
+      "url": "https://www.pge.com/en/outages-and-safety/safety/electric-safety/backup-power-safety.html",
+      "published_or_updated": "Undated live page; no publication/update date verified",
+      "accessed": "2026-09-09",
+      "claim_supported": "PG&E supplies backup-power guidance and links a portable battery support program.",
+      "access_notes": "Opened page. California context only; no eligibility, availability or funding assumptions imported into proposed consumer tool."
+    },
+    {
+      "id": "E-S20",
+      "title": "pvlib.pvsystem.pvwatts_dc",
+      "publisher": "pvlib contributors",
+      "url": "https://pvlib-python.readthedocs.io/en/stable/reference/generated/pvlib.pvsystem.pvwatts_dc.html",
+      "published_or_updated": "Undated live page; no publication/update date verified",
+      "accessed": "2026-09-09",
+      "claim_supported": "Documented PVWatts DC equation uses effective irradiance, reference power, cell temperature and temperature coefficient.",
+      "access_notes": "Opened stable 0.15.2 documentation. This documented function cites the V5 formulation; it is not automatically identical to the current V8 web engine."
+    },
+    {
+      "id": "E-S21",
+      "title": "NSRDB Data Query API",
+      "publisher": "NLR Developer Network",
+      "url": "https://developer.nlr.gov/docs/solar/nsrdb/nsrdb_data_query/",
+      "published_or_updated": "Undated live page; no publication/update date verified",
+      "accessed": "2026-09-09",
+      "claim_supported": "Query API discovers available solar datasets and download links for a location.",
+      "access_notes": "Opened API documentation. Dataset-specific year/resolution/coverage and download requirements must be recorded; no blanket third-party reuse assumption."
+    },
+    {
+      "id": "E-S22",
+      "title": "OpenSolar Pro",
+      "publisher": "OpenSolar",
+      "url": "https://www.opensolar.com/pro/",
+      "published_or_updated": "Undated live page; accessed current product presentation",
+      "accessed": "2026-09-09",
+      "claim_supported": "OpenSolar advertises AI-generated system alternatives, interactive customer energy/backup proposals, and integrated hardware catalog/BOM purchasing.",
+      "access_notes": "Opened current product page. Marketing demonstrates an existing workflow, not measured sales improvement or licensed access to its data."
+    }
+  ],
+  "ideas": [
+    {
+      "id": "ENERGY-01",
+      "title": "Will this camping kit last the weekend?",
+      "goal": "Choose the smallest practical battery-and-panel kit that covers a specified 72-hour camping plan.",
+      "buyer": "Car campers comparing portable power bundles.",
+      "payer": "Initially the shopper; later an outdoor retailer or battery brand embedding a comparison experience. Payment willingness is untested.",
+      "inputs": [
+        "Campsite coordinates and month/date",
+        "Dated weather trace and panel deployment hours",
+        "Panel watts, tilt, azimuth and explicit shade assumption",
+        "Appliance watt/time schedule and startup limits",
+        "Battery usable capacity, initial charge, reserve and measured losses",
+        "Candidate kit price and carried weight"
+      ],
+      "engine": "pvlib solar position/transposition/temperature plus documented pvwatts_dc; sequential DC-bus energy balance. Serve contemporaneous loads first, charge surplus within limits, discharge deficits and record unmet Wh. E_next=E+eta_charge*P_charge*dt-P_discharge*dt/eta_discharge, bounded by stored-energy limits; convert AC/DC loads once and include idle draw. Compare historical traces separately.",
+      "visual": "Three-day solar/load/SOC timeline with a draggable appliance schedule, deploy-panel switch and side-by-side kit traces; highlight the first missed load and unused solar.",
+      "decision_changed": "Whether more panel, more stored energy, a lighter appliance or changed use actually eliminates the shortfall.",
+      "agent_role": "The local language model turns a pasted packing list, product text or plain-language goal into a typed scenario patch; units, source revision and missing values are checked before deterministic calculation. Direct controls edit the same versioned scenario.",
+      "uncertainty": "A historical or TMY trace is a scenario, not the coming weekend's weather. Trees, panel handling, load variability and station losses require explicit assumptions or measurements.",
+      "data_access": "pvlib BSD-3-Clause; PVGIS results expressly reusable per manual; local snapshot service needed. PVWatts API is another reference. Begin with user-entered/curated specifications; retailer feed and product-performance reuse not established.",
+      "competition": "Goal Zero runtime/Watt Calculator and PVGIS off-grid tools already cover parts of sizing. Whether combining an itinerary, curated kits and edits changes purchases remains a hypothesis.",
+      "mvp": "One three-day campsite, one battery, up to two matching panels and five noncritical loads; compare three curated kits.",
+      "validation": "Replay measured solar and appliance traces from one real trip, compare predicted vs observed battery depletion, then test whether shoppers can explain which change resolved their initial concern.",
+      "source_ids": [
+        "E-S01",
+        "E-S02",
+        "E-S03",
+        "E-S06",
+        "E-S07",
+        "E-S13",
+        "E-S20"
+      ],
+      "scores": {
+        "decision_value": 5,
+        "fidelity": 4,
+        "data": 4,
+        "visual": 5,
+        "scope": 5,
+        "commercial": 3,
+        "trust": 4
+      },
+      "gate": "pass",
+      "gate_reason": "Bounded noncritical use, strong accessible physics and a visible tradeoff; needs a small measured hardware set before purchase-grade claims.",
+      "confidence": "high"
+    },
+    {
+      "id": "ENERGY-02",
+      "title": "Plug-in outage essentials planner",
+      "goal": "Compare portable batteries for a chosen period of powering lights, communications and other directly plugged-in household essentials.",
+      "buyer": "Households preparing for outages, including California PSPS exposure.",
+      "payer": "Shopper or a retailer/utility preparedness partner; no partner commitment or subsidy eligibility assumed.",
+      "inputs": [
+        "Selected outage duration and start time",
+        "Measured plug loads and priorities",
+        "Battery initial energy, reserve and output limits",
+        "Optional solar trace and deployment schedule",
+        "Converter and standby losses",
+        "Candidate equipment cost"
+      ],
+      "engine": "Priority-based time-step load dispatch with explicit unserved energy and battery state; evaluate separate no-solar and dated-solar scenarios. Validate continuous W and startup events independently of kWh, and never treat a surge rating as indefinite output.",
+      "visual": "Outage clock with load lanes and a battery trace; drag optional loads off overnight and compare first service interruption across batteries.",
+      "decision_changed": "Whether the selected battery covers the household's specified essentials, and what can be removed to reach the desired duration.",
+      "agent_role": "Convert an outage story and pasted device labels into loads, time windows and must-keep priorities; ask for measured draw where rated watts cannot establish energy use.",
+      "uncertainty": "Outage duration and solar are imposed scenarios. Does not guarantee uninterrupted service, appliance startup, safe food temperature or support for medical/life-safety devices.",
+      "data_access": "PG&E documents backup-power context; public station manuals supply selected constraints but measured runtime is still needed. Catalog distribution rights, retailer prices and utility integrations remain unknown.",
+      "competition": "Goal Zero runtime guidance and PG&E backup-power resources are established alternatives. A neutral schedule comparison must show value beyond brand sizing pages.",
+      "mvp": "A 24-hour no-solar scenario for lights, router and user-measured plug loads; no building interconnection, transfer-switch design or medical devices.",
+      "validation": "Bench-run the exact selected loads and battery; compare unserved time and explainable reserve against recorded output energy, then measure whether the recommendation changes with priorities.",
+      "source_ids": [
+        "E-S04",
+        "E-S09",
+        "E-S10",
+        "E-S13",
+        "E-S19"
+      ],
+      "scores": {
+        "decision_value": 5,
+        "fidelity": 4,
+        "data": 4,
+        "visual": 5,
+        "scope": 4,
+        "commercial": 3,
+        "trust": 3
+      },
+      "gate": "conditional",
+      "gate_reason": "Proceed only as direct-plug, nonmedical scenario planning with calibrated profiles; false assurance during emergencies is consequential.",
+      "confidence": "high"
+    },
+    {
+      "id": "ENERGY-03",
+      "title": "Panel-to-power-station compatibility explorer",
+      "goal": "Decide which panel combination can work with an existing portable power station and where extra panel capacity is clipped.",
+      "buyer": "Owners adding third-party or additional solar panels.",
+      "payer": "Solar retailer or power-station support/sales organization; embedded demand unverified.",
+      "inputs": [
+        "Station model/region/manual revision",
+        "Per-port Voc, Isc, operating voltage, current and power limits",
+        "Panel Voc/Vmp/Isc/Imp and temperature coefficients",
+        "Identical-panel series/parallel counts",
+        "Cold/hot design temperatures",
+        "Connector/polarity and manufacturer-approved wiring constraints"
+      ],
+      "engine": "For identical panels, series voltages add and parallel string currents add. Temperature-adjust Voc with panel coefficient; check cold Voc and Isc hard limits, hot operating voltage and per-port power envelope. Enumerate permitted arrangements; only simulate power clipping after electrical constraints pass. Do not infer safe overcurrent from a watt limit.",
+      "visual": "Drag identical panel blocks into approved arrangements; voltage/current envelopes move across temperature controls and separate invalid configurations from valid-but-clipped production.",
+      "decision_changed": "Whether an apparently good panel deal is usable, and whether another panel increases captured energy or violates a constraint.",
+      "agent_role": "Extract model-specific constraints from manuals with cited passages and distinguish panel watts, Voc and operating voltage; unresolved coefficients or current-limit semantics remain visible.",
+      "uncertainty": "Specifications can differ by region/revision. Simplified matching cannot certify installation, connector interchangeability, wiring protection or mixed-panel behavior.",
+      "data_access": "EcoFlow live US manual states explicit Voc/Isc limits; accessible PDF cross-check exists. Victron calculator and temperature examples verify precedent. No rights to reuse Victron's database or algorithms established.",
+      "competition": "Victron already offers sophisticated MPPT sizing with current/voltage graphs. Opportunity is portable-station-specific manuals and a purchase explanation, not a claim of inventing matching.",
+      "mvp": "One station family, a small audited set of identical-panel pairings and manufacturer-approved connectors; unknown or mixed configurations return insufficient data.",
+      "validation": "Compare each supported pairing and boundary temperature against the relevant manufacturer manual and an independent electrical review; measure whether buyers identify why a configuration fails.",
+      "source_ids": [
+        "E-S09",
+        "E-S10",
+        "E-S11",
+        "E-S12"
+      ],
+      "scores": {
+        "decision_value": 5,
+        "fidelity": 4,
+        "data": 3,
+        "visual": 5,
+        "scope": 4,
+        "commercial": 4,
+        "trust": 3
+      },
+      "gate": "conditional",
+      "gate_reason": "High decision value but needs audited model-specific data and expert review; a green label must not imply installation certification.",
+      "confidence": "high"
+    },
+    {
+      "id": "ENERGY-04",
+      "title": "Seasonal solar autonomy for a stationary off-grid stay",
+      "goal": "Determine whether an existing daily load can be replenished through a chosen month at a cabin or parked van.",
+      "buyer": "Off-grid cabin users and van owners staying in one location.",
+      "payer": "Shopper, van outfitter or off-grid equipment retailer; willingness to pay untested.",
+      "inputs": [
+        "Location and chosen historical month/years",
+        "Fixed array orientation and horizon",
+        "Daily time-varying load",
+        "Battery capacity and reserve",
+        "Charging restrictions and losses",
+        "Candidate added panels or storage"
+      ],
+      "engine": "Hourly pvlib PV generation and battery dispatch over each selected historical trace. Report total unmet Wh, hours below reserve, longest deficit run and spilled solar. Treat date-year outcomes as individual historical cases, not independent random days.",
+      "visual": "Month calendar colored by reserve shortfall plus an hourly zoom; move between winter/summer and increase storage or array size to see whether the recurring energy deficit persists.",
+      "decision_changed": "Whether extra storage solves a multi-day cloudy interval or more generation/reduced load is required to balance the season.",
+      "agent_role": "Turn a lifestyle description into a repeatable daily schedule, explain energy-vs-power distinctions, and show which missing use estimate most affects autonomy.",
+      "uncertainty": "Long-run averages and TMY do not establish worst-case reliability. Snow, local trees, user behavior and temperature-dependent battery limits are unresolved without measurements.",
+      "data_access": "PVGIS offers multi-year hourly data and reusable results; NSRDB query discovers dataset coverage. Selected database, years, timestamps and rights must be recorded. User supplies equipment profiles.",
+      "competition": "PVGIS covers off-grid calculations; OpenSolar already combines AI system alternatives, interactive energy/backup proposals and hardware commerce for installers. The proposed narrower distinction is trip/stay-based portable energy planning, not generic solar sales software.",
+      "mvp": "One fixed site, one repeatable schedule and three dated winter traces; compare added storage with added panel capacity, without electrical installation design.",
+      "validation": "Cross-check an aligned simplified case against PVGIS, documenting its fixed loss assumption, and replay one measured off-grid week for depletion timing.",
+      "source_ids": [
+        "E-S02",
+        "E-S03",
+        "E-S06",
+        "E-S07",
+        "E-S20",
+        "E-S21",
+        "E-S22"
+      ],
+      "scores": {
+        "decision_value": 5,
+        "fidelity": 4,
+        "data": 4,
+        "visual": 5,
+        "scope": 3,
+        "commercial": 3,
+        "trust": 3
+      },
+      "gate": "conditional",
+      "gate_reason": "Good model fit, but a promise of continuous off-grid service requires more than a typical-year calculation.",
+      "confidence": "high"
+    },
+    {
+      "id": "ENERGY-05",
+      "title": "Charging windows along a road-trip itinerary",
+      "goal": "Choose between an extra battery, supported vehicle charging and planned plug-in stops.",
+      "buyer": "Road trippers and van owners with an existing portable battery.",
+      "payer": "Shopper or van outfitter/charger retailer; commercial interest unverified.",
+      "inputs": [
+        "User-entered driving and stopping windows",
+        "Verified compatible charger and vehicle power allowance",
+        "Initial battery energy",
+        "Load schedule",
+        "Measured charge curve or bounded accepted-power profile",
+        "Optional panel deployment and source-priority behavior"
+      ],
+      "engine": "Discrete-event itinerary plus energy integration; accept charging only in declared windows and within charger, battery and vehicle limits. Apply measured SOC-dependent acceptance or conservative capped segments; include concurrent loads and explicit input-source priorities.",
+      "visual": "Route-independent day timeline with drive, stop and camp blocks; dragging a charging window changes battery arrival state and reveals missed charging opportunities.",
+      "decision_changed": "Whether ordinary planned driving can replenish enough energy or the trip needs larger storage or a charging stop.",
+      "agent_role": "Parse a trip narrative into windows and equipment constraints, distinguish an accessory's advertised maximum from a plausible accepted-charge profile.",
+      "uncertainty": "No claim that vehicle energy is free, charging power constant, a public outlet available, or installation compatible. Vehicle-specific integration is outside the initial engine.",
+      "data_access": "EcoFlow offers an alternator charger and requires checking vehicle capacity. Start with user-declared compatible installation and measured charging data; no routing/outlet availability feed is assumed.",
+      "competition": "EcoFlow's charger product guidance explains the accessory. A product-neutral itinerary comparison and total kit tradeoff are hypotheses.",
+      "mvp": "A user-entered two-day itinerary comparing existing car-outlet charging with one already-approved alternator charger and one extra-battery option.",
+      "validation": "Record charge accepted during a known drive interval and replay it; test whether the planner identifies the minimum feasible charge window.",
+      "source_ids": [
+        "E-S16",
+        "E-S09"
+      ],
+      "scores": {
+        "decision_value": 4,
+        "fidelity": 4,
+        "data": 3,
+        "visual": 5,
+        "scope": 4,
+        "commercial": 3,
+        "trust": 3
+      },
+      "gate": "conditional",
+      "gate_reason": "Useful only with a declared compatible vehicle installation and realistic input-power profile.",
+      "confidence": "medium"
+    },
+    {
+      "id": "ENERGY-06",
+      "title": "A full remote-work day from a portable battery",
+      "goal": "Choose a battery and supported output path for laptop, monitor and satellite internet during a specified workday.",
+      "buyer": "Remote workers and mobile field teams.",
+      "payer": "Shopper, employer provisioning kits, or mobile connectivity retailer; paid demand unverified.",
+      "inputs": [
+        "Work hours and active/idle device schedule",
+        "Measured input power by device and path",
+        "USB-PD voltage/current profiles and cable capabilities",
+        "Battery port sharing and output limits",
+        "Reserve and optional solar",
+        "Candidate cost and carried weight"
+      ],
+      "engine": "Time-step energy model plus a deterministic port-allocation constraint graph. Compare AC-brick and supported DC/USB paths using separately measured total losses; enforce device source requirements independently of average watts.",
+      "visual": "Workday calendar linked to a port diagram; unplugging a monitor or changing an approved power path shifts reserve without losing the distinction between compatibility and runtime.",
+      "decision_changed": "Whether a smaller battery can cover the day, or output/cable requirements prevent the seemingly efficient setup.",
+      "agent_role": "Translate a device list and work routine into compatible port assignments and active/idle loads; identify missing USB-PD requirements from cited product specifications.",
+      "uncertainty": "Power varies with workload and firmware; internet coverage and service reliability are not modeled. A low average draw does not prove startup/source compatibility.",
+      "data_access": "Starlink supplies a Mini specification PDF and station manuals supply ports. Manufacturer content is linkable, but bulk reuse rights are unknown; user measurements are the preferred load inputs.",
+      "competition": "Goal Zero runtime guidance and Starlink power requirements cover parts of the task. The integrated workday/port tradeoff must be validated against a simpler calculator.",
+      "mvp": "An eight-hour day for one laptop, one Starlink Mini and one battery with approved cables; compare two supported power paths.",
+      "validation": "Log Wh at the chosen power-path boundary for one workday and reproduce reserve; ask users to distinguish average draw from required source capability.",
+      "source_ids": [
+        "E-S14",
+        "E-S09",
+        "E-S13"
+      ],
+      "scores": {
+        "decision_value": 4,
+        "fidelity": 4,
+        "data": 4,
+        "visual": 4,
+        "scope": 5,
+        "commercial": 3,
+        "trust": 4
+      },
+      "gate": "pass",
+      "gate_reason": "Small, measurable load set and clear buying decision; boundary is electrical energy, not connectivity guarantees.",
+      "confidence": "high"
+    },
+    {
+      "id": "ENERGY-07",
+      "title": "Portable fridge and battery pairing",
+      "goal": "Compare cooler and battery combinations for a fixed overnight or weekend energy budget.",
+      "buyer": "Campers choosing a compressor cooler or power source.",
+      "payer": "Outdoor/cooler retailer or shopper; payment intent untested.",
+      "inputs": [
+        "Cooler model and measured duty-cycle traces",
+        "User-selected ambient/use scenario",
+        "Duration and starting conditions",
+        "Battery usable energy, DC port limits and losses",
+        "Optional recharge schedule",
+        "Cooler size and kit weight"
+      ],
+      "engine": "Replay measured compressor on/off power traces through the battery model; compare cumulative Wh and minimum energy reserve. Parameter sliders choose measured scenario families rather than predicting thermal behavior from a generic watt rating.",
+      "visual": "Compressor pulses overlaid on battery decline, with side-by-side cooler sizes and a visible change when a hotter measured trace is selected.",
+      "decision_changed": "Whether a larger cooler requires a larger battery, or a different measured usage pattern dominates the capacity choice.",
+      "agent_role": "Convert 'keep this cooler running for two nights' and product details into duration, measured profile and port constraints; expose unknown environmental conditions.",
+      "uncertainty": "Do not predict food temperature, spoilage or medical cold-chain adequacy. Rated watts/annual energy labels do not establish a camping duty cycle.",
+      "data_access": "Dometic publishes approximate runtime arithmetic; empirical traces for chosen temperatures and use patterns need consented measurement. No open cross-brand cooler dataset verified.",
+      "competition": "Dometic's own runtime guidance is an existing substitute. Trace-based visual comparison across cooler/battery pairs remains a proposed differentiation.",
+      "mvp": "One cooler model with two measured use traces and two portable batteries; no thermal simulation.",
+      "validation": "Replay a recorded overnight cooler run, compare predicted battery energy with metered Wh, and check that users understand the displayed scenario does not guarantee food safety.",
+      "source_ids": [
+        "E-S15",
+        "E-S09"
+      ],
+      "scores": {
+        "decision_value": 4,
+        "fidelity": 3,
+        "data": 3,
+        "visual": 4,
+        "scope": 4,
+        "commercial": 3,
+        "trust": 3
+      },
+      "gate": "conditional",
+      "gate_reason": "Data collection is essential and temperature/food-safety claims would exceed the proposed engine.",
+      "confidence": "medium"
+    },
+    {
+      "id": "ENERGY-08",
+      "title": "Quiet power for a small outdoor event",
+      "goal": "Choose battery capacity and load timing for a booth, small gathering or filming setup with no on-site mains.",
+      "buyer": "Event organizers, market vendors and small production crews.",
+      "payer": "Organizer or temporary-power rental provider; no software budget established.",
+      "inputs": [
+        "Setup/show/teardown schedule",
+        "Measured lighting, audio and electronics loads",
+        "Continuous W/VA and startup requirements",
+        "Battery output/energy ratings",
+        "Charging/swap windows",
+        "Supplier quote and available units"
+      ],
+      "engine": "Event-based load aggregation, W/VA capacity checks and battery dispatch. Compare one larger rental against sequential battery swaps; calculate cost only from supplied quotes. Do not size building distribution or claim electrical-code compliance.",
+      "visual": "Run-of-show lanes and total power envelope reveal overlapping peaks; drag setup or charging tasks and see which battery/rental combination covers the event.",
+      "decision_changed": "Whether the event needs more inverter output, more stored energy or a changed schedule—and which quoted rental meets that need.",
+      "agent_role": "Turn a run-of-show and equipment list into timed loads, identify nameplate-vs-measured gaps, and draft an inspectable power brief for the provider.",
+      "uncertainty": "Audio averages/startup and actual attendance-driven use require measurement. Weather, venue rules and professional electrical design are not inferred.",
+      "data_access": "Sunbelt verifies a battery rental channel and load-sizing support; actual small-unit stock, quotes and traces must come from the provider. No public availability API or feed license established.",
+      "competition": "Rental specialists already scope power needs, including Sunbelt. The opportunity is a shared pre-sales scenario; willingness to replace part of that workflow is unknown.",
+      "mvp": "One six-hour booth with lights, laptop and small audio equipment; compare two supplier-approved battery options.",
+      "validation": "Compare the proposed load plan with a rental specialist's plan and metered rehearsal; check peak capacity and energy separately.",
+      "source_ids": [
+        "E-S18",
+        "E-S04"
+      ],
+      "scores": {
+        "decision_value": 5,
+        "fidelity": 3,
+        "data": 3,
+        "visual": 5,
+        "scope": 3,
+        "commercial": 4,
+        "trust": 3
+      },
+      "gate": "conditional",
+      "gate_reason": "Provider distribution is plausible, but professional equipment approval and measured loads are necessary.",
+      "confidence": "medium"
+    },
+    {
+      "id": "ENERGY-09",
+      "title": "Jobsite tool and charger duty-cycle planner",
+      "goal": "Determine whether portable battery power covers a specific work shift and how sequencing changes the equipment required.",
+      "buyer": "Small trades crews comparing power supplies for a known job.",
+      "payer": "Contractor or tool rental/dealer organization; paid interest untested.",
+      "inputs": [
+        "Task sequence and measured tool power/startup traces",
+        "Charger input profile and pack turnaround needs",
+        "Portable source W/VA, peak-duration and kWh limits",
+        "Available charging windows",
+        "Work duration and acceptable interruptions",
+        "Quoted source options"
+      ],
+      "engine": "Discrete-event scheduling of tool use and pack charging plus aggregate energy/peak checks. Use actual charger-input profiles, not nominal tool-pack Wh alone. Treat unknown startup compatibility as unresolved rather than infer it from a surge number.",
+      "visual": "Task-and-charge lanes with overlapping peaks highlighted; move charging out of high-load intervals and see whether a smaller source remains feasible.",
+      "decision_changed": "Whether the job requires more output power, more energy or better sequencing rather than a larger marketed watt rating.",
+      "agent_role": "Translate a work plan and charger labels into task durations and compatible power constraints; request measurements where tool current is intermittent.",
+      "uncertainty": "Productivity, worker behavior and transient motor response cannot be established by average loads. No jobsite electrical layout or safety certification.",
+      "data_access": "Milwaukee's ROLL-ON product establishes the category; source-specific performance curves and duty-cycle data need measurement. Tool catalogs are not verified as openly reusable.",
+      "competition": "Milwaukee markets jobsite battery power; rental companies supply load-sizing advice. The differentiated schedule-level purchase support is a hypothesis.",
+      "mvp": "One crew's charger-plus-lighting shift, adding a single measured intermittent tool only after its compatibility is established.",
+      "validation": "Meter one shift and compare energy, concurrent load envelope and pack availability with the simulation.",
+      "source_ids": [
+        "E-S17",
+        "E-S18"
+      ],
+      "scores": {
+        "decision_value": 4,
+        "fidelity": 3,
+        "data": 3,
+        "visual": 4,
+        "scope": 3,
+        "commercial": 4,
+        "trust": 3
+      },
+      "gate": "conditional",
+      "gate_reason": "Useful measurable workflow, but unknown motor transients and sparse published charge curves constrain fidelity.",
+      "confidence": "medium"
+    },
+    {
+      "id": "ENERGY-10",
+      "title": "Shared battery inventory and overnight charging planner",
+      "goal": "Decide how many portable batteries a rental desk or field team needs to meet a known booking schedule.",
+      "buyer": "Small rental operators, outdoor programs and teams circulating portable kits.",
+      "payer": "The operator managing purchases and reservations; willingness to pay needs interviews.",
+      "inputs": [
+        "Existing units and usable-energy profiles",
+        "Bookings with required departure energy and return-time/charge assumptions",
+        "Charging bays and measured accepted-power profiles",
+        "Declared aggregate charging allowance",
+        "Turnaround and reserve rules",
+        "Purchase/rental prices supplied by operator"
+      ],
+      "engine": "Deterministic discrete-event inventory simulation; greedy earliest-deadline charging as transparent baseline, then enumerate a small number of added units/bays. Track each unit's SOC, availability and missed departure requirements; no stochastic demand model in MVP.",
+      "visual": "Battery-by-battery booking/charging lanes and a charging-capacity strip; move a return time or add one unit to expose bottlenecks.",
+      "decision_changed": "Whether missed bookings are caused by insufficient battery inventory, charging throughput or turnaround policy.",
+      "agent_role": "Parse reservation notes into bookings and energy requirements, surface ambiguous returns, and propose typed schedule edits that the operator can inspect.",
+      "uncertainty": "Return SOC and future bookings are imposed scenarios. No predicted demand, promised utilization gain, electrical circuit assessment or automatic reservations.",
+      "data_access": "Operator-owned booking and meter exports are required; public rental pages establish adjacent operations only. No fleet telemetry/API rights or direct competitor demand evidence verified.",
+      "competition": "Sunbelt's rental services are adjacent precedent, not a direct validation of small-kit scheduling software. Operator spreadsheets may be the real substitute.",
+      "mvp": "Five existing battery units, one weekend booking list and a declared charging budget; compare buying one extra unit with extending charging time.",
+      "validation": "Replay one actual booking weekend and compare unit readiness; ask the operator whether the bottleneck explanation changes a purchase or scheduling decision.",
+      "source_ids": [
+        "E-S18",
+        "E-S04"
+      ],
+      "scores": {
+        "decision_value": 4,
+        "fidelity": 4,
+        "data": 2,
+        "visual": 5,
+        "scope": 3,
+        "commercial": 4,
+        "trust": 4
+      },
+      "gate": "conditional",
+      "gate_reason": "Good resource-allocation fit but depends on operator access and validated charging profiles.",
+      "confidence": "medium"
+    }
+  ]
+}

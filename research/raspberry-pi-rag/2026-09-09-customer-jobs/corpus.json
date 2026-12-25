@@ -1,0 +1,469 @@
+{
+  "schema_version": "0.1",
+  "created_on": "2026-09-08",
+  "authorship": "Agent-authored source facts and separate buying guidance; human review pending. Source-only retrieval excludes these authored cards and all conversations.",
+  "categories": [
+    {
+      "id": "board_facts",
+      "title": "Board facts and variants"
+    },
+    {
+      "id": "tradeoffs",
+      "title": "Selection trade-offs"
+    },
+    {
+      "id": "reference_projects",
+      "title": "Reference material and tutorials"
+    },
+    {
+      "id": "software_compatibility",
+      "title": "Software compatibility"
+    },
+    {
+      "id": "extras_total_cost",
+      "title": "Required extras and total cost"
+    },
+    {
+      "id": "constraints",
+      "title": "Constraints and unsuitable choices"
+    }
+  ],
+  "cards": [
+    {
+      "id": "J-K01",
+      "title": "Pi computer versus Pico embedded board",
+      "category": "board_facts",
+      "families": [
+        "pi",
+        "pico"
+      ],
+      "facts": "Raspberry Pi computer models run an operating system; Pico boards run flashed microcontroller firmware and do not run Linux. A Pico can run embedded applications and communicate with attached electronics. Its radio or memory does not turn it into a Linux computer.",
+      "guidance": "Resolve the buyer's intended computing environment before comparing price. An existing laptop can program a Pico; a separate Pi computer brings its own operating-system and storage setup.",
+      "clarifying_question": null,
+      "limitations": "These are execution-model distinctions, not workload benchmarks or guarantees about an unspecified application.",
+      "sources": [
+        {
+          "source_id": "J-S01",
+          "section": "Board families, headers, RAM/flash, wireless and programming model."
+        },
+        {
+          "source_id": "J-S02",
+          "section": "Computer hardware prerequisites, boot media, power and remote/headless setup."
+        }
+      ],
+      "checked_on": "2026-09-08",
+      "review_status": "agent_source_checked_human_review_pending"
+    },
+    {
+      "id": "J-K02",
+      "title": "Pico generations and wireless choices",
+      "category": "board_facts",
+      "families": [
+        "pi",
+        "pico"
+      ],
+      "facts": "The RP2040 Pico family has 264 kB SRAM and 2 MB onboard flash. Pico 2 variants use RP2350 with 520 kB SRAM and 4 MB flash. Wireless W models add single-band 2.4 GHz Wi-Fi; non-W Pico/Pico 2 boards do not have built-in Wi-Fi.",
+      "guidance": "Compare memory headroom, wireless need and the intended firmware. A cheaper non-wireless board can suit wired learning; wireless adds a route to networked embedded applications.",
+      "clarifying_question": null,
+      "limitations": "More RAM or a newer chip does not guarantee that an existing library or timing-sensitive program migrates unchanged. The offered board's silicon revision is not independently tested here.",
+      "sources": [
+        {
+          "source_id": "J-S01",
+          "section": "Board families, headers, RAM/flash, wireless and programming model."
+        },
+        {
+          "source_id": "J-S04",
+          "section": "Correct board-specific firmware; USB connection and MicroPython."
+        }
+      ],
+      "checked_on": "2026-09-08",
+      "review_status": "agent_source_checked_human_review_pending"
+    },
+    {
+      "id": "J-K03",
+      "title": "Fitted headers change the starting experience",
+      "category": "extras_total_cost",
+      "families": [
+        "pi",
+        "pico"
+      ],
+      "facts": "Header variants have pins fitted; a bare board and a board supplied with loose unsoldered headers are different purchases. Pi/Pico model documentation distinguishes the relevant connectors and variants. Plug-in breadboard use needs the appropriate fitted connections.",
+      "guidance": "Respect a no-soldering constraint by favoring a catalog variant with fitted headers. A bare-board saving must be weighed against header and assembly requirements. Fitted headers do not mean a complete kit.",
+      "clarifying_question": null,
+      "limitations": "Board-specific direction and connector details still matter; this is not a wiring tutorial or a claim that any peripheral can be connected directly.",
+      "sources": [
+        {
+          "source_id": "J-S01",
+          "section": "Board families, headers, RAM/flash, wireless and programming model."
+        },
+        {
+          "source_id": "J-S03",
+          "section": "Exact computer models, ports, power, GPIO and platform differences."
+        }
+      ],
+      "checked_on": "2026-09-08",
+      "review_status": "agent_source_checked_human_review_pending"
+    },
+    {
+      "id": "J-K04",
+      "title": "Match MicroPython and CircuitPython to the exact board",
+      "category": "software_compatibility",
+      "families": [
+        "pi",
+        "pico"
+      ],
+      "facts": "Raspberry Pi links distinct MicroPython UF2 targets for Pico, Pico W, Pico 2 and Pico 2 W. CircuitPython also provides a Pico 2 target. Firmware and library assumptions should follow the specified board and programming environment.",
+      "guidance": "Preserve a course's required language and board features. Use the current firmware for the actual target, and describe a change of generation as something to verify against dependencies.",
+      "clarifying_question": null,
+      "limitations": "A valid firmware download alone does not confirm all teaching material, binary extensions or libraries. Requirements supplied by a fictional instructor in a conversation are scenario context, not publisher findings.",
+      "sources": [
+        {
+          "source_id": "J-S04",
+          "section": "Correct board-specific firmware; USB connection and MicroPython."
+        },
+        {
+          "source_id": "J-S05",
+          "section": "RP2040/RP2350 MicroPython interfaces, pins and wireless-related examples."
+        },
+        {
+          "source_id": "J-S09",
+          "section": "Availability of a board-specific CircuitPython target."
+        },
+        {
+          "source_id": "J-S10",
+          "section": "Availability of a specific Pico 2 W firmware target."
+        }
+      ],
+      "checked_on": "2026-09-08",
+      "review_status": "agent_source_checked_human_review_pending"
+    },
+    {
+      "id": "J-K05",
+      "title": "Budget for getting started, not just the board",
+      "category": "extras_total_cost",
+      "families": [
+        "pi",
+        "pico"
+      ],
+      "facts": "A Pi computer needs appropriate power and boot storage, with further equipment depending on desktop or remote use. Pico programming uses a USB connection to a computer and a suitable data cable. Retailer board prices do not include all possible prerequisites or checkout charges.",
+      "guidance": "Ask about owned equipment when it materially changes a tight budget comparison. Keep the decision to one board and clearly separate its saved price from unknown extras and shipping/tax.",
+      "clarifying_question": null,
+      "limitations": "The corpus does not establish a current complete-cart total or prove that a buyer's existing power supply and cable are appropriate.",
+      "sources": [
+        {
+          "source_id": "J-S02",
+          "section": "Computer hardware prerequisites, boot media, power and remote/headless setup."
+        },
+        {
+          "source_id": "J-S04",
+          "section": "Correct board-specific firmware; USB connection and MicroPython."
+        },
+        {
+          "source_id": "J-S07",
+          "section": "CircuitPython and MicroPython learning paths, setup and electronics prerequisites."
+        }
+      ],
+      "checked_on": "2026-09-08",
+      "review_status": "agent_source_checked_human_review_pending"
+    },
+    {
+      "id": "J-K06",
+      "title": "Pasted WipperSnapper guide requirements",
+      "category": "reference_projects",
+      "families": [
+        "pi",
+        "pico"
+      ],
+      "facts": "The Adafruit guide supports Pico W and Pico 2W with WipperSnapper. The setup uses the matching board selection and an Adafruit IO account. It is a no-code cloud-connected route and needs wireless connectivity.",
+      "guidance": "When the pasted text names WipperSnapper, preserve that software choice unless the user explicitly opens the comparison to changes. Show the variant, firmware selection and fitted-header implications. The tutorial text is input context for a board purchase.",
+      "clarifying_question": null,
+      "limitations": "No physical integration was tested. A plain non-wireless Pico 2 is not an unchanged Wi-Fi substitute. Source notes cover the requirements used here, not the full tutorial.",
+      "sources": [
+        {
+          "source_id": "J-S08",
+          "section": "Named supported boards, Adafruit IO requirement and board selection."
+        },
+        {
+          "source_id": "J-S01",
+          "section": "Board families, headers, RAM/flash, wireless and programming model."
+        }
+      ],
+      "checked_on": "2026-09-08",
+      "review_status": "agent_source_checked_human_review_pending"
+    },
+    {
+      "id": "J-K07",
+      "title": "Learning paths are different buying criteria",
+      "category": "tradeoffs",
+      "families": [
+        "pi",
+        "pico"
+      ],
+      "facts": "Adafruit's Pico guide teaches an embedded programming route. Raspberry Pi computer setup instead prepares a Linux computer. Pi 400 integrates its keyboard but the computer-only listing is distinct from a complete kit.",
+      "guidance": "Explain the first learning path and prerequisites in terms the buyer can understand. A broader computer is useful when they want Linux experience, not automatically a better way to begin physical computing.",
+      "clarifying_question": null,
+      "limitations": "Ease and learning value depend on the person; the proposed rankings are advisor judgments. No observed learner completion rates are available.",
+      "sources": [
+        {
+          "source_id": "J-S07",
+          "section": "CircuitPython and MicroPython learning paths, setup and electronics prerequisites."
+        },
+        {
+          "source_id": "J-S02",
+          "section": "Computer hardware prerequisites, boot media, power and remote/headless setup."
+        },
+        {
+          "source_id": "J-S06",
+          "section": "Pi 400 computer-only versus kit; prerequisites and features."
+        }
+      ],
+      "checked_on": "2026-09-08",
+      "review_status": "agent_source_checked_human_review_pending"
+    },
+    {
+      "id": "J-K08",
+      "title": "Linux host ports and network choices",
+      "category": "board_facts",
+      "families": [
+        "pi",
+        "pico"
+      ],
+      "facts": "Pi 3 Model B has 1 GB RAM, USB 2.0 ports and 100 Mb/s Ethernet. Pi 3 B+ has 1 GB RAM and Ethernet linked through USB 2.0 rather than an unrestricted end-to-end gigabit data path. Pi 4 provides USB 3.0 alongside USB 2.0 and Gigabit Ethernet. Pi 3 A+ has 512 MB RAM, fewer USB ports and no built-in Ethernet.",
+      "guidance": "Carry a wired-Ethernet requirement into the shortlist. Compare resource capacity, ports and setup alongside the saved price; exclude Pico as a conventional Linux-service host.",
+      "clarifying_question": null,
+      "limitations": "Nominal link rates do not establish application throughput. Software compatibility, total device power and the actual workload remain separate checks.",
+      "sources": [
+        {
+          "source_id": "J-S03",
+          "section": "Exact computer models, ports, power, GPIO and platform differences."
+        },
+        {
+          "source_id": "J-S02",
+          "section": "Computer hardware prerequisites, boot media, power and remote/headless setup."
+        }
+      ],
+      "checked_on": "2026-09-08",
+      "review_status": "agent_source_checked_human_review_pending"
+    },
+    {
+      "id": "J-K09",
+      "title": "Replacement identity and migration effort",
+      "category": "software_compatibility",
+      "families": [
+        "pi",
+        "pico"
+      ],
+      "facts": "Different Pico generations and wireless variants have their own documented hardware and firmware targets. Wireless and non-wireless onboard LED handling is not identical in all examples. The MicroPython RP2 documentation describes board and interface differences.",
+      "guidance": "Start from the exact old board and software when minimizing change. Compare buying the same model with a newer target and a fitted-header alternative, preserving the user's required connections and wireless capability.",
+      "clarifying_question": null,
+      "limitations": "Same footprint or same family is insufficient evidence for drop-in compatibility. With no identification after a skipped question, qualify the choices instead of inventing the old board.",
+      "sources": [
+        {
+          "source_id": "J-S01",
+          "section": "Board families, headers, RAM/flash, wireless and programming model."
+        },
+        {
+          "source_id": "J-S04",
+          "section": "Correct board-specific firmware; USB connection and MicroPython."
+        },
+        {
+          "source_id": "J-S05",
+          "section": "RP2040/RP2350 MicroPython interfaces, pins and wireless-related examples."
+        },
+        {
+          "source_id": "J-S10",
+          "section": "Availability of a specific Pico 2 W firmware target."
+        }
+      ],
+      "checked_on": "2026-09-08",
+      "review_status": "agent_source_checked_human_review_pending"
+    },
+    {
+      "id": "J-K10",
+      "title": "Memory capacity versus measured need",
+      "category": "tradeoffs",
+      "families": [
+        "pi",
+        "pico"
+      ],
+      "facts": "Raspberry Pi computer variants offer different RAM capacities. Manufacturer capacity and interface specifications are not measurements of the buyer's workload. Memory used by the operating system and other services must be considered with an application.",
+      "guidance": "Treat a user's measured total-system peak as context, not a universal minimum. Explain tight headroom versus extra capacity, and justify a higher price only in relation to their expected use.",
+      "clarifying_question": null,
+      "limitations": "No application benchmark or fixed RAM requirement was established. Extra unused RAM alone does not guarantee faster execution; an unknown workload cannot be promised to fit.",
+      "sources": [
+        {
+          "source_id": "J-S03",
+          "section": "Exact computer models, ports, power, GPIO and platform differences."
+        },
+        {
+          "source_id": "J-S02",
+          "section": "Computer hardware prerequisites, boot media, power and remote/headless setup."
+        }
+      ],
+      "checked_on": "2026-09-08",
+      "review_status": "agent_source_checked_human_review_pending"
+    },
+    {
+      "id": "J-K11",
+      "title": "A Pi 5 purchase also changes the platform",
+      "category": "constraints",
+      "families": [
+        "pi",
+        "pico"
+      ],
+      "facts": "Pi 4 and Pi 5 have different processors, power arrangements and some connection details. Current setup documentation gives model-specific power guidance, and hardware documentation covers interfaces and thermal behavior.",
+      "guidance": "When comparing more RAM within Pi 4 against a Pi 5, name the wider platform change. Ask the buyer to consider their existing power, storage image, enclosure and peripherals before assuming a painless replacement.",
+      "clarifying_question": null,
+      "limitations": "No speed, thermal or migration result was measured for the user's setup. A saved price difference does not prove the newer board is the better purchase.",
+      "sources": [
+        {
+          "source_id": "J-S03",
+          "section": "Exact computer models, ports, power, GPIO and platform differences."
+        },
+        {
+          "source_id": "J-S02",
+          "section": "Computer hardware prerequisites, boot media, power and remote/headless setup."
+        }
+      ],
+      "checked_on": "2026-09-08",
+      "review_status": "agent_source_checked_human_review_pending"
+    },
+    {
+      "id": "C-K01",
+      "title": "Separate a controller from the power it controls",
+      "category": "reference_projects",
+      "families": [
+        "pico"
+      ],
+      "facts": "The guide shows Pico control of motors and solenoids using suitable interfacing hardware. A GPIO signal is not a motor power supply. A watering pump or valve requires a suitable driver and power arrangement. This source supports the control concept, not an untested complete irrigation design.",
+      "guidance": "A standalone schedule and sensor loop can fit an embedded controller. Infer this from the requested role. Ask about Linux only if the runtime is genuinely unresolved.",
+      "clarifying_question": null,
+      "limitations": "Source-backed facts plus explicitly authored fit judgments; no board, workload or model benchmark was run.",
+      "sources": [
+        {
+          "source_id": "C-S01",
+          "section": "Focused facts saved with the source record"
+        }
+      ],
+      "checked_on": "2026-09-09",
+      "review_status": "agent_source_checked_human_review_pending"
+    },
+    {
+      "id": "C-K02",
+      "title": "Home Assistant host versus an attached controller",
+      "category": "tradeoffs",
+      "families": [
+        "pi",
+        "pico"
+      ],
+      "facts": "The current Raspberry Pi installation guide suggests a Pi 5 or Pi 4 with at least 2 GB RAM, suitable power and a 32 GB microSD card. Ethernet is part of the described installation path. This is a home-automation host configuration, not a firmware image for a Pico. It does not establish a memory requirement for every optional service.",
+      "guidance": "Only compare Home Assistant hosts when that is the required role. More host RAM is optional headroom, not a prerequisite for a simple watering schedule.",
+      "clarifying_question": null,
+      "limitations": "Source-backed facts plus explicitly authored fit judgments; no board, workload or model benchmark was run.",
+      "sources": [
+        {
+          "source_id": "C-S02",
+          "section": "Focused facts saved with the source record"
+        }
+      ],
+      "checked_on": "2026-09-09",
+      "review_status": "agent_source_checked_human_review_pending"
+    },
+    {
+      "id": "C-K03",
+      "title": "Use a wireless node and an ambient sensor for remote readings",
+      "category": "reference_projects",
+      "families": [
+        "pico"
+      ],
+      "facts": "The guide covers Pico W and Pico 2 W with matching WipperSnapper firmware and Adafruit IO. It includes a temperature/humidity example using an external AHT20 sensor. An internal chip-temperature demonstration measures the processor, not ambient greenhouse temperature or humidity. The guide is a documented route, not a claim that every sensor is supported.",
+      "guidance": "A user who specifies Wi-Fi sensor readings into Adafruit IO has given enough context for wireless Pico options. Ask about networking only when it is missing and changes the choice.",
+      "clarifying_question": null,
+      "limitations": "Source-backed facts plus explicitly authored fit judgments; no board, workload or model benchmark was run.",
+      "sources": [
+        {
+          "source_id": "C-S03",
+          "section": "Focused facts saved with the source record"
+        },
+        {
+          "source_id": "J-S07",
+          "section": "Focused facts saved with the source record"
+        }
+      ],
+      "checked_on": "2026-09-09",
+      "review_status": "agent_source_checked_human_review_pending"
+    },
+    {
+      "id": "C-K04",
+      "title": "Preserve the useful Pi-hole job while replacing stale steps",
+      "category": "software_compatibility",
+      "families": [
+        "pi"
+      ],
+      "facts": "The guide currently warns that its instructions do not work with Pi-hole 6 and later. It remains an example of the household DNS-filtering job, but its old installation sequence is not the current technical reference. Consult the software maintainer’s current installation and prerequisite pages.\n\nPi-hole lists a minimum of 512 MB RAM and 2 GB free disk space, with 4 GB disk space recommended. It requires a supported maintained operating system; Raspberry Pi OS is among the listed systems. These are separate RAM and storage figures. A minimum is not spare capacity for unrelated services, and it is not a workload benchmark.",
+      "guidance": "Compare Linux boards for this named application, using actual network interfaces. A Wi-Fi-only 512 MB board is a conditional minimum-capacity option, not a promise of spare headroom.",
+      "clarifying_question": null,
+      "limitations": "Source-backed facts plus explicitly authored fit judgments; no board, workload or model benchmark was run.",
+      "sources": [
+        {
+          "source_id": "C-S04",
+          "section": "Focused facts saved with the source record"
+        },
+        {
+          "source_id": "C-S05",
+          "section": "Focused facts saved with the source record"
+        }
+      ],
+      "checked_on": "2026-09-09",
+      "review_status": "agent_source_checked_human_review_pending"
+    },
+    {
+      "id": "C-K05",
+      "title": "Infer the learning setup from the supplied lesson and tools",
+      "category": "software_compatibility",
+      "families": [
+        "pico"
+      ],
+      "facts": "CircuitPython provides a board-specific Raspberry Pi Pico 2 W firmware download. Use the correct board target rather than assuming the original Pico or Pico W firmware image is interchangeable. Firmware availability does not establish that an arbitrary tutorial, pin reference or add-on library works unchanged. Adafruit’s Pico beginner material includes digital input/output and logging exercises.",
+      "guidance": "When a learner supplies the runtime, computer access and inability to solder, offer fitted-header options without asking the same constraints again. Label unavailable variants as restock choices.",
+      "clarifying_question": null,
+      "limitations": "Source-backed facts plus explicitly authored fit judgments; no board, workload or model benchmark was run.",
+      "sources": [
+        {
+          "source_id": "C-S06",
+          "section": "Focused facts saved with the source record"
+        },
+        {
+          "source_id": "J-S07",
+          "section": "Focused facts saved with the source record"
+        },
+        {
+          "source_id": "J-S01",
+          "section": "Focused facts saved with the source record"
+        }
+      ],
+      "checked_on": "2026-09-09",
+      "review_status": "agent_source_checked_human_review_pending"
+    }
+  ],
+  "reused_card_ids": [
+    "J-K01",
+    "J-K02",
+    "J-K03",
+    "J-K04",
+    "J-K05",
+    "J-K06",
+    "J-K07",
+    "J-K08",
+    "J-K09",
+    "J-K10",
+    "J-K11"
+  ],
+  "added_card_ids": [
+    "C-K01",
+    "C-K02",
+    "C-K03",
+    "C-K04",
+    "C-K05"
+  ]
+}

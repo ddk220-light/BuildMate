@@ -1,0 +1,623 @@
+{
+  "domain": "finance",
+  "summary": "First prototype: fixed-rate, no-cash-out refinance comparison (89/100), followed by points versus credits (84) and debt payoff sequencing (83, conditional on differentiation). Mortgage quote interpretation offers known arithmetic and a real financial-product connection; long-horizon rent/buy and investment outputs must remain explicit scenarios. All scores and payer hypotheses are analyst judgments, not measured demand. Sources accessed 2026-09-09; no implementation or production changes. The B2B route here is provider-purchased household decision support, not direct business operating cash-flow or resource planning; provider budget, integration need and willingness to pay remain unverified.",
+  "sources": [
+    {
+      "id": "FIN-S01",
+      "title": "Loan Estimate Explainer",
+      "publisher": "Consumer Financial Protection Bureau",
+      "url": "https://www.consumerfinance.gov/owning-a-home/loan-estimate/",
+      "published_or_updated": "Last modified 2025-10-29",
+      "accessed": "2026-09-09",
+      "claim_supported": "Loan Estimates distinguish principal and interest, escrow, non-escrowed costs, closing costs and cash to close.",
+      "access_notes": "Opened and read official HTML and field explanations. User-supplied document values are required; no lender quote API or permission to reuse document graphics established."
+    },
+    {
+      "id": "FIN-S02",
+      "title": "Supplemental Assessment",
+      "publisher": "California State Board of Equalization",
+      "url": "https://www.boe.ca.gov/proptaxes/supplemental-assessment/",
+      "published_or_updated": "Not stated on page",
+      "accessed": "2026-09-09",
+      "claim_supported": "Change-of-ownership supplemental assessments can add separate bills; BOE gives prorating examples and directs users to county officials for local rates.",
+      "access_notes": "Opened and read calculation examples and billing guidance. Historical example rates are illustrative, not current California-wide rates. County data/API access and reuse terms not established."
+    },
+    {
+      "id": "FIN-S03",
+      "title": "Planning to refinance",
+      "publisher": "Freddie Mac, My Home",
+      "url": "https://myhome.freddiemac.com/refinancing/planning-to-refinance",
+      "published_or_updated": "Not stated on page",
+      "accessed": "2026-09-09",
+      "claim_supported": "Refinancing replaces an existing loan; simple cost/monthly-saving break-even is unsuitable for cash-out or term-reduction cases; term extension matters.",
+      "access_notes": "Opened and read official guidance. No live rate used, no projected savings adopted, and no lender integration or license inferred."
+    },
+    {
+      "id": "FIN-S04",
+      "title": "Refinance Calculator",
+      "publisher": "Freddie Mac, My Home",
+      "url": "https://myhome.freddiemac.com/resources/calculators/am-i-better-off-refinancing",
+      "published_or_updated": "Not stated on page",
+      "accessed": "2026-09-09",
+      "claim_supported": "An existing consumer refinancing calculator is offered as financial estimates with lender confirmation advised.",
+      "access_notes": "Opened public product page and inspected calculator link. Embedded calculator was not numerically exercised; implementation/API/reuse license not verified."
+    },
+    {
+      "id": "FIN-S05",
+      "title": "Rent vs. Buy Calculator",
+      "publisher": "Freddie Mac, My Home",
+      "url": "https://myhome.freddiemac.com/resources/calculators/rent-vs-buy",
+      "published_or_updated": "Not stated on page",
+      "accessed": "2026-09-09",
+      "claim_supported": "Rent-versus-buy comparison is an established public calculator category.",
+      "access_notes": "Opened product page and its embedded calculator URL; the embed returned a JavaScript loading shell. Detailed engine behavior and reuse permission not verified."
+    },
+    {
+      "id": "FIN-S06",
+      "title": "How should I use lender credits and points (also called discount points)?",
+      "publisher": "Consumer Financial Protection Bureau",
+      "url": "https://www.consumerfinance.gov/ask-cfpb/how-should-i-use-lender-credits-and-points-also-called-discount-points-en-136/",
+      "published_or_updated": "Reviewed 2023-10-19; modified 2024-10-01",
+      "accessed": "2026-09-09",
+      "claim_supported": "Points and credits trade upfront cash against rates; point-to-rate reductions vary; comparing several holding periods is relevant.",
+      "access_notes": "Opened and read official HTML. Guidance supplies semantics, not pricing. Exact paired offers must come from the consumer or lender."
+    },
+    {
+      "id": "FIN-S07",
+      "title": "Mortgage calculator",
+      "publisher": "Bankrate",
+      "url": "https://www.bankrate.com/mortgages/mortgage-calculator/",
+      "published_or_updated": "Not stated on page",
+      "accessed": "2026-09-09",
+      "claim_supported": "Existing product describes editable taxes, insurance, HOA costs, amortization and extra payments; publishes the standard payment formula.",
+      "access_notes": "Opened product documentation, not the loaded calculator. Only its stated product features/formula are relied on; rate defaults and underwriting claims are not adopted. No software/data reuse license verified."
+    },
+    {
+      "id": "FIN-S08",
+      "title": "How to reduce your debt",
+      "publisher": "Consumer Financial Protection Bureau",
+      "url": "https://www.consumerfinance.gov/archive/blog/how-reduce-your-debt/",
+      "published_or_updated": "Published 2019-07-16; modified 2026-06-25",
+      "accessed": "2026-09-09",
+      "claim_supported": "Highest-interest-first and smallest-balance-first are distinct repayment strategies; payment sequencing uses balances, rates and minimums.",
+      "access_notes": "Opened archived official article. Useful educational method evidence; archive status is explicit. Does not provide each creditor's interest or minimum-payment formula."
+    },
+    {
+      "id": "FIN-S09",
+      "title": "Free Debt Payoff Planner & Tracker",
+      "publisher": "Undebt.it",
+      "url": "https://undebt.it/",
+      "published_or_updated": "Not stated for page; current product page accessed 2026-09-09",
+      "accessed": "2026-09-09",
+      "claim_supported": "Product advertises snowball/avalanche comparisons, custom ordering, extra payments, what-if scenarios and Undebt.AI.",
+      "access_notes": "Opened current product page. These are vendor feature claims, not independent outcome evidence. No account created, API or code license verified, or paid feature tested."
+    },
+    {
+      "id": "FIN-S10",
+      "title": "What is a balance transfer fee?",
+      "publisher": "Consumer Financial Protection Bureau",
+      "url": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-balance-transfer-fee-can-a-balance-transfer-fee-be-charged-on-a-zero-percent-interest-rate-offer-en-53/",
+      "published_or_updated": "Reviewed 2024-09-23; modified 2024-09-25",
+      "accessed": "2026-09-09",
+      "claim_supported": "A zero-percent balance-transfer offer can still charge a transfer fee.",
+      "access_notes": "Opened short official explanation. Does not establish any user's available offer or qualification."
+    },
+    {
+      "id": "FIN-S11",
+      "title": "I got a credit card promising no interest for a purchase if I pay in full within 12 months. How does this work?",
+      "publisher": "Consumer Financial Protection Bureau",
+      "url": "https://www.consumerfinance.gov/ask-cfpb/i-got-a-credit-card-promising-no-interest-for-a-purchase-if-i-pay-in-full-within-12-months-how-does-this-work-en-40/",
+      "published_or_updated": "Reviewed 2024-01-22; modified 2024-02-02",
+      "accessed": "2026-09-09",
+      "claim_supported": "Deferred-interest purchases differ from ordinary introductory APR; missing the payoff deadline can activate accumulated interest.",
+      "access_notes": "Opened and read official explanation, including payment allocation and deadline distinctions. MVP excludes mixed balances and deferred-interest products."
+    },
+    {
+      "id": "FIN-S12",
+      "title": "Credit Card Balance Transfer Calculator",
+      "publisher": "Discover / Capital One",
+      "url": "https://www.discover.com/credit-cards/credit-card-calculator/balance-transfer-calculator/",
+      "published_or_updated": "Not stated on page",
+      "accessed": "2026-09-09",
+      "claim_supported": "Existing calculator compares interest and transfer fees and explicitly assumes no new transactions or other existing balances.",
+      "access_notes": "Opened full product page and assumptions. Page footer identifies Capital One. Marketing example terms are not treated as current eligible offers; no API or reuse license established."
+    },
+    {
+      "id": "FIN-S13",
+      "title": "An essential guide to building an emergency fund",
+      "publisher": "Consumer Financial Protection Bureau",
+      "url": "https://www.consumerfinance.gov/an-essential-guide-to-building-an-emergency-fund/",
+      "published_or_updated": "Last modified 2025-10-29",
+      "accessed": "2026-09-09",
+      "claim_supported": "Reserve needs vary by situation; cash-flow timing and unplanned expenses matter.",
+      "access_notes": "Opened official guidance. No universal reserve-month target inferred and no probability model for emergencies supplied."
+    },
+    {
+      "id": "FIN-S14",
+      "title": "Your Money, Your Goals toolkit",
+      "publisher": "Consumer Financial Protection Bureau",
+      "url": "https://www.consumerfinance.gov/consumer-tools/educator-tools/your-money-your-goals/toolkit/",
+      "published_or_updated": "Page modified 2026-04-24; full toolkit marked June 2020",
+      "accessed": "2026-09-09",
+      "claim_supported": "An established educator workflow includes cash-flow budgets, bill calendars, debt logs and savings plans.",
+      "access_notes": "Opened toolkit index and relevant tool descriptions. Individual PDFs were not parsed. No automated bank connection or commercial demand inferred."
+    },
+    {
+      "id": "FIN-S15",
+      "title": "Savings Goal Calculator",
+      "publisher": "U.S. Securities and Exchange Commission, Investor.gov",
+      "url": "https://www.investor.gov/financial-tools-calculators/calculators/savings-goal-calculator",
+      "published_or_updated": "Not stated on page",
+      "accessed": "2026-09-09",
+      "claim_supported": "Existing tool solves monthly contribution from goal, starting savings, horizon, estimated rate and compounding frequency.",
+      "access_notes": "Opened and inspected input labels. Numerical output not exercised; no API or source-code reuse permission established."
+    },
+    {
+      "id": "FIN-S16",
+      "title": "Compound Interest Calculator",
+      "publisher": "U.S. Securities and Exchange Commission, Investor.gov",
+      "url": "https://www.investor.gov/financial-tools-calculators/calculators/compound-interest-calculator",
+      "published_or_updated": "Not stated on page",
+      "accessed": "2026-09-09",
+      "claim_supported": "Existing tool accepts contributions/withdrawals, an estimated annual rate, variance range and compounding frequency.",
+      "access_notes": "Opened and inspected documented input fields. An entered rate range is not a probability distribution or forecast."
+    },
+    {
+      "id": "FIN-S17",
+      "title": "Pay Off Credit Cards or Other High Interest Debt",
+      "publisher": "U.S. Securities and Exchange Commission, Investor.gov",
+      "url": "https://www.investor.gov/introduction-investing/investing-basics/save-and-invest/pay-credit-cards-or-other-high-interest",
+      "published_or_updated": "Not stated on page",
+      "accessed": "2026-09-09",
+      "claim_supported": "Official education emphasizes the difference between eliminating high-interest debt and uncertain investment returns.",
+      "access_notes": "Opened official article. Its example rates are not current rate data or a personalized recommendation for any user."
+    },
+    {
+      "id": "FIN-S18",
+      "title": "Mastering the three stages of retirement planning",
+      "publisher": "Vanguard",
+      "url": "https://advisors.vanguard.com/insights/article/mastering-the-three-stages-of-retirement-planning",
+      "published_or_updated": "Published 2025-08-06",
+      "accessed": "2026-09-09",
+      "claim_supported": "Vanguard identifies sequence-of-return risk and connects retirement planning to liquidity and spending needs.",
+      "access_notes": "Opened advisor-facing article. Marketing effectiveness numbers are not adopted. It does not grant access to underlying return datasets."
+    },
+    {
+      "id": "FIN-S19",
+      "title": "Retirement Planner",
+      "publisher": "Empower",
+      "url": "https://www.empower.com/tools/retirement-planner",
+      "published_or_updated": "Not stated on page",
+      "accessed": "2026-09-09",
+      "claim_supported": "Existing planner advertises changing retirement ages, spending events and withdrawals; adjacent savings and debt tools are linked.",
+      "access_notes": "Opened product page. Screenshots explicitly described as illustrative; no account or calculation session used. Not evidence that BuildMate can access its engine."
+    },
+    {
+      "id": "FIN-S20",
+      "title": "Investor Bulletin: Robo-Advisers",
+      "publisher": "U.S. Securities and Exchange Commission, Investor.gov",
+      "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-45",
+      "published_or_updated": "Published 2017-02-23",
+      "accessed": "2026-09-09",
+      "claim_supported": "Automated programs using personal circumstances to create/manage portfolios are described as investment advisory programs.",
+      "access_notes": "Opened official educational bulletin. Supports a product-boundary concern, not a definitive legal classification of this proposal; launch classification remains unresolved."
+    },
+    {
+      "id": "FIN-S21",
+      "title": "CPI Inflation Calculator",
+      "publisher": "U.S. Bureau of Labor Statistics",
+      "url": "https://www.bls.gov/data/inflation_calculator.htm",
+      "published_or_updated": "Not stated on page",
+      "accessed": "2026-09-09",
+      "claim_supported": "The BLS inflation calculator uses the all-items, not-seasonally-adjusted U.S. city average CPI-U series.",
+      "access_notes": "Opened official calculator explanation. It is historical aggregate inflation, not a household-specific or forward forecast. No CPI API used or data downloaded."
+    }
+  ],
+  "ideas": [
+    {
+      "id": "FINANCE-01",
+      "title": "Home purchase budget and first-year cash buffer",
+      "goal": "See whether a specific home and loan leave the household's chosen cash reserve and monthly breathing room.",
+      "buyer": "U.S. homebuyer comparing one or two actual listings and financing quotes, especially a California first purchase.",
+      "payer": "Hypothesis: a credit union, mortgage lender or housing-counseling organization embeds the tool; willingness to pay is unverified.",
+      "inputs": [
+        "Home price and down payment",
+        "Dated fixed-rate loan quote, term and quoted mortgage insurance",
+        "Cash to close broken into fees, prepaid costs and escrow",
+        "Take-home income, recurring expenses and desired cash floor",
+        "Actual insurance/HOA estimates and property-tax estimate",
+        "California prior assessment, new assessed-value assumption, purchase month and county-sourced rate or supplemental-bill estimate"
+      ],
+      "engine": "Standard fixed-rate amortization: M=P*r/(1-(1+r)^(-n)); B(t+1)=B(t)*(1+r)-M. Add dated non-loan outflows to a monthly cash ledger. California supplemental estimate uses assessment difference times local rate times BOE proration, kept separate from recurring accrual and reconciled against escrow to avoid double counting. Implement elementary arithmetic locally; Bankrate documents a comparator formula, not a reusable engine.",
+      "visual": "Drag price/down payment and the closing month; linked stacked housing-cost bars and a 24-month liquid-cash line reveal the lowest balance and separate tax-bill events.",
+      "decision_changed": "Whether to change price, down payment or timing because cash to close and first-year bills violate the household's own buffer.",
+      "agent_role": "Turn pasted listing/quote text and 'we want to keep this much cash' into editable fields with source text and missing-cost prompts; normalize annual bills and monthly figures without inventing estimates.",
+      "uncertainty": "This is budget arithmetic, not preapproval, an affordability certification or an insurance-availability prediction. Income, maintenance, tax assessment and insurance renewal amounts are assumptions. California exemptions and assessment transfers require separate treatment.",
+      "data_access": "Start with manually supplied quotes and bills; no MLS, county or insurance pricing feed is assumed. Public CFPB/BOE text supports field semantics. Reuse rights for third-party graphics/code and live provider integration are unverified.",
+      "competition": "Bankrate already describes editable property costs, amortization and extra payments. The testable distinction is quote provenance plus first-year liquidity events, not a novel payment calculator.",
+      "mvp": "One owner-occupied California purchase with a conventional fixed-rate quote and user-supplied local tax/insurance amounts; show purchase cash and the following 24 months.",
+      "validation": "Reconcile one representative quote and BOE worked example to an independent cash ledger, then compare whether users locate the actual cash-low month more accurately than with a payment calculator.",
+      "source_ids": [
+        "FIN-S01",
+        "FIN-S02",
+        "FIN-S07"
+      ],
+      "scores": {
+        "decision_value": 5,
+        "fidelity": 4,
+        "data": 4,
+        "visual": 5,
+        "scope": 3,
+        "commercial": 3,
+        "trust": 3
+      },
+      "gate": "conditional",
+      "gate_reason": "Proceed only with explicitly sourced tax/insurance amounts and a budget output; automated eligibility or statewide tax estimation is outside this first scope.",
+      "confidence": "medium"
+    },
+    {
+      "id": "FINANCE-02",
+      "title": "Refinance horizon and remaining-debt comparison",
+      "goal": "Understand what an actual refinance changes by the time the borrower expects to sell, refinance again or finish paying.",
+      "buyer": "Existing homeowner with a current statement and one or two fixed-rate refinance offers.",
+      "payer": "Hypothesis: credit union, lender, broker or housing counselor purchasing an embedded quote-review workflow; no buyer commitment observed.",
+      "inputs": [
+        "Current payoff balance, payment, rate and remaining months",
+        "New rate, term and loan amount",
+        "Out-of-pocket and financed closing fees, lender credits and dated quote",
+        "Escrow deposits/refunds separated from economic fees",
+        "Chosen holding-period range and extra-payment schedule"
+      ],
+      "engine": "Run current and proposed monthly amortization schedules. At each horizon t compare cumulative payments plus remaining principal plus nonfinanced transaction fees, on the same initial-debt basis. Financed fees enter new principal and are not charged a second time. Separate cash-payment recovery from debt-adjusted cost recovery; exclude sunk original closing costs. Optional discounting requires an explicit user-entered rate.",
+      "visual": "A holding-period scrubber connects monthly-payment bars, remaining-debt lines and a cost-difference curve; changing 'keep the original payoff date' visibly changes the apparent saving.",
+      "decision_changed": "Whether a lower monthly bill still improves the chosen horizon after fees and remaining debt, or mainly reflects a longer repayment term.",
+      "agent_role": "Extract current statement and Loan Estimate text into a paired typed scenario; identify note rate versus APR, term reset, financed fees and ambiguous escrow entries. Conversation changes the same horizon and payment controls shown in the UI.",
+      "uncertainty": "Rates are dated offers, not predictions or guaranteed approvals. Holding period and future prepayments are choices. Mortgage-insurance changes must be quoted; taxes and investment opportunity costs are excluded unless explicitly supplied.",
+      "data_access": "User-provided loan values suffice for the local prototype. CFPB supplies document semantics and Freddie Mac provides refinance guidance. No rate marketplace, credit pull, servicer API or licensed third-party engine is required or verified.",
+      "competition": "Freddie Mac has a refinance calculator. Its guidance explicitly limits the simple fees/monthly-savings shortcut. A clearer debt-adjusted comparison is a proposal; this research did not prove existing calculators omit it.",
+      "mvp": "Compare keeping one conventional fixed-rate mortgage against one no-cash-out fixed-rate refinance over adjustable holding periods.",
+      "validation": "Check schedule, remaining balance and financing-cost treatment against an independent amortization calculation; then test whether users correctly explain a lower-payment offer that leaves more debt at their chosen horizon.",
+      "source_ids": [
+        "FIN-S01",
+        "FIN-S03",
+        "FIN-S04",
+        "FIN-S07"
+      ],
+      "scores": {
+        "decision_value": 5,
+        "fidelity": 5,
+        "data": 4,
+        "visual": 5,
+        "scope": 4,
+        "commercial": 3,
+        "trust": 4
+      },
+      "gate": "pass",
+      "gate_reason": "A bounded no-cash-out, fixed-rate comparison has auditable arithmetic and directly supplied inputs. Pass means suitable for a prototype, not proven demand or authorization to provide advice.",
+      "confidence": "high"
+    },
+    {
+      "id": "FINANCE-03",
+      "title": "Rent-versus-buy assumption boundary map",
+      "goal": "Discover which assumptions would reverse the financial comparison between a specific rental and purchase.",
+      "buyer": "Household deciding whether to keep renting or buy a comparable home.",
+      "payer": "Hypothesis: housing counselor, relocation benefit provider, credit union or real-estate portal; incentives and payment demand unresolved.",
+      "inputs": [
+        "Comparable rent and home price",
+        "Down payment, quoted mortgage terms, closing and selling costs",
+        "Taxes, insurance, HOA and maintenance assumptions",
+        "Rent-growth, home-price and investment-return scenario paths",
+        "Holding period and common monthly budget",
+        "User-supplied tax adjustments, if any"
+      ],
+      "engine": "Run two cash-flow ledgers from equal initial wealth and the same available budget. Carry accumulated monthly cost differences into each alternative's liquid asset balance. Buyer terminal wealth includes assumed sale proceeds less selling costs and mortgage balance. Renter wealth includes retained upfront cash. Evaluate a deterministic grid over holding period and price/return assumptions; no probability labels.",
+      "visual": "A heatmap shows which option has higher modeled terminal wealth for each holding-period/home-price pair, with a selectable cell opening its cash-flow and housing-cost timeline.",
+      "decision_changed": "Whether the apparent advantage is robust within the user's stated range, or depends on an uncertain appreciation or long-stay assumption.",
+      "agent_role": "Convert articles and 'we may move in a few years' into labeled assumptions and a horizon interval; ask which lifestyle constraints are nonfinancial rather than assigning them arbitrary dollar values.",
+      "uncertainty": "Neither home prices nor investment returns nor rent renewal terms are known. Tax deductions are not automatic. Maintenance and transaction costs vary. Scenario dominance does not establish which tenure is personally preferable.",
+      "data_access": "Use user-listed alternatives and explicit assumption paths; do not presume MLS/rental-feed rights. Freddie Mac confirms calculator precedent, not open-source calculation access. California property costs use the purchase-specific approach in FINANCE-01.",
+      "competition": "Freddie Mac offers a rent-versus-buy calculator. Rich comparison tools already exist; the remaining hypothesis is that a reversal boundary reduces anchoring on one default forecast.",
+      "mvp": "One rental versus one fixed-rate purchase, before taxes, with three user-labeled home-price paths and holding-period controls.",
+      "validation": "Reconcile equal starting wealth and terminal balance accounting in an independent ledger; test whether users can identify the assumption that reverses the outcome without mistaking scenarios for likelihoods.",
+      "source_ids": [
+        "FIN-S05",
+        "FIN-S02",
+        "FIN-S16"
+      ],
+      "scores": {
+        "decision_value": 5,
+        "fidelity": 3,
+        "data": 3,
+        "visual": 5,
+        "scope": 3,
+        "commercial": 3,
+        "trust": 2
+      },
+      "gate": "conditional",
+      "gate_reason": "Allow educational sensitivity analysis only; a recommended buy date or predicted break-even year would overstate what the inputs establish.",
+      "confidence": "medium"
+    },
+    {
+      "id": "FINANCE-04",
+      "title": "Mortgage points versus lender credits over time",
+      "goal": "Compare a quoted upfront-cost/rate tradeoff over the period the borrower may keep the loan.",
+      "buyer": "Mortgage shopper offered a lower rate with points or a higher rate with closing-cost credits.",
+      "payer": "Hypothesis: mortgage originator, credit union or counselor embeds paired offer explanations; no paid adoption established.",
+      "inputs": [
+        "Two or three same-principal, same-term fixed-rate offers",
+        "Actual note rates and all fee/credit totals",
+        "Points in percent and dollars",
+        "Cash available at closing and selected holding periods",
+        "Dated lock/quote status"
+      ],
+      "engine": "Calculate points dollars as principal times points/100, then use each actual quoted rate in its amortization schedule. Compare upfront cash plus payments plus remaining debt at each horizon, with fee categories aligned. The relationship between points and rate is input from paired offers, never a universal conversion.",
+      "visual": "Move a horizon marker across crossing total-cost curves while an upfront-cash bar stays visible; click a quote to show exactly which rate and fee changed.",
+      "decision_changed": "Whether buying a lower rate earns back its upfront cash within plausible loan duration and whether enough cash remains at closing.",
+      "agent_role": "Parse lender emails and fee sheets into paired offers and identify differing loan terms or missing zero-point baselines; convert 'we could move after three years' into a marked comparison horizon.",
+      "uncertainty": "Future refinancing or moving is uncertain, and market rates can change before lock. A quoted points discount is lender/product-specific. Tax deductibility and underwriting are excluded.",
+      "data_access": "Requires borrower/lender quotes, not scraped average rates. CFPB explains point and credit semantics. No loan-pricing API, quote-feed license or reusable comparator code verified.",
+      "competition": "CFPB already explains comparing multiple possible holding periods, and mortgage calculators provide underlying amortization. This is an integrated offer-review interaction, not undiscovered arithmetic.",
+      "mvp": "Two conventional fixed-rate offers with identical loan amount and term; compare up-front cash and 1–10-year horizons.",
+      "validation": "Match an independently calculated paired-offer crossover and ask users to explain when their preferred offer changes, including the closing-cash constraint.",
+      "source_ids": [
+        "FIN-S06",
+        "FIN-S07",
+        "FIN-S01"
+      ],
+      "scores": {
+        "decision_value": 4,
+        "fidelity": 5,
+        "data": 4,
+        "visual": 4,
+        "scope": 5,
+        "commercial": 3,
+        "trust": 4
+      },
+      "gate": "pass",
+      "gate_reason": "Narrow quoted-offer arithmetic is feasible and explainable; do not infer rate discounts or recommend a lender.",
+      "confidence": "high"
+    },
+    {
+      "id": "FINANCE-05",
+      "title": "Debt payoff sequencing with a sustainable payment budget",
+      "goal": "Compare payoff order, interest cost and cash freed up under a chosen total monthly payment.",
+      "buyer": "Borrower with several debts and enough budget to cover all required minimum payments.",
+      "payer": "Hypothesis: credit counselor, employee financial-wellness provider or consumer subscription; direct subscription pressure from free incumbents is substantial.",
+      "inputs": [
+        "Each balance, APR, minimum-payment rule and due date",
+        "Fixed total debt-payment budget",
+        "Planned one-time extra payments",
+        "User-selected payoff order or avalanche/snowball strategy",
+        "Explicit assumption of no new charges"
+      ],
+      "engine": "Use a documented monthly debt recurrence B_i(t+1)=B_i(t)+interest_i(t)+fees_i(t)-payment_i(t). Allocate contractual minimums, then remaining budget by highest APR, smallest balance or supplied order, rolling freed payments forward. MVP uses stated monthly-accrual conventions; actual card daily-balance calculations require an agreement-specific model.",
+      "visual": "Parallel balance lanes shrink over a common timeline; moving a bonus payment or switching payoff order updates debt-free dates, cumulative interest and the point each minimum payment is freed.",
+      "decision_changed": "Whether earlier account closure is worth additional modeled interest, and how much an extra payment changes the payoff timeline under the stated budget.",
+      "agent_role": "Turn pasted statement summaries into a debt table, flag unclear minimums and transform 'apply my bonus in March' into a dated patch. Explain the numerical tradeoff without claiming one method guarantees adherence.",
+      "uncertainty": "New spending, variable APRs, creditor allocation rules and actual daily billing affect results. The engine cannot predict motivation, delinquency, credit-score changes or successful debt negotiation.",
+      "data_access": "Manual balances and creditor terms avoid bank aggregation. CFPB describes the strategies; exact issuer terms remain user inputs. No incumbent API, bank integration or statement-reuse agreement assumed.",
+      "competition": "Undebt.it already advertises strategy switching, custom order, extra payments, what-if scenarios and Undebt.AI. Generic AI debt planning has weak differentiation; provenance and counselor workflow must demonstrate value.",
+      "mvp": "Three fixed-rate monthly-accrual debts with known minimums, one total budget and one future bonus; no new borrowing or hardship program modeling.",
+      "validation": "Reconcile each balance/payment allocation to an independent ledger and compare completion time and tradeoff comprehension against Undebt.it's public strategy comparison.",
+      "source_ids": [
+        "FIN-S08",
+        "FIN-S09"
+      ],
+      "scores": {
+        "decision_value": 5,
+        "fidelity": 4,
+        "data": 4,
+        "visual": 5,
+        "scope": 4,
+        "commercial": 2,
+        "trust": 4
+      },
+      "gate": "conditional",
+      "gate_reason": "Arithmetic is feasible, but competitive overlap is direct. Require a measured onboarding or counselor-workflow benefit before treating it as a separate product.",
+      "confidence": "medium"
+    },
+    {
+      "id": "FINANCE-06",
+      "title": "Balance-transfer promotional deadline and fee comparison",
+      "goal": "See what a specific introductory-APR transfer costs if repayment finishes before or after its promotional period.",
+      "buyer": "Credit-card borrower comparing a dated balance-transfer offer with keeping current debt.",
+      "payer": "Hypothesis: credit union or consumer credit-counseling service; issuer distribution exists as precedent but neutral-payer incentives are unresolved.",
+      "inputs": [
+        "Current balance and APR",
+        "Transfer amount and fee formula including any minimum fee",
+        "Introductory APR, expiry date and post-promotion APR",
+        "Monthly payment and transfer timing",
+        "Known available limit and explicit no-new-spend assumption"
+      ],
+      "engine": "Use a piecewise interest-rate schedule, add transfer fees exactly once according to the quote, and run both payoff ledgers through completion. Compare cumulative interest/fees and residual balance at the promotion deadline. Promotional 0% APR and deferred-interest purchase finance are separate types; reject the latter from this MVP.",
+      "visual": "An expiry marker cuts through the debt-balance timeline; drag the payment amount to see the minimum modeled payment that clears the balance by that date and the later cost if it does not.",
+      "decision_changed": "Whether the fee is recovered and the planned monthly payment clears the balance before the offer's rate changes.",
+      "agent_role": "Convert promotional text into fee, rate and calendar fields; flag deferred-interest wording and missing post-promotion terms rather than treating 'no interest' as a complete contract.",
+      "uncertainty": "Offer eligibility, allowed transfer amount, processing date, rate changes and spending behavior are not predicted. Daily accrual and minimum-payment details need agreement-specific confirmation.",
+      "data_access": "Use a user-supplied dated offer; public CFPB education establishes distinctions. Discover's calculator is product precedent, not an offer feed or licensed engine.",
+      "competition": "Discover already offers a transfer calculator with disclosed simplifying assumptions. The proposed gap is verifying pasted offer terms and exposing repayment past the expiry date; omission by competitors is not established.",
+      "mvp": "One genuine introductory-APR transfer versus one current card, no purchases, all payments timely, known fee and post-promotion rate.",
+      "validation": "Reconcile a representative offer to a manually constructed schedule; test whether users correctly distinguish total savings from the still-outstanding deadline balance.",
+      "source_ids": [
+        "FIN-S10",
+        "FIN-S11",
+        "FIN-S12"
+      ],
+      "scores": {
+        "decision_value": 5,
+        "fidelity": 4,
+        "data": 3,
+        "visual": 4,
+        "scope": 4,
+        "commercial": 3,
+        "trust": 3
+      },
+      "gate": "conditional",
+      "gate_reason": "Proceed only with clear offer semantics and complete terms; mixed balances or deferred-interest contracts materially enlarge scope.",
+      "confidence": "medium"
+    },
+    {
+      "id": "FINANCE-07",
+      "title": "Emergency reserve and irregular-income cash calendar",
+      "goal": "Understand whether a chosen purchase, savings transfer or income interruption crosses the household's cash floor.",
+      "buyer": "Household with uneven pay dates, planned large bills or uncertain income continuity.",
+      "payer": "Hypothesis: employer financial-wellness program, credit union or nonprofit counselor; budget tools show precedent, not purchase demand.",
+      "inputs": [
+        "Starting available cash and chosen reserve floor",
+        "Dated take-home income and bill events",
+        "Planned purchase or savings transfer",
+        "User-specified missed-income duration",
+        "One named emergency expense scenario",
+        "Amounts that are inaccessible or reserved for other purposes"
+      ],
+      "engine": "A dated ledger computes C(t+1)=C(t)+income(t)-bills(t)-scenario_shocks(t). Compute minimum balance and the first floor-crossing date, respecting explicit within-day ordering. No probability distribution is needed; alternate missed-paycheck durations are deterministic scenarios.",
+      "visual": "A cash line sits above or below a user-set floor; drag a purchase, paycheck or annual bill along the calendar to expose timing shortages that monthly totals hide.",
+      "decision_changed": "Whether to delay a discretionary commitment, change its size or select a different reserve target because cash runs short on a specific date.",
+      "agent_role": "Turn 'paid every other Friday, insurance in December' into inspectable dated events and ask about omitted large bills; normalize timing without connecting bank accounts.",
+      "uncertainty": "Scenario shocks are not forecasts. Unknown expenses, payroll timing and restricted funds can change results. The tool cannot declare an objectively sufficient emergency fund or predict employment.",
+      "data_access": "Manual schedules are sufficient. CFPB cash-flow and emergency-fund resources support the use case. No payroll/bank API or account-access agreement assumed.",
+      "competition": "CFPB has cash-flow worksheets and Empower advertises emergency-fund/cash-flow tools. A simpler one-decision calendar is the proposed differentiation; recurring budgeting is a crowded adjacent market.",
+      "mvp": "A 90-day cash calendar with one planned purchase and one missed-paycheck scenario.",
+      "validation": "Verify the low-balance date against a dated ledger and compare users' identification of a timing shortfall with the same information shown as monthly totals.",
+      "source_ids": [
+        "FIN-S13",
+        "FIN-S14",
+        "FIN-S19"
+      ],
+      "scores": {
+        "decision_value": 4,
+        "fidelity": 5,
+        "data": 4,
+        "visual": 4,
+        "scope": 4,
+        "commercial": 2,
+        "trust": 4
+      },
+      "gate": "pass",
+      "gate_reason": "Named-event cash arithmetic is a small, auditable prototype. A payer and benefit over an ordinary cash calendar still require validation.",
+      "confidence": "medium"
+    },
+    {
+      "id": "FINANCE-08",
+      "title": "Savings-goal amount, contribution and deadline tradeoff",
+      "goal": "Find combinations of contribution, target amount and date that satisfy a specific savings goal under stated interest assumptions.",
+      "buyer": "Saver preparing a down payment, replacement purchase, trip or other dated expense.",
+      "payer": "Hypothesis: bank/credit union embeds the tool next to savings accounts; consumer willingness to pay likely needs testing against free tools.",
+      "inputs": [
+        "Starting savings and goal amount",
+        "Target date and affordable contribution schedule",
+        "Quoted APY or explicitly assumed return path",
+        "Planned interruptions and lump-sum contributions",
+        "Optional future price/inflation assumption"
+      ],
+      "engine": "For end-period contributions, iterate V(t+1)=V(t)*(1+r_t)+c_t. Convert an effective annual APY to monthly rate as (1+APY)^(1/12)-1; do not confuse APY with nominal APR. Solve contribution by algebra for constant rates or monotone search for a fixed schedule. Nominal target growth is a separately labeled scenario.",
+      "visual": "Linked deadline and monthly-contribution controls move the goal crossing on a balance chart; a stacked contribution/interest view shows how much depends on saving versus assumed growth.",
+      "decision_changed": "Whether to change the purchase date, target or contribution rather than depend on an optimistic return assumption.",
+      "agent_role": "Transform a desired outcome and inconsistent saving schedule into dated controls; turn an article's return claim into an attributed assumption that the user can replace.",
+      "uncertainty": "Variable savings rates, investment returns and future purchase prices are unknown. CPI reflects aggregate historical price change and is not a forecast for a specific goal. Avoid securities selection.",
+      "data_access": "User contribution schedule and quoted account APY are enough; no rate feed required. Investor.gov supplies comparator tools. BLS is historical context; API and redistribution rights are not assumed.",
+      "competition": "Investor.gov already provides both savings-goal and compound-interest calculators, including a rate range. A single steady monthly goal adds little; irregular contributions and conversational setup must justify the product.",
+      "mvp": "One cash savings goal, a dated contribution pause and an optional lump sum, with zero-interest and one user-entered APY scenario.",
+      "validation": "Reconcile the constant-contribution case with an independent future-value calculation, then test whether users solve a changed deadline faster than with the public Savings Goal Calculator.",
+      "source_ids": [
+        "FIN-S15",
+        "FIN-S16",
+        "FIN-S21"
+      ],
+      "scores": {
+        "decision_value": 3,
+        "fidelity": 5,
+        "data": 5,
+        "visual": 3,
+        "scope": 5,
+        "commercial": 2,
+        "trust": 5
+      },
+      "gate": "conditional",
+      "gate_reason": "Technically easy but weak standalone differentiation; more plausible as a module attached to a concrete purchase decision.",
+      "confidence": "high"
+    },
+    {
+      "id": "FINANCE-09",
+      "title": "Extra debt payment versus saving or investing scenarios",
+      "goal": "Understand how directing the same surplus toward debt or assets changes modeled debt, liquidity and net worth.",
+      "buyer": "Borrower considering an extra payment versus retaining or investing that money.",
+      "payer": "Hypothesis: financial educator or supervised adviser tool; an unsupervised direct recommendation product is not supported.",
+      "inputs": [
+        "Fixed-rate debt terms and extra-payment amount",
+        "Same total cash budget for both alternatives",
+        "Cash reserve floor",
+        "Explicit savings rate or investment-return paths",
+        "Fees and user-supplied tax effects, if included",
+        "Comparison horizon"
+      ],
+      "engine": "Couple amortization to an asset ledger and maintain identical external cash contributions. Once debt is paid, redirect freed payments according to the selected scenario. Net worth equals modeled assets less remaining debt, displayed alongside liquid cash. Solve a constant-return crossover only as an assumption threshold, not an expected-return estimate.",
+      "visual": "A return-assumption slider moves a crossover curve while separate debt and liquid-asset lines show the loss of accessibility from prepaying; fixed paths avoid implying a probability of winning.",
+      "decision_changed": "How much uncertain asset growth would be needed to exceed calculable interest savings, and what liquidity is surrendered by paying early.",
+      "agent_role": "Convert a pasted comparison article into explicit rate, tax, fee and liquidity assumptions; ask about missing constraints while declining to choose securities or a personalized allocation.",
+      "uncertainty": "Investment returns are uncertain, and debt savings are conditional on the payment/contract assumptions. Taxes, retirement matches and account restrictions can materially change comparisons; those require a separate scoped model.",
+      "data_access": "Consumer debt terms and synthetic labeled return paths suffice for education. No brokerage connection, security prices or licensed historical-return data assumed.",
+      "competition": "Investor.gov's debt education and compound-interest tool cover the basic components; Empower has debt and savings tools. Combining them is not evidence of an open market.",
+      "mvp": "One fixed-rate non-tax-advantaged debt versus cash saving and three clearly hypothetical investment paths; no employer matching or tax-advantaged accounts.",
+      "validation": "Audit equal-cash-budget accounting and test whether users can distinguish a deterministic interest reduction from a conditional asset projection.",
+      "source_ids": [
+        "FIN-S16",
+        "FIN-S17",
+        "FIN-S19",
+        "FIN-S20"
+      ],
+      "scores": {
+        "decision_value": 4,
+        "fidelity": 4,
+        "data": 4,
+        "visual": 4,
+        "scope": 3,
+        "commercial": 2,
+        "trust": 2
+      },
+      "gate": "defer",
+      "gate_reason": "Useful education, but easily understood as individualized investment advice and less differentiated than quoted-loan comparison. Product classification and a supervised distribution path are unresolved.",
+      "confidence": "medium"
+    },
+    {
+      "id": "FINANCE-10",
+      "title": "Retirement withdrawal sequence and spending sensitivity",
+      "goal": "See why the ordering of assumed returns and the timing of withdrawals change a retirement cash-flow scenario.",
+      "buyer": "Person learning about retirement drawdown, preferably in a financial-education or adviser-led setting.",
+      "payer": "Hypothesis: adviser, plan provider or financial-education organization; incumbent planners make a broad consumer launch unattractive.",
+      "inputs": [
+        "Illustrative or user-supplied starting balance",
+        "Annual withdrawal/income schedule and timing convention",
+        "Explicit inflation and fee assumptions",
+        "Short synthetic return sequence and its reordered alternative",
+        "Planning horizon and named spending events"
+      ],
+      "engine": "For beginning-of-year withdrawals calculate V(t+1)=(V(t)-W(t))*(1+R_t), stopping available withdrawals at exhaustion and separately reporting unmet spending. Inflate withdrawals with the specified path and apply fees consistently. Reorder the same synthetic return list to isolate sequence effects. No Monte Carlo or success probability in the first demonstration.",
+      "visual": "Two synchronized balance timelines replay identical return values in different orders; drag a spending event or retirement start marker to show the impact on remaining assets and unmet modeled spending.",
+      "decision_changed": "Whether the viewer recognizes that an average-return assumption does not establish a sustainable withdrawal plan and which spending/timing assumptions deserve professional review.",
+      "agent_role": "Translate a retirement article or planned expense into an attributed return path, withdrawal schedule and timeline; distinguish an illustration from a suitability recommendation.",
+      "uncertainty": "The demonstration cannot estimate lifespan, future returns, tax outcomes, Social Security benefits or an individual's safe withdrawal rate. A deterministic scenario is not a probability of retirement success.",
+      "data_access": "Use self-authored synthetic sequences explicitly labeled illustrative, avoiding third-party return-series licensing. Vanguard supplies conceptual evidence; Empower is product precedent. Historical backtests would need separately verified total-return data and reuse rights.",
+      "competition": "Empower already markets retirement age and spending scenarios. A sequence explainer can be an educational module but is not competitive evidence for a full retirement planner.",
+      "mvp": "An educational two-path illustration with a small set of synthetic returns, identical initial balance and one withdrawal schedule; no personal retirement recommendation.",
+      "validation": "Check both recurrences by hand and confirm that removing withdrawals removes order effects for the same compounded returns; test whether viewers stop interpreting average return as a guaranteed spending capacity.",
+      "source_ids": [
+        "FIN-S18",
+        "FIN-S19",
+        "FIN-S20"
+      ],
+      "scores": {
+        "decision_value": 5,
+        "fidelity": 3,
+        "data": 3,
+        "visual": 5,
+        "scope": 2,
+        "commercial": 3,
+        "trust": 2
+      },
+      "gate": "defer",
+      "gate_reason": "A good visual explanation but a weak first standalone market: individualized drawdown planning has substantial missing inputs, trust requirements and established competition.",
+      "confidence": "medium"
+    }
+  ]
+}

@@ -1,0 +1,524 @@
+{
+  "domain": "electronics",
+  "summary": "Ten purchase-planning opportunities researched on 2026-09-09. Recommend low-voltage DAQ selection as the direct B2B first-market hypothesis, with sensor-bus/BOM feasibility as the easiest maker/STEM demonstration and logic-analyzer selection as a focused business runner-up. All scores are analyst judgments; public technical sources establish feasibility/competition, not willingness to pay. Use local language-model scenario extraction plus original deterministic rules, no model training or generated media.",
+  "sources": [
+    {
+      "id": "EL-S01",
+      "title": "Pico microcontroller boards",
+      "publisher": "Raspberry Pi",
+      "url": "https://www.raspberrypi.com/documentation/microcontrollers/pico-series.html",
+      "published_or_updated": "Not stated; current documentation",
+      "accessed": "2026-09-09",
+      "claim_supported": "Board-specific GPIO and peripheral resources; linked datasheets; documentation license.",
+      "access_notes": "Opened and read. Public HTML and datasheets. Documentation states CC BY-SA 4.0, with some originating material CC BY-SA 3.0; preserve applicable attribution/share-alike terms. Hardware design files and code have separate terms."
+    },
+    {
+      "id": "EL-S02",
+      "title": "Supported Hardware",
+      "publisher": "Wokwi",
+      "url": "https://docs.wokwi.com/getting-started/supported-hardware",
+      "published_or_updated": "Not stated; current documentation",
+      "accessed": "2026-09-09",
+      "claim_supported": "Existing simulation coverage includes RP2040, sensors, input devices, LEDs, motor drivers, and a digital logic analyzer.",
+      "access_notes": "Opened and read. Public documentation, not permission to embed Wokwi or redistribute simulation models. Commercial integration/license unverified; proposed MVP uses its own narrow rules engine."
+    },
+    {
+      "id": "EL-S03",
+      "title": "Working with Multiple Same Address I2C Devices",
+      "publisher": "Adafruit",
+      "url": "https://learn.adafruit.com/working-with-multiple-i2c-devices?view=all",
+      "published_or_updated": "Published 2022-05-04; search-rendered metadata reports last edited 2026-01-15",
+      "accessed": "2026-09-09",
+      "claim_supported": "Address conflicts can be addressed through alternate addresses, multiplexers, or separate buses; guide provides concrete sensor/multiplexer examples.",
+      "access_notes": "Opened; detailed indexed text read, subsequent line extraction failed. Public tutorial; bulk reuse, images, and bundled derivative content rights not established in this pass. Link to source and curate attributed facts; verify each board revision."
+    },
+    {
+      "id": "EL-S04",
+      "title": "Power Profiler Kit 2 - Get Started",
+      "publisher": "Nordic Semiconductor",
+      "url": "https://www.nordicsemi.com/Products/Development-hardware/Power-Profiler-Kit-2/GetStarted",
+      "published_or_updated": "Not stated",
+      "accessed": "2026-09-09",
+      "claim_supported": "PPK2 measures current on development boards/custom hardware and includes a desktop power-profiler application.",
+      "access_notes": "Opened and read. Instrument/software are existing measurement alternatives, not a licensed local simulation backend. Use customer-owned traces; export format and redistribution terms need checking before import integration."
+    },
+    {
+      "id": "EL-S05",
+      "title": "DRV8825 Stepper Motor Driver Carrier, High Current",
+      "publisher": "Pololu",
+      "url": "https://www.pololu.com/product/2133/",
+      "published_or_updated": "Not stated; current product page",
+      "accessed": "2026-09-09",
+      "claim_supported": "Microstep options, step/direction control, minimum STEP high/low timing, current-limit method, thermal caveats, and A4988 comparison.",
+      "access_notes": "Opened and read. Public specifications, schematic and TI datasheet links. No bulk catalog feed or artwork-reuse license verified. Do not generalize board-specific current-limit constants to clones."
+    },
+    {
+      "id": "EL-S06",
+      "title": "Hand-Wiring Guide",
+      "publisher": "QMK",
+      "url": "https://docs.qmk.fm/hand_wire",
+      "published_or_updated": "Not stated; current documentation",
+      "accessed": "2026-09-09",
+      "claim_supported": "Keyboard matrix rows plus columns consume controller pins; diodes and layout planning are documented; existing keyboard-layout and firmware tools are linked.",
+      "access_notes": "Opened and read. Public guide and firmware ecosystem. Reuse of QMK source, third-party photographs, and layouts requires checking respective licenses; MVP generates its own schematic and does not bundle firmware."
+    },
+    {
+      "id": "EL-S07",
+      "title": "Camera documentation",
+      "publisher": "Raspberry Pi",
+      "url": "https://www.raspberrypi.com/documentation/accessories/camera.html",
+      "published_or_updated": "Not stated; current documentation",
+      "accessed": "2026-09-09",
+      "claim_supported": "Camera specifications and externally triggered GS-camera exposure relationship; board modification and logic-level requirements.",
+      "access_notes": "Opened and read. Public technical documentation under Raspberry Pi documentation license, subject to exceptions. Store exact sensor/mode/board revisions; no third-party image dataset needed."
+    },
+    {
+      "id": "EL-S08",
+      "title": "Adafruit NeoPixel Uberguide",
+      "publisher": "Adafruit",
+      "url": "https://learn.adafruit.com/adafruit-neopixel-uberguide?view=all",
+      "published_or_updated": "Published 2013-08-30; last edited 2026-08-20; last major update 2026-07-21",
+      "accessed": "2026-09-09",
+      "claim_supported": "Pixel count affects data-transfer time; current varies with pattern; model-specific datasheets are linked; existing Wokwi NeoPixel simulator is linked.",
+      "access_notes": "Opened and read. Public tutorial; no general artwork/bulk-content redistribution permission established. Generic current heuristics are not SKU-specific guarantees; source exact strip data or measurements."
+    },
+    {
+      "id": "EL-S09",
+      "title": "USB-C SOHO Dock",
+      "publisher": "CalDigit",
+      "url": "https://www.caldigit.com/usb-c-soho-dock/",
+      "published_or_updated": "Not stated; current product page",
+      "accessed": "2026-09-09",
+      "claim_supported": "Dock capabilities depend on host/display configuration; USB bandwidth is shared; vendor publishes compatibility information.",
+      "access_notes": "Page opened, but follow-up text extraction failed; indexed product text read. Treat as preliminary evidence and revalidate exact combinations against manual and manufacturer before MVP inclusion. No public catalog API or reuse license verified."
+    },
+    {
+      "id": "EL-S10",
+      "title": "Logic Analyzers comparison",
+      "publisher": "Saleae",
+      "url": "https://www.saleae.com/logic",
+      "published_or_updated": "Not stated; current product comparison",
+      "accessed": "2026-09-09",
+      "claim_supported": "Logic-analyzer purchase dimensions include channel count, digital sampling, signal-rate limits, thresholds, analog bandwidth, and interface.",
+      "access_notes": "Opened and read. Public comparison links to detailed specifications. Do not combine model generations or interpret sample-depth marketing as guaranteed duration. No commercial database redistribution license verified."
+    },
+    {
+      "id": "EL-S11",
+      "title": "How to Choose the Right DAQ Hardware for Your Measurement System",
+      "publisher": "NI",
+      "url": "https://www.ni.com/en/shop/data-acquisition/how-to-choose-the-right-daq-hardware-for-your-measurement-system.html",
+      "published_or_updated": "Updated 2026-01-27",
+      "accessed": "2026-09-09",
+      "claim_supported": "DAQ choice depends on signal type, conditioning, sampling, range/resolution, and allowed measurement error; nominal resolution differs from accuracy.",
+      "access_notes": "Opened and read. Public selection guidance and links to existing NI products/System Advisors. Per-SKU specifications and licenses still need curation; no bulk data API or permission to copy graphics verified."
+    },
+    {
+      "id": "EL-S12",
+      "title": "SparkFun OpenLog Artemis",
+      "publisher": "SparkFun",
+      "url": "https://www.sparkfun.com/sparkfun-openlog-artemis.html",
+      "published_or_updated": "Not stated; current product page",
+      "accessed": "2026-09-09",
+      "claim_supported": "Existing preprogrammed Qwiic/serial/CSV logger, configurable sampling, power-state specifications, firmware links, and volume-pricing route.",
+      "access_notes": "Opened and read. Hookup guide direct extraction failed; product page was accessible. Open-source claim is not a blanket license for every asset: verify repository files separately. Page contains differing storage descriptions and stock labels; do not copy them into compatibility or availability guarantees."
+    }
+  ],
+  "ideas": [
+    {
+      "id": "ELECTRONICS-01",
+      "title": "Sensor-bus and parts-list feasibility before ordering",
+      "goal": "Connect several named sensors to a Pico without buying a combination that needs unplanned adapters or extra buses.",
+      "buyer": "Maker or STEM instructor; direct B2B operational buyer is a small engineering consultancy's prototyping engineer. Trigger: a client brief adds sensors to an existing board.",
+      "payer": "Individual or school lab budget; consultancy engineering lead for direct B2B. A distributor-funded shopping assistant is a separate, unvalidated channel.",
+      "inputs": [
+        "Pasted tutorial or client measurement brief",
+        "Exact controller and breakout-board revisions",
+        "Sensor count, allowed addresses, voltage and connector specs",
+        "Required polling intervals",
+        "Existing parts and user-supplied quotes"
+      ],
+      "engine": "Typed port/pin allocation graph; unique-address constraint on each simultaneously active I2C segment; alternate-address and multiplexer enumeration; deterministic bus transaction schedule from declared bit counts and rates. Mark unknown electrical characteristics rather than infer compatibility.",
+      "visual": "Animate selected bus segments and polling sequence; move a sensor to another channel and watch conflict badges and added BOM items change.",
+      "decision_changed": "Buy a multiplexer, a different breakout, or another controller; understand resulting polling and wiring effort.",
+      "agent_role": "Extracts device aliases and quantities from tutorials into explicit part IDs and proposes address/bus patches. Asks about unspecified revisions; user approves mapped specifications.",
+      "uncertainty": "Logical connectivity and declared voltage checks do not validate pull-up sizing, capacitance, signal integrity, soldering, or sensor accuracy.",
+      "data_access": "Start with a small manually curated set backed by EL-S01 and EL-S03. Public facts and links suffice for prototype; no vendor feed or image reuse assumed.",
+      "competition": "Wokwi already simulates Pico and multiple sensors; Adafruit supplies conflict-resolution tutorials. Purchase-specific BOM alternatives and explanation are the differentiation hypothesis, not proven whitespace.",
+      "mvp": "One Pico, two identical I2C sensors, optional multiplexer, and three alternative BOMs. Setup: confirm the three exact part IDs and sampling goal; no firmware upload.",
+      "validation": "Compare proposed address assignments and poll ordering with one physical Pico/multiplexer build and an expert-created parts list; observe whether a purchaser correctly identifies the necessary extra part.",
+      "source_ids": [
+        "EL-S01",
+        "EL-S02",
+        "EL-S03"
+      ],
+      "scores": {
+        "decision_value": 4,
+        "fidelity": 5,
+        "data": 4,
+        "visual": 5,
+        "scope": 4,
+        "commercial": 3,
+        "trust": 4
+      },
+      "gate": "pass",
+      "gate_reason": "Small catalog and inspectable logical constraints support a credible prototype; commercial demand remains unvalidated.",
+      "confidence": "medium"
+    },
+    {
+      "id": "ELECTRONICS-02",
+      "title": "Data-logger recording capacity and burst budget",
+      "goal": "Choose a logger, storage size, and recording settings that preserve the intended experiment duration.",
+      "buyer": "Field-test technician or university researcher; STEM hobbyists are a secondary route. Trigger: planning an unattended experiment or replacing a logger that misses bursts.",
+      "payer": "Small test consultancy owner or laboratory principal investigator; direct operational equipment budget.",
+      "inputs": [
+        "Pasted experiment protocol",
+        "Channels and rates",
+        "Actual example CSV rows or binary record definition",
+        "Duration and timestamp fields",
+        "Measured write-rate/stall trace or explicit assumed bound",
+        "Candidate logger support lists and storage quotes"
+      ],
+      "engine": "Byte-exact serialization sizes; R=sum(rate_i*record_bytes_i); storage=header+R*duration; fixed-step queue Q_next=max(0,Q+arrivals-service), with declared write-stall scenario and buffer cap. Separate requested sampling from measured attainable rate.",
+      "visual": "Scrub a run timeline; expand bursts and card-write stalls; change columns/rates and see storage fill and buffer overflow.",
+      "decision_changed": "Buy more storage, choose a logger with suitable interface/buffer support, or reduce logging detail before the experiment.",
+      "agent_role": "Turns a written experiment and sample rows into channel/rate/format controls, highlighting missing overhead and discontinuous event schedules.",
+      "uncertainty": "No prediction of SD-card sustained performance, power-loss reliability, or attainable sensor rates without measured inputs. File-system reserves are explicit assumptions.",
+      "data_access": "User-owned rows and timing traces; EL-S12 documents an actual logging product and supported sensor ecosystem. Firmware and detailed buffer limits need version-specific verification.",
+      "competition": "SparkFun OpenLog Artemis already logs supported sensors without custom code. This concept addresses before-purchase recording plans, not logger implementation; spreadsheets remain a strong substitute for steady-rate runs.",
+      "mvp": "One serial sensor feeding a candidate logger; compare two record formats and one measured burst/stall trace. Setup: paste a representative record and enter duration; advanced queue mode requires a trace.",
+      "validation": "Record a short known input sequence and compare exact output bytes and overflow position with the model; test whether users choose a sufficient recording plan faster than with a spec sheet.",
+      "source_ids": [
+        "EL-S12"
+      ],
+      "scores": {
+        "decision_value": 4,
+        "fidelity": 5,
+        "data": 4,
+        "visual": 4,
+        "scope": 4,
+        "commercial": 3,
+        "trust": 4
+      },
+      "gate": "pass",
+      "gate_reason": "Storage arithmetic is exact for a specified format; queue claims require explicit measured or hypothetical service traces.",
+      "confidence": "medium"
+    },
+    {
+      "id": "ELECTRONICS-03",
+      "title": "Battery sensor duty-cycle and service-interval planner",
+      "goal": "Select a low-power sensing board and reporting schedule compatible with a target battery-service interval.",
+      "buyer": "Embedded engineer prototyping a portable instrument; maker science project builder. Trigger: choosing between continuous operation and periodic wakeups.",
+      "payer": "Small product company's engineering lead or individual maker; direct B2B when planning its own instrument.",
+      "inputs": [
+        "Desired observation/reporting schedule",
+        "Measured or vendor-stated sleep/read/write/transmit currents",
+        "Duration of each state",
+        "Battery voltage, usable capacity and cutoff assumptions",
+        "Regulator efficiency and sensor startup time"
+      ],
+      "engine": "Deterministic state timeline; charge=sum(I_state*t_state) on a consistent supply basis, or energy=sum(V*I*t)/efficiency; divide usable battery charge/energy by cycle use. Show bounded capacity/temperature scenarios selected by the user.",
+      "visual": "State timeline and accumulated charge plot; drag reporting interval or startup duration and compare energy contributions and service intervals.",
+      "decision_changed": "Buy a lower-idle board, add switched sensor power, choose a different battery, or accept a different reporting interval.",
+      "agent_role": "Converts 'sample often but upload hourly' into separate acquisition, buffering, radio, and sleep states; exposes omitted startup current.",
+      "uncertainty": "This is a scenario estimate, not guaranteed battery life. Chemistry, temperature, self-discharge, radio conditions and peak-current limits need separate evidence; no RF-range prediction.",
+      "data_access": "Customer-owned traces are preferred; EL-S04 establishes a measurement route and EL-S12 exposes product power states. Exact trace export format and instrument software licensing need verification.",
+      "competition": "Nordic PPK2 and its profiler application already expose current consumption. A cross-board, goal-first procurement workflow must demonstrate value beyond those tools and simple battery calculators.",
+      "mvp": "One non-networked sensor/logger with two candidate boards and measured three-state profiles. Setup burden: current trace or credible state measurements; therefore weaker immediate onboarding.",
+      "validation": "Integrate one measured current trace independently and compare charge totals and ranked configuration choices; do not wait for or claim a full battery-lifetime validation.",
+      "source_ids": [
+        "EL-S04",
+        "EL-S12"
+      ],
+      "scores": {
+        "decision_value": 4,
+        "fidelity": 3,
+        "data": 3,
+        "visual": 5,
+        "scope": 3,
+        "commercial": 3,
+        "trust": 3
+      },
+      "gate": "conditional",
+      "gate_reason": "Needs whole-board measurements and a narrowly stated charge-budget outcome to avoid misleading lifetime promises.",
+      "confidence": "medium"
+    },
+    {
+      "id": "ELECTRONICS-04",
+      "title": "Stepper controller pulse and sequencing selector",
+      "goal": "Choose the driver and control approach for a benchtop indexing fixture with a specified movement sequence.",
+      "buyer": "Prototype technician at a small hardware company or robotics/STEM instructor. Trigger: deciding whether an existing controller/driver handles a new indexing sequence.",
+      "payer": "Engineering lab manager or school robotics budget; direct B2B for the internal fixture.",
+      "inputs": [
+        "Pasted sequence of angles, dwell periods and reversals",
+        "Motor full steps per revolution",
+        "Microstep setting and desired angular speed",
+        "Controller pulse-generation capability",
+        "Driver timing and voltage/current ratings",
+        "Existing parts and quotes"
+      ],
+      "engine": "Required pulse rate=(degrees_per_second/360)*full_steps_per_rev*microstep_factor; discrete pulse schedule with STEP high/low and DIR setup rules from exact driver datasheet. Nominal position accumulates commanded steps; no torque simulation.",
+      "visual": "Commanded rotation diagram beside STEP/DIR pulse trace; change microstepping and watch pulse demand, dwell, and deadline conflicts.",
+      "decision_changed": "Use a different pulse generator, lower microstepping, or buy a different driver/controller; make timing-related implementation effort visible.",
+      "agent_role": "Converts a technician's prose sequence into moves and timing controls, while separating commanded position from measured physical position.",
+      "uncertainty": "Cannot establish torque, missed steps, resonance, positioning accuracy, thermal suitability or safe mechanical loads. Driver-current formulas are carrier-specific.",
+      "data_access": "EL-S05 provides public driver details; EL-S01 supplies controller resources. Exact timing/profile data curated manually; no schematic artwork copying or blanket clone compatibility.",
+      "competition": "Pololu comparison pages and Wokwi motor-driver models already help selection/development. A specific test-sequence-to-purchase workflow is the proposed advantage.",
+      "mvp": "One no-load indexing sequence, Pico pulse generator and two documented driver profiles. Setup: motor step angle plus sequence; physical feasibility stays an unresolved measurement.",
+      "validation": "Compare generated timing trace to a logic-analyzer capture; ask a technician to detect one deliberately insufficient pulse-rate configuration.",
+      "source_ids": [
+        "EL-S01",
+        "EL-S02",
+        "EL-S05"
+      ],
+      "scores": {
+        "decision_value": 3,
+        "fidelity": 4,
+        "data": 4,
+        "visual": 5,
+        "scope": 3,
+        "commercial": 3,
+        "trust": 3
+      },
+      "gate": "conditional",
+      "gate_reason": "Timing is defensible, but purchase value shrinks if users chiefly need torque and mechanical assurance.",
+      "confidence": "medium"
+    },
+    {
+      "id": "ELECTRONICS-05",
+      "title": "Custom USB keypad and control-surface planner",
+      "goal": "Decide whether a ready-made keypad or a simple custom matrix meets a specific shortcut workflow.",
+      "buyer": "Maker, keyboard hobbyist, accessibility-oriented tinkerer, or small studio's workflow technician. Trigger: too many layered shortcuts or need for a custom control layout.",
+      "payer": "Individual or studio owner; school makerspace for instructional kits.",
+      "inputs": [
+        "Desired commands and simultaneous key combinations",
+        "Pasted shortcut list/tutorial",
+        "Number and layout of switches",
+        "Available GPIO and reserved pins",
+        "Chosen direct-wiring or matrix arrangement",
+        "Board/diode/switch prices supplied by user"
+      ],
+      "engine": "Direct wiring uses one input per switch; matrix capacity<=rows*columns with rows+columns<=available GPIO. Graph reachability with diode direction models logical ghost paths. A finite-state keymap simulates layers and chords.",
+      "visual": "Clickable key layout, active layer and matrix scan; hold specified keys and observe logical signals and phantom-key paths.",
+      "decision_changed": "Buy a larger controller, add diodes, reduce keys with layers, or choose a ready-made pad; understand soldering and mapping effort.",
+      "agent_role": "Turns application shortcut prose into a typed action/layer graph and candidate matrix, translating goals rather than just drawing a circuit.",
+      "uncertainty": "Logical input behavior does not validate USB firmware support, debounce latency, ergonomics, accessibility outcomes or app-specific shortcut handling.",
+      "data_access": "EL-S06 public guide and linked tools. Board support and firmware versions need checking; no copying third-party plate designs or bundling QMK without license review.",
+      "competition": "QMK Configurator, Keyboard Layout Editor and Keyboard Firmware Builder are established adjacent tools documented in the QMK guide. Added purchase value may be modest.",
+      "mvp": "Twelve-key pad, two layers, one known supported controller and a direct-versus-diode-matrix comparison. Setup: paste shortcuts and choose desired key count.",
+      "validation": "Compare simulated chords/layers against a physical reference pad and check whether the proposed BOM includes all required inputs and diodes.",
+      "source_ids": [
+        "EL-S06"
+      ],
+      "scores": {
+        "decision_value": 3,
+        "fidelity": 5,
+        "data": 4,
+        "visual": 5,
+        "scope": 4,
+        "commercial": 2,
+        "trust": 4
+      },
+      "gate": "pass",
+      "gate_reason": "Strong learning demo and tractable state model, but weak standalone business urgency.",
+      "confidence": "medium"
+    },
+    {
+      "id": "ELECTRONICS-06",
+      "title": "Triggered Pi-camera experiment planner",
+      "goal": "Choose a camera and trigger configuration that can observe a stated moving event.",
+      "buyer": "Small hardware lab's test engineer or educational lab instructor. Trigger: a timing experiment where a rolling-shutter module or free-running capture may miss the event.",
+      "payer": "R&D manager or lab principal investigator; direct operational equipment budget.",
+      "inputs": [
+        "Pasted test procedure",
+        "Object speed and field-of-view dimensions",
+        "Smallest relevant feature",
+        "Frame/exposure/trigger requirements",
+        "Exact camera/sensor mode and board revision",
+        "Available storage and measured capture/write trace"
+      ],
+      "engine": "Frame period=1/f; simple projected motion during exposure=speed*exposure/pixel_scale; GS exposure relationship from source profile; deterministic trigger/event and buffer timeline. Optical geometry simplified and declared.",
+      "visual": "Abstract moving target crosses field of view alongside exposure windows; change timing to reveal missed event coverage and motion smear in pixels, without generated images.",
+      "decision_changed": "Buy global-shutter camera/trigger components, change exposure or recording plan, or recognize that a camera-only purchase cannot satisfy the observation.",
+      "agent_role": "Extracts timing and feature requirements from an experiment into camera mode, exposure and trigger controls; flags missing lens or lighting assumptions.",
+      "uncertainty": "No prediction of image quality, lens MTF, recognition accuracy, actual capture throughput or lighting adequacy. Board modification requirements can make setup materially harder.",
+      "data_access": "EL-S07 publicly documents modes and trigger behavior. User supplies geometry/traces; no image dataset or computer-vision model required.",
+      "competition": "Raspberry Pi's detailed camera and synchronization documentation already supports DIY evaluation. A requirements-to-exposure visualization is the unvalidated product gap.",
+      "mvp": "One GS camera, one periodic event and selectable exposure/trigger cadence; compare with a declared free-running schedule. Setup: geometry plus timing and exact board version.",
+      "validation": "Capture a known periodic moving target and compare event coverage and timestamp spacing; treat measured blur as an empirical comparison, not guaranteed optics.",
+      "source_ids": [
+        "EL-S07"
+      ],
+      "scores": {
+        "decision_value": 4,
+        "fidelity": 3,
+        "data": 4,
+        "visual": 5,
+        "scope": 3,
+        "commercial": 3,
+        "trust": 3
+      },
+      "gate": "conditional",
+      "gate_reason": "Useful timing visualization, but incomplete optical and capture-system evidence limits purchase assurance.",
+      "confidence": "medium"
+    },
+    {
+      "id": "ELECTRONICS-07",
+      "title": "Addressable-LED exhibit budget and refresh planner",
+      "goal": "Select pixel count, controller outputs and low-voltage supply budget for a small interactive exhibit.",
+      "buyer": "Museum exhibit builder, small event studio, cosplay maker or STEM club. Trigger: translating a visual effect brief into a parts order.",
+      "payer": "Exhibit project manager or studio owner; consumer for personal projects.",
+      "inputs": [
+        "Desired animation and dimensions",
+        "Exact RGB/RGBW strip SKU and pixels per segment",
+        "Frame-rate goal",
+        "Pattern duty/color values",
+        "Documented or measured per-pixel current",
+        "Supply rating and controller output topology"
+      ],
+      "engine": "Per-string transfer time=pixel_count*bits_per_pixel/bit_rate+reset_time; parallel strings use maximum string duration when supported. Sum measured/profile current for a specified frame and idle load. Model supply budget only; electrical distribution remains unvalidated.",
+      "visual": "Procedural colored cells represent the pattern; a timeline shows transmission versus available frame time and a current bar follows the selected pattern.",
+      "decision_changed": "Reduce pixel density or brightness, split strings, choose a different controller, or purchase an appropriately specified supply.",
+      "agent_role": "Converts 'a chase around this display' into segment topology and explicit deterministic pattern parameters, exposing the cost of maximum-white assumptions.",
+      "uncertainty": "No photometric realism, temperature, cable voltage-drop assurance, installation safety or exact current prediction from RGB alone. Strip variants have different current/reset behavior.",
+      "data_access": "EL-S08 links model-specific datasheets. Read-only factual curation and original simple visuals; no tutorial artwork reuse assumed.",
+      "competition": "Adafruit directly links a Wokwi NeoPixel simulator. Existing simulation plus power guidance means this is a competitive category; integrated purchase tradeoffs require validation.",
+      "mvp": "One tabletop exhibit, one documented strip, two segment layouts and measured current for three patterns. Setup: dimensions, desired cadence and exact strip.",
+      "validation": "Compare frame transmission duration and three measured pattern currents; test whether a user can choose between density and refresh alternatives.",
+      "source_ids": [
+        "EL-S02",
+        "EL-S08"
+      ],
+      "scores": {
+        "decision_value": 4,
+        "fidelity": 4,
+        "data": 4,
+        "visual": 5,
+        "scope": 4,
+        "commercial": 3,
+        "trust": 3
+      },
+      "gate": "conditional",
+      "gate_reason": "Good visual fit, conditional on measured/SKU-specific current and a clear boundary around electrical design.",
+      "confidence": "medium"
+    },
+    {
+      "id": "ELECTRONICS-08",
+      "title": "Workstation dock, display and peripheral feasibility",
+      "goal": "Choose a dock and cable plan that supports a small team's actual laptops, displays and concurrent peripherals.",
+      "buyer": "Small studio IT generalist or office manager; individual laptop buyer secondarily. Trigger: laptop refresh or adding high-resolution displays plus external storage.",
+      "payer": "Business owner or IT budget holder for direct B2B; dock vendor/reseller embedding is a separate channel hypothesis.",
+      "inputs": [
+        "Pasted laptop/dock/monitor specifications",
+        "Exact host model, OS and display capabilities",
+        "Display resolution, refresh and color mode",
+        "Cable types/ratings",
+        "Peripheral workloads and measured desired transfer rates",
+        "Charging requirements and supplier quotes"
+      ],
+      "engine": "Versioned compatibility graph of host, protocol, cable, dock ports and displays; encode documented supported combinations. Allocate declared USB traffic to shared links; reserve display transport per source profile. Link ceilings are constraints, never benchmark throughput.",
+      "visual": "Drag devices between ports; animate simultaneous flows and distinguish impossible combinations, documented supported modes and unknown combinations.",
+      "decision_changed": "Buy another dock/cable, use a direct display connection, change refresh target, or avoid standardizing an unsupported configuration.",
+      "agent_role": "Reconciles marketing names and pasted spec fragments into an inspectable port graph, asking about missing host/GPU/OS details.",
+      "uncertainty": "Firmware, host display limits and display compression support can override simple bandwidth arithmetic. Broad catalog coverage is expensive; exact device performance remains unmeasured.",
+      "data_access": "EL-S09 is preliminary vendor evidence with partial extraction limits. MVP needs exact manuals and measured reference combinations; public universal compatibility feed and redistribution rights not found.",
+      "competition": "CalDigit already publishes capabilities and compatibility guidance. A mixed-host operational purchase planner is plausible, but vendor support and spec tables are serious substitutes.",
+      "mvp": "One business's two laptop models, two displays and a shortlist of three docks verified manually. Setup burden: inventory exact identifiers and OS versions; no endpoint agent.",
+      "validation": "Physically test every displayed supported combination in that small matrix and compare port-plan decisions with an IT technician's assessment.",
+      "source_ids": [
+        "EL-S09"
+      ],
+      "scores": {
+        "decision_value": 5,
+        "fidelity": 3,
+        "data": 2,
+        "visual": 4,
+        "scope": 3,
+        "commercial": 4,
+        "trust": 3
+      },
+      "gate": "conditional",
+      "gate_reason": "Strong buying trigger but fragmented, revision-sensitive compatibility data; not first choice without an OEM/reseller data partner.",
+      "confidence": "low"
+    },
+    {
+      "id": "ELECTRONICS-09",
+      "title": "Logic-analyzer purchase matched to a debug task",
+      "goal": "Buy an analyzer that captures the required digital signals and event window without paying for irrelevant capabilities.",
+      "buyer": "Embedded developer or repair/test consultancy engineer; advanced STEM lab. Trigger: a new protocol, intermittent fault, or need to capture more channels.",
+      "payer": "Small engineering business owner or lab manager; direct operational tool budget.",
+      "inputs": [
+        "Pasted protocol description or debug ticket",
+        "Signal rate, logic voltage and channel list",
+        "Shortest pulse/event of interest",
+        "Required pre/post-trigger duration",
+        "Candidate device generation and detailed specs",
+        "Measured host/capture requirements when available"
+      ],
+      "engine": "Apply documented channel/rate/threshold constraints; sample spacing=1/sample_rate; enumerate sampling phase against a declared pulse train; fixed-memory raw capacity arithmetic only where that architecture applies. Streaming/compressed devices use published limits or user traces.",
+      "visual": "Zoom from an event timeline into sampled edges; vary sample phase/rate and show a short pulse appearing or disappearing; bind channels to probes.",
+      "decision_changed": "Choose more channels, suitable thresholds or higher sampling capability, or keep the existing analyzer when the task fits.",
+      "agent_role": "Turns 'debug this intermittent SPI issue' into an explicit signal/event requirement, distinguishing bus clock from the shortest pulse needing observation.",
+      "uncertainty": "Sampling simulation is not analog signal-integrity analysis or guaranteed protocol decode. Maximum advertised rates may not apply to all active-channel modes; no invented host throughput or compression ratio.",
+      "data_access": "EL-S10 current comparison plus version-specific detailed datasheets. User provides signal requirements; exact active-channel tables must be curated before a product is marked supported.",
+      "competition": "Saleae's comparison and Wokwi's virtual analyzer provide existing selection/simulation precedent. The proposed task-to-purchase explanation must outperform asking an engineer or reading a comparison table.",
+      "mvp": "Low-voltage SPI debug task with two current analyzer models; simulate a declared pulse train and channel map. Setup: pasted ticket plus clock, voltage and desired observation window.",
+      "validation": "Capture a calibrated digital pulse train at the same phase/rate settings and compare missed-edge behavior; have users explain why their chosen device fits.",
+      "source_ids": [
+        "EL-S02",
+        "EL-S10"
+      ],
+      "scores": {
+        "decision_value": 4,
+        "fidelity": 4,
+        "data": 4,
+        "visual": 5,
+        "scope": 4,
+        "commercial": 4,
+        "trust": 4
+      },
+      "gate": "pass",
+      "gate_reason": "Strong direct B2B task and bounded digital outcome; needs exact current product-mode tables for recommendations.",
+      "confidence": "medium"
+    },
+    {
+      "id": "ELECTRONICS-10",
+      "title": "Low-voltage DAQ range, resolution and sampling selector",
+      "goal": "Choose a measurement device that can represent a known low-voltage sensor signal at the needed scale and rate.",
+      "buyer": "Test engineer at a small product consultancy or university laboratory technician. Trigger: a client test protocol or new analog sensor exceeds the existing instrument.",
+      "payer": "Engineering manager, consultancy owner or lab budget owner; direct B2B instrument purchase.",
+      "inputs": [
+        "Pasted sensor datasheet and test protocol",
+        "Signal minimum/maximum and smallest relevant change",
+        "Required channel count and frequency content",
+        "Simultaneous versus multiplexed sampling need",
+        "Candidate device input ranges, sampling modes and published accuracy",
+        "Existing equipment and quotes"
+      ],
+      "engine": "Nominal quantization step=(Vmax-Vmin)/2^bits; sampled/quantized deterministic user waveform with clipping; total sample demand=sum(channel_rates) for aggregate-rate devices, using device rules. Compare manufacturer accuracy specification separately from ideal resolution.",
+      "visual": "Overlay original and sampled/quantized waveforms; zoom into the smallest change; switch range and channel count to reveal clipping, lost detail and sampling tradeoffs.",
+      "decision_changed": "Buy an external ADC/DAQ, select a narrower supported range, reduce channels/rate, or reuse existing equipment; understand why more nominal bits may not resolve the requirement.",
+      "agent_role": "Extracts units, span, excitation/conditioning requirements and measurement goals from mixed datasheet prose into channel definitions; flags missing accuracy evidence.",
+      "uncertainty": "Ideal quantization does not predict noise, ENOB, alias rejection, calibration or real measurement accuracy. Initial scope excludes mains, medical, precision certification and unspecified sensor conditioning.",
+      "data_access": "EL-S11 provides the selection framework; EL-S01 provides a maker-board comparison context. Start with two manually curated low-voltage device profiles and user-supplied waveform/specification; no bulk catalog license established.",
+      "competition": "NI System Advisors, NI's selection guide and vendor application engineers already serve instrument selection. A local vendor-neutral requirement visualization is a plausible complement, not proven unmet demand.",
+      "mvp": "One known conditioned voltage-output sensor and two candidate acquisition devices; compare range and rate choices. Setup: paste sensor sheet and select the required change and observation frequency.",
+      "validation": "Feed a known waveform from a calibrated source and compare clipping, sample times and code transitions; independently check accuracy eligibility against the datasheet, not the ideal plot.",
+      "source_ids": [
+        "EL-S01",
+        "EL-S11"
+      ],
+      "scores": {
+        "decision_value": 5,
+        "fidelity": 4,
+        "data": 4,
+        "visual": 5,
+        "scope": 4,
+        "commercial": 4,
+        "trust": 4
+      },
+      "gate": "pass",
+      "gate_reason": "Most promising direct B2B electronics entry if explicitly limited to documented low-voltage acquisition eligibility and ideal sampling.",
+      "confidence": "medium"
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "revision": "jtbd-source-root-v1",
+  "purpose": "Technical evidence for the nine buying-question groups. Framework/persona research and reference answers are excluded from the technical index.",
+  "sources": [
+    {
+      "id": "J-S01",
+      "title": "Pico board variants and hardware",
+      "publisher": "Raspberry Pi",
+      "url": "https://www.raspberrypi.com/documentation/microcontrollers/pico-series.html",
+      "capture_mode": "full",
+      "section": "Board families, headers, RAM/flash, wireless and programming model.",
+      "checked_on": "2026-09-08",
+      "authority": "primary",
+      "license_note": "Online documentation: CC BY-SA 4.0, per the current documentation footer and https://www.raspberrypi.com/licensing/. Retain attribution, license and the fact that text was extracted.",
+      "notes": "Board families, headers, RAM/flash, wireless and programming model."
+    },
+    {
+      "id": "J-S02",
+      "title": "Raspberry Pi getting started",
+      "publisher": "Raspberry Pi",
+      "url": "https://www.raspberrypi.com/documentation/computers/getting-started.html",
+      "capture_mode": "full",
+      "section": "Computer hardware prerequisites, boot media, power and remote/headless setup.",
+      "checked_on": "2026-09-08",
+      "authority": "primary",
+      "license_note": "Online documentation: CC BY-SA 4.0, per the current documentation footer and https://www.raspberrypi.com/licensing/. Retain attribution, license and the fact that text was extracted.",
+      "notes": "Computer hardware prerequisites, boot media, power and remote/headless setup."
+    },
+    {
+      "id": "J-S03",
+      "title": "Raspberry Pi computer hardware",
+      "publisher": "Raspberry Pi",
+      "url": "https://www.raspberrypi.com/documentation/computers/raspberry-pi.html",
+      "capture_mode": "full",
+      "section": "Exact computer models, ports, power, GPIO and platform differences.",
+      "checked_on": "2026-09-08",
+      "authority": "primary",
+      "license_note": "Online documentation: CC BY-SA 4.0, per the current documentation footer and https://www.raspberrypi.com/licensing/. Retain attribution, license and the fact that text was extracted.",
+      "notes": "Exact computer models, ports, power, GPIO and platform differences."
+    },
+    {
+      "id": "J-S04",
+      "title": "MicroPython on Pico",
+      "publisher": "Raspberry Pi",
+      "url": "https://www.raspberrypi.com/documentation/microcontrollers/micropython.html",
+      "capture_mode": "full",
+      "section": "Correct board-specific firmware; USB connection and MicroPython.",
+      "checked_on": "2026-09-08",
+      "authority": "primary",
+      "license_note": "Online documentation: CC BY-SA 4.0, per the current documentation footer and https://www.raspberrypi.com/licensing/. Retain attribution, license and the fact that text was extracted.",
+      "notes": "Correct board-specific firmware; USB connection and MicroPython."
+    },
+    {
+      "id": "J-S05",
+      "title": "MicroPython RP2 quick reference",
+      "publisher": "MicroPython",
+      "url": "https://docs.micropython.org/en/latest/rp2/quickref.html",
+      "capture_mode": "full",
+      "section": "RP2040/RP2350 MicroPython interfaces, pins and wireless-related examples.",
+      "checked_on": "2026-09-08",
+      "authority": "primary",
+      "license_note": "MicroPython documentation: MIT, per https://docs.micropython.org/en/latest/license.html. Retain the copyright and license notice.",
+      "notes": "RP2040/RP2350 MicroPython interfaces, pins and wireless-related examples."
+    },
+    {
+      "id": "J-S06",
+      "title": "Raspberry Pi keyboard computers",
+      "publisher": "Raspberry Pi",
+      "url": "https://www.raspberrypi.com/documentation/computers/keyboard-computers.html",
+      "capture_mode": "full",
+      "section": "Pi 400 computer-only versus kit; prerequisites and features.",
+      "checked_on": "2026-09-08",
+      "authority": "primary",
+      "license_note": "Online documentation: CC BY-SA 4.0, per the current documentation footer and https://www.raspberrypi.com/licensing/. Retain attribution, license and the fact that text was extracted.",
+      "notes": "Pi 400 computer-only versus kit; prerequisites and features."
+    },
+    {
+      "id": "J-S07",
+      "title": "Getting started with Pico and CircuitPython",
+      "publisher": "Adafruit",
+      "url": "https://learn.adafruit.com/getting-started-with-raspberry-pi-pico-circuitpython?view=all",
+      "capture_mode": "notes",
+      "section": "CircuitPython and MicroPython learning paths, setup and electronics prerequisites.",
+      "checked_on": "2026-09-08",
+      "authority": "primary",
+      "license_note": "Focused agent-authored factual notes from the source, not a full article capture. No blanket rights to republish the full page asserted.",
+      "notes": "CircuitPython and MicroPython learning paths, setup and electronics prerequisites.",
+      "factual_notes": "Adafruit's Pico introduction describes learning with CircuitPython and distinguishes it from MicroPython. The guide includes board setup, editor use and electronics examples. Its original Pico examples are not proof that every firmware file or library applies unchanged to newer boards. Use a board-specific download and preserve the programming environment required by the user's learning material. This is an agent-authored factual note based on the guide, not a full-text capture."
+    },
+    {
+      "id": "J-S08",
+      "title": "Pico W / 2W with WipperSnapper",
+      "publisher": "Adafruit",
+      "url": "https://learn.adafruit.com/quick-start-the-pico-w-with-wippersnapper?view=all",
+      "capture_mode": "notes",
+      "section": "Named supported boards, Adafruit IO requirement and board selection.",
+      "checked_on": "2026-09-08",
+      "authority": "primary",
+      "license_note": "Focused agent-authored factual notes from the source, not a full article capture. No blanket rights to republish the full page asserted.",
+      "notes": "Named supported boards, Adafruit IO requirement and board selection.",
+      "factual_notes": "Adafruit's WipperSnapper quick-start guide explicitly covers Pico W and Pico 2W. It describes a no-code route using Adafruit IO and says the Pico 2W usage is the same as Pico W in this guide. Setup includes selecting the appropriate Pico W or Pico 2W board in the device wizard, installing the corresponding firmware, and connecting it to Adafruit IO. The guide requires an Adafruit IO account. The no-code path therefore depends on the cloud service and wireless connectivity; a non-wireless Pico 2 is not an unchanged substitute. Header variants still need to be matched to the exact listing. This is a factual paraphrase for retrieval, not a capture of all tutorial steps."
+    },
+    {
+      "id": "J-S09",
+      "title": "CircuitPython download for Pico 2",
+      "publisher": "CircuitPython",
+      "url": "https://circuitpython.org/board/raspberry_pi_pico2/",
+      "capture_mode": "notes",
+      "section": "Availability of a board-specific CircuitPython target.",
+      "checked_on": "2026-09-08",
+      "authority": "primary",
+      "license_note": "Focused agent-authored factual notes from the source, not a full article capture. No blanket rights to republish the full page asserted.",
+      "notes": "Availability of a board-specific CircuitPython target.",
+      "factual_notes": "CircuitPython provides a download page specifically for Raspberry Pi Pico 2. That confirms a board-specific CircuitPython target exists. It does not establish that arbitrary RP2040 firmware, course examples or third-party libraries can be used unchanged on RP2350. Choose the current board-specific firmware and check dependencies separately. This is an agent-authored factual note, not a complete page capture."
+    },
+    {
+      "id": "J-S10",
+      "title": "MicroPython download for Pico 2 W",
+      "publisher": "MicroPython",
+      "url": "https://micropython.org/download/RPI_PICO2_W/",
+      "capture_mode": "notes",
+      "section": "Availability of a specific Pico 2 W firmware target.",
+      "checked_on": "2026-09-08",
+      "authority": "primary",
+      "license_note": "Focused agent-authored factual notes from the source, not a full article capture. No blanket rights to republish the full page asserted.",
+      "notes": "Availability of a specific Pico 2 W firmware target.",
+      "factual_notes": "MicroPython provides a dedicated Raspberry Pi Pico 2 W download page, including board-specific UF2 firmware and installation information. The existence of this target supports choosing matching Pico 2 W firmware; it does not prove an existing Pico W application or native module is a drop-in migration. This is an agent-authored factual note, not a complete download-page capture."
+    }
+  ]
+}

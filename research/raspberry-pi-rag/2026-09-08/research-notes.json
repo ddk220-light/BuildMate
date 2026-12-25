@@ -1,0 +1,40 @@
+{
+  "revision": "project-research-v2",
+  "notes": [
+    [
+      "All original September 7 artifacts were preserved. These are revised research cards and synthetic reference dialogues for development/manual review, not model outputs or training data.",
+      "Catalog prices and stock statements are explicitly September 7, 2026 observations. No live retailer availability, accessory cost or complete setup quote is inferred.",
+      "The current CM4 hardware documentation lists 64 GB eMMC while the current product page lists up to 32 GB. F11 records the conflict and only matches the four CM4 variants present in the accepted catalog.",
+      "The Pi 4 manufacturer specification includes a 3 GB option absent from the retailer catalog. F03 distinguishes family documentation from offered variants. No additional offer was created.",
+      "The general camera guide and Picamera2 README differ in describing package inclusion on Raspberry Pi OS Lite. S04 keeps installation conditional on the actual image instead of claiming universal preinstallation.",
+      "CM4 carrier verification, app memory fit and sensor compatibility stated by synthetic users are marked as user-reported; no hardware tests were performed.",
+      "Paid streaming services are unnamed in DEV15. The expanded evidence establishes LibreELEC image and bounded HEVC/RAM guidance, not universal paid-service or 4K certification.",
+      "SKU 2733 exact model and kit contents remain unverified. Official keyboard kit descriptions are not treated as exact retailer-SKU contents verification.",
+      "Sources include fresh manufacturer product records for all original rpi-* product IDs used in the assigned cards. Cards directly use v2-c-* source IDs.",
+      "Pi 3 A+ mechanical drawing endpoint did not fetch in web verification; its linked official product-brief PDF did fetch and contains the 65 × 56 mm physical specification on printed page 4.",
+      "Word counts: 18 cards, typically 220–250 prose words with two project cards about 390; 9 six-message dialogues, 591–690 words each. Some metadata and BOM fields add structured detail.",
+      "Human review remains pending. New conversations must remain outside RAG indexing and outside a future independent held-out evaluation."
+    ],
+    [
+      "All dialogue is newly authored synthetic development material, pending human review; statements describing a user trial or owned parts are scenario inputs, not measurements made by the research agent.",
+      "September 7 catalog was read without modification. All quoted prices/stock are explicitly historical; no retailer refresh or checkout was performed.",
+      "Expanded project knowledge includes learning a first LED circuit before stair lighting, real Pico Weather dependencies/configuration, sensor-and-driver robotics, and a new P09 one-zone irrigation reference.",
+      "Adafruit soil guidance supports relative capacitive readings and its CircuitPython library; no generic MicroPython compatibility or calibrated water percentage is inferred. Pico 2 CircuitPython availability is sourced independently.",
+      "Pump selection is deliberately incomplete until actual startup-current and driver/supply compatibility are known. Proposed dose/soak/manual states are advisor design inferences, not claims about a shipped kit or unattended reliability.",
+      "Weather repository README/config raw URLs were verified through GitHub Raw links. Specific display revision and weather API entitlement remain unknown; reviewed code calls OpenWeather One Call 3.0.",
+      "Project selectors returning only a JavaScript shell were not treated as captured project text. No raw snapshot/capture success, training licence or hardware test is claimed in this draft.",
+      "Resource arithmetic: 320 * 240 * 2 = 153600 bytes per RGB565 frame; two frames = 307200 bytes = 300 KiB. DEV24's 350 KiB peak is a user-provided scenario measurement.",
+      "Support-card project advice is explicitly inference where it extends documented capabilities. Parent integration supplies full-text capture, indexing and cross-file reference validation."
+    ],
+    [
+      "Assigned rewrite only: DEV03 DEV04 DEV05 DEV06 DEV17 DEV18 DEV20 DEV21 and P01 P02 P03 T02 T03 E01 E02 E03 E06 S05 C04 C03. Original accepted catalog and source corpus were read without modification.",
+      "All primary sources were freshly checked on 2026-09-08. Prices and stock in conversations come only from the saved Adafruit API snapshot dated 2026-09-07; no live checkout, pickup slot or updated accessory price is asserted.",
+      "Home Assistant OS is deliberately distinguished from Container. The at-least-2-GB Pi 4/5 path is scoped to the documented Home Assistant OS beginner route, not asserted as a universal limit across every Home Assistant installation method.",
+      "Selected 4 GB variants reflect owned equipment, availability or explicit provisional headroom judgment. No sensor, camera or client capacity is derived from RAM. The NAS tutorial's Pi 4 8 GB is kept as an example rather than a minimum.",
+      "DEV20 remains a needs-evidence case but now describes an actual Samba/audio-archive workload and gives a usable build outline. The charger, SSD current demand, script peak memory and current availability remain unresolved.",
+      "Pi-hole's DNS routing and its inability to reliably remove same-domain video ads come from maintainer documentation and the FAQ bot top post; dated community workarounds in that forum thread are not relied on.",
+      "NAS installation outlines use the current storage documentation for persistent UUID mounts and keep tutorial erase/format instructions conditional on the intended empty drive. No complete implementation, broad hardening or benchmark was performed.",
+      "All authored scenarios are synthetic reference conversations, not observed model responses, measured user systems, training examples approved for use, or a held-out evaluation. Human review remains pending."
+    ]
+  ]
+}

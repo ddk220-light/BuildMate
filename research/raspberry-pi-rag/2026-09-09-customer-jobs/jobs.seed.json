@@ -1,0 +1,486 @@
+{
+  "sources": [
+    {
+      "id": "F1",
+      "title": "Jobs to Be Done — Christensen Institute",
+      "url": "https://www.christenseninstitute.org/theory/jobs-to-be-done/",
+      "finding": "A job is the progress someone wants in a situation; a tool is one possible way of making that progress.",
+      "limit": "Framework only; not evidence of Adafruit customer frequency.",
+      "kind": "framework",
+      "access": "page_text",
+      "researchedAt": "2026-09-09"
+    },
+    {
+      "id": "CJ01",
+      "title": "Adafruit Learning System — Raspberry Pi",
+      "url": "https://learn.adafruit.com/category/raspberry-pi",
+      "finding": "The retailer provides a sustained body of Pi learning and project guides, spanning electronics and useful devices.",
+      "limit": "Editorial coverage indicates recurring topics, not customer shares or a popularity ranking.",
+      "kind": "retailer",
+      "access": "page_text",
+      "researchedAt": "2026-09-09"
+    },
+    {
+      "id": "CJ02",
+      "title": "Getting Started with Pico and CircuitPython",
+      "url": "https://learn.adafruit.com/getting-started-with-raspberry-pi-pico-circuitpython?view=all",
+      "finding": "The structured learning path covers simple physical input/output, temperature readings and data logging.",
+      "limit": "Shows a supported learning workflow. It does not measure how many customers are students.",
+      "kind": "retailer",
+      "access": "page_text",
+      "researchedAt": "2026-09-09"
+    },
+    {
+      "id": "CJ03",
+      "title": "Build a Budget Smart Home with WipperSnapper",
+      "url": "https://learn.adafruit.com/groups/no-code-budget-smart-home",
+      "finding": "Adafruit groups guides for environmental monitors, alarms, water detection, occupancy and household reminders.",
+      "limit": "Multiple editorial examples support recurrence. Page counters are not interpreted as purchase counts.",
+      "kind": "retailer",
+      "access": "page_text",
+      "researchedAt": "2026-09-09"
+    },
+    {
+      "id": "CJ04",
+      "title": "Pico W / 2W with WipperSnapper",
+      "url": "https://learn.adafruit.com/quick-start-the-pico-w-with-wippersnapper?view=all",
+      "finding": "The guide connects wireless Pico boards and environmental sensors to Adafruit IO.",
+      "limit": "One supported implementation; it does not prove a specific customer's software preference.",
+      "kind": "retailer",
+      "access": "page_text",
+      "researchedAt": "2026-09-09"
+    },
+    {
+      "id": "CJ05",
+      "title": "Motors and solenoids with the Pico",
+      "url": "https://learn.adafruit.com/use-dc-stepper-servo-motor-solenoid-rp2040-pico?view=all",
+      "finding": "Adafruit documents controlling several kinds of physical actuators from a Pico.",
+      "limit": "Evidence for electronics/control prototyping, not a complete watering-system design.",
+      "kind": "retailer",
+      "access": "page_text",
+      "researchedAt": "2026-09-09"
+    },
+    {
+      "id": "CJ06",
+      "title": "Pi-hole project guide and its version warning",
+      "url": "https://learn.adafruit.com/pi-hole-ad-blocker-with-pi-zero-w",
+      "finding": "A retailer guide connects a useful household service to a board purchase and build process. It now warns about Pi-hole 6 compatibility.",
+      "limit": "Useful evidence of the job. Current technical requirements must come from Pi-hole's own documentation.",
+      "kind": "retailer",
+      "access": "page_text",
+      "researchedAt": "2026-09-09"
+    },
+    {
+      "id": "CJ07",
+      "title": "Adafruit educator resources",
+      "url": "https://www.adafruit.com/educators",
+      "finding": "Adafruit offers educational products, learning resources and educator programs.",
+      "limit": "Teaching is an explicit audience. Individual student budget and deadline pressures remain design assumptions.",
+      "kind": "retailer",
+      "access": "page_text",
+      "researchedAt": "2026-09-09"
+    },
+    {
+      "id": "CJ08",
+      "title": "CircuitPython libraries on Linux and Raspberry Pi",
+      "url": "https://learn.adafruit.com/circuitpython-on-raspberrypi-linux/overview",
+      "finding": "Blinka connects existing sensor and device-library workflows to Python running on Linux computers.",
+      "limit": "Shows integration work that experienced builders do; not a market-size estimate.",
+      "kind": "retailer",
+      "access": "page_text",
+      "researchedAt": "2026-09-09"
+    },
+    {
+      "id": "CJ09",
+      "title": "RGB matrix panels on Raspberry Pi 5",
+      "url": "https://learn.adafruit.com/rgb-matrix-panels-with-raspberry-pi-5/raspberry-pi-5-setup",
+      "finding": "Model-specific setup illustrates the work needed when adapting a hardware project to a newer Pi platform.",
+      "limit": "Supports upgrade/integration as a job; this guide is not a benchmark for the conversation workloads.",
+      "kind": "retailer",
+      "access": "page_text",
+      "researchedAt": "2026-09-09"
+    },
+    {
+      "id": "CJ10",
+      "title": "Raspberry Pi design partners",
+      "url": "https://www.raspberrypi.com/for-industry/design-partners/?country=us",
+      "finding": "The manufacturer describes prototyping, integration and moving working designs toward deployed products.",
+      "limit": "Broader ecosystem evidence, not Adafruit-specific transaction research.",
+      "kind": "manufacturer",
+      "access": "page_text",
+      "researchedAt": "2026-09-09"
+    },
+    {
+      "id": "CJ11",
+      "title": "Customer school project: Pi 3 B+ and PiTFT",
+      "url": "https://forums.adafruit.com/viewtopic.php?t=169192",
+      "finding": "An Adafruit forum requester describes being new to Pi/Python and working on a school project with display integration problems.",
+      "limit": "An older individual account corroborates a job, not prevalence or current technical advice.",
+      "kind": "prior_discussion",
+      "access": "search_excerpt",
+      "researchedAt": "2026-09-09"
+    },
+    {
+      "id": "CJ12",
+      "title": "Customer-project example: automated greenhouse",
+      "url": "https://blog.adafruit.com/2017/05/05/build-your-own-automatic-raspberry-pi-greenhouse-piday-raspberrypi-raspberry_pi/",
+      "finding": "Adafruit features a community greenhouse automation build, independently illustrating home monitoring and control interests.",
+      "limit": "Historical example of intent. Not evidence that greenhouse projects rank above other uses.",
+      "kind": "retailer",
+      "access": "page_text",
+      "researchedAt": "2026-09-09"
+    }
+  ],
+  "jobs": [
+    {
+      "id": "robin-automate-routines",
+      "personaId": "hobbyist",
+      "data": {
+        "title": "Automate a recurring task at home",
+        "situation": "A repeated household or hobby task needs attention even when I am busy or away.",
+        "motivation": "Make the task happen at the right time or in response to a sensor.",
+        "outcome": "Spend less time remembering routine work and feel confident it happens.",
+        "currentTools": [
+          {
+            "name": "Adafruit automation and motor guides",
+            "url": "https://learn.adafruit.com/use-dc-stepper-servo-motor-solenoid-rp2040-pico?view=all",
+            "usage": "Find examples of sensors, outputs and controlled motion.",
+            "friction": "A guide's board and software may not match my intended level of automation."
+          },
+          {
+            "name": "Adafruit smart-home guide collection",
+            "url": "https://learn.adafruit.com/groups/no-code-budget-smart-home",
+            "usage": "Compare reminders, alarms and automatic actions.",
+            "friction": "I still need to distinguish a small controller from a whole home-automation host."
+          },
+          {
+            "name": "Adafruit catalog and product pages",
+            "url": "https://www.adafruit.com/category/105",
+            "usage": "Buy a suitable controller or host.",
+            "friction": "Similar board names hide important software and connection differences."
+          }
+        ],
+        "purchaseOutcome": "Buy one Adafruit Pi or Pico suited to the automation's control or hosting role.",
+        "notes": "High priority from a themed collection plus independent control and customer-project examples. The watering example is one conversation, not the definition of the job.",
+        "buildmateRole": "",
+        "switchRequirement": ""
+      },
+      "evidenceIds": [
+        "CJ03",
+        "CJ05",
+        "CJ12"
+      ]
+    },
+    {
+      "id": "robin-monitor-conditions",
+      "personaId": "hobbyist",
+      "data": {
+        "title": "Keep track of conditions without checking in person",
+        "situation": "I care about changes in a room, garden, enclosure or other place I cannot watch continuously.",
+        "motivation": "See measurements and notice changes that need my attention.",
+        "outcome": "Respond when needed without repeatedly visiting the location.",
+        "currentTools": [
+          {
+            "name": "Adafruit monitoring guides",
+            "url": "https://learn.adafruit.com/groups/no-code-budget-smart-home",
+            "usage": "Find temperature, humidity, air-quality and water-monitoring examples.",
+            "friction": "Examples use different hardware and software paths."
+          },
+          {
+            "name": "Adafruit IO and WipperSnapper",
+            "url": "https://learn.adafruit.com/quick-start-the-pico-w-with-wippersnapper?view=all",
+            "usage": "View readings in a dashboard and configure supported sensors.",
+            "friction": "The dashboard path still needs a compatible wireless board and sensor."
+          },
+          {
+            "name": "Adafruit catalog and product pages",
+            "url": "https://www.adafruit.com/category/105",
+            "usage": "Compare wireless and header variants for the monitor.",
+            "friction": "Board capability and assembly effort are easy to confuse."
+          }
+        ],
+        "purchaseOutcome": "Buy a suitable Pi or Pico from Adafruit as the base of the monitor.",
+        "notes": "High priority because monitoring recurs across a curated collection, a Pico-specific guide and a community example. There is no measured share of Adafruit customers.",
+        "buildmateRole": "",
+        "switchRequirement": ""
+      },
+      "evidenceIds": [
+        "CJ03",
+        "CJ04",
+        "CJ12"
+      ]
+    },
+    {
+      "id": "robin-recreate-useful-device",
+      "personaId": "hobbyist",
+      "data": {
+        "title": "Recreate a useful device from trusted instructions",
+        "situation": "I find a useful build and want something similar working for me.",
+        "motivation": "Follow the important requirements while adapting unavailable parts or dated instructions.",
+        "outcome": "Finish a working device without having to design every detail myself.",
+        "currentTools": [
+          {
+            "name": "Adafruit Learning System",
+            "url": "https://learn.adafruit.com/pi-hole-ad-blocker-with-pi-zero-w",
+            "usage": "Use a guide as the starting point and inspect its parts list.",
+            "friction": "Old software steps or out-of-stock boards may no longer be suitable."
+          },
+          {
+            "name": "The software project's own documentation",
+            "url": "https://docs.pi-hole.net/main/prerequisites/",
+            "usage": "Check current requirements when the guide has aged.",
+            "friction": "I must reconcile two sources rather than follow the old list blindly."
+          },
+          {
+            "name": "Adafruit catalog and product pages",
+            "url": "https://www.adafruit.com/category/105",
+            "usage": "Find a currently listed board with the needed capabilities.",
+            "friction": "A different SKU must preserve the guide's actual requirements."
+          }
+        ],
+        "purchaseOutcome": "Buy one compatible Pi or Pico from Adafruit for the intended device.",
+        "notes": "Prioritized from the breadth of the Learning System and an explicit example of a guide becoming outdated. Pi-hole is the example; the job also covers other useful guided builds.",
+        "buildmateRole": "",
+        "switchRequirement": ""
+      },
+      "evidenceIds": [
+        "CJ01",
+        "CJ06"
+      ]
+    },
+    {
+      "id": "alex-learn-physical-computing",
+      "personaId": "student",
+      "data": {
+        "title": "Learn programming by making something physical happen",
+        "situation": "I am new to electronics and want my code to do more than print text on a screen.",
+        "motivation": "Build up understanding through small experiments I can see and control.",
+        "outcome": "Gain the skills and confidence to make my own projects.",
+        "currentTools": [
+          {
+            "name": "Pico beginner lessons",
+            "url": "https://learn.adafruit.com/getting-started-with-raspberry-pi-pico-circuitpython?view=all",
+            "usage": "Try simple input/output exercises and read the explanations.",
+            "friction": "I may not know whether I need a computer or a microcontroller."
+          },
+          {
+            "name": "Adafruit educational resources",
+            "url": "https://www.adafruit.com/educators",
+            "usage": "Find approachable material and teaching-oriented products.",
+            "friction": "The right starting hardware depends on the equipment I can use."
+          },
+          {
+            "name": "Adafruit technical forums",
+            "url": "https://forums.adafruit.com/",
+            "usage": "Ask about a first experiment when I get stuck.",
+            "friction": "Answers may assume tools or background I do not have."
+          }
+        ],
+        "purchaseOutcome": "Buy one Adafruit Pi or Pico that supports an accessible first learning path.",
+        "notes": "Strong coverage in beginner and educator resources, corroborated by a learner's school-project account. The persona does not require a particular age or enrollment status.",
+        "buildmateRole": "",
+        "switchRequirement": ""
+      },
+      "evidenceIds": [
+        "CJ02",
+        "CJ07",
+        "CJ11"
+      ]
+    },
+    {
+      "id": "alex-follow-practical-lessons",
+      "personaId": "student",
+      "data": {
+        "title": "Complete practical lessons and understand the result",
+        "situation": "A class, workshop or tutorial gives me an exercise to reproduce.",
+        "motivation": "Use compatible hardware and software so I can focus on what the exercise teaches.",
+        "outcome": "Get the expected result and understand why it works.",
+        "currentTools": [
+          {
+            "name": "The lesson and its parts list",
+            "url": "https://learn.adafruit.com/getting-started-with-raspberry-pi-pico-circuitpython?view=all",
+            "usage": "Identify the language, wiring and expected behavior.",
+            "friction": "Board revisions and header variants can introduce avoidable obstacles."
+          },
+          {
+            "name": "Board-specific CircuitPython downloads",
+            "url": "https://circuitpython.org/downloads",
+            "usage": "Get firmware for the actual board.",
+            "friction": "A family name alone does not identify the correct target."
+          },
+          {
+            "name": "Adafruit technical forums",
+            "url": "https://forums.adafruit.com/",
+            "usage": "Compare an unexpected result with others following the material.",
+            "friction": "Support needs the exact board and lesson context."
+          }
+        ],
+        "purchaseOutcome": "Buy the Pi or Pico variant from Adafruit that fits the lesson and available tools.",
+        "notes": "Learning material and a concrete school-project support account support this priority. We are not treating classroom instructions as universal compatibility approval.",
+        "buildmateRole": "",
+        "switchRequirement": ""
+      },
+      "evidenceIds": [
+        "CJ02",
+        "CJ07",
+        "CJ11"
+      ]
+    },
+    {
+      "id": "alex-complete-course-project",
+      "personaId": "student",
+      "data": {
+        "title": "Finish an experiment within a small budget",
+        "situation": "I have a limited amount to spend and need to demonstrate an idea for a course or personal learning goal.",
+        "motivation": "Choose enough capability to produce the result with the equipment I can access.",
+        "outcome": "Complete the demonstration without using my budget on unnecessary hardware.",
+        "currentTools": [
+          {
+            "name": "Adafruit product pages",
+            "url": "https://learn.adafruit.com/category/raspberry-pi",
+            "usage": "Compare board prices, interfaces and included headers.",
+            "friction": "A cheap board can require equipment I do not own."
+          },
+          {
+            "name": "Example experiments and logging lessons",
+            "url": "https://learn.adafruit.com/getting-started-with-raspberry-pi-pico-circuitpython?view=all",
+            "usage": "Find an achievable demonstration and useful next steps.",
+            "friction": "An example's radio, storage or display may be optional for my submission."
+          },
+          {
+            "name": "Course or educator resources",
+            "url": "https://www.adafruit.com/educators",
+            "usage": "Check requirements and shared equipment.",
+            "friction": "The personal budget and deadline need to come from me."
+          }
+        ],
+        "purchaseOutcome": "Buy one appropriately scoped Pi or Pico from Adafruit within the stated board or starting budget.",
+        "notes": "Prioritized as a constraint-led learning job using education and beginner resources. Public evidence for its relative frequency is weaker; the tight budget is a persona hypothesis to validate.",
+        "buildmateRole": "",
+        "switchRequirement": ""
+      },
+      "evidenceIds": [
+        "CJ02",
+        "CJ07",
+        "CJ11"
+      ]
+    },
+    {
+      "id": "morgan-prototype-control-system",
+      "personaId": "experienced-builder",
+      "data": {
+        "title": "Prove that a control-system idea will work",
+        "situation": "I have a new device or automation concept and want to test its essential behavior.",
+        "motivation": "Choose a development platform that can run the required logic and interfaces.",
+        "outcome": "Learn quickly whether the design is viable before investing in a larger build.",
+        "currentTools": [
+          {
+            "name": "Manufacturer hardware and software documentation",
+            "url": "https://www.raspberrypi.com/documentation/",
+            "usage": "Check runtimes, interfaces and resource limits.",
+            "friction": "A feature list does not resolve the architecture of my particular prototype."
+          },
+          {
+            "name": "Adafruit actuator and device examples",
+            "url": "https://learn.adafruit.com/use-dc-stepper-servo-motor-solenoid-rp2040-pico?view=all",
+            "usage": "Test known input/output and control patterns.",
+            "friction": "An example may not include the software service my prototype needs."
+          },
+          {
+            "name": "Adafruit catalog and product pages",
+            "url": "https://www.adafruit.com/category/105",
+            "usage": "Buy a development board for the proof of concept.",
+            "friction": "Unneeded platform complexity slows the first test."
+          }
+        ],
+        "purchaseOutcome": "Buy one Adafruit Pi or Pico as the prototype's main controller or software host.",
+        "notes": "Supported by control examples, the Linux integration path and manufacturer prototyping use. Manufacturer evidence is broader than Adafruit, so no Adafruit market share is inferred.",
+        "buildmateRole": "",
+        "switchRequirement": ""
+      },
+      "evidenceIds": [
+        "CJ05",
+        "CJ08",
+        "CJ10"
+      ]
+    },
+    {
+      "id": "morgan-integrate-existing-software",
+      "personaId": "experienced-builder",
+      "data": {
+        "title": "Connect existing software to the hardware it needs",
+        "situation": "I already have useful code or peripherals and need a dedicated device to run them together.",
+        "motivation": "Keep the required software environment and physical interfaces working on one platform.",
+        "outcome": "Deploy a functional prototype without unnecessary rewrites or adapters.",
+        "currentTools": [
+          {
+            "name": "Adafruit Linux/CircuitPython integration guides",
+            "url": "https://learn.adafruit.com/circuitpython-on-raspberrypi-linux/overview",
+            "usage": "Reuse device libraries with software running on Linux.",
+            "friction": "The OS, libraries and exact interfaces all have to match."
+          },
+          {
+            "name": "Manufacturer interface specifications",
+            "url": "https://www.raspberrypi.com/documentation/computers/raspberry-pi.html",
+            "usage": "Compare USB, Ethernet, GPIO and power.",
+            "friction": "Port presence does not guarantee driver compatibility or device power."
+          },
+          {
+            "name": "Adafruit technical forums",
+            "url": "https://forums.adafruit.com/",
+            "usage": "Resolve a concrete peripheral or library integration problem.",
+            "friction": "Advice needs exact hardware and software details."
+          }
+        ],
+        "purchaseOutcome": "Buy one Pi or Pico from Adafruit that supports the existing code and required connections.",
+        "notes": "Recurring integration work is visible in Blinka, model-specific display setup and support discussions. The example's measured memory use is synthetic user context.",
+        "buildmateRole": "",
+        "switchRequirement": ""
+      },
+      "evidenceIds": [
+        "CJ08",
+        "CJ09",
+        "CJ11"
+      ]
+    },
+    {
+      "id": "morgan-grow-working-system",
+      "personaId": "experienced-builder",
+      "data": {
+        "title": "Expand a working build without unnecessary rework",
+        "situation": "A proven build needs more capacity, another instance, or a newer available board.",
+        "motivation": "Keep what works while adding the capability that actually limits the next version.",
+        "outcome": "Make the next deployment useful without paying for or migrating more than necessary.",
+        "currentTools": [
+          {
+            "name": "Measurements from the existing build",
+            "url": "https://www.raspberrypi.com/documentation/computers/raspberry-pi.html",
+            "usage": "Record resource use and identify the actual bottleneck.",
+            "friction": "A measurement is specific to my workload; model names do not predict it."
+          },
+          {
+            "name": "Adafruit model-specific adaptation guides",
+            "url": "https://learn.adafruit.com/rgb-matrix-panels-with-raspberry-pi-5/raspberry-pi-5-setup",
+            "usage": "Find what changes when moving hardware generations.",
+            "friction": "A newer board can change software, power or accessory assumptions."
+          },
+          {
+            "name": "Adafruit catalog and product pages",
+            "url": "https://www.adafruit.com/category/105",
+            "usage": "Compare the price of capacity and platform alternatives.",
+            "friction": "The lowest migration effort and newest hardware may be different purchases."
+          }
+        ],
+        "purchaseOutcome": "Buy an Adafruit Pi or Pico for the next instance or capacity step of the working system.",
+        "notes": "Prioritized from adaptation guides and prototyping-to-deployment context. This has weaker direct customer-frequency evidence than beginner learning or monitoring; it is explicitly a research priority to validate.",
+        "buildmateRole": "",
+        "switchRequirement": ""
+      },
+      "evidenceIds": [
+        "CJ08",
+        "CJ09",
+        "CJ10"
+      ]
+    }
+  ]
+}

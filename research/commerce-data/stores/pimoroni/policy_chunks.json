@@ -1,0 +1,62 @@
+[
+  {
+    "id": "pimoroni-p001",
+    "topic": "LED Resistor Sizing (Ohm's Law)",
+    "text": "Never connect a bare 3mm/5mm/10mm LED directly to 3.3V or 5V without a series current-limiting resistor. Formula: R = (V_supply − V_f) / I. Typical forward voltages (V_f): Red/Yellow ~1.8–2.1V, Green/Blue/White ~3.0–3.2V. For a safe ~10–15 mA target: on 5V use 220Ω–330Ω (red/yellow/green/blue); on 3.3V use 100Ω–150Ω for red/yellow or 47Ω–100Ω for blue/white.",
+    "source": "domain_guide"
+  },
+  {
+    "id": "pimoroni-p002",
+    "topic": "Breadboard Sizes & Power Rails",
+    "text": "Mini breadboards (170 tie-points) fit tiny sensor tests with no power rails. Half-size (400 tie-points) are ideal for Raspberry Pi Pico, ESP32, or Arduino Nano + LED circuits and include split +/- power rails. Full-size (830–840 tie-points) suit multi-IC or bigger prototyping projects; note some full-size boards split power rails in the middle (jump them with M-M wires for continuous rails).",
+    "source": "domain_guide"
+  },
+  {
+    "id": "pimoroni-p003",
+    "topic": "Jumper Wire Pin Gender Compatibility",
+    "text": "Match jumper genders to your hardware: Male-to-Male (M-M) connects breadboard tie-points and Arduino Uno female headers. Male-to-Female (M-F) bridges a solderless breadboard to male GPIO header pins on Raspberry Pi, Pico with headers, or sensor breakouts. Female-to-Female (F-F) connects two male header boards directly without a breadboard.",
+    "source": "domain_guide"
+  },
+  {
+    "id": "pimoroni-p004",
+    "topic": "Standard LEDs vs Addressable RGB (WS2812B / NeoPixel)",
+    "text": "Standard single-color LEDs are passive 2-pin diodes needing one GPIO/power feed + series resistor each. Addressable RGB LEDs (WS2812B / NeoPixel / APA102) contain built-in controller ICs so dozens of LEDs run from a single data pin — typically requiring 5V power (and a 330–470Ω series resistor on the data line).",
+    "source": "domain_guide"
+  },
+  {
+    "id": "pimoroni-p005",
+    "topic": "Returns, Refunds & Cancellation Policy (part 1)",
+    "text": "Returns No longer need an item? Ordered the wrong thing? No worries - as long as you received your order within the last 30 days and the items are still in resalable condition you can send them back to us for a no-fuss refund. Make sure you include something in the parcel with your order number on , so we can match it up when it arrives.",
+    "source": "policy_crawl"
+  },
+  {
+    "id": "pimoroni-p006",
+    "topic": "Returns, Refunds & Cancellation Policy (part 2)",
+    "text": "Our returns address is: Returns Department Pimoroni Ltd, Unit 1, Parkway Business Park, Parkway Drive, Sheffield, S9 4WN, United Kingdom We'd suggest using an insured, tracked shipping method to return your items and your return should be adequately packaged to protect it during transit. We won't be able to refund items that are lost or damaged on the way ba",
+    "source": "policy_crawl"
+  },
+  {
+    "id": "pimoroni-p007",
+    "topic": "What are UK and international shipping options, timelines, and dispatch cutoffs?",
+    "text": "The store’s information confirms delivery to the United Kingdom and numerous international destinations, including the United States, Canada, Australia, New Zealand, and many European countries. However, it does not specify shipping methods, delivery timelines, or dispatch cutoffs for either UK or international orders.",
+    "source": "shopify_ucp_ask"
+  },
+  {
+    "id": "pimoroni-p008",
+    "topic": "What is the return and faulty-item policy for electronic components like LEDs and breadboards? (part 1)",
+    "text": "Electronic components such as LEDs and breadboards can be returned for a refund if you received them within the last 30 days and they remain in resalable condition. Include your order number with the return and use adequately protective, preferably tracked and insured, packaging; items lost or damaged on the way back cannot be refunded.",
+    "source": "shopify_ucp_ask"
+  },
+  {
+    "id": "pimoroni-p009",
+    "topic": "What is the return and faulty-item policy for electronic components like LEDs and breadboards? (part 2)",
+    "text": "If an item is faulty, incorrect, or incomplete, contact the support team before returning it and include photos plus as much information as possible about the problem. The store’s information does not specify any special return rules specifically for LEDs or breadboards.",
+    "source": "shopify_ucp_ask"
+  },
+  {
+    "id": "pimoroni-p010",
+    "topic": "Do LED packs or breadboards come with resistors, jumper wires, or documentation?",
+    "text": "The store’s available information does not specify whether LED packs or breadboards include resistors, jumper wires, or documentation. Please check the individual product description for those contents.",
+    "source": "shopify_ucp_ask"
+  }
+]

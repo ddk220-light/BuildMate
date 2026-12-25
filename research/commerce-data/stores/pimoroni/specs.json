@@ -1,0 +1,2229 @@
+{
+  "116151348": {
+    "summary": "170 tie-point solderless mini breadboard for tiny sensor tests and prototyping.",
+    "role": "primary",
+    "pack_qty": 1,
+    "component_type": "breadboard",
+    "needs_soldering": false,
+    "beginner_friendly": true
+  },
+  "123650170": {
+    "summary": "3-pack of gold-plated breadboard-layout proto PCBs for permanently transferring prototyped circuits.",
+    "role": "consumable",
+    "pack_qty": 3,
+    "component_type": "breadboard",
+    "needs_soldering": true
+  },
+  "134036941": {
+    "summary": "40-pack of 185mm rainbow DuPont jumper wires for breadboards and mini ribbons.",
+    "role": "accessory",
+    "pack_qty": 40,
+    "component_type": "jumper_wire",
+    "color": "rainbow",
+    "needs_soldering": false
+  },
+  "215295857": {
+    "summary": "Pack of 10 standard 5mm through-hole LEDs for breadboard prototyping and indicators.",
+    "role": "consumable",
+    "pack_qty": 10,
+    "component_type": "led",
+    "led_size_mm": 5,
+    "addressable": false
+  },
+  "220814693": {
+    "summary": "Pack of 5 large 10mm through-hole LEDs for breadboard prototyping and indicators.",
+    "role": "consumable",
+    "pack_qty": 5,
+    "component_type": "led",
+    "led_size_mm": 10,
+    "addressable": false
+  },
+  "298897137": {
+    "summary": "Simple 150mm 2-pin JST-PH cable with mating connector for board-to-board wiring.",
+    "role": "accessory",
+    "pack_qty": 1,
+    "component_type": "cable",
+    "includes": [
+      "150mm 2-pin JST-PH wire",
+      "mating JST connector"
+    ]
+  },
+  "373990393": {
+    "summary": "7 chainable addressable WS2812 RGB LEDs on a round PCB for single-pin control",
+    "role": "primary",
+    "pack_qty": 1,
+    "component_type": "led_matrix",
+    "operating_voltage_v": 5,
+    "color": "RGB",
+    "addressable": true,
+    "beginner_friendly": false
+  },
+  "411353557": {
+    "summary": "40-pack of 100mm rainbow DuPont jumper wires for compact breadboard setups.",
+    "role": "accessory",
+    "pack_qty": 40,
+    "component_type": "jumper_wire",
+    "color": "rainbow",
+    "needs_soldering": false
+  },
+  "2295783169": {
+    "summary": "6-inch 3-wire JST-PH jumper assembly with bare ends and mating connector.",
+    "role": "accessory",
+    "pack_qty": 1,
+    "component_type": "jumper_wire",
+    "includes": [
+      "3-pin JST cable",
+      "mating connector"
+    ]
+  },
+  "8685570503": {
+    "summary": "Tidy 30cm dual-pin F-F jumper wire for quick breadboard prototyping and easy debugging.",
+    "role": "accessory",
+    "pack_qty": 1,
+    "component_type": "jumper_wire",
+    "wire_gender": "F-F",
+    "beginner_friendly": true
+  },
+  "4403186335827": {
+    "summary": "High-powered 5mm 940nm IR LED for remote controls and night-vision illumination.",
+    "role": "consumable",
+    "pack_qty": 1,
+    "component_type": "led",
+    "led_size_mm": 5,
+    "programming": [
+      "circuitpython"
+    ]
+  },
+  "4383912919123": {
+    "summary": "Sturdy 4-pin JST-SM compatible cable for easy RGB LED strip and sensor connections.",
+    "role": "accessory",
+    "pack_qty": 1,
+    "component_type": "cable",
+    "interfaces": [
+      "i2c"
+    ]
+  },
+  "4383913443411": {
+    "summary": "Sturdy 3-pin JST-SM compatible cable for RGB/RGBW LED strips and sensor breakouts.",
+    "role": "accessory",
+    "pack_qty": 1,
+    "component_type": "cable",
+    "interfaces": [
+      "i2c"
+    ]
+  },
+  "6761253175379": {
+    "summary": "Adapter PCB for solderless prototyping and testing of ESP32, Pico, and other modules.",
+    "role": "accessory",
+    "pack_qty": 1,
+    "component_type": "other",
+    "needs_soldering": true,
+    "includes": [
+      "FlexyPin Adapter PCB",
+      "15mm break-away 2.54mm pin headers"
+    ]
+  },
+  "8591632775": {
+    "summary": "Pack of 10 compact 3mm through-hole LEDs for breadboard prototyping and indicators.",
+    "role": "consumable",
+    "pack_qty": 10,
+    "component_type": "led",
+    "led_size_mm": 3,
+    "addressable": false
+  },
+  "500637663242": {
+    "summary": "Linear rotary potentiometer for reading variable input values in prototyping projects.",
+    "role": "consumable",
+    "pack_qty": 1,
+    "component_type": "resistor"
+  },
+  "4731459567699": {
+    "summary": "3-pack of sturdy FR4 proto-board PCBs for custom through-hole electronics prototyping.",
+    "role": "consumable",
+    "pack_qty": 3,
+    "component_type": "breadboard",
+    "needs_soldering": true
+  },
+  "9987414346": {
+    "summary": "Bright 84x45mm white LED backlight module for even LCD or wearable lighting.",
+    "role": "primary",
+    "pack_qty": 1,
+    "component_type": "led",
+    "color": "white"
+  },
+  "6554146865235": {
+    "summary": "4-pack of M3 mini-magnet feet for easily mounting RGB LED matrices.",
+    "role": "accessory",
+    "pack_qty": 4,
+    "component_type": "other",
+    "needs_soldering": false
+  },
+  "7297567752275": {
+    "summary": "DVI/HDMI video output breakout board for Raspberry Pi Pico graphics demos.",
+    "role": "addon",
+    "pack_qty": 1,
+    "component_type": "other",
+    "interfaces": [
+      "gpio"
+    ],
+    "programming": [
+      "circuitpython"
+    ]
+  },
+  "6591844221011": {
+    "summary": "Adapter board to drive the Keyboard FeatherWing using a Raspberry Pi Pico.",
+    "role": "addon",
+    "pack_qty": 1,
+    "component_type": "other",
+    "needs_soldering": true,
+    "includes": [
+      "adapter board",
+      "pin headers"
+    ]
+  },
+  "6547949256787": {
+    "summary": "3-pin JST-SH to DuPont cable for solderless SWD debugging on Pico boards.",
+    "role": "accessory",
+    "pack_qty": 1,
+    "component_type": "cable",
+    "needs_soldering": false
+  },
+  "4730320519251": {
+    "summary": "Low-cost RP2040 microcontroller board ideal for physical computing and custom devices.",
+    "role": "primary",
+    "pack_qty": 1,
+    "component_type": "microcontroller",
+    "interfaces": [
+      "usb",
+      "gpio"
+    ],
+    "programming": [
+      "micropython"
+    ]
+  },
+  "15310577533307": {
+    "summary": "Translucent snap-on 3D printed case to protect your Mini Sparkle Motion board.",
+    "role": "accessory",
+    "pack_qty": 1,
+    "component_type": "enclosure",
+    "color": "white",
+    "needs_soldering": false
+  },
+  "6892744278099": {
+    "summary": "Breadboard-friendly breakout PCBs for PB86 step switches, pack of 12.",
+    "role": "accessory",
+    "pack_qty": 12,
+    "component_type": "other",
+    "needs_soldering": true,
+    "beginner_friendly": false
+  },
+  "6907498365011": {
+    "summary": "High-power dual infrared LED emitter breakout with FET driver and STEMMA JST PH connector.",
+    "role": "primary",
+    "pack_qty": 1,
+    "component_type": "led",
+    "operating_voltage_v": 5,
+    "logic_voltage_v": 5,
+    "needs_soldering": false,
+    "programming": [
+      "circuitpython"
+    ],
+    "beginner_friendly": true
+  },
+  "7298572910675": {
+    "summary": "Solderless proto under plate for Raspberry Pi Pico with reset button and Qwiic connector.",
+    "role": "accessory",
+    "pack_qty": 1,
+    "component_type": "breadboard",
+    "header_gender": "female_headers",
+    "needs_soldering": false,
+    "interfaces": [
+      "i2c",
+      "qwiic",
+      "gpio"
+    ],
+    "programming": [
+      "circuitpython",
+      "micropython"
+    ],
+    "beginner_friendly": true
+  },
+  "6572420137043": {
+    "summary": "Custom 48-pin header pins and matching sockets for mounting a PGA2040 breakout.",
+    "role": "accessory",
+    "pack_qty": 1,
+    "component_type": "connector",
+    "needs_soldering": true
+  },
+  "15347145605499": {
+    "summary": "Clear shaft 10K linear potentiometer breakout with onboard RGB NeoPixel LED.",
+    "role": "primary",
+    "pack_qty": 1,
+    "component_type": "other",
+    "addressable": true,
+    "programming": [
+      "circuitpython"
+    ]
+  },
+  "15310568063355": {
+    "summary": "Snap-on 3D printed translucent white enclosure for the Adafruit Sparkle Motion board.",
+    "role": "accessory",
+    "pack_qty": 1,
+    "component_type": "enclosure",
+    "color": "white",
+    "needs_soldering": false,
+    "beginner_friendly": true
+  },
+  "7422125047891": {
+    "summary": "Low-cost, high-performance RP2350 microcontroller board for Pico projects.",
+    "role": "primary",
+    "pack_qty": 1,
+    "component_type": "microcontroller",
+    "interfaces": [
+      "gpio",
+      "usb"
+    ],
+    "programming": [
+      "micropython"
+    ]
+  },
+  "6903867080787": {
+    "summary": "Tactile momentary SPDT step switches with built-in red LED, pack of 3.",
+    "role": "primary",
+    "pack_qty": 3,
+    "component_type": "other",
+    "color": "red",
+    "needs_soldering": true
+  },
+  "3935043354707": {
+    "summary": "I2C digital 10K potentiometer breakout for microcontroller-controlled resistance.",
+    "role": "primary",
+    "pack_qty": 1,
+    "component_type": "other",
+    "interfaces": [
+      "i2c",
+      "qwiic"
+    ],
+    "programming": [
+      "circuitpython",
+      "arduino"
+    ]
+  },
+  "6752769540179": {
+    "summary": "Ultra-bright 4W chainable RGBW Natural White NeoPixel LED on an aluminum PCB heatsink.",
+    "role": "primary",
+    "pack_qty": 1,
+    "component_type": "led",
+    "color": "white",
+    "addressable": true,
+    "needs_soldering": false
+  },
+  "6804848312403": {
+    "summary": "100mm JST-PH 2-pin jumper cable for solderless power and ground connections.",
+    "role": "accessory",
+    "pack_qty": 1,
+    "component_type": "cable",
+    "needs_soldering": false
+  },
+  "15321228902779": {
+    "summary": "1mm pitch 3-pin JST SH cable for chaining breakouts or Pico debug ports.",
+    "role": "accessory",
+    "pack_qty": 1,
+    "component_type": "cable",
+    "needs_soldering": false
+  },
+  "6543018885203": {
+    "summary": "Pair of 1x20 stacking headers for adding Pico Packs while keeping jumper access.",
+    "role": "accessory",
+    "pack_qty": 2,
+    "component_type": "connector",
+    "header_gender": "male_pins",
+    "needs_soldering": true
+  },
+  "4735109824595": {
+    "summary": "Pair of 1x20 high-temperature male headers for breadboarding Raspberry Pi Pico.",
+    "role": "accessory",
+    "pack_qty": 2,
+    "component_type": "connector",
+    "header_gender": "male_pins",
+    "needs_soldering": true
+  },
+  "15346710348155": {
+    "summary": "Single 5050 RGB NeoPixel breakout with dual 3-pin JST SH connectors.",
+    "role": "primary",
+    "pack_qty": 1,
+    "component_type": "led",
+    "operating_voltage_v": 5,
+    "led_size_mm": 5,
+    "color": "RGB",
+    "addressable": true,
+    "programming": [
+      "circuitpython"
+    ]
+  },
+  "6899955728467": {
+    "summary": "Prototyping add-on board for Pico with reset button and STEMMA QT/Qwiic connector.",
+    "role": "addon",
+    "pack_qty": 1,
+    "component_type": "breadboard",
+    "header_gender": "none",
+    "needs_soldering": true,
+    "interfaces": [
+      "i2c",
+      "qwiic"
+    ],
+    "programming": [
+      "circuitpython",
+      "micropython"
+    ]
+  },
+  "6561336655955": {
+    "summary": "Passive HDMI/DVI breakout board for RP2040/Pico digital video generation demos.",
+    "role": "addon",
+    "pack_qty": 1,
+    "component_type": "other",
+    "resistance_ohm": 220,
+    "interfaces": [
+      "i2c"
+    ]
+  },
+  "4733418569811": {
+    "summary": "Labelled 6x20 grid proto-board add-on for permanent Raspberry Pi Pico circuits.",
+    "role": "addon",
+    "pack_qty": 1,
+    "component_type": "breadboard",
+    "header_gender": "none",
+    "needs_soldering": true,
+    "programming": [
+      "micropython"
+    ]
+  },
+  "7417750192211": {
+    "summary": "5 RGB LEDs with JST-SUR cables and 6-port expansion board for easy Tiny FX lighting",
+    "role": "kit",
+    "pack_qty": 5,
+    "component_type": "led",
+    "operating_voltage_v": 5,
+    "color": "RGB",
+    "addressable": false,
+    "includes": [
+      "5 x RGB LED dots with 15cm JST-SUR cables",
+      "4-pin 6-port expansion board",
+      "4-pin 15cm cable"
+    ],
+    "beginner_friendly": true
+  },
+  "8546723463": {
+    "summary": "A5 ring-bound sample book organizing labelled SMT/SMD resistor and capacitor strips for PCB prototyping",
+    "role": "kit",
+    "pack_qty": 1,
+    "component_type": "resistor",
+    "beginner_friendly": false
+  },
+  "15340969427323": {
+    "summary": "HSTX DVI output board for Raspberry Pi Pico to display graphics on HDMI monitors",
+    "role": "addon",
+    "pack_qty": 1,
+    "component_type": "other",
+    "interfaces": [
+      "i2c",
+      "qwiic"
+    ],
+    "programming": [
+      "circuitpython"
+    ],
+    "has_screen": false,
+    "beginner_friendly": false
+  },
+  "6993513775187": {
+    "summary": "DVI output board for Raspberry Pi Pico to display graphics on HDMI monitors via mini HDMI",
+    "role": "addon",
+    "pack_qty": 1,
+    "component_type": "other",
+    "interfaces": [
+      "i2c",
+      "qwiic"
+    ],
+    "programming": [
+      "circuitpython"
+    ],
+    "has_screen": false,
+    "beginner_friendly": false
+  },
+  "7298607284307": {
+    "summary": "Flexible 3V LED filament strips for wearables, models, dioramas, and neon-style effects",
+    "role": "primary",
+    "pack_qty": 5,
+    "component_type": "led_strip",
+    "operating_voltage_v": 3,
+    "addressable": false,
+    "beginner_friendly": true
+  },
+  "6564523933779": {
+    "summary": "Bare Raspberry Pi RP2040 dual-core ARM Cortex M0+ microcontroller chips on cut tape for custom PCBs",
+    "role": "primary",
+    "pack_qty": 10,
+    "component_type": "microcontroller",
+    "interfaces": [
+      "gpio"
+    ],
+    "needs_soldering": true,
+    "beginner_friendly": false
+  },
+  "4733426761811": {
+    "summary": "USB-rechargeable LiPo/LiIon battery power SHIM with protection circuit for Raspberry Pi Pico",
+    "role": "addon",
+    "pack_qty": 1,
+    "component_type": "power_supply",
+    "interfaces": [
+      "usb"
+    ],
+    "programming": [
+      "micropython"
+    ],
+    "needs_soldering": true,
+    "beginner_friendly": false
+  },
+  "4733407658067": {
+    "summary": "Solderless expansion pack adding 2 I2C and 1 SPI breakout slots to Raspberry Pi Pico",
+    "role": "addon",
+    "pack_qty": 1,
+    "component_type": "other",
+    "interfaces": [
+      "i2c",
+      "spi"
+    ],
+    "programming": [
+      "micropython",
+      "circuitpython"
+    ],
+    "needs_soldering": false,
+    "beginner_friendly": true
+  },
+  "6952076804179": {
+    "summary": "Unassembled datalogging add-on for Raspberry Pi Pico with microSD socket, RTC, and STEMMA QT",
+    "role": "addon",
+    "pack_qty": 1,
+    "component_type": "other",
+    "interfaces": [
+      "i2c",
+      "qwiic"
+    ],
+    "programming": [
+      "micropython",
+      "circuitpython"
+    ],
+    "needs_soldering": true,
+    "beginner_friendly": false
+  },
+  "7421147086931": {
+    "summary": "Postage-stamp-sized RP2350 board with USB-C and 4MB flash, ideal for compact portable projects and wearables.",
+    "role": "primary",
+    "pack_qty": 1,
+    "component_type": "microcontroller",
+    "interfaces": [
+      "usb",
+      "qwiic"
+    ],
+    "programming": [
+      "micropython",
+      "circuitpython"
+    ],
+    "beginner_friendly": false
+  },
+  "6597385191507": {
+    "summary": "Plug-and-play RP2040 USB-A key with NeoPixel and STEMMA QT port for quick computer-connected projects.",
+    "role": "primary",
+    "pack_qty": 1,
+    "component_type": "microcontroller",
+    "needs_soldering": false,
+    "interfaces": [
+      "usb",
+      "qwiic",
+      "i2c"
+    ],
+    "programming": [
+      "micropython",
+      "circuitpython"
+    ],
+    "beginner_friendly": true
+  },
+  "4733420208211": {
+    "summary": "Dual GPIO expander board letting you attach two add-ons to a single Raspberry Pi Pico.",
+    "role": "addon",
+    "pack_qty": 1,
+    "component_type": "other",
+    "header_gender": "male_pins",
+    "interfaces": [
+      "gpio"
+    ],
+    "programming": [
+      "micropython"
+    ]
+  },
+  "14930567037307": {
+    "summary": "Bare Raspberry Pi RP2350 microcontroller chips on cut tape for custom PCB designs.",
+    "role": "primary",
+    "pack_qty": 10,
+    "component_type": "microcontroller",
+    "needs_soldering": true,
+    "interfaces": [
+      "gpio"
+    ],
+    "beginner_friendly": false
+  },
+  "7421146005587": {
+    "summary": "Minimal 25.4mm square RP2350B breakout with 16MB flash and 8MB PSRAM for embedded projects.",
+    "role": "primary",
+    "pack_qty": 1,
+    "component_type": "microcontroller",
+    "interfaces": [
+      "gpio"
+    ],
+    "programming": [
+      "micropython",
+      "circuitpython"
+    ],
+    "beginner_friendly": false
+  },
+  "6752710361171": {
+    "summary": "Solder-on Pico SHIM to drive two micro metal gearmotors, great for tiny robotics projects.",
+    "role": "addon",
+    "pack_qty": 1,
+    "component_type": "motor_driver",
+    "needs_soldering": true,
+    "interfaces": [
+      "qwiic"
+    ],
+    "programming": [
+      "micropython",
+      "circuitpython"
+    ]
+  },
+  "2427977203795": {
+    "summary": "5x5 RGB LED matrix I2C breakout for visualising sensor data, animations, or notifications.",
+    "role": "addon",
+    "pack_qty": 1,
+    "component_type": "led_matrix",
+    "header_gender": "female_headers",
+    "needs_soldering": true,
+    "interfaces": [
+      "i2c"
+    ],
+    "programming": [
+      "micropython",
+      "arduino"
+    ]
+  },
+  "7367711391827": {
+    "summary": "Plug-and-play three-slot PiCowBell proto plate with STEMMA QT, EYE SPI, and NeoPixel for Pico.",
+    "role": "addon",
+    "pack_qty": 1,
+    "component_type": "other",
+    "needs_soldering": false,
+    "interfaces": [
+      "i2c",
+      "qwiic",
+      "spi"
+    ],
+    "programming": [
+      "micropython",
+      "circuitpython"
+    ],
+    "beginner_friendly": true
+  },
+  "6563416604755": {
+    "summary": "Compact RP2040 dev board with plug-and-play STEMMA QT I2C port for small microcontroller projects.",
+    "role": "primary",
+    "pack_qty": 1,
+    "component_type": "microcontroller",
+    "interfaces": [
+      "i2c",
+      "qwiic"
+    ],
+    "programming": [
+      "micropython",
+      "circuitpython"
+    ]
+  },
+  "345934102538": {
+    "summary": "Kit with 2 mini breadboards and 60 jumper wires for simple prototyping with Pi or Arduino.",
+    "role": "kit",
+    "pack_qty": 1,
+    "component_type": "kit",
+    "beginner_friendly": true,
+    "includes": [
+      "2x mini breadboards",
+      "10x short F-F jumper wires",
+      "10x short M-F jumper wires",
+      "10x short M-M jumper wires",
+      "10x long F-F jumper wires",
+      "10x long M-F jumper wires",
+      "10x long M-M jumper wires"
+    ]
+  },
+  "7421123788883": {
+    "summary": "All-in-one USB-C powered RP2350 controller for WS2812/APA102 addressable LED strips.",
+    "role": "primary",
+    "pack_qty": 1,
+    "component_type": "microcontroller",
+    "addressable": true,
+    "interfaces": [
+      "usb",
+      "qwiic"
+    ],
+    "programming": [
+      "micropython",
+      "circuitpython"
+    ],
+    "beginner_friendly": true
+  },
+  "6547645431891": {
+    "summary": "Feather-format RP2040 microcontroller board with 8MB Flash and 21 GPIO pins.",
+    "role": "primary",
+    "pack_qty": 1,
+    "component_type": "microcontroller",
+    "logic_voltage_v": 3.3,
+    "operating_voltage_v": 3.3,
+    "interfaces": [
+      "gpio",
+      "i2c",
+      "spi"
+    ],
+    "programming": [
+      "micropython",
+      "circuitpython"
+    ]
+  },
+  "7105358528595": {
+    "summary": "5V/5A Yukon module for driving WS2812/Neopixel and APA102/Dotstar addressable LED strips.",
+    "role": "addon",
+    "pack_qty": 1,
+    "component_type": "led_strip",
+    "operating_voltage_v": 5,
+    "addressable": true,
+    "programming": [
+      "micropython"
+    ]
+  },
+  "6937403392083": {
+    "summary": "All-in-one USB to serial debug and UART bridge kit for Raspberry Pi Pico.",
+    "role": "accessory",
+    "pack_qty": 1,
+    "component_type": "tool",
+    "interfaces": [
+      "usb"
+    ],
+    "includes": [
+      "probe hardware in plastic case",
+      "USB cable",
+      "3x debug cables"
+    ]
+  },
+  "6993517445203": {
+    "summary": "MCP2515 CAN Bus add-on board for connecting Raspberry Pi Pico to automotive or robotics networks.",
+    "role": "addon",
+    "pack_qty": 1,
+    "component_type": "other",
+    "interfaces": [
+      "qwiic"
+    ],
+    "programming": [
+      "micropython",
+      "circuitpython"
+    ]
+  },
+  "4733419356243": {
+    "summary": "Quad expander board to attach up to four add-ons to a single Raspberry Pi Pico.",
+    "role": "accessory",
+    "pack_qty": 1,
+    "component_type": "other",
+    "interfaces": [
+      "gpio"
+    ],
+    "programming": [
+      "micropython"
+    ]
+  },
+  "4733409624147": {
+    "summary": "Solderless Breakout Garden base for connecting up to six Pimoroni breakouts to a Pico.",
+    "role": "accessory",
+    "pack_qty": 1,
+    "component_type": "other",
+    "needs_soldering": false,
+    "interfaces": [
+      "i2c",
+      "spi"
+    ],
+    "programming": [
+      "micropython",
+      "circuitpython"
+    ],
+    "beginner_friendly": true
+  },
+  "4733403463763": {
+    "summary": "17x7 matrix of 119 individually controllable white LEDs with four buttons for Raspberry Pi Pico.",
+    "role": "addon",
+    "pack_qty": 1,
+    "component_type": "led_matrix",
+    "color": "white",
+    "has_screen": true,
+    "programming": [
+      "micropython"
+    ]
+  },
+  "6608066052179": {
+    "summary": "Pro Micro footprint RP2040 microcontroller board with USB-C, Qwiic, and RGB LED.",
+    "role": "primary",
+    "pack_qty": 1,
+    "component_type": "microcontroller",
+    "addressable": true,
+    "interfaces": [
+      "gpio",
+      "usb",
+      "qwiic"
+    ],
+    "programming": [
+      "micropython"
+    ]
+  },
+  "4733044424787": {
+    "summary": "Vibrant 1.14\" IPS LCD display add-on with four buttons and RGB LED for Raspberry Pi Pico.",
+    "role": "addon",
+    "pack_qty": 1,
+    "component_type": "display",
+    "programming": [
+      "micropython",
+      "circuitpython"
+    ],
+    "has_screen": true,
+    "beginner_friendly": true
+  },
+  "4733400744019": {
+    "summary": "High-quality stereo I2S audio add-on board for Raspberry Pi Pico with headphone and line-out jacks.",
+    "role": "addon",
+    "pack_qty": 1,
+    "component_type": "other",
+    "programming": [
+      "micropython",
+      "circuitpython"
+    ],
+    "has_screen": false,
+    "beginner_friendly": true
+  },
+  "7417753600083": {
+    "summary": "RP2040-powered programmable controller for adding smart light and sound effects to models and dioramas.",
+    "role": "primary",
+    "pack_qty": 1,
+    "component_type": "microcontroller",
+    "interfaces": [
+      "qwiic"
+    ],
+    "programming": [
+      "micropython",
+      "circuitpython"
+    ],
+    "has_screen": false
+  },
+  "7421651517523": {
+    "summary": "Oversized 3.5x scale functional Raspberry Pi Pico 2 with crocodile-clip pads for classroom demos.",
+    "role": "primary",
+    "pack_qty": 1,
+    "component_type": "microcontroller",
+    "interfaces": [
+      "qwiic"
+    ],
+    "programming": [
+      "micropython"
+    ],
+    "has_screen": false,
+    "beginner_friendly": true
+  },
+  "14849701478779": {
+    "summary": "All-in-one USB-C wireless controller for WS2812/NeoPixel and APA102 addressable LED strips.",
+    "role": "primary",
+    "pack_qty": 1,
+    "component_type": "microcontroller",
+    "interfaces": [
+      "usb",
+      "wifi",
+      "bluetooth",
+      "qwiic"
+    ],
+    "programming": [
+      "micropython"
+    ],
+    "addressable": true,
+    "has_screen": false
+  },
+  "6900616888403": {
+    "summary": "Retro 2.15\" mono LCD display for Raspberry Pi Pico with RGBW backlight, five buttons, and Qw/ST.",
+    "role": "addon",
+    "pack_qty": 1,
+    "component_type": "display",
+    "interfaces": [
+      "qwiic"
+    ],
+    "programming": [
+      "micropython"
+    ],
+    "has_screen": true,
+    "beginner_friendly": true
+  },
+  "7444329889875": {
+    "summary": "RP2350 microcontroller with 16MB flash, 8MB PSRAM, USB-C, Qw/ST, and 2.4GHz wireless/Bluetooth.",
+    "role": "primary",
+    "pack_qty": 1,
+    "component_type": "microcontroller",
+    "interfaces": [
+      "usb",
+      "wifi",
+      "bluetooth",
+      "qwiic"
+    ],
+    "programming": [
+      "micropython",
+      "circuitpython"
+    ],
+    "has_screen": false
+  },
+  "6973942497363": {
+    "summary": "Feather RP2040 dev board with a second USB Type A host port for connecting USB devices.",
+    "role": "primary",
+    "pack_qty": 1,
+    "component_type": "microcontroller",
+    "interfaces": [
+      "usb",
+      "qwiic"
+    ],
+    "programming": [
+      "micropython",
+      "circuitpython"
+    ],
+    "has_screen": false
+  },
+  "7153699586131": {
+    "summary": "10m flexible silver wire with 66 individually addressable NeoPixel-compatible frosted RGB LED stars.",
+    "role": "primary",
+    "pack_qty": 1,
+    "component_type": "led_strip",
+    "addressable": true,
+    "color": "rgb"
+  },
+  "15340038357371": {
+    "summary": "Compact WLED-friendly smart LED driving board with a 3-piece snap-on protective enclosure.",
+    "role": "kit",
+    "pack_qty": 1,
+    "component_type": "microcontroller",
+    "interfaces": [
+      "usb",
+      "wifi",
+      "qwiic"
+    ],
+    "programming": [
+      "micropython",
+      "circuitpython"
+    ],
+    "includes": [
+      "Sparkle Motion Stick",
+      "3-piece enclosure"
+    ]
+  },
+  "6893249855571": {
+    "summary": "Convert a Raspberry Pi Pico to an Uno form-factor without soldering using FlexyPins and a reset button.",
+    "role": "accessory",
+    "pack_qty": 1,
+    "component_type": "other",
+    "needs_soldering": false
+  },
+  "4745044295763": {
+    "summary": "Add a discreet reset button to your Raspberry Pi Pico to avoid unplugging your USB cable.",
+    "role": "addon",
+    "pack_qty": 1,
+    "component_type": "other",
+    "needs_soldering": true,
+    "programming": [
+      "micropython"
+    ]
+  },
+  "15310623146363": {
+    "summary": "Protect your Raspberry Pi Pico during use and transport with a minimal snap-on translucent enclosure.",
+    "role": "accessory",
+    "pack_qty": 1,
+    "component_type": "enclosure",
+    "color": "milky white",
+    "needs_soldering": false,
+    "includes": [
+      "two snap-together plastic pieces"
+    ]
+  },
+  "6734157119571": {
+    "summary": "Prototype Raspberry Pi Pico circuits easily with a PCB that has all pin names clearly marked.",
+    "role": "accessory",
+    "pack_qty": 1,
+    "component_type": "other",
+    "needs_soldering": true
+  },
+  "4733428891731": {
+    "summary": "Postage-stamp sized RP2040 board with USB-C, ideal for portable projects, wearables, and embedding.",
+    "role": "primary",
+    "pack_qty": 1,
+    "component_type": "microcontroller",
+    "interfaces": [
+      "usb"
+    ],
+    "programming": [
+      "micropython",
+      "circuitpython"
+    ]
+  },
+  "6780063023187": {
+    "summary": "Easily connect extra circuitry and move your Raspberry Pi Pico between projects without rewiring.",
+    "role": "accessory",
+    "pack_qty": 1,
+    "component_type": "other",
+    "header_gender": "female_headers",
+    "needs_soldering": false
+  },
+  "6564604870739": {
+    "summary": "400-tie-point solderless breadboard with labelled Raspberry Pi Pico pins for easier prototyping.",
+    "role": "accessory",
+    "pack_qty": 1,
+    "component_type": "breadboard",
+    "needs_soldering": false,
+    "beginner_friendly": true
+  },
+  "6780985475155": {
+    "summary": "Low-cost RP2040 wireless microcontroller board for physical computing and connected hardware projects.",
+    "role": "primary",
+    "pack_qty": 1,
+    "component_type": "microcontroller",
+    "interfaces": [
+      "wifi",
+      "bluetooth"
+    ],
+    "programming": [
+      "micropython"
+    ]
+  },
+  "6648736120915": {
+    "summary": "Add hardwired Ethernet networking to your Raspberry Pi Pico with this W5100S-based HAT.",
+    "role": "addon",
+    "pack_qty": 1,
+    "component_type": "other",
+    "header_gender": "none",
+    "needs_soldering": true,
+    "programming": [
+      "circuitpython"
+    ]
+  },
+  "14681988202875": {
+    "summary": "High-performance RP2350 microcontroller with 2.4GHz wireless and Bluetooth 5.2 for connected projects.",
+    "role": "primary",
+    "pack_qty": 1,
+    "component_type": "microcontroller",
+    "interfaces": [
+      "wifi",
+      "bluetooth"
+    ],
+    "programming": [
+      "micropython"
+    ]
+  },
+  "4733412245587": {
+    "summary": "All-in-one Raspberry Pi Pico prototyping base with LCD screen, mini breadboard, motor drivers, and speaker.",
+    "role": "accessory",
+    "component_type": "other",
+    "interfaces": [
+      "gpio",
+      "i2c"
+    ],
+    "programming": [
+      "micropython",
+      "circuitpython"
+    ],
+    "has_screen": true,
+    "beginner_friendly": true
+  },
+  "15373837828475": {
+    "summary": "DIY soldering kit turning Raspberry Pi Pico into a 26-input USB capacitive touch controller.",
+    "role": "kit",
+    "component_type": "kit",
+    "needs_soldering": true,
+    "interfaces": [
+      "usb"
+    ],
+    "programming": [
+      "circuitpython"
+    ],
+    "beginner_friendly": true
+  },
+  "6792500019283": {
+    "summary": "Pico W-powered 6V–40V industrial automation controller with relays, wireless, and analog/digital I/O.",
+    "role": "primary",
+    "component_type": "microcontroller",
+    "operating_voltage_v": 6,
+    "interfaces": [
+      "wifi",
+      "qwiic"
+    ],
+    "programming": [
+      "micropython",
+      "circuitpython"
+    ]
+  },
+  "6794704388179": {
+    "summary": "Wireless Pico W weather monitoring board with onboard temperature, humidity, pressure, and light sensors.",
+    "role": "primary",
+    "component_type": "microcontroller",
+    "interfaces": [
+      "wifi"
+    ],
+    "programming": [
+      "micropython"
+    ],
+    "has_sensors": true
+  },
+  "4733432627283": {
+    "summary": "All-in-one 16-key RP2040 mechanical macro pad with hot-swap switches and per-key RGB lighting.",
+    "role": "primary",
+    "component_type": "microcontroller",
+    "interfaces": [
+      "usb"
+    ],
+    "programming": [
+      "circuitpython"
+    ],
+    "beginner_friendly": true
+  },
+  "7421153181779": {
+    "summary": "No-solder RP2350 electronics playground with colour display, mini breadboard, speaker, and servo outputs.",
+    "role": "primary",
+    "component_type": "microcontroller",
+    "needs_soldering": false,
+    "interfaces": [
+      "gpio",
+      "qwiic"
+    ],
+    "programming": [
+      "micropython"
+    ],
+    "has_screen": true,
+    "beginner_friendly": true
+  },
+  "7049160982611": {
+    "summary": "Dual-RP2040 HDMI digital video stick with Pico W for homebrew games, art, and visualisations.",
+    "role": "primary",
+    "component_type": "microcontroller",
+    "interfaces": [
+      "usb",
+      "wifi",
+      "bluetooth",
+      "qwiic"
+    ],
+    "programming": [
+      "micropython"
+    ]
+  },
+  "15288198857083": {
+    "summary": "All-in-one Pico 2 W robotics board for battery-powered motors, servos, audio, and wireless control.",
+    "role": "primary",
+    "component_type": "microcontroller",
+    "interfaces": [
+      "wifi",
+      "qwiic"
+    ],
+    "programming": [
+      "micropython"
+    ]
+  },
+  "15468976210299": {
+    "summary": "RP2350 effects controller for driving multiple screens, motion, audio, and addressable LEDs in models.",
+    "role": "primary",
+    "component_type": "microcontroller",
+    "interfaces": [
+      "qwiic"
+    ],
+    "programming": [
+      "micropython"
+    ]
+  },
+  "6815009439827": {
+    "summary": "0.96\" IPS smart display instrument that simulates breadboard electronic components with built-in widgets.",
+    "role": "kit",
+    "component_type": "display",
+    "has_screen": true
+  },
+  "6577252302931": {
+    "summary": "2.0\" 320x240 IPS LCD display add-on for Raspberry Pi Pico with four buttons and RGB LED.",
+    "role": "addon",
+    "pack_qty": 1,
+    "component_type": "display",
+    "has_screen": true,
+    "programming": [
+      "micropython",
+      "circuitpython"
+    ],
+    "interfaces": [
+      "gpio"
+    ]
+  },
+  "14677314863483": {
+    "summary": "Wireless RP2040-powered programmable LED and sound effects controller for models and dioramas.",
+    "role": "primary",
+    "pack_qty": 1,
+    "component_type": "microcontroller",
+    "interfaces": [
+      "wifi",
+      "qwiic"
+    ],
+    "programming": [
+      "micropython"
+    ]
+  },
+  "6916219240531": {
+    "summary": "Wireless RP2350-based controller board for driving chainable HUB75 RGB LED matrix panels.",
+    "role": "primary",
+    "pack_qty": 1,
+    "component_type": "microcontroller",
+    "interfaces": [
+      "wifi",
+      "usb",
+      "qwiic"
+    ],
+    "programming": [
+      "micropython"
+    ]
+  },
+  "4733415751763": {
+    "summary": "RP2040 demo base board with VGA output, SD card slot, and I2S audio for Raspberry Pi Pico.",
+    "role": "addon",
+    "pack_qty": 1,
+    "component_type": "microcontroller",
+    "interfaces": [
+      "gpio"
+    ]
+  },
+  "14845797597563": {
+    "summary": "Flexible wire strand of 50 weatherproof mini NeoPixel RGB LEDs for costumes and wearables.",
+    "role": "component",
+    "pack_qty": 1,
+    "component_type": "led_strip",
+    "addressable": true,
+    "operating_voltage_v": 5
+  },
+  "15081231516027": {
+    "summary": "RP2350 dev board with 16MB flash, 8MB PSRAM, USB-C, wireless, Bluetooth, and LiPo charging.",
+    "role": "primary",
+    "pack_qty": 1,
+    "component_type": "microcontroller",
+    "interfaces": [
+      "usb",
+      "wifi",
+      "bluetooth",
+      "qwiic"
+    ],
+    "programming": [
+      "micropython"
+    ]
+  },
+  "4733413785683": {
+    "summary": "4x4 illuminated silicone keypad base with addressable APA102 RGB LEDs for Raspberry Pi Pico.",
+    "role": "addon",
+    "pack_qty": 1,
+    "component_type": "other",
+    "addressable": true,
+    "programming": [
+      "micropython",
+      "circuitpython"
+    ]
+  },
+  "4733405364307": {
+    "summary": "7x16 matrix of 112 addressable RGB LEDs with four buttons sized for Raspberry Pi Pico.",
+    "role": "addon",
+    "pack_qty": 1,
+    "component_type": "led_matrix",
+    "addressable": true,
+    "programming": [
+      "micropython"
+    ]
+  },
+  "6884190126163": {
+    "summary": "Beginner-friendly internet-connected RP2350 RGB mood-light kit with 50 addressable LEDs.",
+    "role": "kit",
+    "pack_qty": 1,
+    "component_type": "kit",
+    "addressable": true,
+    "beginner_friendly": true,
+    "interfaces": [
+      "wifi",
+      "qwiic"
+    ],
+    "programming": [
+      "micropython",
+      "circuitpython"
+    ]
+  },
+  "6754524233811": {
+    "summary": "Compact RP2040-powered 4-channel motor and encoder controller with voltage and current sensing.",
+    "role": "primary",
+    "pack_qty": 1,
+    "component_type": "motor_driver",
+    "interfaces": [
+      "qwiic"
+    ],
+    "programming": [
+      "micropython",
+      "circuitpython"
+    ]
+  },
+  "15373774782843": {
+    "summary": "Plug-and-play RP2040 capacitive touch board for turning conductive objects into MIDI/HID inputs.",
+    "role": "primary",
+    "pack_qty": 1,
+    "component_type": "microcontroller",
+    "interfaces": [
+      "usb"
+    ],
+    "programming": [
+      "circuitpython"
+    ],
+    "beginner_friendly": true
+  },
+  "6732320735315": {
+    "summary": "Air quality datalogging board with OLED screen and BME688 sensor for Raspberry Pi Pico.",
+    "role": "addon",
+    "pack_qty": 1,
+    "component_type": "sensor",
+    "header_gender": "female_headers",
+    "programming": [
+      "micropython"
+    ],
+    "has_screen": true,
+    "has_sensors": true
+  },
+  "6789131206739": {
+    "summary": "Environmental monitoring Pico Pack with 1.54\" colour LCD and BME688/light/mic sensors.",
+    "role": "addon",
+    "pack_qty": 1,
+    "component_type": "sensor",
+    "interfaces": [
+      "qwiic"
+    ],
+    "programming": [
+      "micropython"
+    ],
+    "has_screen": true,
+    "has_sensors": true
+  },
+  "15254044311931": {
+    "summary": "Wearable RP2350 smart badge with 2.7\" greyscale E-Paper display, battery, and case.",
+    "role": "primary",
+    "pack_qty": 1,
+    "export_flags": [
+      "lithium_battery"
+    ],
+    "component_type": "display",
+    "interfaces": [
+      "qwiic"
+    ],
+    "programming": [
+      "micropython"
+    ],
+    "has_screen": true,
+    "beginner_friendly": true,
+    "includes": [
+      "lanyard",
+      "polycarbonate case",
+      "rechargeable battery"
+    ]
+  },
+  "15257107661179": {
+    "summary": "Wearable RP2350 smart badge with 872 white LED matrix, battery, and case.",
+    "role": "primary",
+    "pack_qty": 1,
+    "export_flags": [
+      "lithium_battery"
+    ],
+    "component_type": "led_matrix",
+    "color": "white",
+    "interfaces": [
+      "qwiic"
+    ],
+    "programming": [
+      "micropython"
+    ],
+    "has_screen": true,
+    "beginner_friendly": true,
+    "includes": [
+      "lanyard",
+      "polycarbonate case",
+      "rechargeable battery"
+    ]
+  },
+  "15256904728955": {
+    "summary": "Wearable RP2350 smart badge with 2.8\" colour IPS LCD, battery, and case.",
+    "role": "primary",
+    "pack_qty": 1,
+    "export_flags": [
+      "lithium_battery"
+    ],
+    "component_type": "display",
+    "interfaces": [
+      "qwiic"
+    ],
+    "programming": [
+      "micropython"
+    ],
+    "has_screen": true,
+    "beginner_friendly": true,
+    "includes": [
+      "lanyard",
+      "polycarbonate case",
+      "rechargeable battery"
+    ]
+  },
+  "6794869932115": {
+    "summary": "Wireless outdoor air quality board with Pico W, BME280, mic, and particulate sensor.",
+    "role": "primary",
+    "pack_qty": 1,
+    "component_type": "sensor",
+    "interfaces": [
+      "wifi"
+    ],
+    "programming": [
+      "micropython"
+    ],
+    "has_sensors": true
+  },
+  "15418958315899": {
+    "summary": "Partially assembled RP2350 4\" square touchscreen with RGB lighting, without stand.",
+    "role": "primary",
+    "pack_qty": 1,
+    "component_type": "display",
+    "interfaces": [
+      "qwiic",
+      "wifi"
+    ],
+    "programming": [
+      "micropython"
+    ],
+    "has_screen": true
+  },
+  "14870887235963": {
+    "summary": "RP2350 desktop companion with 4\" square IPS touchscreen, aluminium stand, and RGB lighting.",
+    "role": "primary",
+    "pack_qty": 1,
+    "component_type": "display",
+    "interfaces": [
+      "qwiic",
+      "wifi"
+    ],
+    "programming": [
+      "micropython"
+    ],
+    "has_screen": true,
+    "includes": [
+      "aluminium stand"
+    ]
+  },
+  "6947994599507": {
+    "summary": "Extra-large 7.3\" 6-colour E Ink dashboard powered by Pico 2 W with metal legs.",
+    "role": "primary",
+    "pack_qty": 1,
+    "component_type": "display",
+    "interfaces": [
+      "qwiic",
+      "wifi"
+    ],
+    "programming": [
+      "micropython"
+    ],
+    "has_screen": true,
+    "includes": [
+      "metal legs"
+    ]
+  },
+  "1386395664467": {
+    "summary": "RGB Matrix FeatherWing kit for easily driving 16 or 32-pixel tall matrix boards with M0/M4/RP2040 Feathers.",
+    "role": "addon",
+    "pack_qty": 1,
+    "component_type": "led_matrix",
+    "needs_soldering": true,
+    "beginner_friendly": false
+  },
+  "4159352373331": {
+    "summary": "Individually-addressable NeoPixel-compatible RGB LED strip for custom lighting, visualisation, and art projects.",
+    "role": "primary",
+    "pack_qty": 1,
+    "component_type": "led_strip",
+    "operating_voltage_v": 5,
+    "addressable": true,
+    "programming": [
+      "micropython",
+      "circuitpython",
+      "arduino"
+    ]
+  },
+  "6569789390931": {
+    "summary": "Minimal 21mm square RP2040 breakout board with 8MB flash for ultra-compact embedded projects.",
+    "role": "primary",
+    "pack_qty": 1,
+    "component_type": "microcontroller",
+    "interfaces": [
+      "gpio"
+    ],
+    "programming": [
+      "micropython",
+      "circuitpython"
+    ],
+    "beginner_friendly": false
+  },
+  "4159352307795": {
+    "summary": "Individually-addressable RGB+W LED strip with extra warm white LED for custom lighting and art.",
+    "role": "primary",
+    "pack_qty": 1,
+    "component_type": "led_strip",
+    "operating_voltage_v": 5,
+    "addressable": true,
+    "programming": [
+      "micropython",
+      "circuitpython",
+      "arduino"
+    ]
+  },
+  "4159351095379": {
+    "summary": "Individually-addressable DotStar-compatible RGB LED strip for custom lighting, visualisation, and art projects.",
+    "role": "primary",
+    "pack_qty": 1,
+    "component_type": "led_strip",
+    "operating_voltage_v": 5,
+    "addressable": true,
+    "programming": [
+      "micropython",
+      "circuitpython",
+      "arduino"
+    ]
+  },
+  "6741266661459": {
+    "summary": "Compact servo board for Raspberry Pi Pico controlling up to 8 servos simultaneously for robotics.",
+    "role": "addon",
+    "pack_qty": 1,
+    "component_type": "motor_driver",
+    "needs_soldering": false,
+    "interfaces": [
+      "gpio"
+    ],
+    "programming": [
+      "micropython"
+    ],
+    "beginner_friendly": true
+  },
+  "6767733014611": {
+    "summary": "PCB kit to turn a Raspberry Pi Pico into a compact Cortex-M SWD debug probe.",
+    "role": "kit",
+    "pack_qty": 1,
+    "component_type": "other",
+    "needs_soldering": true,
+    "includes": [
+      "Picoprobe-PCB",
+      "cortex-M SWD 10pin header",
+      "cortex-M SWD 10pin ribbon cable",
+      "6 pin male header",
+      "6 pin female header"
+    ],
+    "beginner_friendly": false
+  },
+  "6654494834771": {
+    "summary": "Beginner-friendly 162-page paperback book teaching Python programming and electronics with Raspberry Pi Pico.",
+    "role": "primary",
+    "pack_qty": 1,
+    "component_type": "book",
+    "programming": [
+      "micropython"
+    ],
+    "beginner_friendly": true
+  },
+  "6556515532883": {
+    "summary": "Compact dual Cortex M0+ RP2040 microcontroller board for small, high-power embedded projects.",
+    "role": "primary",
+    "pack_qty": 1,
+    "component_type": "microcontroller",
+    "programming": [
+      "micropython",
+      "circuitpython"
+    ]
+  },
+  "6563101016147": {
+    "summary": "Compact DRV8833 motor driver board for Raspberry Pi Pico driving two motors or a stepper for buggies.",
+    "role": "addon",
+    "pack_qty": 1,
+    "component_type": "motor_driver",
+    "interfaces": [
+      "gpio"
+    ],
+    "programming": [
+      "micropython"
+    ]
+  },
+  "4733431939155": {
+    "summary": "Upgraded RP2040 Pico-footprint microcontroller with USB-C, Qwiic, extra flash, and LiPo charging.",
+    "role": "primary",
+    "component_type": "microcontroller",
+    "interfaces": [
+      "usb",
+      "qwiic",
+      "gpio"
+    ],
+    "programming": [
+      "micropython",
+      "circuitpython"
+    ]
+  },
+  "6891816255571": {
+    "summary": "5m flexible silver wire with 50 addressable RGB LEDs for programmable fairy lights.",
+    "role": "accessory",
+    "pack_qty": 1,
+    "component_type": "led_strip",
+    "operating_voltage_v": 5,
+    "addressable": true,
+    "color": "RGB"
+  },
+  "6882744795219": {
+    "summary": "Pico W-powered controller board with 5V boost and screw terminals for wireless addressable LEDs.",
+    "role": "primary",
+    "component_type": "microcontroller",
+    "operating_voltage_v": 5,
+    "needs_soldering": false,
+    "interfaces": [
+      "wifi",
+      "usb",
+      "qwiic"
+    ],
+    "programming": [
+      "micropython",
+      "circuitpython"
+    ]
+  },
+  "15365865308539": {
+    "summary": "Pre-assembled Pico add-on adding microSD card logging, RTC, and STEMMA QT I2C.",
+    "role": "addon",
+    "component_type": "other",
+    "needs_soldering": false,
+    "interfaces": [
+      "i2c",
+      "qwiic"
+    ],
+    "programming": [
+      "micropython",
+      "circuitpython"
+    ]
+  },
+  "6909035774035": {
+    "summary": "Beginner-friendly Raspberry Pi Pico carrier board with LED GPIO indicators and labeled headers.",
+    "role": "primary",
+    "component_type": "microcontroller",
+    "header_gender": "male_pins",
+    "needs_soldering": false,
+    "beginner_friendly": true,
+    "interfaces": [
+      "gpio"
+    ],
+    "programming": [
+      "micropython",
+      "circuitpython"
+    ]
+  },
+  "6786371846227": {
+    "summary": "RP2040 microcontroller board with integrated W5500 Ethernet for wired networking projects.",
+    "role": "primary",
+    "component_type": "microcontroller",
+    "logic_voltage_v": 3.3,
+    "interfaces": [
+      "gpio",
+      "i2c",
+      "spi"
+    ],
+    "programming": [
+      "micropython",
+      "circuitpython"
+    ]
+  },
+  "6648740642899": {
+    "summary": "RP2040 microcontroller board with integrated W5100S Ethernet for wired networking projects.",
+    "role": "primary",
+    "component_type": "microcontroller",
+    "logic_voltage_v": 3.3,
+    "interfaces": [
+      "gpio",
+      "i2c",
+      "spi"
+    ],
+    "programming": [
+      "circuitpython"
+    ]
+  },
+  "6559712903251": {
+    "summary": "Beginner electronics kit with breadboard and components for 7 Raspberry Pi Pico experiments.",
+    "role": "kit",
+    "component_type": "kit",
+    "beginner_friendly": true,
+    "programming": [
+      "micropython"
+    ]
+  },
+  "4733408936019": {
+    "summary": "Pico add-on pack providing 2.4GHz Wi-Fi via ESP32, microSD slot, and status LED.",
+    "role": "addon",
+    "component_type": "other",
+    "interfaces": [
+      "wifi"
+    ],
+    "programming": [
+      "micropython",
+      "circuitpython"
+    ]
+  },
+  "6756820516947": {
+    "summary": "Complete starter kit with Raspberry Pi Pico, LEDs, resistors, and cable for crafty projects.",
+    "role": "kit",
+    "component_type": "kit",
+    "beginner_friendly": true,
+    "includes": [
+      "Raspberry Pi Pico with headers",
+      "USB cable",
+      "9x 5mm LEDs",
+      "2x RGB LEDs",
+      "12x resistors"
+    ]
+  },
+  "7421150920787": {
+    "summary": "Upgraded RP2350 microcontroller with 16MB flash, 8MB PSRAM, USB-C, and Qw/ST for advanced Pico projects.",
+    "role": "primary",
+    "pack_qty": 1,
+    "component_type": "microcontroller",
+    "interfaces": [
+      "usb",
+      "qwiic",
+      "i2c",
+      "gpio"
+    ],
+    "programming": [
+      "micropython",
+      "circuitpython"
+    ],
+    "needs_soldering": false,
+    "beginner_friendly": true
+  },
+  "6593829732435": {
+    "summary": "All-in-one USB-C RP2040 controller for easily powering and programming WS2812 and APA102 addressable LED strips.",
+    "role": "primary",
+    "pack_qty": 1,
+    "component_type": "microcontroller",
+    "interfaces": [
+      "usb",
+      "qwiic"
+    ],
+    "programming": [
+      "micropython",
+      "circuitpython"
+    ],
+    "beginner_friendly": true
+  },
+  "4732416655443": {
+    "summary": "Beginner-friendly book teaching MicroPython coding and hardware interfacing on the Raspberry Pi Pico.",
+    "role": "primary",
+    "pack_qty": 1,
+    "component_type": "book",
+    "programming": [
+      "micropython"
+    ],
+    "beginner_friendly": true
+  },
+  "15081212150139": {
+    "summary": "RP2350 microcontroller with 16MB flash, 8MB PSRAM, USB-C, Qw/ST, and built-in LiPo battery charging.",
+    "role": "primary",
+    "pack_qty": 1,
+    "component_type": "microcontroller",
+    "interfaces": [
+      "usb",
+      "qwiic",
+      "i2c"
+    ],
+    "programming": [
+      "micropython"
+    ],
+    "needs_soldering": false,
+    "beginner_friendly": true
+  },
+  "6608374628435": {
+    "summary": "USB-C powered RP2040 driver board that plugs into HUB75 RGB LED matrices for scrolling signage.",
+    "role": "primary",
+    "pack_qty": 1,
+    "component_type": "microcontroller",
+    "interfaces": [
+      "usb",
+      "qwiic"
+    ],
+    "programming": [
+      "micropython",
+      "circuitpython"
+    ],
+    "beginner_friendly": true
+  },
+  "6547668762707": {
+    "summary": "Low-cost, high-performance RP2040 processor board with M.2 connector for SparkFun MicroMod carrier boards.",
+    "role": "primary",
+    "pack_qty": 1,
+    "component_type": "microcontroller",
+    "interfaces": [
+      "gpio",
+      "spi"
+    ],
+    "programming": [
+      "micropython"
+    ],
+    "needs_soldering": false
+  },
+  "6559711002707": {
+    "summary": "Compact robotics expansion board enabling a Raspberry Pi Pico to drive 4 motors and 8 servos.",
+    "role": "addon",
+    "pack_qty": 1,
+    "component_type": "motor_driver",
+    "interfaces": [
+      "i2c",
+      "gpio"
+    ],
+    "programming": [
+      "micropython"
+    ],
+    "beginner_friendly": true
+  },
+  "6564814356563": {
+    "summary": "1m individually addressable RGB LED strip in a silicone diffuser for neon-like lighting effects.",
+    "role": "primary",
+    "pack_qty": 1,
+    "component_type": "led_strip",
+    "operating_voltage_v": 5,
+    "addressable": true,
+    "color": "rgb"
+  },
+  "4416170491987": {
+    "summary": "5m super-flexible wire with 50 individually addressable RGB LEDs for custom lighting and art.",
+    "role": "primary",
+    "pack_qty": 1,
+    "component_type": "led_strip",
+    "operating_voltage_v": 5,
+    "addressable": true,
+    "color": "rgb",
+    "programming": [
+      "micropython",
+      "circuitpython",
+      "arduino"
+    ]
+  },
+  "6666537893971": {
+    "summary": "Beginner electronics kit with breadboard, wires, sensors, and book for building 10 Raspberry Pi Pico projects.",
+    "role": "kit",
+    "pack_qty": 1,
+    "component_type": "kit",
+    "needs_soldering": true,
+    "beginner_friendly": true,
+    "includes": [
+      "breadboard",
+      "jumper wires",
+      "header pins",
+      "servomotor",
+      "resistors",
+      "LEDs",
+      "switches",
+      "phototransistor",
+      "buzzer",
+      "variable resistor",
+      "instructions book"
+    ]
+  },
+  "6550564143187": {
+    "summary": "Beginner-friendly Raspberry Pi Pico kit with 7 experiments, breadboard, and pre-soldered Pico included.",
+    "role": "kit",
+    "pack_qty": 1,
+    "component_type": "kit",
+    "needs_soldering": false,
+    "programming": [
+      "micropython"
+    ],
+    "beginner_friendly": true,
+    "includes": [
+      "Raspberry Pi Pico with headers",
+      "large-format breadboard",
+      "components for 7 experiments",
+      "reusable storage packaging"
+    ]
+  },
+  "15310558069115": {
+    "summary": "Compact ESP32 WLED NeoPixel LED driver with pre-soldered terminal block for solder-free smart lighting.",
+    "role": "primary",
+    "pack_qty": 1,
+    "component_type": "microcontroller",
+    "needs_soldering": false,
+    "addressable": true,
+    "interfaces": [
+      "wifi",
+      "qwiic"
+    ],
+    "programming": [
+      "circuitpython",
+      "micropython"
+    ]
+  },
+  "7406806237267": {
+    "summary": "2.8-inch IPS LCD display add-on for Raspberry Pi Pico with 4 buttons, RGB LED, and Qw/ST.",
+    "role": "addon",
+    "pack_qty": 1,
+    "component_type": "display",
+    "interfaces": [
+      "i2c",
+      "qwiic"
+    ],
+    "programming": [
+      "circuitpython",
+      "micropython"
+    ],
+    "has_screen": true
+  },
+  "6876498165843": {
+    "summary": "Compact Pico W automation controller with relay, analog inputs, and 6–40V outputs for industrial projects.",
+    "role": "primary",
+    "pack_qty": 1,
+    "component_type": "microcontroller",
+    "interfaces": [
+      "wifi",
+      "qwiic"
+    ],
+    "programming": [
+      "micropython"
+    ]
+  },
+  "6788883415123": {
+    "summary": "Crisp 2.9-inch monochrome E Ink display pack for Raspberry Pi Pico with three buttons.",
+    "role": "addon",
+    "pack_qty": 1,
+    "component_type": "display",
+    "programming": [
+      "micropython"
+    ],
+    "has_screen": true
+  },
+  "6632838856787": {
+    "summary": "Experimental Raspberry Pi Pico AV base with HDMI video, I2S audio, and SD card slot.",
+    "role": "addon",
+    "pack_qty": 1,
+    "component_type": "other",
+    "programming": [
+      "circuitpython"
+    ],
+    "beginner_friendly": false
+  },
+  "6860695404627": {
+    "summary": "Raspberry Pi Pico terminal block expansion board with status LEDs and 7–24V power input.",
+    "role": "addon",
+    "pack_qty": 1,
+    "component_type": "connector"
+  },
+  "15310545748347": {
+    "summary": "Flagship all-in-one WLED/xLights smart LED driver with built-in antenna, sensors, and USB-C PD.",
+    "role": "primary",
+    "pack_qty": 1,
+    "component_type": "microcontroller",
+    "addressable": true,
+    "interfaces": [
+      "wifi",
+      "usb",
+      "qwiic"
+    ],
+    "programming": [
+      "circuitpython",
+      "micropython"
+    ],
+    "has_sensors": true
+  },
+  "6707150258259": {
+    "summary": "Hackable RP2040-powered monochrome E Ink badge with buttons, Qw/ST, and lanyard slot.",
+    "role": "primary",
+    "pack_qty": 1,
+    "component_type": "microcontroller",
+    "interfaces": [
+      "qwiic"
+    ],
+    "programming": [
+      "circuitpython",
+      "micropython"
+    ],
+    "has_screen": true
+  },
+  "6780988424275": {
+    "summary": "RP2040 programmable colour 2.4-inch LCD badge ideal for readouts, art frames, or small games.",
+    "role": "primary",
+    "pack_qty": 1,
+    "component_type": "microcontroller",
+    "interfaces": [
+      "qwiic"
+    ],
+    "programming": [
+      "micropython"
+    ],
+    "has_screen": true
+  },
+  "6915882123347": {
+    "summary": "Modular Pico project kit with ten detachable modules and protoboard for STEM learners and makers.",
+    "role": "kit",
+    "pack_qty": 1,
+    "component_type": "kit",
+    "programming": [
+      "micropython",
+      "circuitpython"
+    ],
+    "beginner_friendly": true,
+    "includes": [
+      "10 detachable modules",
+      "protoboard",
+      "development board"
+    ]
+  },
+  "4733430726739": {
+    "summary": "Pocket-sized RP2040 hackable handheld console with 240x240 screen and LiPo battery for homebrew games.",
+    "role": "primary",
+    "pack_qty": 1,
+    "export_flags": [
+      "lithium_battery"
+    ],
+    "component_type": "microcontroller",
+    "programming": [
+      "micropython",
+      "circuitpython"
+    ],
+    "has_screen": true,
+    "includes": [
+      "240x240 screen",
+      "D-pad and buttons",
+      "piezo speaker",
+      "rechargeable LiPo battery"
+    ]
+  },
+  "6912353992787": {
+    "summary": "Compact 4.0-inch seven-colour E Ink frame powered by Pico W for dashboards and photos.",
+    "role": "primary",
+    "pack_qty": 1,
+    "component_type": "display",
+    "interfaces": [
+      "wifi",
+      "qwiic"
+    ],
+    "programming": [
+      "micropython"
+    ],
+    "has_screen": true,
+    "includes": [
+      "metal legs"
+    ]
+  },
+  "6790000312403": {
+    "summary": "Large 5.7-inch seven-colour E Ink frame powered by Pico W for wireless dashboards and photos.",
+    "role": "primary",
+    "pack_qty": 1,
+    "component_type": "display",
+    "interfaces": [
+      "wifi",
+      "qwiic"
+    ],
+    "programming": [
+      "micropython"
+    ],
+    "has_screen": true,
+    "includes": [
+      "metal legs"
+    ]
+  },
+  "6794969874515": {
+    "summary": "Wireless Pico W weather station kit with wind, rain sensors, and weatherproof enclosure.",
+    "role": "kit",
+    "pack_qty": 1,
+    "component_type": "kit",
+    "interfaces": [
+      "wifi"
+    ],
+    "programming": [
+      "micropython"
+    ],
+    "has_sensors": true,
+    "includes": [
+      "wind sensor",
+      "rain sensor",
+      "weatherproof enclosure"
+    ]
+  },
+  "15463495074171": {
+    "summary": "Framed 128x128 RGB LED smart matrix controlled from your phone for pixel art and info.",
+    "role": "primary",
+    "pack_qty": 1,
+    "component_type": "led_matrix",
+    "interfaces": [
+      "qwiic"
+    ],
+    "programming": [
+      "micropython"
+    ],
+    "has_screen": true,
+    "beginner_friendly": true,
+    "includes": [
+      "aluminium frame",
+      "PSU"
+    ]
+  },
+  "6734815199315": {
+    "summary": "All-in-one RP2040 18-channel servo controller with current monitoring and RGB LEDs for robotics.",
+    "role": "primary",
+    "pack_qty": 1,
+    "component_type": "motor_driver",
+    "header_gender": "male_pins",
+    "needs_soldering": false,
+    "interfaces": [
+      "qwiic"
+    ],
+    "programming": [
+      "circuitpython",
+      "micropython"
+    ]
+  },
+  "6564859084883": {
+    "summary": "Ultra-dense neon-effect addressable RGB micro LED strip for vibrant custom lighting projects.",
+    "role": "primary",
+    "pack_qty": 1,
+    "component_type": "led_strip",
+    "addressable": true
+  },
+  "6787523215443": {
+    "summary": "Hands-on 10-experiment starter kit for learning electronics and coding with Raspberry Pi Pico.",
+    "role": "kit",
+    "pack_qty": 1,
+    "component_type": "kit",
+    "beginner_friendly": true,
+    "includes": [
+      "instruction booklet"
+    ],
+    "recipients": [
+      "kids",
+      "beginners"
+    ]
+  },
+  "6938406518867": {
+    "summary": "Wireless programmable e-ink wearable badge powered by Pico W for low-power displays.",
+    "role": "primary",
+    "pack_qty": 1,
+    "component_type": "display",
+    "interfaces": [
+      "qwiic",
+      "wifi"
+    ],
+    "programming": [
+      "micropython"
+    ],
+    "has_screen": true
+  },
+  "6566647332947": {
+    "summary": "Compact RP2040 Arduino Nano board with Wi-Fi, Bluetooth, microphone, and motion sensors.",
+    "role": "primary",
+    "pack_qty": 1,
+    "component_type": "microcontroller",
+    "interfaces": [
+      "wifi",
+      "bluetooth"
+    ],
+    "programming": [
+      "arduino",
+      "micropython"
+    ],
+    "has_sensors": true
+  },
+  "6792901525587": {
+    "summary": "All-in-one wireless Pico W robotics board for battery-powered motors, servos, and audio.",
+    "role": "primary",
+    "pack_qty": 1,
+    "component_type": "motor_driver",
+    "interfaces": [
+      "qwiic",
+      "wifi"
+    ],
+    "programming": [
+      "micropython"
+    ]
+  },
+  "6794466492499": {
+    "summary": "Wireless Pico W environmental monitor measuring temperature, humidity, pressure, gas, and light.",
+    "role": "primary",
+    "pack_qty": 1,
+    "component_type": "sensor",
+    "interfaces": [
+      "wifi"
+    ],
+    "programming": [
+      "circuitpython",
+      "micropython"
+    ],
+    "has_sensors": true
+  },
+  "6795309154387": {
+    "summary": "Wireless RP2350 programmable RGB LED matrix display for vibrant desktop visuals.",
+    "role": "primary",
+    "pack_qty": 1,
+    "component_type": "led_matrix",
+    "addressable": true,
+    "interfaces": [
+      "qwiic",
+      "wifi"
+    ],
+    "programming": [
+      "micropython"
+    ],
+    "has_screen": true
+  },
+  "6794613915731": {
+    "summary": "Wireless plant-monitoring Pico W system with capacitive soil moisture and environmental sensors.",
+    "role": "primary",
+    "pack_qty": 1,
+    "component_type": "sensor",
+    "interfaces": [
+      "wifi"
+    ],
+    "programming": [
+      "micropython"
+    ],
+    "has_sensors": true,
+    "includes": [
+      "3 capacitive moisture sensors"
+    ]
+  },
+  "6644584480851": {
+    "summary": "No-solder buggy robotics kit for Raspberry Pi Pico with line-following and ultrasonic sensors.",
+    "role": "kit",
+    "pack_qty": 1,
+    "component_type": "kit",
+    "needs_soldering": false,
+    "programming": [
+      "micropython"
+    ],
+    "has_sensors": true,
+    "beginner_friendly": true,
+    "includes": [
+      "chassis",
+      "2 wheels and tyres",
+      "line-following sensor board",
+      "ultrasonic sensor",
+      "booklet"
+    ],
+    "recipients": [
+      "kids",
+      "beginners"
+    ]
+  }
+}

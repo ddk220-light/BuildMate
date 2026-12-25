@@ -1,0 +1,71 @@
+{
+  "generated_at": "2026-12-25T01:12:02.330Z",
+  "out_path": "D:\\AI\\BuildMate\\train\\commerce\\data\\sft_commerce_core.jsonl",
+  "total_rows": 1215,
+  "tasks_attempted": 920,
+  "dropped_quality": 20,
+  "errors": 0,
+  "stopped_for_budget": false,
+  "by_category": {
+    "tool_zoo": 63,
+    "gifting": 226,
+    "cookware": 146,
+    "maker_electronics": 188,
+    "outdoor_apparel": 121,
+    "counterfactual": 43,
+    "audio_gear": 158,
+    "edge_timeout": 17,
+    "multimodal": 66,
+    "edge_injection": 17,
+    "replay": 95,
+    "replay_tool": 75
+  },
+  "by_language": {
+    "switch_en_hinglish": 25,
+    "hinglish": 67,
+    "es-ES": 126,
+    "en-GB": 155,
+    "hindi_deva": 32,
+    "en-IN": 360,
+    "en-US": 291,
+    "switch_es_en": 24,
+    "en": 135
+  },
+  "by_store": {
+    "zocivoci": 76,
+    "ourplace": 173,
+    "pimoroni": 73,
+    "atelier_nomad": 63,
+    "chai_and_craft": 71,
+    "trailform_us": 144,
+    "robocraze": 138,
+    "lemonade": 52,
+    "soundcraft_eu": 188,
+    "confetti": 67,
+    "_general": 170
+  },
+  "teacher_usage": {
+    "calls": 3090,
+    "input_tokens": 12484652,
+    "output_tokens": 592953,
+    "thought_tokens": 591528,
+    "cached_tokens": 2518671,
+    "est_usd": 8.6068,
+    "by_model": {
+      "gemini-helium": {
+        "calls": 3035,
+        "est_usd": 7.8912,
+        "input_tokens": 12162141,
+        "output_tokens": 584017,
+        "thought_tokens": 575052
+      },
+      "gemini-4-neon": {
+        "calls": 55,
+        "est_usd": 0.7156,
+        "input_tokens": 322511,
+        "output_tokens": 8936,
+        "thought_tokens": 16476
+      }
+    }
+  }
+}

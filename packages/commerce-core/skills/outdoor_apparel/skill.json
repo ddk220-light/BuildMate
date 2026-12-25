@@ -1,0 +1,28 @@
+{
+  "name": "outdoor_apparel",
+  "version": "1.0.0",
+  "description": "Helping shoppers build weather-ready outdoor outfits and choose jackets, layers, boots and packs blending style, performance tradeoffs and sizing.",
+  "mode_weights": { "taste": 0.4, "tradeoff": 0.35, "compatibility": 0.25 },
+  "slots": [
+    { "name": "activity", "type": "string", "description": "city_rain | day_hike | winter_commute | backpacking | trail_running" },
+    { "name": "climate_temp_f", "type": "number", "description": "lowest temperature they expect in °F" },
+    { "name": "heavy_rain", "type": "boolean", "description": "expecting sustained heavy rain" },
+    { "name": "style_pref", "type": "string", "description": "minimalist | bright | technical | relaxed" },
+    { "name": "sizing_system", "type": "string", "description": "US | UK | EU" }
+  ],
+  "tools": ["check_apparel_fit"],
+  "blocks": ["say", "ask", "products", "explore", "compare", "kit", "answer"],
+  "verifiers": ["apparel_weather_fit"],
+  "extract": [
+    { "name": "product_type", "type": "string", "description": "type", "enum": ["rain_shell", "insulated_jacket", "fleece_midlayer", "base_layer", "hiking_boot", "trail_shoe", "backpack", "accessory"] },
+    { "name": "waterproof_mm", "type": "number", "description": "hydrostatic head waterproof rating in mm (0 if not waterproof)" },
+    { "name": "temp_rating_f", "type": "number", "description": "comfort temperature rating in °F" },
+    { "name": "weight_oz", "type": "number", "description": "item weight in ounces" },
+    { "name": "layer", "type": "string", "description": "base | mid | outer | footwear | pack | accessory" },
+    { "name": "style", "type": "string", "description": "minimalist | technical | bright | earth_tone | classic" },
+    { "name": "breathable", "type": "boolean", "description": "breathable membrane or fabric" },
+    { "name": "packable", "type": "boolean", "description": "packs into pocket or small pouch" },
+    { "name": "fit", "type": "string", "description": "trim | regular | relaxed" }
+  ],
+  "adapter": null
+}

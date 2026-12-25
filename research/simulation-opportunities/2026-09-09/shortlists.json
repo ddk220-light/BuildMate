@@ -1,0 +1,26 @@
+{
+  "overall": [
+    {"id":"ENERGY-01","label":"Portable power and solar for a planned trip","reason":"Move device use and panel-deployment windows; see battery reserve, unmet loads and unused solar. The clearest visual demonstration of the concept."},
+    {"id":"FAB-01","label":"Sheet-material purchasing from a project cut list","reason":"Show the actual feasible cut layout and the extra sheet caused by a changed dimension, grain rule or supplier size. Strong bridge from a goal to a purchase."},
+    {"id":"MFG-03","label":"Shared-component purchasing for incomplete orders","reason":"Reveal which missing component actually unlocks finished work and which jobs lose stock when priorities change. Direct B2B with a clear causal diagram."},
+    {"id":"LOGISTICS-01","label":"Fulfillment-provider quote comparison","reason":"Replay the same baskets under different fee structures; expose the volume and order mix that reverse the preferred offer. Recommended first B2B discovery target."},
+    {"id":"CLOUD_IT-01","label":"Cloud-storage lifecycle and migration decisions","reason":"Animate data cohorts moving between tiers while costs accumulate. Strong model/data fit, with a demanding baseline of existing vendor calculators."},
+    {"id":"BUSINESS-03","label":"Shared-kitchen plan and storage fit","reason":"Separate desired, available and billed time; compare cooking sessions, equipment dependencies and storage commitments before selecting a plan."},
+    {"id":"FINANCE-02","label":"Refinance horizon and remaining-debt comparison","reason":"Scrub the holding period to compare fees, payments and remaining debt together. Useful contract arithmetic with supplied offers; consumer or B2B2C route."},
+    {"id":"ERP-02","label":"CRM contact-tier and commitment timing","reason":"Move campaign cohorts and imports along a contract timeline to expose tier commitments. A smaller and more defensible start than a universal ERP selector."},
+    {"id":"GARDEN-04","label":"Nursery watering-window and controller capacity","reason":"Play approved watering cycles against flow and time limits; see whether rescheduling or additional control capacity solves the actual bottleneck."},
+    {"id":"HOME_SPACE-06","label":"Refrigerator fit and door-opening comparison","reason":"Open doors and drawers inside a measured recess; show operating collisions that a closed-box dimension comparison misses. Requires exact model geometry."}
+  ],
+  "b2b": [
+    {"id":"LOGISTICS-01","label":"Fulfillment-provider quote comparison","reason":"Change order mix and volume; see which fees and minimums reverse the choice. Proposed first buyer: an ecommerce merchant with two current quotes."},
+    {"id":"MFG-03","label":"Which component purchase unlocks customer orders?","reason":"Move stock reservations and test an expedite; see complete jobs gained and others displaced. Strong dependency visualization for small assemblers."},
+    {"id":"CLOUD_IT-01","label":"Cloud-storage lifecycle and migration planning","reason":"Move archive dates and access frequency; see storage, retrieval and migration costs. Strong technical fit, with substantial calculator competition."},
+    {"id":"BUSINESS-03","label":"Shared-kitchen plan and storage fit","reason":"Move production sessions across permitted booking windows; compare actual billed blocks, required equipment and storage commitments."},
+    {"id":"FAB-01","label":"Sheet-material purchasing from cut lists and quotes","reason":"Change stock size, grain or kerf; see the feasible cutting layout and extra sheets required. A practical workshop purchase with a strong incumbent baseline."},
+    {"id":"ERP-02","label":"CRM contact-tier and contract timing","reason":"Move imports and campaign cohorts along a timeline; reveal tier crossings and renewal commitments alongside campaign eligibility."},
+    {"id":"LOGISTICS-02","label":"Carton assortment purchasing","reason":"Add a box size; see which baskets fit and which measured outer dimensions change shipping costs. Requires verified packing and tariff inputs."},
+    {"id":"MFG-06","label":"Rush-order and extra-capacity comparison","reason":"Insert an RFQ into a small work queue; see displaced commitments and the effect of an approved overtime block under supplied task times."},
+    {"id":"WORKFORCE-05","label":"Cleaning-contract scope and budget comparison","reason":"Turn a scope of work into zone/time blocks; see which task frequency or measured equipment option changes required hours and the bid."},
+    {"id":"MARKETING-01","label":"Agency proposal commitments and break-even","reason":"Compare complete fees and payment timing; show the incremental customer contribution required to justify a larger package, without forecasting ad performance."}
+  ]
+}

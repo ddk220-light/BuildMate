@@ -1,0 +1,149 @@
+## Suggested hardware
+We will need a few things to get started with installing Home Assistant.
+
+## Suggested hardware
+Raspberry Pi 5 or Raspberry Pi 4 with power supply (make sure to choose a model with at least 2 GB of RAM).
+
+## Suggested hardware
+Micro SD Card.
+
+## Suggested hardware
+Ideally get one that is Application Class 2. Check for the label A2 on the card. Application Class 2 cards perform better especially on small read and write operations and are better suited to host applications.
+
+## Suggested hardware
+Make sure to use a card that provides at least 32 GB.
+
+## Suggested hardware
+SD Card reader. This is already part of most laptops, but you can purchase a standalone USB adapter if you don’t have one. The brand doesn’t matter, just pick the cheapest.
+
+## Suggested hardware
+Ethernet cable. Required for installation. After installation, Home Assistant can work with Wi-Fi, but an Ethernet connection is more reliable and highly recommended.
+
+## Suggested hardware
+Note
+
+## Suggested hardware
+Remember to ensure you’re using an appropriate power supply with your Raspberry Pi. Mobile chargers may not be suitable, since some are designed to only provide the full power with that manufacturer’s handsets. USB ports on your computer also will not supply enough power and must not be used.
+
+## Suggested hardware / Install Home Assistant Operating System
+This guide shows how to install the Home Assistant Operating SystemHome Assistant OS, the Home Assistant Operating System, is an embedded, minimalistic, operating system designed to run the Home Assistant ecosystem on single board computers (like the Raspberry Pi) or Virtual Machines. It includes Home Assistant Core, the Home Assistant Supervisor, and supports apps. Home Assistant Supervisor keeps it up to date, removing the need for you to manage an operating system. Home Assistant Operating System is the recommended installation type for most users. onto your Raspberry Pi using Raspberry Pi Imager.
+
+## Suggested hardware / Install Home Assistant Operating System / Write the image to your SD card
+Download and install the Raspberry Pi Imager on your computer as described under https://www.raspberrypi.com/software/.
+
+## Suggested hardware / Install Home Assistant Operating System / Write the image to your SD card
+Troubleshooting: If Raspberry Pi Imager is not supported by your platform, you can download the Home Assistant image and use another imaging tool, such as Balena Etcher.
+
+## Suggested hardware / Install Home Assistant Operating System / Write the image to your SD card
+Open the Raspberry Pi Imager and select OS.
+
+## Suggested hardware / Install Home Assistant Operating System / Write the image to your SD card
+Choose the operating system type:
+
+## Suggested hardware / Install Home Assistant Operating System / Write the image to your SD card
+Select Other specific-purpose OS > Home automation > Home Assistant.
+
+## Suggested hardware / Install Home Assistant Operating System / Write the image to your SD card
+Choose the Home Assistant OS that matches your hardware (RPi 4 or RPi 5).
+
+## Suggested hardware / Install Home Assistant Operating System / Write the image to your SD card
+Choose the storage:
+
+## Suggested hardware / Install Home Assistant Operating System / Write the image to your SD card
+Insert the SD card into the computer. Note: the contents of the card will be overwritten.
+
+## Suggested hardware / Install Home Assistant Operating System / Write the image to your SD card
+Select your SD card.
+
+## Suggested hardware / Install Home Assistant Operating System / Write the image to your SD card
+Write the installer onto the SD card:
+
+## Suggested hardware / Install Home Assistant Operating System / Write the image to your SD card
+To start the process, select Next, then choose Write.
+
+## Suggested hardware / Install Home Assistant Operating System / Write the image to your SD card
+Wait for the Home Assistant OS to be written to the SD card.
+
+## Suggested hardware / Install Home Assistant Operating System / Write the image to your SD card
+Select Finish and eject the SD card.
+
+## Suggested hardware / Install Home Assistant Operating System / Start up your Raspberry Pi
+Insert the SD card into your Raspberry Pi.
+
+## Suggested hardware / Install Home Assistant Operating System / Start up your Raspberry Pi
+Plug in an Ethernet cable and make sure the Raspberry Pi is connected to the same network as your computer and is connected to the internet.
+
+## Suggested hardware / Install Home Assistant Operating System / Start up your Raspberry Pi
+Connect the power supply to start up the device.
+
+## Suggested hardware / Install Home Assistant Operating System / Access Home Assistant
+Within a few minutes after connecting the Raspberry Pi, you will be able to reach your new Home Assistant.
+
+## Suggested hardware / Install Home Assistant Operating System / Access Home Assistant
+In the browser of your desktop system, enter homeassistant.local.
+
+## Suggested hardware / Install Home Assistant Operating System / Access Home Assistant
+Note
+
+## Suggested hardware / Install Home Assistant Operating System / Access Home Assistant
+If you are running an older Windows version or have a stricter network configuration, you might need to access Home Assistant at homeassistant or http://X.X.X.X (replace X.X.X.X with your Raspberry Pi’s IP address).
+
+## Suggested hardware / Install Home Assistant Operating System / Access Home Assistant
+If Home Assistant does not open without a port number, try homeassistant.local:8123, homeassistant:8123, or http://X.X.X.X:8123. If port 80 is already in use, for example, if you use a reverse proxy, Home Assistant uses port 8123.
+
+## Suggested hardware / Install Home Assistant Operating System / Access Home Assistant
+The time it takes for this page to become available depends on your hardware. On a Raspberry Pi 4 or 5, this page should be available within a minute.
+
+## Suggested hardware / Install Home Assistant Operating System / Access Home Assistant
+If it does not show up after 5 minutes on a Pi 4 or 5, maybe the image was not written properly.
+
+## Suggested hardware / Install Home Assistant Operating System / Access Home Assistant
+Try to flash the SD card again, possibly even try a different SD card.
+
+## Suggested hardware / Install Home Assistant Operating System / Access Home Assistant
+If this did not help, view the console output on the Raspberry Pi.
+
+## Suggested hardware / Install Home Assistant Operating System / Access Home Assistant
+To do this, connect a monitor via HDMI.
+
+## Suggested hardware / Install Home Assistant Operating System / Access Home Assistant
+Congratulations! You finished the Raspberry Pi setup!
+
+## Suggested hardware / Install Home Assistant Operating System / Downloading the Home Assistant image
+If Raspberry Pi Imager is not supported by your platform, you can download the Home Assistant image and use another imaging tool, such as Balena Etcher.
+
+## Suggested hardware / Install Home Assistant Operating System / Downloading the Home Assistant image
+To download the image to your computer, copy the correct URL for the Raspberry Pi 4 or 5 (Note: there are two different links below!):
+
+## Suggested hardware / Install Home Assistant Operating System / Downloading the Home Assistant image
+Raspberry Pi 5Raspberry Pi 4
+
+## Suggested hardware / Install Home Assistant Operating System / Downloading the Home Assistant image
+https://github.com/home-assistant/operating-system/releases/download/18.2/haos_rpi5-64-18.2.img.xz
+
+## Suggested hardware / Install Home Assistant Operating System / Downloading the Home Assistant image
+https://github.com/home-assistant/operating-system/releases/download/18.2/haos_rpi4-64-18.2.img.xz
+
+## Suggested hardware / Install Home Assistant Operating System / Downloading the Home Assistant image
+With the Home Assistant Operating System installed and accessible, you can now continue with onboarding.
+
+## Suggested hardware / Install Home Assistant Operating System / Downloading the Home Assistant image
+Onboarding
+
+## Suggested hardware / Install Home Assistant Operating System / Downloading the Home Assistant image
+We get commissions for purchases made through links in this post.
+
+## Suggested hardware / Install Home Assistant Container
+While we recommend using the Home Assistant Operating SystemHome Assistant OS, the Home Assistant Operating System, is an embedded, minimalistic, operating system designed to run the Home Assistant ecosystem on single board computers (like the Raspberry Pi) or Virtual Machines. It includes Home Assistant Core, the Home Assistant Supervisor, and supports apps. Home Assistant Supervisor keeps it up to date, removing the need for you to manage an operating system. Home Assistant Operating System is the recommended installation type for most users., you can also use the Home Assistant ContainerHome Assistant Container is a standalone container-based installation of Home Assistant Core. Any OCI compatible runtime can be used, but the documentation focus is on Docker. [Learn more] method to install Home Assistant. To check the limitations and installation instructions, refer to Home Assistant Container on Raspberry Pi.
+
+## Suggested hardware / Install Home Assistant Container / Help us improve our documentation
+Suggest an edit to this page, or provide/view feedback for this page.
+
+## Suggested hardware / Install Home Assistant Container / Help us improve our documentation
+Edit
+
+## Suggested hardware / Install Home Assistant Container / Help us improve our documentation
+Provide feedback
+
+## Suggested hardware / Install Home Assistant Container / Help us improve our documentation
+View given feedback

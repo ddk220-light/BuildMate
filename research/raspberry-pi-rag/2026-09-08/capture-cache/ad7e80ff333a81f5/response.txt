@@ -1,0 +1,73 @@
+# Adafruit MOSFET Driver
+
+## Overview
+
+![](https://cdn-learn.adafruit.com/assets/assets/000/117/045/medium800thumb/adafruit_products_5648-06.jpg?1670950040)
+
+[Sparky the Blue Smoke Monster](https://www.youtube.com/watch?v=RTPHjhjUl0E) shows up whenever the magic smoke is let of of an electronic component. And his very favorite is whenever folks first start with electronics and robotics: wiring up a motor or solenoid or high power LED is a perfect recipe for getting that blue smoke out of an Arduino or Raspberry Pi. Why?
+
+Because these high-current devices can't be connected directly to a GPIO pin on a microcontroller! They need to have a transistor / MOSFET driver, plus a kickback-protection diode that will absorb the inductive 'kick' caused by turning on-and-off motors and solenoids. Without that driver and diode - your 'tronix will go poof!
+
+![](https://cdn-learn.adafruit.com/assets/assets/000/123/234/medium800/adafruit_products_5648-04.jpg?1690986365)
+
+[We have tutorials on how to wire up the components to create a transistor driver on a breadboard](https://learn.adafruit.com/transistors-101/example-uses), but its easy to put the diode in backwards, or pick the wrong kind of transistor. And some folks don't want to have the extra breadboard for just controlling a simple motor fan or solenoid. Which is why we designed the **Adafruit MOSFET Driver for Motors, Solenoids, and LEDs**.
+
+![](https://cdn-learn.adafruit.com/assets/assets/000/123/235/medium800/adafruit_products_5648-07.jpg?1690986375)
+
+This board has a simple plug-and-play JST PH (2mm pitch) input connector for solderless use. Provide power (from 3V up to 30V) and signal (3V to 20V logic level). On the output are two-output terminal blocks, with one block connected to power and the other switched to ground when the signal level is high. In between is an [AO3406 N-Channel MOSFET](http://www.aosmd.com/pdfs/datasheet/AO3406.pdf) rated for 30Vds, 3.6A peak, and 70mΩ RdsOn plus a 1N4007 flyback diode.
+
+![](https://cdn-learn.adafruit.com/assets/assets/000/123/236/medium800/adafruit_products_5648-02.jpg?1690986387)
+
+You can also get to all the signal and power pins on a 0.1" breakout header if desired, but we expect most folks will like using it as a solderless MOSFET-buddy. Great for driving motors, inductors, high power LEDs, single-color LED strips, or other loads up with to 1.5 Amps continuous draw, 3 Amp peak. Note that the JST PH connector itself is only rated for 2 Amp continuous.
+
+- [Next Page](https://learn.adafruit.com/adafruit-mosfet-driver/pinouts.md)
+
+## Primary Products
+
+### Adafruit MOSFET Driver - For Motors, Solenoids, LEDs, etc
+
+[Adafruit MOSFET Driver - For Motors, Solenoids, LEDs, etc](https://www.adafruit.com/product/5648)
+[Sparky the Blue Smoke Monster](https://www.youtube.com/watch?v=RTPHjhjUl0E) shows up whenever the magic smoke is let out&nbsp;of an electronic component. And his very favorite is whenever folks first start with electronics and robotics: wiring up a motor or solenoid or high power...
+
+In Stock
+[Buy Now](https://www.adafruit.com/product/5648)
+[Related Guides to the Product](https://learn.adafruit.com/products/5648/guides)
+
+## Guide Products
+
+### DC Toy / Hobby Motor - 130 Size
+
+[DC Toy / Hobby Motor - 130 Size](https://www.adafruit.com/product/711)
+These are standard '130 size' DC hobby motors. They come with a wider operating range than most toy motors: from 4.5 to 9VDC instead of 1.5-4.5V. This range makes them perfect for controlling with an Adafruit Motor Shield, or with an Arduino where you are more likely to have 5 or 9V...
+
+In Stock
+[Buy Now](https://www.adafruit.com/product/711)
+[Related Guides to the Product](https://learn.adafruit.com/products/711/guides)
+### Mini Push-Pull Solenoid - 5V
+
+[Mini Push-Pull Solenoid - 5V](https://www.adafruit.com/product/2776)
+Solenoids are basically electromagnets: they are made of a coil of copper wire with an armature (a slug of metal) in the middle. When the coil is energized, the slug is pulled into the center of the coil. This makes the solenoid able to pull (from one end) or push (from the other).
+
+This...
+
+In Stock
+[Buy Now](https://www.adafruit.com/product/2776)
+[Related Guides to the Product](https://learn.adafruit.com/products/2776/guides)
+
+## Related Guides
+
+- [Make it Move with Crickit](https://learn.adafruit.com/make-it-move-with-crickit.md)
+- [Crickit Paddle Wheel Boat](https://learn.adafruit.com/crickit-boat.md)
+- [Yoga Pose Chime](https://learn.adafruit.com/yoga-pose-chime.md)
+- [Introducing Adafruit Crickit #MakeRobotFriend](https://learn.adafruit.com/adafruit-crickit-creative-robotic-interactive-construction-kit.md)
+- [CRICKIT Exhibit Demo Board](https://learn.adafruit.com/crickit-exhibit-demo-board.md)
+- [DC, Servo, Stepper Motors and Solenoids with the Pico](https://learn.adafruit.com/use-dc-stepper-servo-motor-solenoid-rp2040-pico.md)
+- [MIDI Solenoid Drummer](https://learn.adafruit.com/midi-solenoid-drummer.md)
+- [Improve the Low Speed of Brushed DC Motors](https://learn.adafruit.com/improve-low-speed-performance-of-brushed-dc-motors.md)
+- [A CircuitPython BLE Remote Control On/Off Switch](https://learn.adafruit.com/circuitpython-ble-remote-control-on-off.md)
+- [Make It Bubble](https://learn.adafruit.com/make-it-bubble.md)
+- [Robotic Xylophone with Adafruit Grand Central](https://learn.adafruit.com/robotic-xylophone-with-circuit-python.md)
+- [Professor Bubbleton’s Breathing Head in a Jar](https://learn.adafruit.com/professor-bubbleton-s-breathing-head-in-a-jar.md)
+- [Automatic Dice Roller](https://learn.adafruit.com/automatic-dice-roller.md)
+- [Not A Typewriter](https://learn.adafruit.com/not-a-typewriter.md)
+- [Using micro:bit and CRICKIT with MicroPython](https://learn.adafruit.com/using-micro-bit-and-crickit-with-micropython.md)

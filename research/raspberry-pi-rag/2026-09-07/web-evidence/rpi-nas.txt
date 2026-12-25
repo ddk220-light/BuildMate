@@ -1,0 +1,254 @@
+Web research extraction (partial page), captured 2026-09-07. This is not a complete HTML snapshot.
+How to build a Raspberry Pi NAS - Raspberry Pi (https://www.raspberrypi.com/tutorials/nas-box-raspberry-pi-tutorial/)
+ [wordlim: 200] Crawled: today; Content type: text/html; Source: open({"ref_id":"https://www.raspberrypi.com/tutorials/nas-box-raspberry-pi-tutorial/","lineno":25}); Total lines: 323
+L0: We use some essential cookies to make our website work.
+L1: 
+L2: We use optional cookies, as detailed in our  , to remember your settings and understand how you use our website.
+L3: 
+L4: [Button: Accept optional cookies ] [Button: Reject optional cookies ]
+L5: 
+L6: [Input]
+L7: 
+L8:   *  L9:   *  L10: 
+L11:   *  L12:   *  L13:   *  L14:   *  L15:   *  L16:   *  L17:   *  L18: # How to build a Raspberry Pi NAS
+L19: 
+L20:  L21: 
+L22:  L23: 
+L24: Network-attached storage (NAS) allows you to save files from your computer and mobile devices to external hard drives via your home or office wireless network. Using Raspberry Pi, you can connect your existing storage devices — such as external portable hard drives and USB flash drives — to create secure backups of all your important files, accessible from anywhere in the world.
+L25: ## Supplies
+L26: 
+L27:   * Raspberry Pi
+L28: 
+L29:   * suitable Raspberry Pi power supply (see  )
+L30: 
+L31:   * microSD card (see  )
+L32: 
+L33:   * adapter to connect your microSD card with your usual computer
+L34: 
+L35:   * Powered USB hub
+L36: 
+L37:   * Ethernet cable
+L38: 
+L39:   * External USB storage
+L40: 
+L41: For the initial SD card setup, you will need:
+L42:   * Another computer connected to your network. We’ll refer to this as your usual computer to distinguish it from the Raspberry Pi computer you are setting up as NAS.
+L43: ### Choose the right Raspberry Pi
+L44: 
+L45: The faster your Raspberry Pi, the faster your data will save to your external storage. For this tutorial, we’ll be using a  .
+L46: ### Choose the right storage
+L47: 
+L48: Unless you’re very frugal with file sizes, an SD card probably isn’t large enough for NAS.
+L49: 
+L50: So in this tutorial, we’ll use a portable USB solid state drive (SSD). You could also use a USB flash drive or a USB hard disk drive (HDD). We recommend clearing your drive of data, as you may need to format it.
+L51: 
+L52: To maintain a consistent power supply to your external hard drives, it is best to use a powered USB hub to connect your storage to your Raspberry Pi.
+L53: ## Configure your Raspberry Pi
+L54: 
+L55: To begin,  . For your operating system, choose Raspberry Pi OS Lite (32-bit) to run headless (without a mouse and keyboard).
+L56: 
+L57: During the OS customisation stage, edit settings as follows:
+L58: 
+L59:   * Enter a hostname of your choice (we suggest `pi-nas` for this tutorial)
+L60: 
+L61:   * Enter a username and password; you’ll need these later to authenticate
+L62:   * Check the box next to Configure wireless LAN so your Pi can automatically connect to Wi-Fi
+L63: 
+L64:   * Enter your network SSID (name) and password; you can find these in your Wi-Fi settings or on a sticker on your router
+L65: 
+L66:   * Check the box next to Enable SSH so we can connect to the Pi without a mouse and keyboard
+L67: ## Set up your Raspberry Pi
+L68: 
+L69: For the best performance, connect your Raspberry Pi to your network via an Ethernet cable. For most people, this means connecting the device directly to your router.
+L70: 
+L71: Power down your Raspberry Pi by disconnecting it from the power supply. Then, attach your storage to the powered USB hub, and the hub to your Raspberry Pi. Finally, power your Raspberry Pi by plugging it back into the power supply.
+L72: ## Remotely connect to your Raspberry Pi
+L73: 
+L74: SSH allows you to wirelessly connect to your Raspberry Pi, eliminating the need for a keyboard and mouse. It’s perfect if your Raspberry Pi is located in a hard-to-reach location like the back of your television.
+L75: ##### note
+L76: 
+L77: To SSH into the Raspberry Pi, you’ll use the hostname you set in Imager. If you have issues connecting using this method, you may want to use the Raspberry Pi’s IP address instead.
+L78: 
+L79: For more information about finding your IP address and remote accessing your Raspberry Pi, see  .
+L80: ### Connect via SSH
+L81: Open a terminal session on your usual computer. To access your Raspberry Pi via SSH, run the following command, replacing `<username>` with the username you chose in Imager:
+L82: 
+L83:     `$ ssh <username>@pi-nas.local`
+L84: 
+L85:     `$ ssh <username>@pi-nas.local
+L86:     The authenticity of host 'pi-nas.local (fd81:b8a1:261d:1:acd4:610c:b069:ac16)' can't be established.
+L87:     ED25519 key fingerprint is SHA256:s6aWAEe8xrbPmJzhctei7/gEQitO9mj2ilXigelBm04.
+L88:     This key is not known by any other names
+L89:     Are you sure you want to continue connecting (yes/no/
+L90:     [fingerprint])? yes
+L91:     Warning: Permanently added 'pi-nas.local' (ED25519) to the list of known hosts.
+L92: 
+L93:     <username>@pi-nas.local's password:
+L94:     Linux pi-nas 6.1.21-v8+ #1642 SMP PREEMPT Mon Apr  3 17:24:16 BST 2023 aarch64
+L95: 
+L96:     The programs included with the Debian GNU/Linux system are free software;
+L97:     the exact distribution terms for each program are described in the
+L98:     individual files in /usr/share/doc/*/copyright.
+L99:     Debian GNU/Linux comes with ABSOLUTELY NO WARRANTY, to the extent
+L100:     permitted by applicable law.
+L101:     Last login: Tue Oct 24 09:41:00 2023
+L102:     <username>@pi-nas:~ $`
+L103: When asked for your password, use the password you created in Raspberry Pi Imager.
+L104: ## Configure storage
+L105: 
+L106: Now that the Raspberry Pi is up and running, it’s time to transform it into network storage.
+L107: ### Find your drive
+L108: 
+L109: First, we need to find the identifiers for the drives we want to format. To see the storage devices currently connected to your system, run the following command:
+L110: 
+L111:     `$ lsblk`
+L112: 
+L113: You should see output similar to the following:
+L114: 
+L115:     `NAME        MAJ:MIN RM   SIZE RO TYPE MOUNTPOINT
+L116:     sda           8:0    0   1.8T  0 disk
+L117:     mmcblk0     179:0    0 238.8G  0 disk
+L118:     ├─mmcblk0p1 179:1    0   256M  0 part /boot
+L119:     └─mmcblk0p2 179:2    0 238.5G  0 part /`
+L120: This command describes storage devices connected to your Raspberry Pi. The `mmcblk0` device is your microSD card. The first USB storage device you connect should show up as Storage Device A, or `sda` for short. If you connect additional USB storage devices, you’ll see them as Storage Device B (`sdb`), C (`sdc`), etc.
+L121: ### Partition drive
+L122: 
+L123: Next, partition your drive so Raspberry Pi OS recognizes it as a single storage device:
+L124: 
+L125:     `$ sudo fdisk /dev/sda`
+L126: 
+L127: When prompted:
+L128: 
+L129:   * Enter `n` to create a new partition.
+L130: 
+L131:   * If a partition already exists, use `d` to delete it.
+L132: 
+L133:   * Enter `p` for primary partition.
+L134: 
+L135: Use the default option for all other prompts.
+L136: 
+L137: ##### warning
+L138: 
+L139: Back up all data stored on the external drive before you partition! The partition process will erase the drive.
+L140: ### Format drive
+L141: 
+L142: Now that the drive has been partitioned, we need to format it so Raspberry Pi OS can read and write data. The following command formats your drive into the `ext4` file system:
+L143: 
+L144:     `$ sudo mkfs.ext4 /dev/sda1`
+L145: ### Mount drive
+L146: 
+L147: Next,  the drive to make it available to the file system on your Raspberry Pi:
+L148: 
+L149:     `$ sudo mount /dev/sda1`
+L150: 
+L151: And ensure that the drive is mounted after each boot:
+L152: 
+L153:     `$ sudo nano /etc/fstab`
+L154: 
+L155: Add the following line at the end of the file:
+L156: 
+L157:     `/dev/sda1 /mnt/sda1/ ext4 defaults,noatime 0 1`
+L158: 
+L159: Press Ctrl+X, then Y, and finally Enter to save the edited file with `nano`.
+L160: ### Create a shared folder
+L161: 
+L162: Run the following command to create a shared folder on your drive:
+L163: 
+L164:     `$ sudo mkdir /mnt/sda1/shared`
+L165: 
+L166: Run the following command to grant read, write, and execute permissions to the folder to all users on your Raspberry Pi:
+L167: 
+L168:     `$ sudo chmod -R 777 /mnt/sda1/shared`
+L169: ## Share drive over your network
+L170: 
+L171: Run the following command to install  , a tool that shares directories over a network between computers:
+L172: 
+L173:     `$ sudo apt install samba samba-common-bin`
+L174: 
+L175: Then tell Samba to share the directory over the network. We can give Samba instructions via the Samba configuration file, `smb.conf`. Open the configuration file in an editor:
+L176: 
+L177:     `$ sudo nano /etc/samba/smb.conf`
+L178: And add the following line at the end of the file:
+L179: 
+L180:     `[shared]
+L181:     path=/mnt/sda1/shared
+L182:     writeable=Yes
+L183:     create mask=0777
+L184:     directory mask=0777
+L185:     public=no`
+L186: 
+L187: Press Ctrl+X, then Y, and finally Enter to save the edited file with `nano`.
+L188: 
+L189: Restart Samba to load the configuration changes:
+L190: 
+L191:     `$ sudo systemctl restart smbd`
+L192: ## Grant drive access
+L193: 
+L194: Finally, you’ll want to grant access to your Samba share so only authenticated users can access files over the network.
+L195: 
+L196: Run the following command to create a user to manage Samba sharing:
+L197: 
+L198:     `$ sudo adduser pi-nas-user`
+L199: 
+L200: And add a password to that user with the following command:
+L201: 
+L202:     `$ sudo smbpasswd -a username`
+L203: ## Access from macOS
+L204: 
+L205: From your desktop, press Command+K. Type `smb://pi-nas.local` and press the Enter key.
+L206: 
+L207:  L208: 
+L209: Enter the username `pi-nas-user` and the password you chose in the Grant drive access step:
+L210: 
+L211:  L212: 
+L213: Your shared folder will now show in a Finder window.
+L214: ## Access from Windows
+L215: 
+L216: Open Windows Explorer. In the path bar, enter `pi-nas.local` and press the Enter key.
+L217: 
+L218:  L219: 
+L220: That should create a new entry under Network in the left navigation bar and show its contents. Double-click on the share and enter the username `pi-nas-user` and the password you chose in the Grant drive access step when prompted.
+L221: ## Access from iOS
+L222: 
+L223: You can connect your iPhone to your NAS system using the iOS Files app.
+L224: 
+L225: Open the app, navigate to the Browse view, and select the three dots icon in the top right of the screen.
+L226: 
+L227:  L228: 
+L229: You should see a Connect to Server option. Enter `pi-nas.local`.
+L230: 
+L231: Under Connect as, select Registered User. Enter the username `pi-nas-user` and the password you chose in the Grant drive access step.
+L232:  L233: 
+L234: Tap Next in the upper right to connect.
+L235: ## Next Steps
+L236: 
+L237: Now that you’ve got shared storage on your network, put it to good use! Use it to collaborate with friends and family quickly and easily. Donate all of your USB flash drives to a worthy cause, since you don’t need them any more to share data. Cut down on cloud storage usage by migrating large files onto your NAS.
+L238: To make your network storage configuration even nicer, consider setting up  (Redundant Array of Inexpensive Disks) to protect your data from corruption and disk failures.
+L239: 
+L240: You might get annoyed at the rat’s nest of cables, hubs, and drives around your Raspberry Pi NAS. Don’t worry:  with a variety of 3D printed case designs that will help you clean up the physical appearance of your drives and hubs.
+L241: 
+L242: Follow us
+L243:   *  L244:   *  L245:   *  L246:   *  L247:   *  L248:   *  L249:   *  L250:   *  L251: 
+L252: About Raspberry Pi
+L253:   *  L254:   *  L255:   *  L256:   *  L257:   *  L258:   *  L259:   *  L260:   *  L261:   *  L262:   *  L263:   *  L264:   *  L265:   *  L266:   *  L267:   *  L268:   *  L269:   *  L270:   *  L271: 
+L272: For home
+L273:   *  L274:   *  L275: 
+L276: For industry
+L277: 
+L278:   *  L279:   *  L280:   *  L281:   *  L282:   *  L283:   *  L284:   *  L285:   *  L286: 
+L287: Hardware
+L288: 
+L289:   *  L290:   *  L291:   *  L292:   *  L293:   *  L294:   *  L295: 
+L296: Software
+L297:   *  L298:   *  L299:   *  L300:   *  L301: 
+L302: Documentation
+L303: 
+L304:   *  L305:   *  L306:   *  L307: 
+L308: Community
+L309: 
+L310:   *  L311:   *  L312: 
+L313: Raspberry Pi Store
+L314: 
+L315:   *  L316: 
+L317: Raspberry Pi Press
+L318:   *  L319:   *  L320:   *  L321:   *  L322:   *  

@@ -1,0 +1,937 @@
+[
+  {
+    "heading": "Page body",
+    "anchor": "",
+    "text": "The Recorder integrationIntegrations connect and integrate Home Assistant with your devices, services, and more. [Learn more] stores the history of your Home Assistant entities in a database. Every time an entityAn entity represents a sensor, actor, or function in Home Assistant. Entities are used to monitor physical properties or to control other entities. An entity is usually part of a device or a service. [Learn more] changes state, such as a light turning on, a sensor reporting a new temperature, or a door being opened, the recorder writes that change to the database. It can also store events that happen on your system, which makes it possible to look back in time and see what happened in your home."
+  },
+  {
+    "heading": "Page body",
+    "anchor": "",
+    "text": "Many parts of Home Assistant rely on this stored data. The History and Activity panels, the graphs shown on dashboard cards, and long-term statistics all read from the database that the recorder maintains. Without the recorder, Home Assistant would still show the current state of your home, but it would not keep this history for those features."
+  },
+  {
+    "heading": "Page body",
+    "anchor": "",
+    "text": "The flow of data looks like this:"
+  },
+  {
+    "heading": "Page body",
+    "anchor": "",
+    "text": "Something in your home changes, such as a device turning on or a sensor reporting a new value."
+  },
+  {
+    "heading": "Page body",
+    "anchor": "",
+    "text": "Home Assistant registers this as a state change or an event."
+  },
+  {
+    "heading": "Page body",
+    "anchor": "",
+    "text": "The recorder writes the change to the database."
+  },
+  {
+    "heading": "Page body",
+    "anchor": "",
+    "text": "Features like history, activity, dashboard graphs, and statistics read from that database to show you what happened over time."
+  },
+  {
+    "heading": "Page body",
+    "anchor": "",
+    "text": "The chart illustrates how data flows from a change in your home, through the recorder, into the database, and back out to the features that show you what happened over time."
+  },
+  {
+    "heading": "Page body",
+    "anchor": "",
+    "text": "How the Recorder integration writes state changes and events to a database that other features read from."
+  },
+  {
+    "heading": "Supported databases",
+    "anchor": "",
+    "text": "The Recorder integration is enabled by default as a dependency of the History integration."
+  },
+  {
+    "heading": "Supported databases",
+    "anchor": "",
+    "text": "Important"
+  },
+  {
+    "heading": "Supported databases",
+    "anchor": "",
+    "text": "This integration constantly saves data. If you use the default configuration, the data will be saved on the media Home Assistant is installed on. In case of Raspberry Pi with an SD card, it might affect your system’s reaction time and life expectancy of the storage medium (the SD card). It is therefore recommended to set the commit_interval to higher value, e.g. 30s, limit the amount of stored data (e.g., by excluding devices) or store the data elsewhere (e.g., another system)."
+  },
+  {
+    "heading": "Supported databases",
+    "anchor": "",
+    "text": "Home Assistant uses SQLAlchemy, which is an Object Relational Mapper (ORM). This makes it possible to use several database solutions."
+  },
+  {
+    "heading": "Supported databases",
+    "anchor": "",
+    "text": "The supported database solutions are:"
+  },
+  {
+    "heading": "Supported databases",
+    "anchor": "",
+    "text": "MariaDB ≥ 10.3"
+  },
+  {
+    "heading": "Supported databases",
+    "anchor": "",
+    "text": "MySQL ≥ 8.0"
+  },
+  {
+    "heading": "Supported databases",
+    "anchor": "",
+    "text": "PostgreSQL ≥ 12"
+  },
+  {
+    "heading": "Supported databases",
+    "anchor": "",
+    "text": "SQLite ≥ 3.40.1"
+  },
+  {
+    "heading": "Supported databases",
+    "anchor": "",
+    "text": "Although SQLAlchemy supports database solutions in addition to the ones supported by Home Assistant, it will behave differently on different databases, and features relied on by the recorder may work differently, or not at all, in different databases."
+  },
+  {
+    "heading": "Supported databases",
+    "anchor": "",
+    "text": "The default, and recommended, database engine is SQLite which does not require any configuration. The database is stored in your Home Assistant configuration directory (’/config/’) and is named home-assistant_v2.db."
+  },
+  {
+    "heading": "Supported databases",
+    "anchor": "",
+    "text": "Caution"
+  },
+  {
+    "heading": "Supported databases",
+    "anchor": "",
+    "text": "Changing database used by the recorder may result in losing your existing history. Migrating data is not supported."
+  },
+  {
+    "heading": "Supported databases / Disk space requirements",
+    "anchor": "",
+    "text": "A bare minimum requirement is to have at least as much free temporary space available as the size of your database at all times. A table rebuild, repair, or repack may happen at any time, which can result in a copy of the data on disk during the operation. Meeting the bare minimum requirement is essential during a version upgrade, where the schema may change, as this operation almost always requires making a temporary copy of part of the database."
+  },
+  {
+    "heading": "Supported databases / Disk space requirements",
+    "anchor": "",
+    "text": "For example, if your database is 1.5 GiB on disk, you must always have at least 1.5 GiB free."
+  },
+  {
+    "heading": "Supported databases / Customizing the recorder configuration",
+    "anchor": "",
+    "text": "To change the defaults for the recorder integration in your installation, add the following to your configuration.yamlThe configuration.yaml file is the main configuration file for Home Assistant. It lists the integrations to be loaded and their specific configurations. In some cases, the configuration needs to be edited manually directly in the configuration.yaml file. Most integrations can be configured in the UI. [Learn more] file:"
+  },
+  {
+    "heading": "Supported databases / Customizing the recorder configuration",
+    "anchor": "",
+    "text": "# Example configuration.yaml entry recorder:"
+  },
+  {
+    "heading": "Supported databases / Customizing the recorder configuration / Configuration Variables",
+    "anchor": "",
+    "text": "Looking for your configuration file? recorder map Required"
+  },
+  {
+    "heading": "Supported databases / Customizing the recorder configuration / Configuration Variables",
+    "anchor": "",
+    "text": "Enables the recorder integration. Only allowed once."
+  },
+  {
+    "heading": "Supported databases / Customizing the recorder configuration / Configuration Variables",
+    "anchor": "",
+    "text": "db_url string (Optional)"
+  },
+  {
+    "heading": "Supported databases / Customizing the recorder configuration / Configuration Variables",
+    "anchor": "",
+    "text": "The URL that points to your database. Examples of these can be found here."
+  },
+  {
+    "heading": "Supported databases / Customizing the recorder configuration / Configuration Variables",
+    "anchor": "",
+    "text": "db_max_retries integer (Optional, default: 10)"
+  },
+  {
+    "heading": "Supported databases / Customizing the recorder configuration / Configuration Variables",
+    "anchor": "",
+    "text": "The max amount of times, the recorder retries to connect to the database."
+  },
+  {
+    "heading": "Supported databases / Customizing the recorder configuration / Configuration Variables",
+    "anchor": "",
+    "text": "db_retry_wait integer (Optional, default: 3)"
+  },
+  {
+    "heading": "Supported databases / Customizing the recorder configuration / Configuration Variables",
+    "anchor": "",
+    "text": "The time in seconds, that the recorder sleeps when trying to connect to the database."
+  },
+  {
+    "heading": "Supported databases / Customizing the recorder configuration / Configuration Variables",
+    "anchor": "",
+    "text": "auto_purge boolean (Optional, default: true)"
+  },
+  {
+    "heading": "Supported databases / Customizing the recorder configuration / Configuration Variables",
+    "anchor": "",
+    "text": "Automatically purge the database every night at 04:12 local time. Purging keeps the database from growing indefinitely, which takes up disk space and can make Home Assistant slow. If you disable auto_purge it is recommended that you create an automation to call the recorder.purge periodically."
+  },
+  {
+    "heading": "Supported databases / Customizing the recorder configuration / Configuration Variables",
+    "anchor": "",
+    "text": "auto_repack boolean (Optional, default: true)"
+  },
+  {
+    "heading": "Supported databases / Customizing the recorder configuration / Configuration Variables",
+    "anchor": "",
+    "text": "Automatically repack the database every second sunday after the auto purge. Without a repack, the database may not decrease in size even after purging, which takes up disk space and can make Home Assistant slow. If you disable auto_repack it is recommended that you create an automation to call the recorder.purge periodically. This flag has no effect if auto_purge is disabled."
+  },
+  {
+    "heading": "Supported databases / Customizing the recorder configuration / Configuration Variables",
+    "anchor": "",
+    "text": "purge_keep_days integer (Optional, default: 10)"
+  },
+  {
+    "heading": "Supported databases / Customizing the recorder configuration / Configuration Variables",
+    "anchor": "",
+    "text": "Specify the number of history days to keep in recorder database after a purge."
+  },
+  {
+    "heading": "Supported databases / Customizing the recorder configuration / Configuration Variables",
+    "anchor": "",
+    "text": "commit_interval integer (Optional, default: 5)"
+  },
+  {
+    "heading": "Supported databases / Customizing the recorder configuration / Configuration Variables",
+    "anchor": "",
+    "text": "How often (in seconds) the events and state changes are committed to the database. The default of 5 allows events to be committed almost right away without trashing the disk when an event storm happens. Increasing this will reduce disk I/O and may prolong disk (SD card) lifetime with the trade-off being that the database will lag (the activity and history will not lag, because the changes are streamed to them immediately). If this is set to 0 (zero), commits are made as soon as possible after an event is processed."
+  },
+  {
+    "heading": "Supported databases / Customizing the recorder configuration / Configuration Variables",
+    "anchor": "",
+    "text": "exclude map (Optional)"
+  },
+  {
+    "heading": "Supported databases / Customizing the recorder configuration / Configuration Variables",
+    "anchor": "",
+    "text": "Configure which integrations should be excluded from recordings. (Configure Filter)"
+  },
+  {
+    "heading": "Supported databases / Customizing the recorder configuration / Configuration Variables",
+    "anchor": "",
+    "text": "domains list (Optional)"
+  },
+  {
+    "heading": "Supported databases / Customizing the recorder configuration / Configuration Variables",
+    "anchor": "",
+    "text": "The list of domains to be excluded from recordings."
+  },
+  {
+    "heading": "Supported databases / Customizing the recorder configuration / Configuration Variables",
+    "anchor": "",
+    "text": "entity_globs list (Optional)"
+  },
+  {
+    "heading": "Supported databases / Customizing the recorder configuration / Configuration Variables",
+    "anchor": "",
+    "text": "Exclude all entities matching a listed pattern from recordings (e.g., sensor.weather_*)."
+  },
+  {
+    "heading": "Supported databases / Customizing the recorder configuration / Configuration Variables",
+    "anchor": "",
+    "text": "entities list (Optional)"
+  },
+  {
+    "heading": "Supported databases / Customizing the recorder configuration / Configuration Variables",
+    "anchor": "",
+    "text": "The list of entity ids to be excluded from recordings."
+  },
+  {
+    "heading": "Supported databases / Customizing the recorder configuration / Configuration Variables",
+    "anchor": "",
+    "text": "event_types list (Optional)"
+  },
+  {
+    "heading": "Supported databases / Customizing the recorder configuration / Configuration Variables",
+    "anchor": "",
+    "text": "The list of event types to be excluded from recordings."
+  },
+  {
+    "heading": "Supported databases / Customizing the recorder configuration / Configuration Variables",
+    "anchor": "",
+    "text": "include map (Optional)"
+  },
+  {
+    "heading": "Supported databases / Customizing the recorder configuration / Configuration Variables",
+    "anchor": "",
+    "text": "Configure which integrations should be included in recordings. If set, all other entities will not be recorded. (Configure Filter)"
+  },
+  {
+    "heading": "Supported databases / Customizing the recorder configuration / Configuration Variables",
+    "anchor": "",
+    "text": "domains list (Optional)"
+  },
+  {
+    "heading": "Supported databases / Customizing the recorder configuration / Configuration Variables",
+    "anchor": "",
+    "text": "The list of domains to be included in the recordings."
+  },
+  {
+    "heading": "Supported databases / Customizing the recorder configuration / Configuration Variables",
+    "anchor": "",
+    "text": "entity_globs list (Optional)"
+  },
+  {
+    "heading": "Supported databases / Customizing the recorder configuration / Configuration Variables",
+    "anchor": "",
+    "text": "Include all entities matching a listed pattern from recordings (e.g., sensor.weather_*)."
+  },
+  {
+    "heading": "Supported databases / Customizing the recorder configuration / Configuration Variables",
+    "anchor": "",
+    "text": "entities list (Optional)"
+  },
+  {
+    "heading": "Supported databases / Customizing the recorder configuration / Configuration Variables",
+    "anchor": "",
+    "text": "The list of entity ids to be included in the recordings."
+  },
+  {
+    "heading": "Supported databases / Customizing the recorder configuration / Configure filter",
+    "anchor": "",
+    "text": "By default, no entity will be excluded. To limit which entities are being exposed to recorder, you can use the include and exclude parameters."
+  },
+  {
+    "heading": "Supported databases / Customizing the recorder configuration / Configure filter",
+    "anchor": "",
+    "text": "# Example filter to include specified domains and exclude specified entities recorder: include: domains: - alarm_control_panel - light entity_globs: - binary_sensor.*_occupancy exclude: entities: - light.kitchen_light"
+  },
+  {
+    "heading": "Supported databases / Customizing the recorder configuration / Configure filter",
+    "anchor": "",
+    "text": "Filters are applied as follows:"
+  },
+  {
+    "heading": "Supported databases / Customizing the recorder configuration / Configure filter",
+    "anchor": "",
+    "text": "No filter"
+  },
+  {
+    "heading": "Supported databases / Customizing the recorder configuration / Configure filter",
+    "anchor": "",
+    "text": "All entities included"
+  },
+  {
+    "heading": "Supported databases / Customizing the recorder configuration / Configure filter",
+    "anchor": "",
+    "text": "Only includes"
+  },
+  {
+    "heading": "Supported databases / Customizing the recorder configuration / Configure filter",
+    "anchor": "",
+    "text": "Entity listed in entities include: include"
+  },
+  {
+    "heading": "Supported databases / Customizing the recorder configuration / Configure filter",
+    "anchor": "",
+    "text": "Otherwise, entity matches domain include: include"
+  },
+  {
+    "heading": "Supported databases / Customizing the recorder configuration / Configure filter",
+    "anchor": "",
+    "text": "Otherwise, entity matches glob include: include"
+  },
+  {
+    "heading": "Supported databases / Customizing the recorder configuration / Configure filter",
+    "anchor": "",
+    "text": "Otherwise: exclude"
+  },
+  {
+    "heading": "Supported databases / Customizing the recorder configuration / Configure filter",
+    "anchor": "",
+    "text": "Only excludes"
+  },
+  {
+    "heading": "Supported databases / Customizing the recorder configuration / Configure filter",
+    "anchor": "",
+    "text": "Entity listed in exclude: exclude"
+  },
+  {
+    "heading": "Supported databases / Customizing the recorder configuration / Configure filter",
+    "anchor": "",
+    "text": "Otherwise, entity matches domain exclude: exclude"
+  },
+  {
+    "heading": "Supported databases / Customizing the recorder configuration / Configure filter",
+    "anchor": "",
+    "text": "Otherwise, entity matches glob exclude: exclude"
+  },
+  {
+    "heading": "Supported databases / Customizing the recorder configuration / Configure filter",
+    "anchor": "",
+    "text": "Otherwise: include"
+  },
+  {
+    "heading": "Supported databases / Customizing the recorder configuration / Configure filter",
+    "anchor": "",
+    "text": "Domain and/or glob includes (may also have excludes)"
+  },
+  {
+    "heading": "Supported databases / Customizing the recorder configuration / Configure filter",
+    "anchor": "",
+    "text": "Entity listed in entities include: include"
+  },
+  {
+    "heading": "Supported databases / Customizing the recorder configuration / Configure filter",
+    "anchor": "",
+    "text": "Otherwise, entity listed in entities exclude: exclude"
+  },
+  {
+    "heading": "Supported databases / Customizing the recorder configuration / Configure filter",
+    "anchor": "",
+    "text": "Otherwise, entity matches glob include: include"
+  },
+  {
+    "heading": "Supported databases / Customizing the recorder configuration / Configure filter",
+    "anchor": "",
+    "text": "Otherwise, entity matches glob exclude: exclude"
+  },
+  {
+    "heading": "Supported databases / Customizing the recorder configuration / Configure filter",
+    "anchor": "",
+    "text": "Otherwise, entity matches domain include: include"
+  },
+  {
+    "heading": "Supported databases / Customizing the recorder configuration / Configure filter",
+    "anchor": "",
+    "text": "Otherwise: exclude"
+  },
+  {
+    "heading": "Supported databases / Customizing the recorder configuration / Configure filter",
+    "anchor": "",
+    "text": "Domain and/or glob excludes (no domain and/or glob includes)"
+  },
+  {
+    "heading": "Supported databases / Customizing the recorder configuration / Configure filter",
+    "anchor": "",
+    "text": "Entity listed in entities include: include"
+  },
+  {
+    "heading": "Supported databases / Customizing the recorder configuration / Configure filter",
+    "anchor": "",
+    "text": "Otherwise, entity listed in exclude: exclude"
+  },
+  {
+    "heading": "Supported databases / Customizing the recorder configuration / Configure filter",
+    "anchor": "",
+    "text": "Otherwise, entity matches glob exclude: exclude"
+  },
+  {
+    "heading": "Supported databases / Customizing the recorder configuration / Configure filter",
+    "anchor": "",
+    "text": "Otherwise, entity matches domain exclude: exclude"
+  },
+  {
+    "heading": "Supported databases / Customizing the recorder configuration / Configure filter",
+    "anchor": "",
+    "text": "Otherwise: include"
+  },
+  {
+    "heading": "Supported databases / Customizing the recorder configuration / Configure filter",
+    "anchor": "",
+    "text": "No Domain and/or glob includes or excludes"
+  },
+  {
+    "heading": "Supported databases / Customizing the recorder configuration / Configure filter",
+    "anchor": "",
+    "text": "Entity listed in entities include: include"
+  },
+  {
+    "heading": "Supported databases / Customizing the recorder configuration / Configure filter",
+    "anchor": "",
+    "text": "Otherwise: exclude"
+  },
+  {
+    "heading": "Supported databases / Customizing the recorder configuration / Configure filter",
+    "anchor": "",
+    "text": "The following characters can be used in entity globs:"
+  },
+  {
+    "heading": "Supported databases / Customizing the recorder configuration / Configure filter",
+    "anchor": "",
+    "text": "* - The asterisk represents zero, one, or multiple characters ? - The question mark represents zero or one character"
+  },
+  {
+    "heading": "Supported databases / Customizing the recorder configuration / Configure filter",
+    "anchor": "",
+    "text": "If you only want to hide events from your Activity panel, take a look at the Activity integration. But if you have privacy concerns about certain events or want them in neither the history nor activity, you should use the exclude/include options of the recorder integration. That way they aren’t even in your database, you can reduce storage and keep the database small by excluding certain often-logged events (like sensor.last_boot)."
+  },
+  {
+    "heading": "Supported databases / Customizing the recorder configuration / Configure filter / Common filtering examples",
+    "anchor": "",
+    "text": "Defining domains and entities to exclude (that is, blocklist) is convenient when you are basically happy with the information recorded, but just want to remove some entities or domains."
+  },
+  {
+    "heading": "Supported databases / Customizing the recorder configuration / Configure filter / Common filtering examples",
+    "anchor": "",
+    "text": "# Example configuration.yaml entry with exclude recorder: purge_keep_days: 5 db_url: sqlite:////home/user/.homeassistant/test exclude: domains: - automation - update entity_globs: - sensor.sun* - weather.* entities: - sensor.date - sensor.last_boot # Comes from 'systemmonitor' sensor platform - sun.sun # Don't record sun data event_types: - my_custom_event"
+  },
+  {
+    "heading": "Supported databases / Customizing the recorder configuration / Configure filter / Common filtering examples",
+    "anchor": "",
+    "text": "Defining domains and entities to record by using the include configuration (that is, allowlist) is convenient if you have a lot of entities in your system and your exclude lists possibly get very large, so it might be better just to define the entities or domains to record."
+  },
+  {
+    "heading": "Supported databases / Customizing the recorder configuration / Configure filter / Common filtering examples",
+    "anchor": "",
+    "text": "# Example configuration.yaml entry with include recorder: include: domains: - sensor - switch - media_player"
+  },
+  {
+    "heading": "Supported databases / Customizing the recorder configuration / Configure filter / Common filtering examples",
+    "anchor": "",
+    "text": "You can also use the include list to define the domains/entities to record, and exclude some of those within the exclude list. This makes sense if you, for instance, include the sensor domain, but want to exclude some specific sensors. Instead of adding every sensor entity to the include entities list just include the sensor domain and exclude the sensor entities you are not interested in."
+  },
+  {
+    "heading": "Supported databases / Customizing the recorder configuration / Configure filter / Common filtering examples",
+    "anchor": "",
+    "text": "# Example configuration.yaml entry with include and exclude recorder: include: domains: - sensor - switch - media_player exclude: entities: - sensor.last_boot - sensor.date entity_globs: - sensor.weather_*"
+  },
+  {
+    "heading": "Supported databases / List of actions",
+    "anchor": "",
+    "text": "The Recorder integrationIntegrations connect and integrate Home Assistant with your devices, services, and more. [Learn more] provides the following actions. Each link below opens a dedicated page with examples, parameters, and a step-by-step UI walkthrough."
+  },
+  {
+    "heading": "Supported databases / List of actions",
+    "anchor": "",
+    "text": "Disable Recorder (recorder.disable) Stops recording events and state changes to the database."
+  },
+  {
+    "heading": "Supported databases / List of actions",
+    "anchor": "",
+    "text": "Enable Recorder (recorder.enable) Resumes recording events and state changes to the database."
+  },
+  {
+    "heading": "Supported databases / List of actions",
+    "anchor": "",
+    "text": "Get Recorder statistics (recorder.get_statistics) Retrieves long-term statistics for one or more entities."
+  },
+  {
+    "heading": "Supported databases / List of actions",
+    "anchor": "",
+    "text": "Purge Recorder database (recorder.purge) Cleans up old data from the recorder database."
+  },
+  {
+    "heading": "Supported databases / List of actions",
+    "anchor": "",
+    "text": "Purge Recorder entities (recorder.purge_entities) Removes recorded data for specific entities, domains, or patterns."
+  },
+  {
+    "heading": "Supported databases / List of actions",
+    "anchor": "",
+    "text": "For an overview of every action across all integrations, see the actions reference."
+  },
+  {
+    "heading": "Supported databases / Handling disk corruption and hardware failures",
+    "anchor": "",
+    "text": "When using SQLite, if the system encounters unrecoverable disk corruption, it will move the database aside and create a new database to keep the system online. In this case, having at least 2.5x the database size available in free disk space is essential. Starting a new database is the system’s last resort recovery option and is usually caused by failing flash storage, an inadequate power supply, an unclean shutdown, or another hardware failure."
+  },
+  {
+    "heading": "Supported databases / Handling disk corruption and hardware failures",
+    "anchor": "",
+    "text": "In this event, it may be possible to recover the old database by following the SQLite recovery guide."
+  },
+  {
+    "heading": "Supported databases / Custom database engines",
+    "anchor": "",
+    "text": "Warning"
+  },
+  {
+    "heading": "Supported databases / Custom database engines",
+    "anchor": "",
+    "text": "SQLite is the most tested, and newer version of Home Assistant are highly optimized to perform well when using SQLite."
+  },
+  {
+    "heading": "Supported databases / Custom database engines",
+    "anchor": "",
+    "text": "When choosing another option, you should be comfortable in the role of the database administrator, including making backups of the external database."
+  },
+  {
+    "heading": "Supported databases / Custom database engines",
+    "anchor": "",
+    "text": "Here are examples to use with the db_url configuration option."
+  },
+  {
+    "heading": "Supported databases / Custom database engines",
+    "anchor": "",
+    "text": "SQLite"
+  },
+  {
+    "heading": "Supported databases / Custom database engines",
+    "anchor": "",
+    "text": "sqlite:////PATH/TO/DB_NAME"
+  },
+  {
+    "heading": "Supported databases / Custom database engines",
+    "anchor": "",
+    "text": "MariaDB (omit pymysql)"
+  },
+  {
+    "heading": "Supported databases / Custom database engines",
+    "anchor": "",
+    "text": "mysql://user:password@SERVER_IP/DB_NAME?charset=utf8mb4"
+  },
+  {
+    "heading": "Supported databases / Custom database engines",
+    "anchor": "",
+    "text": "MariaDB (omit pymysql, using TLS encryption)"
+  },
+  {
+    "heading": "Supported databases / Custom database engines",
+    "anchor": "",
+    "text": "mysql://user:password@SERVER_IP/DB_NAME?charset=utf8mb4&ssl_mode=REQUIRED"
+  },
+  {
+    "heading": "Supported databases / Custom database engines",
+    "anchor": "",
+    "text": "MariaDB (omit pymysql, Socket)"
+  },
+  {
+    "heading": "Supported databases / Custom database engines",
+    "anchor": "",
+    "text": "mysql://user:password@SERVER_IP/DB_NAME?unix_socket=/var/run/mysqld/mysqld.sock&charset=utf8mb4"
+  },
+  {
+    "heading": "Supported databases / Custom database engines",
+    "anchor": "",
+    "text": "MySQL"
+  },
+  {
+    "heading": "Supported databases / Custom database engines",
+    "anchor": "",
+    "text": "mysql://user:password@SERVER_IP/DB_NAME?charset=utf8mb4"
+  },
+  {
+    "heading": "Supported databases / Custom database engines",
+    "anchor": "",
+    "text": "MySQL (using TLS encryption)"
+  },
+  {
+    "heading": "Supported databases / Custom database engines",
+    "anchor": "",
+    "text": "mysql://user:password@SERVER_IP/DB_NAME?charset=utf8mb4&ssl_mode=REQUIRED"
+  },
+  {
+    "heading": "Supported databases / Custom database engines",
+    "anchor": "",
+    "text": "MySQL (Socket)"
+  },
+  {
+    "heading": "Supported databases / Custom database engines",
+    "anchor": "",
+    "text": "mysql://user:password@localhost/DB_NAME?unix_socket=/var/run/mysqld/mysqld.sock&charset=utf8mb4"
+  },
+  {
+    "heading": "Supported databases / Custom database engines",
+    "anchor": "",
+    "text": "MariaDB"
+  },
+  {
+    "heading": "Supported databases / Custom database engines",
+    "anchor": "",
+    "text": "mysql+pymysql://user:password@SERVER_IP/DB_NAME?charset=utf8mb4"
+  },
+  {
+    "heading": "Supported databases / Custom database engines",
+    "anchor": "",
+    "text": "MariaDB (Socket)"
+  },
+  {
+    "heading": "Supported databases / Custom database engines",
+    "anchor": "",
+    "text": "mysql+pymysql://user:password@localhost/DB_NAME?unix_socket=/var/run/mysqld/mysqld.sock&charset=utf8mb4"
+  },
+  {
+    "heading": "Supported databases / Custom database engines",
+    "anchor": "",
+    "text": "PostgreSQL"
+  },
+  {
+    "heading": "Supported databases / Custom database engines",
+    "anchor": "",
+    "text": "postgresql://user:password@SERVER_IP/DB_NAME"
+  },
+  {
+    "heading": "Supported databases / Custom database engines",
+    "anchor": "",
+    "text": "PostgreSQL (Socket)"
+  },
+  {
+    "heading": "Supported databases / Custom database engines",
+    "anchor": "",
+    "text": "postgresql://@/DB_NAME"
+  },
+  {
+    "heading": "Supported databases / Custom database engines",
+    "anchor": "",
+    "text": "PostgreSQL (Custom socket dir)"
+  },
+  {
+    "heading": "Supported databases / Custom database engines",
+    "anchor": "",
+    "text": "postgresql://@/DB_NAME?host=/path/to/dir"
+  },
+  {
+    "heading": "Supported databases / Custom database engines",
+    "anchor": "",
+    "text": "Note"
+  },
+  {
+    "heading": "Supported databases / Custom database engines",
+    "anchor": "",
+    "text": "Some installations of MariaDB/MySQL may require an ALTERNATE_PORT (3rd-party hosting providers or parallel installations) to be added to the SERVER_IP, e.g., mysql://user:password@SERVER_IP:ALTERNATE_PORT/DB_NAME?charset=utf8mb4."
+  },
+  {
+    "heading": "Supported databases / Custom database engines",
+    "anchor": "",
+    "text": "Note"
+  },
+  {
+    "heading": "Supported databases / Custom database engines",
+    "anchor": "",
+    "text": "When using a MariaDB or MySQL server, adding +pymysql to the URL will use the pure Python MySQL library, which is slower but may be required if the C MySQL library is not available."
+  },
+  {
+    "heading": "Supported databases / Custom database engines",
+    "anchor": "",
+    "text": "When using the official Docker image, the C MySQL library will always be available. pymysql is most commonly used with venv where the C MySQL library is not installed."
+  },
+  {
+    "heading": "Supported databases / Custom database engines",
+    "anchor": "",
+    "text": "Tip"
+  },
+  {
+    "heading": "Supported databases / Custom database engines",
+    "anchor": "",
+    "text": "Unix Socket connections always bring performance advantages over TCP, if the database is on the same host as the recorder instance (that is, localhost)."
+  },
+  {
+    "heading": "Supported databases / Custom database engines",
+    "anchor": "",
+    "text": "Note"
+  },
+  {
+    "heading": "Supported databases / Custom database engines",
+    "anchor": "",
+    "text": "If you want to use Unix Sockets for PostgreSQL you need to modify the pg_hba.conf. See PostgreSQL"
+  },
+  {
+    "heading": "Supported databases / Custom database engines / Database startup",
+    "anchor": "",
+    "text": "If you are running a database server instance on the same server as Home Assistant then you must ensure that this action starts before Home Assistant. For a Linux instance running Systemd (Raspberry Pi, Debian, Ubuntu and others) you should edit the service file. To help facilitate this, db_max_retry and db_retry_wait variables have been added to ensure the recorder retries the connection to your database enough times, for your database to start up."
+  },
+  {
+    "heading": "Supported databases / Custom database engines / Database startup",
+    "anchor": "",
+    "text": "sudo nano /etc/systemd/system/[email protected]"
+  },
+  {
+    "heading": "Supported databases / Custom database engines / Database startup",
+    "anchor": "",
+    "text": "and add the action for the database, for example, PostgreSQL:"
+  },
+  {
+    "heading": "Supported databases / Custom database engines / Database startup",
+    "anchor": "",
+    "text": "[Unit] Description=Home Assistant After=network.target postgresql.service"
+  },
+  {
+    "heading": "Supported databases / Custom database engines / Database startup",
+    "anchor": "",
+    "text": "Save the file then reload systemctl:"
+  },
+  {
+    "heading": "Supported databases / Custom database engines / Database startup",
+    "anchor": "",
+    "text": "sudo systemctl daemon-reload"
+  },
+  {
+    "heading": "Supported databases / Installation notes",
+    "anchor": "",
+    "text": "Not all Python bindings for the chosen database engine can be installed directly. This section contains additional details that should help you to get it working."
+  },
+  {
+    "heading": "Supported databases / Installation notes / MariaDB and MySQL",
+    "anchor": "",
+    "text": "Warning"
+  },
+  {
+    "heading": "Supported databases / Installation notes / MariaDB and MySQL",
+    "anchor": "",
+    "text": "MariaDB versions before 10.5.17, 10.6.9, 10.7.5, and 10.8.4 suffer from a performance regression which can result in the system becoming overloaded while querying history data or purging the database."
+  },
+  {
+    "heading": "Supported databases / Installation notes / MariaDB and MySQL",
+    "anchor": "",
+    "text": "Make sure the default character set of your database server is set to utf8mb4 (see MariaDB documentation). If you are in a virtual environment, don’t forget to activate it before installing the mysqlclient Python package described below."
+  },
+  {
+    "heading": "Supported databases / Installation notes / MariaDB and MySQL",
+    "anchor": "",
+    "text": "pi@homeassistant:~ $ sudo -u homeassistant -H -s homeassistant@homeassistant:~$ source /srv/homeassistant/bin/activate (homeassistant) homeassistant@homeassistant:~$ pip3 install mysqlclient"
+  },
+  {
+    "heading": "Supported databases / Installation notes / MariaDB and MySQL",
+    "anchor": "",
+    "text": "For MariaDB you may have to install a few dependencies. If you’re using MariaDB 10.3, the package libmariadb-dev-compat must also be installed. Please install the correct packages based on your MariaDB version."
+  },
+  {
+    "heading": "Supported databases / Installation notes / MariaDB and MySQL",
+    "anchor": "",
+    "text": "On the Python side we use the mysqlclient:"
+  },
+  {
+    "heading": "Supported databases / Installation notes / MariaDB and MySQL",
+    "anchor": "",
+    "text": "sudo apt-get install libmariadbclient-dev libssl-dev pip3 install mysqlclient"
+  },
+  {
+    "heading": "Supported databases / Installation notes / MariaDB and MySQL",
+    "anchor": "",
+    "text": "For MySQL you may have to install a few dependencies. You can choose between pymysql and mysqlclient:"
+  },
+  {
+    "heading": "Supported databases / Installation notes / MariaDB and MySQL",
+    "anchor": "",
+    "text": "sudo apt-get install default-libmysqlclient-dev libssl-dev pip3 install mysqlclient"
+  },
+  {
+    "heading": "Supported databases / Installation notes / MariaDB and MySQL",
+    "anchor": "",
+    "text": "After installing the dependencies, it is required to create the database manually. During the startup, Home Assistant will look for the database specified in the db_url. If the database doesn’t exist, it will not automatically create it for you."
+  },
+  {
+    "heading": "Supported databases / Installation notes / MariaDB and MySQL",
+    "anchor": "",
+    "text": "The database engine must be InnoDB as MyIASM is not supported."
+  },
+  {
+    "heading": "Supported databases / Installation notes / MariaDB and MySQL",
+    "anchor": "",
+    "text": "SET GLOBAL default_storage_engine = 'InnoDB'; CREATE DATABASE DB_NAME CHARACTER SET utf8mb4 COLLATE utf8mb4_bin;"
+  },
+  {
+    "heading": "Supported databases / Installation notes / MariaDB and MySQL",
+    "anchor": "",
+    "text": "Where DB_NAME is the name of your database"
+  },
+  {
+    "heading": "Supported databases / Installation notes / MariaDB and MySQL",
+    "anchor": "",
+    "text": "Once Home Assistant finds the database, with the right level of permissions, all the required tables will then be automatically created and the data will be populated accordingly."
+  },
+  {
+    "heading": "Supported databases / Installation notes / PostgreSQL",
+    "anchor": "",
+    "text": "Create the PostgreSQL database with utf8 encoding. The PostgreSQL default encoding is SQL_ASCII. From the postgres user account;"
+  },
+  {
+    "heading": "Supported databases / Installation notes / PostgreSQL",
+    "anchor": "",
+    "text": "createdb -E utf8 DB_NAME"
+  },
+  {
+    "heading": "Supported databases / Installation notes / PostgreSQL",
+    "anchor": "",
+    "text": "Where DB_NAME is the name of your database"
+  },
+  {
+    "heading": "Supported databases / Installation notes / PostgreSQL",
+    "anchor": "",
+    "text": "If the Database in use is not utf8, adding ?client_encoding=utf8 to the db_url may solve any issue."
+  },
+  {
+    "heading": "Supported databases / Installation notes / PostgreSQL",
+    "anchor": "",
+    "text": "For PostgreSQL you may have to install a few dependencies:"
+  },
+  {
+    "heading": "Supported databases / Installation notes / PostgreSQL",
+    "anchor": "",
+    "text": "sudo apt-get install postgresql-server-dev-X.Y pip3 install psycopg2"
+  },
+  {
+    "heading": "Supported databases / Installation notes / PostgreSQL",
+    "anchor": "",
+    "text": "For using Unix Sockets, first create your user from the postgres user account;"
+  },
+  {
+    "heading": "Supported databases / Installation notes / PostgreSQL",
+    "anchor": "",
+    "text": "createuser USER_NAME"
+  },
+  {
+    "heading": "Supported databases / Installation notes / PostgreSQL",
+    "anchor": "",
+    "text": "Where USER_NAME is the name of the user running the Home Assistant instance (see securing your installation)."
+  },
+  {
+    "heading": "Supported databases / Installation notes / PostgreSQL",
+    "anchor": "",
+    "text": "Then add the following line to your pg_hba.conf:"
+  },
+  {
+    "heading": "Supported databases / Installation notes / PostgreSQL",
+    "anchor": "",
+    "text": "local DB_NAME USER_NAME peer"
+  },
+  {
+    "heading": "Supported databases / Installation notes / PostgreSQL",
+    "anchor": "",
+    "text": "Where DB_NAME is the name of your database and USER_NAME is the name of the user running the Home Assistant instance (see securing your installation)."
+  },
+  {
+    "heading": "Supported databases / Installation notes / PostgreSQL",
+    "anchor": "",
+    "text": "Reload the PostgreSQL configuration after that:"
+  },
+  {
+    "heading": "Supported databases / Installation notes / PostgreSQL",
+    "anchor": "",
+    "text": "$ sudo -i -u postgres psql -c \"SELECT pg_reload_conf();\" pg_reload_conf ---------------- t (1 row)"
+  },
+  {
+    "heading": "Supported databases / Installation notes / PostgreSQL",
+    "anchor": "",
+    "text": "A service restart will work as well."
+  },
+  {
+    "heading": "Supported databases / Related topics",
+    "anchor": "",
+    "text": "Sql integration"
+  },
+  {
+    "heading": "Supported databases / Related topics / Help us improve our documentation",
+    "anchor": "",
+    "text": "Suggest an edit to this page, or provide/view feedback for this page."
+  },
+  {
+    "heading": "Supported databases / Related topics / Help us improve our documentation",
+    "anchor": "",
+    "text": "Edit"
+  },
+  {
+    "heading": "Supported databases / Related topics / Help us improve our documentation",
+    "anchor": "",
+    "text": "Provide feedback"
+  },
+  {
+    "heading": "Supported databases / Related topics / Help us improve our documentation",
+    "anchor": "",
+    "text": "View pending feedback"
+  }
+]

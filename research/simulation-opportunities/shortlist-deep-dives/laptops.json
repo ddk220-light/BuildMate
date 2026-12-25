@@ -1,0 +1,453 @@
+{
+  "id": "laptops",
+  "title": "Laptop selection: configurations, complete cost, and compatibility",
+  "summary": "Conditional opportunity. A small no-key OEM and user-quote catalog can support deterministic software checks, configuration costs and desk wiring. Best Buy is the strongest prospective structured offer route after the pending key and retention design are resolved. Performance needs matched measurements.",
+  "catalog_routes": [
+    {
+      "name": "Best Buy Products and Stores",
+      "url": "https://bestbuyapis.github.io/api-documentation/",
+      "access": "API key required; user reports key pending. Public docs available; no authenticated request tested.",
+      "fields": [
+        "sku",
+        "manufacturer",
+        "modelNumber",
+        "upc",
+        "specifications",
+        "salePrice",
+        "regularPrice",
+        "onlineAvailability",
+        "inStoreAvailability",
+        "itemUpdateDate"
+      ],
+      "limitations": "Historical/current records coexist; exact configuration and active availability need verification. Terms permit temporary content caching up to 72 hours, not indefinite snapshots. Published limits: 50,000/day and 5/second. Full coverage unverified.",
+      "status": "conditional_pending_key"
+    },
+    {
+      "name": "eBay Browse",
+      "url": "https://www.developer.ebay.com/develop/api/buy/browse_api",
+      "access": "Application OAuth token; production eligibility, approvals and applicable contracts. Sandbox is not live supply.",
+      "fields": [
+        "itemId",
+        "GTIN/aspects when supplied",
+        "price",
+        "condition",
+        "seller",
+        "shipping",
+        "returns",
+        "availability"
+      ],
+      "limitations": "Listing facts can be incomplete or seller-specific. Refurbished condition and included accessories matter. Endpoint quotas and exact production approval outcome untested.",
+      "status": "conditional_partner_access"
+    },
+    {
+      "name": "Icecat Open/Full",
+      "url": "https://iceclog.com/manual-for-icecat-json-product-requests/",
+      "access": "Registered account, username and tokens; Open subset or paid Full content.",
+      "fields": [
+        "brand",
+        "part code",
+        "GTIN",
+        "feature groups",
+        "variants",
+        "media",
+        "lifecycle"
+      ],
+      "limitations": "One product per JSON request; brand/reseller restrictions. Not an offer feed. Open license version 1.4 restricts downstream commercial generative-AI use; separate rights needed for BuildMate RAG.",
+      "status": "exclude_rag_pending_rights"
+    },
+    {
+      "name": "Lenovo PSREF",
+      "url": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_P14s_Gen_6_AMD/ThinkPad_P14s_Gen_6_AMD_Spec.pdf",
+      "access": "Public no-key PDF reading.",
+      "fields": [
+        "family option tables",
+        "memory and storage topology",
+        "port/display limits"
+      ],
+      "limitations": "Family option union, not exact MTM. Small fact curation possible; bulk reuse rights unverified.",
+      "status": "curated_facts_available"
+    },
+    {
+      "name": "Framework OEM",
+      "url": "https://frame.work/laptop13?tab=specs",
+      "access": "Public specs, guides and licensed hardware repository.",
+      "fields": [
+        "board generation",
+        "selected components",
+        "expansion cards",
+        "drawings"
+      ],
+      "limitations": "Separate original/Pro and board generations. Store prices need a configured quote; detailed slot KB unrendered. CC BY 4.0 applies to repository, not all website content.",
+      "status": "curated_facts_available"
+    },
+    {
+      "name": "Apple OEM",
+      "url": "https://support.apple.com/en-us/126320",
+      "access": "Public no-key specification page.",
+      "fields": [
+        "model/chip",
+        "memory/storage options",
+        "ports",
+        "display limits"
+      ],
+      "limitations": "Exact selected configuration and seller price separate. No bulk embedding permission inferred.",
+      "status": "curated_facts_available"
+    },
+    {
+      "name": "Newegg Marketplace",
+      "url": "https://developer.newegg.com/client-library/",
+      "access": "Seller account/API credentials.",
+      "fields": [
+        "seller items",
+        "orders",
+        "returns",
+        "feeds"
+      ],
+      "limitations": "No verified public buyer catalog route; exclude from spike.",
+      "status": "unsuitable_route"
+    }
+  ],
+  "reference_examples": [
+    {
+      "name": "Lenovo PSREF port and configuration diagrams",
+      "url": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_P14s_Gen_6_AMD/ThinkPad_P14s_Gen_6_AMD_Spec.pdf",
+      "usable_for": "Slot map and documented upgrade/display constraints.",
+      "limits": "Verify exact sold MTM; family limits do not establish benchmark performance."
+    },
+    {
+      "name": "Framework AI 300 DIY quick-start",
+      "url": "https://guides.frame.work/Guide/Framework+Laptop+13+(AMD+Ryzen%E2%84%A2+AI+300+Series)+DIY+Edition+Quick+Start+Guide/404",
+      "usable_for": "Worked assembly sequence and complete component basket.",
+      "limits": "Match generation and selected parts; not a measured performance result."
+    },
+    {
+      "name": "Framework hardware drawings",
+      "url": "https://github.com/FrameworkComputer/Framework-Laptop-13",
+      "usable_for": "Existing component schematics and module relationships under CC BY 4.0.",
+      "limits": "Verify each selected file/generation and preserve attribution."
+    },
+    {
+      "name": "CalDigit TS4 dual-display setup",
+      "url": "https://www.caldigit.com/thunderbolt-station-4/",
+      "usable_for": "One DisplayPort display plus a spare Thunderbolt port/video adapter path, checked against host specifications.",
+      "limits": "Exact monitor, resolution, cable and host conditions required; no physical validation performed."
+    },
+    {
+      "name": "Puget Bench user workflow",
+      "url": "https://www.pugetsystems.com/pugetbench/creators/user-guide/",
+      "usable_for": "Separate measured-specimen records and comparable-version requirements.",
+      "limits": "No public-data license or exact candidate measurement established."
+    }
+  ],
+  "rag_resources": [
+    {
+      "name": "Lenovo configuration tables",
+      "url": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_P14s_Gen_6_AMD/ThinkPad_P14s_Gen_6_AMD_Spec.pdf",
+      "structure": "Model-scoped facts with revision, units, option versus installed flags and citations.",
+      "reuse_notes": "Independently authored small fact records; no permission inferred for full-document embedding."
+    },
+    {
+      "name": "Framework hardware repository",
+      "url": "https://github.com/FrameworkComputer/Framework-Laptop-13",
+      "structure": "Generation/module/file/license metadata with diagrams and connector references.",
+      "reuse_notes": "Repository declares CC BY 4.0; attribute and follow conditions. External linked guides have separate rights."
+    },
+    {
+      "name": "Revit 2027 requirements",
+      "url": "https://help.autodesk.com/view/RVT/2027/ENU/?caas=caas%2Fsfdcarticles%2Fsfdcarticles%2FSystem-requirements-for-Revit-2027-products.html",
+      "structure": "Software version, OS/architecture, profile, thresholds and virtualization exceptions.",
+      "reuse_notes": "Keep short original rule descriptions and links; no full manual redistribution assumption."
+    },
+    {
+      "name": "Premiere requirements",
+      "url": "https://helpx.adobe.com/premiere/desktop/get-started/technical-requirements/adobe-premiere-pro-technical-requirements.html",
+      "structure": "Versioned OS-specific requirement profiles; memory, GPU and storage rules.",
+      "reuse_notes": "Preserve update date and scope; requirements are not benchmark predictions."
+    },
+    {
+      "name": "Apple/CalDigit connection rules",
+      "url": "https://www.caldigit.com/thunderbolt-station-4/",
+      "structure": "Host-port-dock-cable-monitor edges with explicit mode conditions and separate Apple host evidence.",
+      "reuse_notes": "Short cited facts; unresolved combinations remain unknown. Do not ingest whole support sites without rights review."
+    },
+    {
+      "name": "Puget Bench measurement methodology",
+      "url": "https://www.pugetsystems.com/pugetbench/creators/user-guide/",
+      "structure": "Application/benchmark version, preset, hardware specimen, per-workload metric and test conditions.",
+      "reuse_notes": "Guide access is not permission to ingest public result database; use authorized supplied results."
+    },
+    {
+      "name": "Icecat content",
+      "url": "https://iceclog.com/open-content-license/",
+      "structure": "Potential structured product evidence, excluded from initial corpus.",
+      "reuse_notes": "Separate written rights required before proposed commercial generative-AI/RAG use."
+    }
+  ],
+  "scenarios": [
+    {
+      "opener": "I am an architecture student with $1,800 for a complete Revit 2027 setup and an existing monitor.",
+      "inputs": [
+        "school workflow and virtualization policy",
+        "exact offers/configurations",
+        "RAM/GPU and upgrade quotes",
+        "monitor inputs",
+        "software entitlements"
+      ],
+      "visual": "Requirement matrix, upgrade-slot diagram and complete cost stack.",
+      "decision": "Compare the chosen native or permitted VM profile, then select a complete basket that meets requirements and budget. Memory upgradeability or virtualization costs can change the choice.",
+      "limits": "Revit profiles are architecture-specific; no blanket Mac exclusion or model-speed prediction. Exact quotes required."
+    },
+    {
+      "opener": "I edit two hours of 4K footage per project and have $2,400 including working storage.",
+      "inputs": [
+        "Premiere version/OS",
+        "codec and bitrate",
+        "duration/copies",
+        "user cache allowance",
+        "exact RAM/GPU/drives",
+        "quotes"
+      ],
+      "visual": "Storage occupancy and cost animation; versioned requirement checks.",
+      "decision": "At the labeled hypothetical 100 Mb/s, two hours are 90 GB decimal; two copies plus 100 GB cache need 280 GB before apps. Compare larger internal storage against a complete external-drive basket.",
+      "limits": "Constant-bitrate arithmetic uses supplied assumptions. OS-specific requirements differ; export time needs comparable measured specimens."
+    },
+    {
+      "opener": "I want one cable for two existing 4K/60 DisplayPort monitors, Ethernet and a webcam.",
+      "inputs": [
+        "exact monitor models",
+        "host configuration",
+        "dock model",
+        "cables/adapters",
+        "charging needs",
+        "quoted accessories and tax"
+      ],
+      "visual": "Connection-path diagram with ports and running full setup cost.",
+      "decision": "Validate a documented two-display path. Changing the requirement to three native external displays disqualifies the M5 Air route; adapter needs can reverse the price comparison.",
+      "limits": "Exact host/monitor/cable modes must match. No dock socket-count shortcut or physical interoperability claim."
+    }
+  ],
+  "spike": {
+    "scope": "Six manually verified configurations, three independently supplied or labeled synthetic quotes, two software profiles and one documented dual-monitor desk. Research prototype only.",
+    "inputs": [
+      "exact configuration identities separated from seller offers",
+      "public OEM facts with citations and rights status",
+      "user goals and existing equipment",
+      "independent authorized quotes",
+      "software version/profile",
+      "monitor/cable specifications",
+      "tax/shipping supplied by user"
+    ],
+    "engine": "LLM produces editable typed inputs. Deterministic versioned rules check software thresholds, slots and connection paths; calculate component/software/accessory totals, supplied tax and storage headroom. Benchmark specimens remain separate. No runtime, battery or future-price prediction.",
+    "validation": "Reproduce 90 GB and 280 GB arithmetic; reconcile a supplied complete quote; check two documented wiring paths; verify identical versioned inputs yield identical outputs. These are proposed spike checks, not completed hardware tests.",
+    "first_blocker": "Catalog-backed version: pending Best Buy key, exact offer-to-configuration matching and permissible retention/display design. No-key curated prototype can proceed with independently supplied quotes. Icecat AI rights and eBay production approval remain separate blockers."
+  },
+  "readiness": {
+    "catalog": "conditional",
+    "simulation": "ready",
+    "rag": "conditional",
+    "overall": "conditional",
+    "reason": "Public OEM references support a narrow deterministic cost/compatibility tool. Scalable current offers depend on access, identity matching and rights. Benchmark-based performance and broad corpus ingestion need additional evidence/permission."
+  },
+  "sources": [
+    {
+      "id": "1",
+      "title": "Our APIs",
+      "publisher": "Best Buy Developer",
+      "url": "https://developers.bestbuy.com/apis",
+      "accessed": "2026-09-10",
+      "status": "opened",
+      "claim_supported": "Products, categories, store and open-box routes; advertised coverage.",
+      "access_notes": "Public overview read; no API call or key activation."
+    },
+    {
+      "id": "2",
+      "title": "Best Buy Developer API Documentation",
+      "publisher": "Best Buy Developer",
+      "url": "https://bestbuyapis.github.io/api-documentation/",
+      "accessed": "2026-09-10",
+      "status": "opened",
+      "claim_supported": "Key requirement, product identity/offer fields, filtering and response formats.",
+      "access_notes": "Public documentation read. User's pending key was not accessed or tested; link expiry differs from legal retention."
+    },
+    {
+      "id": "3",
+      "title": "Terms & Conditions",
+      "publisher": "Best Buy Developer",
+      "url": "https://developer.bestbuy.com/legal",
+      "accessed": "2026-09-10",
+      "status": "opened",
+      "claim_supported": "Temporary content cache cap of 72 hours and published API rate limits.",
+      "access_notes": "Legal text read. No permission for permanent API-content snapshots or RAG inferred."
+    },
+    {
+      "id": "4",
+      "title": "Browse API",
+      "publisher": "eBay Developers Program",
+      "url": "https://www.developer.ebay.com/develop/api/buy/browse_api",
+      "accessed": "2026-09-10",
+      "status": "opened",
+      "claim_supported": "Buyer listing search/details and application OAuth token.",
+      "access_notes": "No account, token or sandbox call."
+    },
+    {
+      "id": "5",
+      "title": "Buy API requirements",
+      "publisher": "eBay Developers Program",
+      "url": "https://developer.ebay.com/api-docs/buy/buy-requirements.html",
+      "accessed": "2026-09-10",
+      "status": "opened",
+      "claim_supported": "Production eligibility, approvals and applicable contracts.",
+      "access_notes": "Documentation read; approval and live coverage unverified. Checkout-specific rules were not generalized to Browse."
+    },
+    {
+      "id": "6",
+      "title": "Content Subscription",
+      "publisher": "Icecat",
+      "url": "https://icecat.com/content-subscription/",
+      "accessed": "2026-09-10",
+      "status": "opened",
+      "claim_supported": "Open versus Full coverage and structured delivery options.",
+      "access_notes": "Public plan information only; no paid subscription or product retrieval."
+    },
+    {
+      "id": "7",
+      "title": "Manual for Icecat JSON Product Requests",
+      "publisher": "Icecat",
+      "url": "https://iceclog.com/manual-for-icecat-json-product-requests/",
+      "accessed": "2026-09-10",
+      "status": "opened",
+      "claim_supported": "Registered username/tokens, identity keys, feature groups and single-product requests.",
+      "access_notes": "Version 2.3, 18 May 2026. No account, token or API execution."
+    },
+    {
+      "id": "8",
+      "title": "Open Content License",
+      "publisher": "Icecat",
+      "url": "https://iceclog.com/open-content-license/",
+      "accessed": "2026-09-10",
+      "status": "opened",
+      "claim_supported": "Clause 10 restricts AI uses, including downstream commercial generative AI frameworks.",
+      "access_notes": "Version 1.4 dated 11 February 2026 in body; no separate license obtained. Exclude from proposed RAG pending rights."
+    },
+    {
+      "id": "9",
+      "title": "ThinkPad P14s Gen 6 (AMD) Product Specifications Reference",
+      "publisher": "Lenovo",
+      "url": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_P14s_Gen_6_AMD/ThinkPad_P14s_Gen_6_AMD_Spec.pdf",
+      "accessed": "2026-09-10",
+      "status": "opened",
+      "claim_supported": "Family options, ports, memory/SSD slots and display capabilities.",
+      "access_notes": "PDF text read, revised 27 August 2026. Exact retailer SKU/MTM not established; no hardware test."
+    },
+    {
+      "id": "10",
+      "title": "Framework Laptop 13: Tech Specs",
+      "publisher": "Framework",
+      "url": "https://frame.work/laptop13?tab=specs",
+      "accessed": "2026-09-10",
+      "status": "opened",
+      "claim_supported": "Component/configuration choices and distinction between product generations.",
+      "access_notes": "Public specs read; no configured cart or price assumed."
+    },
+    {
+      "id": "11",
+      "title": "Framework Laptop 13 (AMD Ryzen AI 300 Series) DIY Edition Quick Start Guide",
+      "publisher": "Framework",
+      "url": "https://guides.frame.work/Guide/Framework+Laptop+13+(AMD+Ryzen%E2%84%A2+AI+300+Series)+DIY+Edition+Quick+Start+Guide/404",
+      "accessed": "2026-09-10",
+      "status": "opened",
+      "claim_supported": "Existing assembly workflow for a concrete DIY configuration.",
+      "access_notes": "Public guide read; no physical assembly; repository license not automatically extended to this guide."
+    },
+    {
+      "id": "12",
+      "title": "FrameworkComputer/Framework-Laptop-13",
+      "publisher": "Framework Computer",
+      "url": "https://github.com/FrameworkComputer/Framework-Laptop-13",
+      "accessed": "2026-09-10",
+      "status": "opened",
+      "claim_supported": "Hardware drawings, module documentation and explicit CC BY 4.0 declaration.",
+      "access_notes": "README and repository listing read; specific files must be matched to board generation."
+    },
+    {
+      "id": "13",
+      "title": "MacBook Air (13-inch, M5) - Tech Specs",
+      "publisher": "Apple",
+      "url": "https://support.apple.com/en-us/126320",
+      "accessed": "2026-09-10",
+      "status": "opened",
+      "claim_supported": "Host display limit and native display operation.",
+      "access_notes": "Public specifications read; no reseller exact configuration or pricing inferred."
+    },
+    {
+      "id": "14",
+      "title": "Thunderbolt 4 Dock | TS4",
+      "publisher": "CalDigit",
+      "url": "https://www.caldigit.com/thunderbolt-station-4/",
+      "accessed": "2026-09-10",
+      "status": "opened",
+      "claim_supported": "Existing dual-display wiring options and host/cable-dependent limits.",
+      "access_notes": "Main current compatibility text includes M5; older FAQ rows coexist. Use Apple host specification to resolve scope, not old generic rows."
+    },
+    {
+      "id": "15",
+      "title": "System requirements for Revit 2027 products",
+      "publisher": "Autodesk",
+      "url": "https://help.autodesk.com/view/RVT/2027/ENU/?caas=caas%2Fsfdcarticles%2Fsfdcarticles%2FSystem-requirements-for-Revit-2027-products.html",
+      "accessed": "2026-09-10",
+      "status": "opened",
+      "claim_supported": "Native balanced profile and separate Mac virtualization route.",
+      "access_notes": "Full requirement table read; thresholds do not establish workload speed."
+    },
+    {
+      "id": "16",
+      "title": "Adobe Premiere technical requirements",
+      "publisher": "Adobe",
+      "url": "https://helpx.adobe.com/premiere/desktop/get-started/technical-requirements/adobe-premiere-pro-technical-requirements.html",
+      "accessed": "2026-09-10",
+      "status": "opened",
+      "claim_supported": "OS-specific recommended hardware and media/cache storage guidance.",
+      "access_notes": "Updated 9 September 2026; applicable versions listed on page. No performance inference from requirement compliance."
+    },
+    {
+      "id": "17",
+      "title": "Puget Bench for Creators: User Guide",
+      "publisher": "Puget Systems",
+      "url": "https://www.pugetsystems.com/pugetbench/creators/user-guide/",
+      "accessed": "2026-09-10",
+      "status": "opened",
+      "claim_supported": "Measured result metadata and benchmark execution/comparison context.",
+      "access_notes": "Guide only; no benchmark run, result upload, bulk dataset, or redistribution permission."
+    },
+    {
+      "id": "18",
+      "title": "Client Library / SDK",
+      "publisher": "Newegg Developer",
+      "url": "https://developer.newegg.com/client-library/",
+      "accessed": "2026-09-10",
+      "status": "opened",
+      "claim_supported": "Seller-oriented API scope and credential requirement.",
+      "access_notes": "Public docs read; simulation examples are not live buyer catalog access."
+    },
+    {
+      "id": "19",
+      "title": "Expansion Card functionality on Framework Laptop 13 (AMD Ryzen AI 300 Series)",
+      "publisher": "Framework",
+      "url": "https://knowledgebase.frame.work/expansion-card-functionality-on-framework-laptop-13-amd-ryzen-ai-300-series-Hy5SfMRs1l",
+      "accessed": "2026-09-10",
+      "status": "unresolved_rendering",
+      "claim_supported": "Source candidate for detailed slot-specific compatibility.",
+      "access_notes": "Page open returned no extractable body. Do not populate detailed slot rules from this retrieval."
+    },
+    {
+      "id": "20",
+      "title": "ThinkPad P14s Gen 6 (AMD) product page",
+      "publisher": "Lenovo PSREF",
+      "url": "https://psref.lenovo.com/Product/ThinkPad/ThinkPad_P14s_Gen_6_AMD",
+      "accessed": "2026-09-10",
+      "status": "unresolved_rendering",
+      "claim_supported": "Candidate exact-model lookup route.",
+      "access_notes": "Dynamic page returned no extractable body; exact U.S. MTM remains unresolved."
+    }
+  ]
+}

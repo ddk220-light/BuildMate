@@ -1,0 +1,397 @@
+{
+  "status": "self_reviewed_reference_draft",
+  "variants": [
+    {
+      "group": "JT01",
+      "branch": "answered",
+      "intro": "For a standalone watering controller, these three Picos offer different setup and expansion tradeoffs. A pump or valve needs an appropriate driver and power supply; do not connect it directly to a GPIO pin.",
+      "options": [
+        {
+          "sku": "6328",
+          "best": "Start wiring with fitted headers",
+          "why": "Runs the small embedded program and connects to a breadboard without soldering board headers.",
+          "tradeoff": "No built-in Wi-Fi; controller code and the sensor/output interface still need to be built.",
+          "condition": ""
+        },
+        {
+          "sku": "6006",
+          "best": "The same controller with a lower board price",
+          "why": "Has the same Pico 2 processor and memory as A.",
+          "tradeoff": "Bare pads mean you must arrange soldered headers or another suitable connection.",
+          "condition": ""
+        },
+        {
+          "sku": "5526",
+          "best": "Leave room for remote readings",
+          "why": "Adds Wi-Fi if you later want to report plant conditions.",
+          "tradeoff": "Older processor and less memory than Pico 2; bare pads and wireless setup add work. Wi-Fi is optional for this task.",
+          "condition": ""
+        }
+      ]
+    },
+    {
+      "group": "JT01",
+      "branch": "skipped",
+      "intro": "These represent two different roles: a small watering controller, or a Linux host for Home Assistant. The host is not a complete irrigation controller; neither board should drive a pump directly from GPIO.",
+      "options": [
+        {
+          "sku": "6328",
+          "best": "A dedicated watering controller",
+          "why": "Fits an embedded schedule-and-sensor program without running a desktop or server.",
+          "tradeoff": "No wireless or Linux applications.",
+          "condition": "Choose for a standalone controller; you need access to a programming computer and USB data cable."
+        },
+        {
+          "sku": "4296",
+          "best": "Host Home Assistant and coordinate automation",
+          "why": "Pi 4 with 4 GB exceeds the current Home Assistant guide’s 2 GB suggested minimum.",
+          "tradeoff": "Adds OS, storage and power setup; a separate compatible interface must operate the watering hardware.",
+          "condition": "Choose if this board should host Home Assistant, not just run a small controller program."
+        },
+        {
+          "sku": "5813",
+          "best": "A newer Home Assistant host with more capacity",
+          "why": "Pi 5 with 8 GB is within the documented Home Assistant installation route and leaves more RAM for a measured larger workload.",
+          "tradeoff": "Highest snapshot board price here; extra RAM is not needed for a simple schedule and Pi 5 changes power/cooling considerations.",
+          "condition": "Choose for a broader home-automation host and check the current Home Assistant Pi 5 setup requirements."
+        }
+      ]
+    },
+    {
+      "group": "JT02",
+      "branch": "direct",
+      "intro": "A wireless Pico is sufficient for this sensor-to-dashboard role. The Adafruit guide supports Pico W and Pico 2 W with board-specific WipperSnapper firmware. Ambient temperature and humidity require an external sensor; the chip’s own temperature is not greenhouse temperature.",
+      "options": [
+        {
+          "sku": "5526",
+          "best": "An economical wireless sensor node",
+          "why": "Pico W is explicitly supported in the Adafruit WipperSnapper guide and connects over 2.4 GHz Wi-Fi.",
+          "tradeoff": "Bare pads require an appropriate sensor connection; less memory than Pico 2 W.",
+          "condition": ""
+        },
+        {
+          "sku": "6087",
+          "best": "More embedded memory for future work",
+          "why": "Pico 2 W is also covered by the guide and provides more SRAM and flash than Pico W.",
+          "tradeoff": "Bare pads still need connections. Use the Pico 2 W firmware, not the Pico W image.",
+          "condition": ""
+        },
+        {
+          "sku": "6315",
+          "best": "Wireless sensing with fitted headers",
+          "why": "Provides Pico 2 W capability with headers ready for breadboard wiring.",
+          "tradeoff": "Out of stock in the saved catalog; it is a restock alternative, not an immediately available offer.",
+          "condition": "Only if Adafruit restocks this SKU; recheck the listing before planning around it."
+        }
+      ]
+    },
+    {
+      "group": "JT03",
+      "branch": "answered",
+      "intro": "Adafruit’s old guide explicitly warns that its steps do not work with Pi-hole 6 and later. Use Pi-hole’s current instructions on a maintained supported OS. Pi-hole needs a Linux host, with a documented 512 MB RAM floor; the board must support a maintained Linux installation. All three below include Ethernet for your router-side setup.",
+      "options": [
+        {
+          "sku": "3055",
+          "best": "A modest wired DNS-filter host",
+          "why": "Provides Ethernet and 1 GB RAM, above Pi-hole’s documented 512 MB floor.",
+          "tradeoff": "100 Mbps Ethernet and USB 2.0; this is a lightweight-service option, not a throughput guarantee.",
+          "condition": ""
+        },
+        {
+          "sku": "3775",
+          "best": "Another Pi 3 wired option",
+          "why": "Also provides 1 GB RAM with onboard Ethernet and runs a supported Linux setup.",
+          "tradeoff": "Costs more in this snapshot. Ethernet shares the USB 2.0 path; Pi-hole alone does not imply a need for this upgrade.",
+          "condition": ""
+        },
+        {
+          "sku": "4296",
+          "best": "Room for additional measured Linux services",
+          "why": "Has Ethernet, 4 GB RAM and USB 3.0 for a broader host role.",
+          "tradeoff": "Much higher board price than A; Pi-hole by itself does not justify 4 GB.",
+          "condition": ""
+        }
+      ]
+    },
+    {
+      "group": "JT03",
+      "branch": "skipped",
+      "intro": "Adafruit’s old guide explicitly warns that its steps do not work with Pi-hole 6 and later. Use Pi-hole’s current instructions on a maintained supported OS. Pi-hole needs a Linux host, with a documented 512 MB RAM floor; the board must support a maintained Linux installation. Since the connection is unspecified, compare a Wi-Fi-only board with two wired-capable hosts.",
+      "options": [
+        {
+          "sku": "4027",
+          "best": "A minimal Wi-Fi-only host",
+          "why": "The Pi 3 A+ has Wi-Fi and reaches the documented 512 MB RAM minimum.",
+          "tradeoff": "No onboard Ethernet and no margin above the RAM floor; only one USB port.",
+          "condition": "Choose only if Wi-Fi is acceptable, use a maintained supported OS, and keep the workload within its small memory budget."
+        },
+        {
+          "sku": "3055",
+          "best": "A modest wired DNS-filter host",
+          "why": "Provides Ethernet and 1 GB RAM, above Pi-hole’s documented 512 MB floor.",
+          "tradeoff": "100 Mbps Ethernet and USB 2.0; this is a lightweight-service option, not a throughput guarantee.",
+          "condition": ""
+        },
+        {
+          "sku": "4296",
+          "best": "Room for additional measured Linux services",
+          "why": "Has Ethernet, 4 GB RAM and USB 3.0 for a broader host role.",
+          "tradeoff": "Much higher board price than A; Pi-hole by itself does not justify 4 GB.",
+          "condition": ""
+        }
+      ]
+    },
+    {
+      "group": "JT04",
+      "branch": "answered",
+      "intro": "With a laptop available, a Pico is a practical base for learning code that controls electronics. These choices differ in wiring convenience and whether you want wireless experiments later.",
+      "options": [
+        {
+          "sku": "6328",
+          "best": "Start with breadboard experiments",
+          "why": "Fitted headers and Pico 2 capability support a hands-on embedded learning path.",
+          "tradeoff": "No radio. Use a CircuitPython or MicroPython download matched to Pico 2.",
+          "condition": ""
+        },
+        {
+          "sku": "6006",
+          "best": "Start with the onboard LED and add wiring later",
+          "why": "Same processor and memory as A at a lower snapshot board price.",
+          "tradeoff": "External circuits require arranging header soldering or other suitable connections.",
+          "condition": ""
+        },
+        {
+          "sku": "5526",
+          "best": "Learn connected electronics later",
+          "why": "Wi-Fi gives a path from local button/LED work to simple networked sensors.",
+          "tradeoff": "Bare pads require connections, and wireless adds software concepts; Pico W has less memory than Pico 2.",
+          "condition": ""
+        }
+      ]
+    },
+    {
+      "group": "JT04",
+      "branch": "skipped",
+      "intro": "If you already have a programming computer, A starts an embedded learning path. B and C are Linux computers for learning on the board itself; their listings do not include a complete desktop setup.",
+      "options": [
+        {
+          "sku": "6328",
+          "best": "Learn embedded code and circuits",
+          "why": "Fitted headers make external input/output easier to start.",
+          "tradeoff": "Not a Linux desktop; no built-in wireless.",
+          "condition": "Requires access to a programming computer and an appropriate USB data cable."
+        },
+        {
+          "sku": "3055",
+          "best": "Learn Linux alongside electronics",
+          "why": "A full computer can run a supported Raspberry Pi OS environment and GPIO exercises.",
+          "tradeoff": "1 GB RAM is limited for modern desktop tasks. Storage, power and an access/display setup are additional.",
+          "condition": "Choose if Linux learning is part of the goal and the limited memory fits the intended applications."
+        },
+        {
+          "sku": "4795",
+          "best": "A keyboard-style Linux learning computer",
+          "why": "Includes the computer in a keyboard with 4 GB RAM.",
+          "tradeoff": "This is the computer-only offer; it still needs a suitable display/access setup, power and storage. Physical GPIO access differs from a bare board.",
+          "condition": "Choose if you want a keyboard computer and can supply the remaining setup."
+        }
+      ]
+    },
+    {
+      "group": "JT05",
+      "branch": "direct",
+      "intro": "Use a Pico with fitted headers for this button-and-LED lesson. The original guide is Pico-based; install CircuitPython for the exact board you buy and check its pin labels.",
+      "options": [
+        {
+          "sku": "6328",
+          "best": "A currently stocked fitted-header learning board",
+          "why": "Pico 2 with headers suits breadboard digital input/output without soldering board headers.",
+          "tradeoff": "Use the Pico 2 firmware target; do not copy an original Pico firmware file blindly.",
+          "condition": ""
+        },
+        {
+          "sku": "5525",
+          "best": "Stay with the original Pico generation",
+          "why": "Pico H is the original RP2040 Pico with fitted headers, close to the guide’s original board.",
+          "tradeoff": "Less memory than Pico 2 and out of stock in the saved catalog.",
+          "condition": "Only if this SKU is restocked; do not count it as available now."
+        },
+        {
+          "sku": "6315",
+          "best": "Keep wireless projects open for later",
+          "why": "Pico 2 W with headers also has a board-specific CircuitPython download.",
+          "tradeoff": "Wi-Fi is not needed for this lesson and this SKU is out of stock in the snapshot.",
+          "condition": "Only if restocked; use its own firmware and check the lesson’s pin labels."
+        }
+      ]
+    },
+    {
+      "group": "JT06",
+      "branch": "answered",
+      "intro": "Your Wi-Fi dashboard requirement narrows this to wireless Picos. All three board prices are below $15 in the saved snapshot; that is not a complete logger budget. Ambient temperature needs an external sensor. One documented dashboard route is WipperSnapper with Adafruit IO.",
+      "options": [
+        {
+          "sku": "5526",
+          "best": "An economical wireless sensor node",
+          "why": "Pico W is explicitly supported in the Adafruit WipperSnapper guide and connects over 2.4 GHz Wi-Fi.",
+          "tradeoff": "Bare pads require an appropriate sensor connection; less memory than Pico 2 W.",
+          "condition": ""
+        },
+        {
+          "sku": "6087",
+          "best": "More embedded memory for future work",
+          "why": "Pico 2 W is also covered by the guide and provides more SRAM and flash than Pico W.",
+          "tradeoff": "Bare pads still need connections. Use the Pico 2 W firmware, not the Pico W image.",
+          "condition": ""
+        },
+        {
+          "sku": "6315",
+          "best": "Wireless sensing with fitted headers",
+          "why": "Provides Pico 2 W capability with headers ready for breadboard wiring.",
+          "tradeoff": "Out of stock in the saved catalog; it is a restock alternative, not an immediately available offer.",
+          "condition": "Only if Adafruit restocks this SKU; recheck the listing before planning around it."
+        }
+      ]
+    },
+    {
+      "group": "JT06",
+      "branch": "skipped",
+      "intro": "These board prices fit the stated board-only budget. A supports local readings/logging; B and C leave a Wi-Fi dashboard path open. The board’s own chip temperature is not a substitute for a suitable ambient sensor.",
+      "options": [
+        {
+          "sku": "6328",
+          "best": "A simple wired/local logger",
+          "why": "Fitted headers simplify connecting a sensor to an embedded logging program.",
+          "tradeoff": "No Wi-Fi. Plan finite local storage and data export rather than assuming unlimited logging.",
+          "condition": "Choose if local readings and later export are sufficient."
+        },
+        {
+          "sku": "5526",
+          "best": "An economical wireless sensor node",
+          "why": "Pico W is explicitly supported in the Adafruit WipperSnapper guide and connects over 2.4 GHz Wi-Fi.",
+          "tradeoff": "Bare pads require an appropriate sensor connection; less memory than Pico 2 W.",
+          "condition": ""
+        },
+        {
+          "sku": "6087",
+          "best": "More embedded memory for future work",
+          "why": "Pico 2 W is also covered by the guide and provides more SRAM and flash than Pico W.",
+          "tradeoff": "Bare pads still need connections. Use the Pico 2 W firmware, not the Pico W image.",
+          "condition": ""
+        }
+      ]
+    },
+    {
+      "group": "JT07",
+      "branch": "answered",
+      "intro": "Keep the Linux environment: a Pico will not run your existing Linux service unchanged. These computers provide different capacity and I/O tradeoffs; the service’s packages and attached hardware still need checking on the chosen board.",
+      "options": [
+        {
+          "sku": "3055",
+          "best": "A small Linux proof of concept",
+          "why": "Supports Linux with GPIO and Ethernet for a modest prototype.",
+          "tradeoff": "Only 1 GB RAM, USB 2.0 and 100 Mbps Ethernet.",
+          "condition": "Choose if the existing service and its dependencies fit this board’s limited capacity and supported OS."
+        },
+        {
+          "sku": "4296",
+          "best": "A broader Linux prototype",
+          "why": "4 GB RAM, Gigabit Ethernet and USB 3.0 provide more room and interfaces than the Pi 3 option.",
+          "tradeoff": "Higher board price; unspecified package or device compatibility is not guaranteed.",
+          "condition": ""
+        },
+        {
+          "sku": "5813",
+          "best": "Test on a newer Linux platform",
+          "why": "8 GB RAM and Pi 5’s newer platform can support a more demanding prototype after validation.",
+          "tradeoff": "Highest price here, with Pi 5 power/cooling and peripheral compatibility work.",
+          "condition": "Choose if the prototype benefits from the newer platform and you can validate its software and hardware interfaces."
+        }
+      ]
+    },
+    {
+      "group": "JT07",
+      "branch": "skipped",
+      "intro": "A simple web interface can run on a wireless microcontroller; it does not automatically require Linux. The choice is whether you want a small embedded application or a full Linux service environment.",
+      "options": [
+        {
+          "sku": "6087",
+          "best": "Prototype an embedded controller",
+          "why": "Wireless Pico 2 can run embedded code for sensors/outputs and a suitably small network interface.",
+          "tradeoff": "No Linux packages or desktop server stack; memory and networking are constrained.",
+          "condition": "Choose if you can implement this as an embedded application rather than preserve a Linux service."
+        },
+        {
+          "sku": "3055",
+          "best": "A modest Linux proof of concept",
+          "why": "Provides a full OS environment for a small Linux application and hardware interfaces.",
+          "tradeoff": "Limited 1 GB RAM and older I/O; more system setup than a small firmware program.",
+          "condition": "Choose for Linux software whose requirements fit this board."
+        },
+        {
+          "sku": "4296",
+          "best": "More room for a Linux prototype",
+          "why": "4 GB RAM and USB 3.0 widen the set of practical Linux prototypes.",
+          "tradeoff": "Costs more and still requires software/device validation; additional RAM is not always useful.",
+          "condition": "Choose if a full Linux environment is needed and the interfaces fit the prototype."
+        }
+      ]
+    },
+    {
+      "group": "JT08",
+      "branch": "direct",
+      "intro": "Your stated workload points to a Linux computer with Ethernet and at least two USB 3 ports. All three below provide those ports. The under-1 GB measurement makes memory capacity a secondary difference; USB device drivers, shared I/O demand and power still need checking.",
+      "options": [
+        {
+          "sku": "4296",
+          "best": "Meet the stated needs with the lowest price here",
+          "why": "Pi 4 with 4 GB has substantial RAM margin over your reported use and supplies the requested ports.",
+          "tradeoff": "Actual peripheral throughput and power demand have not been measured; 4 GB is not a performance guarantee.",
+          "condition": ""
+        },
+        {
+          "sku": "4564",
+          "best": "Reserve more memory on the same Pi 4 platform",
+          "why": "Keeps Pi 4 interfaces while doubling RAM to 8 GB.",
+          "tradeoff": "Costs more and adds no benefit for your current RAM use unless the workload grows.",
+          "condition": ""
+        },
+        {
+          "sku": "5813",
+          "best": "Move to Pi 5 while keeping the requested port types",
+          "why": "Offers 8 GB and a newer processor/platform with Ethernet and two USB 3 ports.",
+          "tradeoff": "Requires checking Pi 5 software support, power and cooling; the task as stated does not require this upgrade.",
+          "condition": ""
+        }
+      ]
+    },
+    {
+      "group": "JT09",
+      "branch": "direct",
+      "intro": "Your measured 3 GB total peak makes memory margin the useful comparison. A leaves a small margin, B increases capacity on Pi 4, and C also changes the platform. Extra RAM does not make a workload faster unless memory was limiting it.",
+      "options": [
+        {
+          "sku": "4296",
+          "best": "Keep the next instance close to today’s size",
+          "why": "4 GB can contain the stated 3 GB total peak with a modest remaining margin.",
+          "tradeoff": "Growth can consume that margin quickly; the lowest price here is not the strongest growth choice.",
+          "condition": "Choose only if expected near-term growth stays within the margin and you continue measuring total memory use."
+        },
+        {
+          "sku": "4564",
+          "best": "Add capacity with less platform change",
+          "why": "8 GB gives more memory margin while staying in the Pi 4 family.",
+          "tradeoff": "Higher price; neither identical software behavior nor unlimited future capacity is guaranteed.",
+          "condition": ""
+        },
+        {
+          "sku": "5813",
+          "best": "Combine more memory with a platform upgrade",
+          "why": "8 GB and Pi 5 allow a newer platform if there are reasons beyond RAM to migrate.",
+          "tradeoff": "Retest the OS, packages and peripherals, and account for Pi 5 power/cooling. More RAM alone is not a speed claim.",
+          "condition": ""
+        }
+      ]
+    }
+  ]
+}

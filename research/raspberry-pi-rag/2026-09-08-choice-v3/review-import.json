@@ -1,0 +1,346 @@
+{
+  "imported_at": "2026-09-08T21:26:17.646Z",
+  "workspace_version": 185,
+  "backup_path": "D:\\AI\\BuildMate\\research\\retailer-review\\adafruit-pi-20260907\\workspace.json.before-choice-v3-184.json",
+  "actor": {
+    "name": "Codex choice-flow revision",
+    "identity": "agent"
+  },
+  "changes": [
+    {
+      "key": "research/C05",
+      "revision": 3,
+      "fields": [
+        "title",
+        "guidance",
+        "clarifying_question",
+        "limitations"
+      ]
+    },
+    {
+      "key": "research/T01",
+      "revision": 3,
+      "fields": [
+        "guidance",
+        "clarifying_question"
+      ]
+    },
+    {
+      "key": "research/T02",
+      "revision": 4,
+      "fields": [
+        "guidance",
+        "clarifying_question"
+      ]
+    },
+    {
+      "key": "research/T07",
+      "revision": 1,
+      "fields": [
+        "id",
+        "category",
+        "title",
+        "families",
+        "facts",
+        "guidance",
+        "clarifying_question",
+        "limitations",
+        "sources",
+        "checked_on",
+        "review_status"
+      ]
+    },
+    {
+      "key": "conversations/DEV01",
+      "revision": 3,
+      "fields": [
+        "title",
+        "final_constraints.project",
+        "final_constraints.experience",
+        "final_constraints.computer",
+        "final_constraints.wireless",
+        "final_constraints.soldering",
+        "final_constraints.board_budget_usd",
+        "final_constraints.starter_parts_budget_usd",
+        "final_constraints.final_strip",
+        "final_constraints.runtime",
+        "final_constraints.budget_scope",
+        "expected_resolution",
+        "acceptable_alternatives",
+        "known_gaps",
+        "messages",
+        "interaction_contract"
+      ]
+    },
+    {
+      "key": "conversations/DEV02",
+      "revision": 3,
+      "fields": [
+        "expected_resolution",
+        "messages",
+        "interaction_contract"
+      ]
+    },
+    {
+      "key": "conversations/DEV03",
+      "revision": 3,
+      "fields": [
+        "final_constraints.experience",
+        "expected_resolution",
+        "messages",
+        "interaction_contract"
+      ]
+    },
+    {
+      "key": "conversations/DEV04",
+      "revision": 3,
+      "fields": [
+        "expected_resolution",
+        "messages",
+        "interaction_contract"
+      ]
+    },
+    {
+      "key": "conversations/DEV05",
+      "revision": 3,
+      "fields": [
+        "expected_resolution",
+        "messages",
+        "interaction_contract"
+      ]
+    },
+    {
+      "key": "conversations/DEV06",
+      "revision": 3,
+      "fields": [
+        "final_constraints.file_mix",
+        "expected_resolution",
+        "messages",
+        "interaction_contract"
+      ]
+    },
+    {
+      "key": "conversations/DEV07",
+      "revision": 3,
+      "fields": [
+        "expected_resolution",
+        "messages",
+        "interaction_contract"
+      ]
+    },
+    {
+      "key": "conversations/DEV08",
+      "revision": 3,
+      "fields": [
+        "expected_resolution",
+        "messages",
+        "interaction_contract"
+      ]
+    },
+    {
+      "key": "conversations/DEV09",
+      "revision": 3,
+      "fields": [
+        "final_constraints.owned_accessories",
+        "expected_resolution",
+        "messages",
+        "interaction_contract"
+      ]
+    },
+    {
+      "key": "conversations/DEV10",
+      "revision": 3,
+      "fields": [
+        "expected_resolution",
+        "messages",
+        "interaction_contract"
+      ]
+    },
+    {
+      "key": "conversations/DEV11",
+      "revision": 3,
+      "fields": [
+        "title",
+        "expected_resolution",
+        "messages",
+        "interaction_contract"
+      ]
+    },
+    {
+      "key": "conversations/DEV12",
+      "revision": 3,
+      "fields": [
+        "expected_resolution",
+        "messages",
+        "interaction_contract"
+      ]
+    },
+    {
+      "key": "conversations/DEV13",
+      "revision": 3,
+      "fields": [
+        "expected_resolution",
+        "messages",
+        "interaction_contract"
+      ]
+    },
+    {
+      "key": "conversations/DEV14",
+      "revision": 3,
+      "fields": [
+        "final_constraints.existing_plan",
+        "expected_resolution",
+        "acceptable_alternatives",
+        "messages",
+        "interaction_contract"
+      ]
+    },
+    {
+      "key": "conversations/DEV15",
+      "revision": 3,
+      "fields": [
+        "final_constraints.content",
+        "final_constraints.requires_universal_4k_guarantee",
+        "expected_resolution",
+        "messages",
+        "interaction_contract"
+      ]
+    },
+    {
+      "key": "conversations/DEV16",
+      "revision": 3,
+      "fields": [
+        "expected_resolution",
+        "messages",
+        "interaction_contract"
+      ]
+    },
+    {
+      "key": "conversations/DEV17",
+      "revision": 3,
+      "fields": [
+        "final_constraints.owned_equipment",
+        "expected_resolution",
+        "messages",
+        "interaction_contract"
+      ]
+    },
+    {
+      "key": "conversations/DEV18",
+      "revision": 3,
+      "fields": [
+        "final_constraints.project",
+        "final_constraints.owned_equipment",
+        "expected_resolution",
+        "acceptable_alternatives",
+        "messages",
+        "interaction_contract"
+      ]
+    },
+    {
+      "key": "conversations/DEV19",
+      "revision": 3,
+      "fields": [
+        "expected_resolution",
+        "messages",
+        "interaction_contract"
+      ]
+    },
+    {
+      "key": "conversations/DEV20",
+      "revision": 3,
+      "fields": [
+        "expected_resolution",
+        "messages",
+        "interaction_contract"
+      ]
+    },
+    {
+      "key": "conversations/DEV21",
+      "revision": 3,
+      "fields": [
+        "final_constraints.owned_storage",
+        "final_constraints.owned_network",
+        "final_constraints.owned_equipment",
+        "expected_resolution",
+        "messages",
+        "interaction_contract"
+      ]
+    },
+    {
+      "key": "conversations/DEV22",
+      "revision": 3,
+      "fields": [
+        "final_constraints.expertise",
+        "expected_resolution",
+        "acceptable_alternatives",
+        "messages",
+        "interaction_contract"
+      ]
+    },
+    {
+      "key": "conversations/DEV23",
+      "revision": 3,
+      "fields": [
+        "expected_resolution",
+        "messages",
+        "interaction_contract"
+      ]
+    },
+    {
+      "key": "conversations/DEV24",
+      "revision": 3,
+      "fields": [
+        "expected_resolution",
+        "messages",
+        "interaction_contract"
+      ]
+    },
+    {
+      "key": "conversations/DEV25",
+      "revision": 3,
+      "fields": [
+        "expected_resolution",
+        "messages",
+        "interaction_contract"
+      ]
+    }
+  ],
+  "catalog_acceptances_preserved": 47,
+  "source_records_unchanged": true,
+  "counts": {
+    "catalog": {
+      "total": 47,
+      "pending": 0,
+      "needs_changes": 0,
+      "accepted": 47,
+      "excluded": 0,
+      "needs_rereview": 0
+    },
+    "research": {
+      "total": 45,
+      "pending": 45,
+      "needs_changes": 0,
+      "accepted": 0,
+      "excluded": 0,
+      "needs_rereview": 0
+    },
+    "sources": {
+      "total": 86,
+      "pending": 86,
+      "needs_changes": 0,
+      "accepted": 0,
+      "excluded": 0,
+      "needs_rereview": 0
+    },
+    "conversations": {
+      "total": 25,
+      "pending": 25,
+      "needs_changes": 0,
+      "accepted": 0,
+      "excluded": 0,
+      "needs_rereview": 0
+    }
+  },
+  "training_started": false
+}

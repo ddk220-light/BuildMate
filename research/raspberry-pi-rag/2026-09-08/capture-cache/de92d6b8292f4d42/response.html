@@ -1,0 +1,1107 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>How do I block ads on YouTube? - Help - Pi-hole Userspace</title>
+    <meta name="description" content="Update 2020-10-24
+It&#39;s not likely that you&#39;ll be able to block in-video ads with Pi-hole. For that, you&#39;ll need something like uBlock origin for desktop, or vanced for android (Now defunct),  
+This thread has been closed…">
+    <meta name="generator" content="Discourse 2026.9.0-latest - https://github.com/discourse/discourse version 253d0332e820af6a2f43fa2977e8d7d9e496b46c">
+<link rel="icon" type="image/png" href="https://discourse-cdn.pi-hole.net/uploads/default/optimized/3X/7/c/7c8792f649eeb921c5d2b4c41564ffa873d9a2b8_2_32x32.png">
+<link rel="apple-touch-icon" type="image/png" href="https://discourse-cdn.pi-hole.net/uploads/default/optimized/3X/7/c/7c8792f649eeb921c5d2b4c41564ffa873d9a2b8_2_180x180.png">
+<meta name="theme-color" media="all" content="#ffffff">
+
+<meta name="color-scheme" content="light">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, viewport-fit=cover">
+<link rel="canonical" href="https://discourse.pi-hole.net/t/how-do-i-block-ads-on-youtube/253" />
+
+<meta name="discourse-track-view-session-id" content="6Ci61VdEyLEr8jRt7ZE7ksBeaLxodi1R"><meta name="discourse-beacon-pageview-enabled" content="true"><meta name="discourse-engagement-tracking-enabled" content="true">
+<link rel="search" type="application/opensearchdescription+xml" href="https://discourse.pi-hole.net/opensearch.xml" title="Pi-hole Userspace Search">
+
+    
+    <link href="https://discourse-cdn.pi-hole.net/stylesheets/color_definitions_pi-hole_24_14_df8bb79939c89eae965ba1d4c3c37574545828de.css?__ws=discourse.pi-hole.net" media="all" rel="stylesheet" class="light-scheme" data-scheme-id="24"/>
+
+<link href="https://discourse-cdn.pi-hole.net/stylesheets/common_e2aaf41fe5a36501b03c1aeb9744f71463fcb93e.css?__ws=discourse.pi-hole.net" media="all" rel="stylesheet" data-target="common"  />
+
+
+
+  <link href="https://discourse-cdn.pi-hole.net/stylesheets/checklist_e2aaf41fe5a36501b03c1aeb9744f71463fcb93e.css?__ws=discourse.pi-hole.net" media="all" rel="stylesheet" data-target="checklist"  />
+  <link href="https://discourse-cdn.pi-hole.net/stylesheets/discourse-ai_e2aaf41fe5a36501b03c1aeb9744f71463fcb93e.css?__ws=discourse.pi-hole.net" media="all" rel="stylesheet" data-target="discourse-ai"  />
+  <link href="https://discourse-cdn.pi-hole.net/stylesheets/discourse-assign_e2aaf41fe5a36501b03c1aeb9744f71463fcb93e.css?__ws=discourse.pi-hole.net" media="all" rel="stylesheet" data-target="discourse-assign"  />
+  <link href="https://discourse-cdn.pi-hole.net/stylesheets/discourse-cakeday_e2aaf41fe5a36501b03c1aeb9744f71463fcb93e.css?__ws=discourse.pi-hole.net" media="all" rel="stylesheet" data-target="discourse-cakeday"  />
+  <link href="https://discourse-cdn.pi-hole.net/stylesheets/discourse-chat-integration_e2aaf41fe5a36501b03c1aeb9744f71463fcb93e.css?__ws=discourse.pi-hole.net" media="all" rel="stylesheet" data-target="discourse-chat-integration"  />
+  <link href="https://discourse-cdn.pi-hole.net/stylesheets/discourse-data-explorer_e2aaf41fe5a36501b03c1aeb9744f71463fcb93e.css?__ws=discourse.pi-hole.net" media="all" rel="stylesheet" data-target="discourse-data-explorer"  />
+  <link href="https://discourse-cdn.pi-hole.net/stylesheets/discourse-details_e2aaf41fe5a36501b03c1aeb9744f71463fcb93e.css?__ws=discourse.pi-hole.net" media="all" rel="stylesheet" data-target="discourse-details"  />
+  <link href="https://discourse-cdn.pi-hole.net/stylesheets/discourse-github_e2aaf41fe5a36501b03c1aeb9744f71463fcb93e.css?__ws=discourse.pi-hole.net" media="all" rel="stylesheet" data-target="discourse-github"  />
+  <link href="https://discourse-cdn.pi-hole.net/stylesheets/discourse-lazy-videos_e2aaf41fe5a36501b03c1aeb9744f71463fcb93e.css?__ws=discourse.pi-hole.net" media="all" rel="stylesheet" data-target="discourse-lazy-videos"  />
+  <link href="https://discourse-cdn.pi-hole.net/stylesheets/discourse-local-dates_e2aaf41fe5a36501b03c1aeb9744f71463fcb93e.css?__ws=discourse.pi-hole.net" media="all" rel="stylesheet" data-target="discourse-local-dates"  />
+  <link href="https://discourse-cdn.pi-hole.net/stylesheets/discourse-narrative-bot_e2aaf41fe5a36501b03c1aeb9744f71463fcb93e.css?__ws=discourse.pi-hole.net" media="all" rel="stylesheet" data-target="discourse-narrative-bot"  />
+  <link href="https://discourse-cdn.pi-hole.net/stylesheets/discourse-patreon_e2aaf41fe5a36501b03c1aeb9744f71463fcb93e.css?__ws=discourse.pi-hole.net" media="all" rel="stylesheet" data-target="discourse-patreon"  />
+  <link href="https://discourse-cdn.pi-hole.net/stylesheets/discourse-presence_e2aaf41fe5a36501b03c1aeb9744f71463fcb93e.css?__ws=discourse.pi-hole.net" media="all" rel="stylesheet" data-target="discourse-presence"  />
+  <link href="https://discourse-cdn.pi-hole.net/stylesheets/discourse-reactions_e2aaf41fe5a36501b03c1aeb9744f71463fcb93e.css?__ws=discourse.pi-hole.net" media="all" rel="stylesheet" data-target="discourse-reactions"  />
+  <link href="https://discourse-cdn.pi-hole.net/stylesheets/discourse-solved_e2aaf41fe5a36501b03c1aeb9744f71463fcb93e.css?__ws=discourse.pi-hole.net" media="all" rel="stylesheet" data-target="discourse-solved"  />
+  <link href="https://discourse-cdn.pi-hole.net/stylesheets/discourse-templates_e2aaf41fe5a36501b03c1aeb9744f71463fcb93e.css?__ws=discourse.pi-hole.net" media="all" rel="stylesheet" data-target="discourse-templates"  />
+  <link href="https://discourse-cdn.pi-hole.net/stylesheets/discourse-topic-voting_e2aaf41fe5a36501b03c1aeb9744f71463fcb93e.css?__ws=discourse.pi-hole.net" media="all" rel="stylesheet" data-target="discourse-topic-voting"  />
+  <link href="https://discourse-cdn.pi-hole.net/stylesheets/discourse-translator_e2aaf41fe5a36501b03c1aeb9744f71463fcb93e.css?__ws=discourse.pi-hole.net" media="all" rel="stylesheet" data-target="discourse-translator"  />
+  <link href="https://discourse-cdn.pi-hole.net/stylesheets/discourse-user-notes_e2aaf41fe5a36501b03c1aeb9744f71463fcb93e.css?__ws=discourse.pi-hole.net" media="all" rel="stylesheet" data-target="discourse-user-notes"  />
+  <link href="https://discourse-cdn.pi-hole.net/stylesheets/discourse-workflows_e2aaf41fe5a36501b03c1aeb9744f71463fcb93e.css?__ws=discourse.pi-hole.net" media="all" rel="stylesheet" data-target="discourse-workflows"  />
+  <link href="https://discourse-cdn.pi-hole.net/stylesheets/discourse-yearly-review_e2aaf41fe5a36501b03c1aeb9744f71463fcb93e.css?__ws=discourse.pi-hole.net" media="all" rel="stylesheet" data-target="discourse-yearly-review"  />
+  <link href="https://discourse-cdn.pi-hole.net/stylesheets/docker_manager_e2aaf41fe5a36501b03c1aeb9744f71463fcb93e.css?__ws=discourse.pi-hole.net" media="all" rel="stylesheet" data-target="docker_manager"  />
+  <link href="https://discourse-cdn.pi-hole.net/stylesheets/footnote_e2aaf41fe5a36501b03c1aeb9744f71463fcb93e.css?__ws=discourse.pi-hole.net" media="all" rel="stylesheet" data-target="footnote"  />
+  <link href="https://discourse-cdn.pi-hole.net/stylesheets/poll_e2aaf41fe5a36501b03c1aeb9744f71463fcb93e.css?__ws=discourse.pi-hole.net" media="all" rel="stylesheet" data-target="poll"  />
+  <link href="https://discourse-cdn.pi-hole.net/stylesheets/spoiler-alert_e2aaf41fe5a36501b03c1aeb9744f71463fcb93e.css?__ws=discourse.pi-hole.net" media="all" rel="stylesheet" data-target="spoiler-alert"  />
+  <link href="https://discourse-cdn.pi-hole.net/stylesheets/discourse-ai_mobile_e2aaf41fe5a36501b03c1aeb9744f71463fcb93e.css?__ws=discourse.pi-hole.net" media="(width < 40rem)" rel="stylesheet" data-target="discourse-ai_mobile"  />
+  <link href="https://discourse-cdn.pi-hole.net/stylesheets/discourse-assign_mobile_e2aaf41fe5a36501b03c1aeb9744f71463fcb93e.css?__ws=discourse.pi-hole.net" media="(width < 40rem)" rel="stylesheet" data-target="discourse-assign_mobile"  />
+  <link href="https://discourse-cdn.pi-hole.net/stylesheets/discourse-reactions_mobile_e2aaf41fe5a36501b03c1aeb9744f71463fcb93e.css?__ws=discourse.pi-hole.net" media="(width < 40rem)" rel="stylesheet" data-target="discourse-reactions_mobile"  />
+  <link href="https://discourse-cdn.pi-hole.net/stylesheets/discourse-ai_desktop_e2aaf41fe5a36501b03c1aeb9744f71463fcb93e.css?__ws=discourse.pi-hole.net" media="(width >= 40rem)" rel="stylesheet" data-target="discourse-ai_desktop"  />
+  <link href="https://discourse-cdn.pi-hole.net/stylesheets/discourse-reactions_desktop_e2aaf41fe5a36501b03c1aeb9744f71463fcb93e.css?__ws=discourse.pi-hole.net" media="(width >= 40rem)" rel="stylesheet" data-target="discourse-reactions_desktop"  />
+  <link href="https://discourse-cdn.pi-hole.net/stylesheets/poll_desktop_e2aaf41fe5a36501b03c1aeb9744f71463fcb93e.css?__ws=discourse.pi-hole.net" media="(width >= 40rem)" rel="stylesheet" data-target="poll_desktop"  />
+
+  <link href="https://discourse-cdn.pi-hole.net/stylesheets/common_theme_21_72637bb43789ae6cdfa578ce16575ced4acab548.css?__ws=discourse.pi-hole.net" media="all" rel="stylesheet" data-target="common_theme" data-theme-id="21" data-theme-name="custom header links"/>
+<link href="https://discourse-cdn.pi-hole.net/stylesheets/common_theme_56_40b0ac48f329b9d90eecbbaf4a2879406c36b202.css?__ws=discourse.pi-hole.net" media="all" rel="stylesheet" data-target="common_theme" data-theme-id="56" data-theme-name="sidebar theme toggle"/>
+<link href="https://discourse-cdn.pi-hole.net/stylesheets/common_theme_53_2909d5d174526da2b3856bcf2a44a60bfa5c0981.css?__ws=discourse.pi-hole.net" media="all" rel="stylesheet" data-target="common_theme" data-theme-id="53" data-theme-name="admin and mod colors"/>
+<link href="https://discourse-cdn.pi-hole.net/stylesheets/common_theme_33_8a3d8949cea22314e9888882155b6acbe4a68c01.css?__ws=discourse.pi-hole.net" media="all" rel="stylesheet" data-target="common_theme" data-theme-id="33" data-theme-name="code blocks light"/>
+<link href="https://discourse-cdn.pi-hole.net/stylesheets/common_theme_34_907c81181e280f1bbdb7e40d78d9bf84e7ec2110.css?__ws=discourse.pi-hole.net" media="all" rel="stylesheet" data-target="common_theme" data-theme-id="34" data-theme-name="moderator styling"/>
+<link href="https://discourse-cdn.pi-hole.net/stylesheets/common_theme_30_d3bbe4fba8588dedaa980b8dff0d22ae1274681d.css?__ws=discourse.pi-hole.net" media="all" rel="stylesheet" data-target="common_theme" data-theme-id="30" data-theme-name="no welcome"/>
+<link href="https://discourse-cdn.pi-hole.net/stylesheets/common_theme_32_aaa81e5139b97e9da8e44f8036e0432adb0cc042.css?__ws=discourse.pi-hole.net" media="all" rel="stylesheet" data-target="common_theme" data-theme-id="32" data-theme-name="team whispers"/>
+<link href="https://discourse-cdn.pi-hole.net/stylesheets/common_theme_14_9d40fed1a6142e30a1e85a560adeb147f95842fc.css?__ws=discourse.pi-hole.net" media="all" rel="stylesheet" data-target="common_theme" data-theme-id="14" data-theme-name="default theme"/>
+  
+  <link href="https://discourse-cdn.pi-hole.net/stylesheets/desktop_theme_14_82fccde0c27fd4dda2ec5cafa037238b25ddae55.css?__ws=discourse.pi-hole.net" media="(width >= 40rem)" rel="stylesheet" data-target="desktop_theme" data-theme-id="14" data-theme-name="default theme"/>
+
+    
+    
+        <link rel="alternate nofollow" type="application/rss+xml" title="RSS feed of &#39;How do I block ads on YouTube?&#39;" href="https://discourse.pi-hole.net/t/how-do-i-block-ads-on-youtube/253.rss" />
+    <meta property="og:site_name" content="Pi-hole Userspace" />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:image" content="https://discourse.pi-hole.net/uploads/default/original/3X/7/c/7c8792f649eeb921c5d2b4c41564ffa873d9a2b8.png" />
+<meta property="og:image" content="https://discourse.pi-hole.net/uploads/default/original/3X/7/c/7c8792f649eeb921c5d2b4c41564ffa873d9a2b8.png" />
+<meta property="og:url" content="https://discourse.pi-hole.net/t/how-do-i-block-ads-on-youtube/253" />
+<meta name="twitter:url" content="https://discourse.pi-hole.net/t/how-do-i-block-ads-on-youtube/253" />
+<meta property="og:title" content="How do I block ads on YouTube?" />
+<meta name="twitter:title" content="How do I block ads on YouTube?" />
+<meta property="og:description" content="Update 2020-10-24 It&#39;s not likely that you&#39;ll be able to block in-video ads with Pi-hole. For that, you&#39;ll need something like uBlock origin for desktop, or vanced for android (Now defunct),   This thread has been closed as there is not much more discussion to be had around the topic.  Update 2018-11-14 User&#39;s have had good success here:  https://www.reddit.com/r/pihole/comments/9w5swx/i_think_ive_managed_to_block_youtube_ads_with/  I&#39;m updating this top-level post as of 2018-10-16 since a lot o..." />
+<meta name="twitter:description" content="Update 2020-10-24 It&#39;s not likely that you&#39;ll be able to block in-video ads with Pi-hole. For that, you&#39;ll need something like uBlock origin for desktop, or vanced for android (Now defunct),   This thread has been closed as there is not much more discussion to be had around the topic.  Update 2018-11-14 User&#39;s have had good success here:  https://www.reddit.com/r/pihole/comments/9w5swx/i_think_ive_managed_to_block_youtube_ads_with/  I&#39;m updating this top-level post as of 2018-10-16 since a lot o..." />
+<meta property="og:article:section" content="Help" />
+<meta property="og:article:section:color" content="9B7BC1" />
+<meta property="og:article:tag" content="blacklisting" />
+<meta name="twitter:label1" value="Reading time" />
+<meta name="twitter:data1" value="68 mins 🕑" />
+<meta name="twitter:label2" value="Likes" />
+<meta name="twitter:data2" value="158 ❤" />
+<meta property="article:published_time" content="2016-10-19T00:09:24+00:00" />
+<meta property="og:ignore_canonical" content="true" />
+
+        <link rel="next" href="/t/how-do-i-block-ads-on-youtube/253?page=2">
+
+    <script type="application/ld+json">{"@context":"http://schema.org","@type":"QAPage","name":"How do I block ads on YouTube?","datePublished":"2016-10-19T00:09:23.925Z","mainEntity":{"@type":"Question","answerCount":19,"author":{"@type":"Person","name":"faq-bot","url":"https://discourse.pi-hole.net/u/faq-bot"},"dateModified":"2022-03-17T18:18:46.527Z","datePublished":"2016-10-19T00:09:23.925Z","name":"How do I block ads on YouTube?","text":"<a name=\"p-679-update-2020-10-24-1\" class=\"anchor\" href=\"#p-679-update-2020-10-24-1\" aria-label=\"Heading link\"><\/a>Update 2020-10-24\n\nIt&#39;s not likely that you&#39;ll be able to block in-video ads with Pi-hole. For that, you&#39;ll need something like uBlock origin for desktop, or vanced for android (Now defunct),\n\nThis thread has been closed as there is not much more discussion to be had around the topic.\n\n<a name=\"p-679-update-2018-11-14-2\" class=\"anchor\" href=\"#p-679-update-2018-11-14-2\" aria-label=\"Heading link\"><\/a>Update 2018-1&hellip;","upvoteCount":14,"suggestedAnswer":[{"@type":"Answer","author":{"@type":"Person","name":"Jeroen1","url":"https://discourse.pi-hole.net/u/Jeroen1"},"dateModified":"2016-10-19T17:50:20.663Z","datePublished":"2016-10-19T17:50:20.632Z","text":"Hi,\n\nyoutube-ui.l.google.com crippled YouTube.com...\n\nI removed that and all sorted.\n\nI have another YouTube site to block, but not sure it&#39;s already in the standard lists:\n\ns.youtube.com\n\n(it probably is ,but mention it anyway.\n\nBest regards,\n\nJeroen","upvoteCount":0,"url":"https://discourse.pi-hole.net/t/how-do-i-block-ads-on-youtube/253/2"},{"@type":"Answer","author":{"@type":"Person","name":"PromoFaux","url":"https://discourse.pi-hole.net/u/PromoFaux"},"dateModified":"2016-10-19T17:54:07.212Z","datePublished":"2016-10-19T17:54:07.188Z","text":"s.youtube.com is actually a commonly whitelisted domain, as it seems to be the one that saves videos to your view history!","upvoteCount":1,"url":"https://discourse.pi-hole.net/t/how-do-i-block-ads-on-youtube/253/3"},{"@type":"Answer","author":{"@type":"Person","name":"jacob.salmela","url":"https://discourse.pi-hole.net/u/jacob.salmela"},"dateModified":"2016-10-19T17:54:33.048Z","datePublished":"2016-10-19T17:54:33.021Z","text":"Thanks!  Blocking video ads is kind of like Whack-A-Mole.  The domain names often change, so it&#39;s a moving target.  We&#39;ll do our best to keep these lists updated, but feedback from the community is very helpful.","upvoteCount":1,"url":"https://discourse.pi-hole.net/t/how-do-i-block-ads-on-youtube/253/4"},{"@type":"Answer","author":{"@type":"Person","name":"gandl","url":"https://discourse.pi-hole.net/u/gandl"},"dateModified":"2016-10-20T11:15:32.772Z","datePublished":"2016-10-20T11:15:32.734Z","text":"Hi,\n\nand thank you for the list. Jeroen1 seems to be right. youtube-ui.l.google.com doesn&#39;t need to be blocked. It cripples Youtube.\n\nAnd there seems to be another url that is blocked and lowers the user experience: No video that I watched is marked as &#39;watched&#39;.\n\nDo you have any clou which url it c&hellip;","upvoteCount":0,"url":"https://discourse.pi-hole.net/t/how-do-i-block-ads-on-youtube/253/5"},{"@type":"Answer","author":{"@type":"Person","name":"jacob.salmela","url":"https://discourse.pi-hole.net/u/jacob.salmela"},"dateModified":"2016-10-20T11:35:37.493Z","datePublished":"2016-10-20T11:35:37.460Z","text":"Thanks.  I&#39;ll update the original post.","upvoteCount":0,"url":"https://discourse.pi-hole.net/t/how-do-i-block-ads-on-youtube/253/6"},{"@type":"Answer","author":{"@type":"Person","name":"Jeroen1","url":"https://discourse.pi-hole.net/u/Jeroen1"},"dateModified":"2016-10-20T11:35:43.662Z","datePublished":"2016-10-20T11:35:43.602Z","text":"[image] gandl:\n\nNo video that I watched is marked as &#39;watched&#39;.\n\nSee above. That&#39;s probably s.youtube.com beeing blocked.\n\nHave you tried to whitelist and check?","upvoteCount":0,"url":"https://discourse.pi-hole.net/t/how-do-i-block-ads-on-youtube/253/7"},{"@type":"Answer","author":{"@type":"Person","name":"gandl","url":"https://discourse.pi-hole.net/u/gandl"},"dateModified":"2016-10-20T11:41:45.610Z","datePublished":"2016-10-20T11:41:45.557Z","text":"Oh, you are right. Sorry i missed that.\n\nThank you very much :slight_smile:","upvoteCount":0,"url":"https://discourse.pi-hole.net/t/how-do-i-block-ads-on-youtube/253/8"},{"@type":"Answer","author":{"@type":"Person","name":"dennisfong86","url":"https://discourse.pi-hole.net/u/dennisfong86"},"dateModified":"2016-11-04T20:13:24.698Z","datePublished":"2016-11-04T20:13:24.669Z","text":"clients6.google.com\n\nis causing issue for Google Drive.\n\nWhen I remove it from blacklist, google drive is loading fine.","upvoteCount":1,"url":"https://discourse.pi-hole.net/t/how-do-i-block-ads-on-youtube/253/9"},{"@type":"Answer","author":{"@type":"Person","name":"aspecialvisit","url":"https://discourse.pi-hole.net/u/aspecialvisit"},"dateModified":"2016-11-05T14:34:52.331Z","datePublished":"2016-11-05T14:34:52.301Z","text":"I had to whitelist clients6.google.com as well --- it was causing issues with google chat. That said, this list doesn&#39;t seem to fully block youtube ads. Some ads are blocked, which is indicated by the fact that some videos sit and do nothing for a few seconds before playing. Unfortunately there are &hellip;","upvoteCount":0,"url":"https://discourse.pi-hole.net/t/how-do-i-block-ads-on-youtube/253/10"},{"@type":"Answer","author":{"@type":"Person","name":"Excelerate246","url":"https://discourse.pi-hole.net/u/Excelerate246"},"dateModified":"2017-01-06T21:06:47.624Z","datePublished":"2017-01-06T20:50:54.435Z","text":"For youtube ads, essentially, Google has an entire array of domains to point to. Which is why it seems hard to pin down YouTube adblocking for Pihole.\n\nI&#39;ve been testing out and gathering data about the domains for entire GoogleVideo parent domain (seems to be the only connection for all the ad doma&hellip;","upvoteCount":5,"url":"https://discourse.pi-hole.net/t/how-do-i-block-ads-on-youtube/253/11"},{"@type":"Answer","author":{"@type":"Person","name":"jacob.salmela","url":"https://discourse.pi-hole.net/u/jacob.salmela"},"dateModified":"2017-01-07T05:36:52.054Z","datePublished":"2017-01-07T05:36:51.837Z","text":"Assuming your information is correct, I couldn&#39;t resist the scripting opportunity.  Here is what I came up with to generate the list:\n\n# Array of fingerprints\n\n# Add new ones here and the script below will generate the list\n\nfingerprints=(sn-8xgp1vo-xfgk\n\nsn-8xgp1vo-xfge7\n\nsn-p5qlsnll\n\nsn-a5mekner\n\nsn-vgq&hellip;","upvoteCount":1,"url":"https://discourse.pi-hole.net/t/how-do-i-block-ads-on-youtube/253/12"},{"@type":"Answer","author":{"@type":"Person","name":"Excelerate246","url":"https://discourse.pi-hole.net/u/Excelerate246"},"dateModified":"2017-01-07T06:47:58.075Z","datePublished":"2017-01-07T06:47:57.883Z","text":"You can also continue to use the brace expansion to calculate every fingerprint possibility with something like this:\n\necho sn-{{a..z},{0..9}}{{a..z},{0..9}}{{a..z},{0..9}}{{a..z},{0..9}}{{a..z},{0..9}}{{a..z},{0..9}}{{a..z},{0..9}}{{a..z},{0..9}}\n\nwhich will run through every possibility from sn&hellip;","upvoteCount":0,"url":"https://discourse.pi-hole.net/t/how-do-i-block-ads-on-youtube/253/13"},{"@type":"Answer","author":{"@type":"Person","name":"jacob.salmela","url":"https://discourse.pi-hole.net/u/jacob.salmela"},"dateModified":"2017-01-07T14:23:43.521Z","datePublished":"2017-01-07T14:23:43.398Z","text":"[image] Excelerate246:\n\nwould that mean the RPi would expend more resource to complete tasks\n\nYes.\n\n[image] Excelerate246:\n\nand most importantly Domain Siblings\n\nVery cool.  Thanks!\n\nWe know from past experience that dnsmasq can handle over a million host entries.  Google&#39;s reach is vast, &hellip;","upvoteCount":0,"url":"https://discourse.pi-hole.net/t/how-do-i-block-ads-on-youtube/253/14"},{"@type":"Answer","author":{"@type":"Person","name":"Jorith","url":"https://discourse.pi-hole.net/u/Jorith"},"dateModified":"2017-01-07T15:08:35.464Z","datePublished":"2017-01-07T15:08:35.299Z","text":"Few additional observations on my end:\n\nsn- is indeed always the start.\n\nthe following signature is either 8 characters long\n\nor the signature is 7 long followed by a - and then either 4 letters or 2 letter and 1 number.\n\nsn-a1b2c3d4\n\nsn-a1b2c3d-abcd\n\nsn-a1b2c4d-ab1\n\nThere seems to be no preference &hellip;","upvoteCount":0,"url":"https://discourse.pi-hole.net/t/how-do-i-block-ads-on-youtube/253/15"},{"@type":"Answer","author":{"@type":"Person","name":"Excelerate246","url":"https://discourse.pi-hole.net/u/Excelerate246"},"dateModified":"2017-01-09T13:47:07.893Z","datePublished":"2017-01-09T13:47:07.749Z","text":"# Brace expanded array of Google Video fingerprints from sn-aaaaaaaa to sn-99999999\n\nfingerprints=($(echo sn-{{a..z},{0..9}}{{a..z},{0..9}}{{a..z},{0..9}}{{a..z},{0..9}}{{a..z},{0..9}}{{a..z},{0..9}}{{a..z},{0..9}}{{a..z},{0..9}}))\n\n# For each fingerpint,\n\nfor ((i = 0; i &lt; &quot;${#fingerprints[@]}&quot;; i++))&hellip;","upvoteCount":2,"url":"https://discourse.pi-hole.net/t/how-do-i-block-ads-on-youtube/253/16"},{"@type":"Answer","author":{"@type":"Person","name":"DL6ER","url":"https://discourse.pi-hole.net/u/DL6ER"},"dateModified":"2017-01-09T13:50:10.678Z","datePublished":"2017-01-09T13:50:10.574Z","text":"<a class=\"mention\" href=\"/u/excelerate246\">@Excelerate246<\/a> We have an implementation for wildcard blocking already available that might make it into the next release:\n\n<a href=\"https://github.com/pi-hole/AdminLTE/pull/312\" class=\"onebox\" target=\"_blank\" rel=\"noopener\">https://github.com/pi-hole/AdminLTE/pull/312<\/a>\n\nYou could maybe find a simple wildcard routine that can do what you want with one single entry?... Just thinking aloud.","upvoteCount":2,"url":"https://discourse.pi-hole.net/t/how-do-i-block-ads-on-youtube/253/17"},{"@type":"Answer","author":{"@type":"Person","name":"telekrmor","url":"https://discourse.pi-hole.net/u/telekrmor"},"dateModified":"2017-01-09T13:54:07.283Z","datePublished":"2017-01-09T13:54:07.112Z","text":"The PR <a class=\"mention\" href=\"/u/dl6er\">@DL6ER<\/a> referenced should address this issue.  But it would still be fun to try <a class=\"mention\" href=\"/u/excelerate246\">@Excelerate246<\/a>&#39;s idea to generate the list and then ping each one to see if it&#39;s alive.  It may be inaccurate if they are blocking ICMP though, but I&#39;m sure you could get a good idea.  It actually wouldn&#39;t be that &hellip;","upvoteCount":1,"url":"https://discourse.pi-hole.net/t/how-do-i-block-ads-on-youtube/253/18"},{"@type":"Answer","author":{"@type":"Person","name":"Jorith","url":"https://discourse.pi-hole.net/u/Jorith"},"dateModified":"2017-01-29T13:02:44.441Z","datePublished":"2017-01-29T13:02:44.352Z","text":"Unfortunately the new wildcards don&#39;t seem to work on this, if you wildcard googlevideo.com it simply wont load any video anymore.","upvoteCount":2,"url":"https://discourse.pi-hole.net/t/how-do-i-block-ads-on-youtube/253/19"},{"@type":"Answer","author":{"@type":"Person","name":"jacob.salmela","url":"https://discourse.pi-hole.net/u/jacob.salmela"},"dateModified":"2017-01-29T18:12:57.404Z","datePublished":"2017-01-29T18:12:57.202Z","text":"I&#39;m guessing the googlevideo.com domain is used for the videos themselves, and then the fingerprints subdomains are used for the ads.  We might still be able to use <a href=\"https://discourse.pi-hole.net/t/how-do-i-block-ads-on-youtube/253/14\">the script<\/a> to get the fingerprints and the wildcard the rest of the subdomains.\n\nThis is, of course, assuming <a class=\"mention\" href=\"/u/excelerate246\">@Excelerate246<\/a>&#39;s findings&hellip;","upvoteCount":1,"url":"https://discourse.pi-hole.net/t/how-do-i-block-ads-on-youtube/253/20"}]}}</script>
+  </head>
+  <body class="crawler ">
+    
+    <header>
+  <a href="/">Pi-hole Userspace</a>
+</header>
+
+    <div id="main-outlet" class="wrap" role="main">
+        <div id="topic-title">
+    <h1>
+      <a href="/t/how-do-i-block-ads-on-youtube/253">How do I block ads on YouTube?</a>
+    </h1>
+
+      <div class="topic-category" itemscope itemtype="http://schema.org/BreadcrumbList">
+          <span itemprop="itemListElement" itemscope itemtype="http://schema.org/ListItem">
+            <a href="/c/bugs-problems-issues/11" class="badge-wrapper bullet" itemprop="item">
+              <span class='badge-category-bg' style='background-color: #9B7BC1'></span>
+              <span class='badge-category clear-badge'>
+                <span class='category-name' itemprop='name'>Help</span>
+              </span>
+            </a>
+            <meta itemprop="position" content="1" />
+          </span>
+      </div>
+
+      <div class="topic-category">
+        <div class='discourse-tags list-tags'>
+            <a href='https://discourse.pi-hole.net/tag/blacklisting' class='discourse-tag' rel="tag">blacklisting</a>
+        </div>
+      </div>
+  </div>
+
+  
+
+    <div itemscope="itemscope" itemtype="https://schema.org/QAPage">
+      <meta itemprop='name' content='How do I block ads on YouTube?'>
+      <link itemprop='url' href='https://discourse.pi-hole.net/t/how-do-i-block-ads-on-youtube/253'>
+      <meta itemprop='datePublished' content='2016-10-19T00:09:23Z'>
+      <meta itemprop='keywords' content='blacklisting'>
+
+        <div itemprop="mainEntity" itemscope="itemscope" itemtype="https://schema.org/Question">
+          <meta itemprop='answerCount' content='19'><meta itemprop='datePublished' content='2016-10-19T00:09:23Z'><meta itemprop='name' content='How do I block ads on YouTube?'><meta itemprop='upvoteCount' content='14'>
+
+
+          <div id='post_1' data-qa-question="true" class='topic-body crawler-post'>
+            <div class='crawler-post-meta'>
+              <span class="creator" itemprop="author" itemscope="itemscope" itemtype="http://schema.org/Person">
+                <a rel='nofollow' href='https://discourse.pi-hole.net/u/faq-bot'><span itemprop="name">faq-bot</span></a>
+                  <meta itemprop='url' content='https://discourse.pi-hole.net/u/faq-bot'>
+                
+              </span>
+
+
+
+              <span class="crawler-post-infos">
+                  <time  datetime='2016-10-19T00:09:24Z' class='post-time'>
+                    October 19, 2016, 12:09am
+                  </time>
+                  <meta itemprop='dateModified' content='2022-03-17T18:18:46Z'>
+              <span itemprop="position">1</span>
+              </span>
+            </div>
+            <div class='post' itemprop="text">
+              <h3><a name="p-679-update-2020-10-24-1" class="anchor" href="#p-679-update-2020-10-24-1" aria-label="Heading link"></a>Update 2020-10-24</h3>
+<p>It's not likely that you'll be able to block in-video ads with Pi-hole. For that, you'll need something like uBlock origin for desktop, or <strike>vanced for android</strike> (Now defunct), <span class="spoiler">or pay for premium <img src="https://discourse-cdn.pi-hole.net/images/emoji/noto/wink.png?v=15" title=":wink:" class="emoji" alt=":wink:" loading="lazy" width="20" height="20"></span></p>
+<p>This thread has been closed as there is not much more discussion to be had around the topic.</p>
+<h3><a name="p-679-update-2018-11-14-2" class="anchor" href="#p-679-update-2018-11-14-2" aria-label="Heading link"></a>Update 2018-11-14</h3>
+<p>User's have had good success here:</p>
+<p><a href="https://www.reddit.com/r/pihole/comments/9w5swx/i_think_ive_managed_to_block_youtube_ads_with/" class="onebox" target="_blank" rel="noopener nofollow ugc">https://www.reddit.com/r/pihole/comments/9w5swx/i_think_ive_managed_to_block_youtube_ads_with/</a></p>
+<h3><a name="p-679-im-updating-this-top-level-post-as-of-2018-10-16-since-a-lot-of-people-land-here-3" class="anchor" href="#p-679-im-updating-this-top-level-post-as-of-2018-10-16-since-a-lot-of-people-land-here-3" aria-label="Heading link"></a>I'm updating this top-level post as of 2018-10-16 since a lot of people land here.</h3>
+<p>Blocking ads on YouTube is hit or miss with Pi-hole.  The reason for this is because ads are typically served from the same domain as the video is.</p>
+<p>Many users see unique domains in the logs such as <code>r4---sn-vgqs7nez.googlevideo.com</code> and have had some success in blocking these, but there are so many and it's different for different people, so it's not foolproof.</p>
+<p>Also, within this thread, you'll find lots of scripts and regexs, which may or may not work for you.  Feel free to explore and report your findings on this thread.</p>
+<p><strong>Bottom line</strong>: blocking YouTube ads is a moving target, and you'll probably have the best luck crafting a complex regex to add to your blocklist.</p>
+            </div>
+
+
+                <div class='crawler-linkback-list'>
+                    <div>
+                      <a href="https://discourse.pi-hole.net/t/still-seeing-youtube-ads/1730/2">Still seeing youtube ads?</a>
+                    </div>
+                    <div>
+                      <a href="https://discourse.pi-hole.net/t/youtube-10-second-black-screen/495/7">Youtube 10-Second Black Screen</a>
+                    </div>
+                    <div>
+                      <a href="https://discourse.pi-hole.net/t/youtube-ads-getting-through/3375">YouTube Ads Getting Through</a>
+                    </div>
+                    <div>
+                      <a href="https://discourse.pi-hole.net/t/long-delay-for-a-video-to-start-on-youtube/1179/4">Long delay for a video to start on youtube</a>
+                    </div>
+                    <div>
+                      <a href="https://discourse.pi-hole.net/t/new-pihole-setup-not-blocking-on-clients/982/9">New PiHole setup not blocking on clients</a>
+                    </div>
+                    <div>
+                      <a href="https://discourse.pi-hole.net/t/youtube-10-second-black-screen/495/24">Youtube 10-Second Black Screen</a>
+                    </div>
+                    <div>
+                      <a href="https://discourse.pi-hole.net/t/youtube-ads-are-not-being-blocked/3619/2">Youtube ads are not being blocked</a>
+                    </div>
+                    <div>
+                      <a href="https://discourse.pi-hole.net/t/new-ads-domain-from-youtube-google-video/8940/2">New ads domain from youtube/google video</a>
+                    </div>
+                    <div>
+                      <a href="https://discourse.pi-hole.net/t/how-do-i-block-youtube-entirely/2543/7">How do I block Youtube entirely?</a>
+                    </div>
+                    <div>
+                      <a href="https://discourse.pi-hole.net/t/youtube-ads-getting-through/3375/2">YouTube Ads Getting Through</a>
+                    </div>
+                    <div>
+                      <a href="https://discourse.pi-hole.net/t/youtube-10-second-black-screen/495/4">Youtube 10-Second Black Screen</a>
+                    </div>
+                    <div>
+                      <a href="https://discourse.pi-hole.net/t/block-youtube-ads/13971/2">Block youtube ads</a>
+                    </div>
+                    <div>
+                      <a href="https://discourse.pi-hole.net/t/statistic-improvement/1628/2">Statistic Improvement</a>
+                    </div>
+                    <div>
+                      <a href="https://discourse.pi-hole.net/t/youtube-ads/24898/2">YouTube ADS</a>
+                    </div>
+                    <div>
+                      <a href="https://discourse.pi-hole.net/t/blocking-via-regex-now-available-in-ftldns/9101">Blocking via regex now available in FTLDNS</a>
+                    </div>
+                    <div>
+                      <a href="https://discourse.pi-hole.net/t/block-or-minimize-hulu-and-youtube-ads-with-wildcards/2207/4">Block or minimize hulu and youtube ads with wildcards?</a>
+                    </div>
+                    <div>
+                      <a href="https://discourse.pi-hole.net/t/werbevideos-bei-youtube-verhindern-moglich/9628/2">Werbevideos bei Youtube verhindern möglich?</a>
+                    </div>
+                    <div>
+                      <a href="https://discourse.pi-hole.net/t/youtube-video-ad/16846/2">Youtube video ad</a>
+                    </div>
+                    <div>
+                      <a href="https://discourse.pi-hole.net/t/youtubetv-ads-ad-info-block/28019/3">YoutubeTV ads &quot;ad info&quot; block?</a>
+                    </div>
+                    <div>
+                      <a href="https://discourse.pi-hole.net/t/youtube-running-fine-with-atv-and-aftv-but-not-in-osx/1668/2">Youtube running fine with ATV and AFTV but not in OSX</a>
+                    </div>
+                    <div>
+                      <a href="https://discourse.pi-hole.net/t/so-youtube-ads-cant-really-be-blocked-properly-with-pi-hole/34986/2">So YouTube ads can&#39;t really be blocked properly with Pi-Hole?</a>
+                    </div>
+                    <div>
+                      <a href="https://discourse.pi-hole.net/t/youtubetv/8641/2">Youtubetv</a>
+                    </div>
+                    <div>
+                      <a href="https://discourse.pi-hole.net/t/pi-hole-not-blocking-ads/7470">Pi-hole not blocking ads</a>
+                    </div>
+                    <div>
+                      <a href="https://discourse.pi-hole.net/t/ads-on-youtube-iso-app-and-adblock-extention-on-chrome/8432/2">Ads on youtube iso app and Adblock extention on chrome</a>
+                    </div>
+                    <div>
+                      <a href="https://discourse.pi-hole.net/t/very-new-user/8548/13">Very new user</a>
+                    </div>
+                    <div>
+                      <a href="https://discourse.pi-hole.net/t/regex-domain-blacklist-issues/47451/3">REGEX Domain Blacklist Issues</a>
+                    </div>
+                    <div>
+                      <a href="https://discourse.pi-hole.net/t/youtube-werbung-blocken/36893/2">Youtube Werbung blocken</a>
+                    </div>
+                    <div>
+                      <a href="https://discourse.pi-hole.net/t/blocking-ads-on-youtube-only-works-with-firefox/24599/2">Blocking ads on Youtube only works with firefox</a>
+                    </div>
+                    <div>
+                      <a href="https://discourse.pi-hole.net/t/block-youtube-ads/36935/2">Block YouTube ads</a>
+                    </div>
+                    <div>
+                      <a href="https://discourse.pi-hole.net/t/pihole-showing-that-it-is-blocking-youtube-ads-in-the-query-log-but-i-still-see-2-mins-pub-on-youtube/25360/3">Pihole showing that it is blocking youtube ads in the query log but I still see 2 mins pub on youtube</a>
+                    </div>
+                    <div>
+                      <a href="https://discourse.pi-hole.net/t/how-i-can-be-sure-if-a-youtube-link-is-an-ads/27005/2">How I can be sure if a youtube link is an ads?</a>
+                    </div>
+                    <div>
+                      <a href="https://discourse.pi-hole.net/t/blocking-only-a-few-ads-on-sites/27051/2">Blocking only a few ads on sites</a>
+                    </div>
+                    <div>
+                      <a href="https://discourse.pi-hole.net/t/youtube-ads-blocking/27200/10">Youtube Ads Blocking</a>
+                    </div>
+                    <div>
+                      <a href="https://discourse.pi-hole.net/t/two-ip-addresses/29732/4">Two ip addresses</a>
+                    </div>
+                    <div>
+                      <a href="https://discourse.pi-hole.net/t/just-setup-pi-hole-for-the-first-time-still-seeing-you-tube-ads/34850/3">Just setup Pi-Hole for the first time - Still seeing You Tube ads</a>
+                    </div>
+                    <div>
+                      <a href="https://discourse.pi-hole.net/t/pi-hole-not-blocking-ads-in-youtube/41404/2">Pi-hole not blocking ads in youtube</a>
+                    </div>
+                    <div>
+                      <a href="https://discourse.pi-hole.net/t/rasberry-als-dns-server-ohne-funktion/28954/8">Rasberry als DNS Server ohne Funktion</a>
+                    </div>
+                    <div>
+                      <a href="https://discourse.pi-hole.net/t/question-can-you-block-youtube-adds/47929/2">Question: Can you block youtube adds</a>
+                    </div>
+                    <div>
+                      <a href="https://discourse.pi-hole.net/t/xbox-one-youtube-app-still-shows-ads/16550/2">Xbox One YouTube app still shows ads</a>
+                    </div>
+                    <div>
+                      <a href="https://discourse.pi-hole.net/t/how-to-block-youtube-ads/51024/4">How to block Youtube ads?</a>
+                    </div>
+                    <div>
+                      <a href="https://discourse.pi-hole.net/t/how-to-block-google-ads-including-youtube-ads/54255/4">How to block Google ads (including YouTube ads)</a>
+                    </div>
+                    <div>
+                      <a href="https://discourse.pi-hole.net/t/how-do-i-block-ads-on-youtube/49749/2">How do I block ADS on YouTube?</a>
+                    </div>
+                    <div>
+                      <a href="https://discourse.pi-hole.net/t/advertising-on-every-device-despite-pi-hole/65021/2">Advertising on every device despite pi hole</a>
+                    </div>
+                    <div>
+                      <a href="https://discourse.pi-hole.net/t/pi-hole-blocking-behaviour-not-understandble/51786/2">Pi-Hole blocking behaviour not understandble</a>
+                    </div>
+                    <div>
+                      <a href="https://discourse.pi-hole.net/t/pi-hole-ne-fonctionne-quasiment-jamais-raspberry/45346/6">Pi-hole ne fonctionne quasiment jamais (Raspberry)</a>
+                    </div>
+                    <div>
+                      <a href="https://discourse.pi-hole.net/t/pi-hole-not-blocking-youtube-ads/47267/2">Pi hole not blocking youtube ads</a>
+                    </div>
+                    <div>
+                      <a href="https://discourse.pi-hole.net/t/pihole-not-blocking-youtube-ads/53953/5">Pihole not blocking Youtube Ads</a>
+                    </div>
+                    <div>
+                      <a href="https://discourse.pi-hole.net/t/anfanger-hat-probleme/6768/12">Anfänger hat Probleme</a>
+                    </div>
+                    <div>
+                      <a href="https://discourse.pi-hole.net/t/pi-hole-not-blocking-youtube-ads-ios/13219/2">Pi-Hole Not Blocking YouTube Ads IOS</a>
+                    </div>
+                    <div>
+                      <a href="https://discourse.pi-hole.net/t/new-install-but-youtube-don-t-block-ads/37628/3">New install but YouTube don’t block ads</a>
+                    </div>
+                    <div>
+                      <a href="https://discourse.pi-hole.net/t/static-image-not-blocking-ads-on-youtube-static-image-and-others/38356/2">Static Image Not Blocking ads on youtube (static image and others)</a>
+                    </div>
+                    <div>
+                      <a href="https://discourse.pi-hole.net/t/how-to-use-block-list-correctly-with-pihole-v5/38130/2">How to use block list correctly with Pihole v5</a>
+                    </div>
+                    <div>
+                      <a href="https://discourse.pi-hole.net/t/extension-vs-dns-based-ad-block/58839/5">Extension vs DNS-based Ad-block</a>
+                    </div>
+                    <div>
+                      <a href="https://discourse.pi-hole.net/t/pi-hole-unable-to-block-ads-globally/26716/4">Pi-Hole unable to block ads globally</a>
+                    </div>
+                    <div>
+                      <a href="https://discourse.pi-hole.net/t/pi-hole-blockiert-keine-werbung/20912/12">Pi-Hole blockiert keine Werbung</a>
+                    </div>
+                    <div>
+                      <a href="https://discourse.pi-hole.net/t/speedlink-5501-konfiguration-funktioniert-nicht/20923/4">Speedlink 5501 Konfiguration funktioniert nicht</a>
+                    </div>
+                    <div>
+                      <a href="https://discourse.pi-hole.net/t/my-own-lists/55478/2">My Own Lists?</a>
+                    </div>
+                    <div>
+                      <a href="https://discourse.pi-hole.net/t/pi-hole-is-not-working-why-not/19309/13">Pi-Hole is not working? why not</a>
+                    </div>
+                </div>
+
+            
+
+
+          </div>
+          <div id='post_2' itemprop="suggestedAnswer" itemscope="itemscope" itemtype="https://schema.org/Answer" class='topic-body crawler-post'>
+            <div class='crawler-post-meta'>
+              <span class="creator" itemprop="author" itemscope="itemscope" itemtype="http://schema.org/Person">
+                <a rel='nofollow' href='https://discourse.pi-hole.net/u/Jeroen1'><span itemprop="name">Jeroen1</span></a>
+                  <meta itemprop='url' content='https://discourse.pi-hole.net/u/Jeroen1'>
+                
+              </span>
+
+
+
+              <span class="crawler-post-infos">
+                  <time itemprop="datePublished" datetime='2016-10-19T17:50:20Z' class='post-time'>
+                    October 19, 2016,  5:50pm
+                  </time>
+                  <meta itemprop='dateModified' content='2016-10-19T17:50:20Z'>
+              <span itemprop="position">2</span>
+              </span>
+            </div>
+            <div class='post' itemprop="text">
+              <p>Hi,</p>
+<p>youtube-ui.l.google.com crippled YouTube.com...<br>
+I removed that and all sorted.<br>
+I have another YouTube site to block, but not sure it's already in the standard lists:<br>
+s.youtube.com<br>
+(it probably is ,but mention it anyway.</p>
+<p>Best regards,</p>
+<p>Jeroen</p>
+            </div>
+
+
+
+            
+
+<meta itemprop='upvoteCount' content='0'><meta itemprop='url' content='https://discourse.pi-hole.net/t/how-do-i-block-ads-on-youtube/253/2'>
+          </div>
+          <div id='post_3' itemprop="suggestedAnswer" itemscope="itemscope" itemtype="https://schema.org/Answer" class='topic-body crawler-post'>
+            <div class='crawler-post-meta'>
+              <span class="creator" itemprop="author" itemscope="itemscope" itemtype="http://schema.org/Person">
+                <a rel='nofollow' href='https://discourse.pi-hole.net/u/PromoFaux'><span itemprop="name">PromoFaux</span></a>
+                  <meta itemprop='url' content='https://discourse.pi-hole.net/u/PromoFaux'>
+                
+              </span>
+
+
+
+              <span class="crawler-post-infos">
+                  <time itemprop="datePublished" datetime='2016-10-19T17:54:07Z' class='post-time'>
+                    October 19, 2016,  5:54pm
+                  </time>
+                  <meta itemprop='dateModified' content='2016-10-19T17:54:07Z'>
+              <span itemprop="position">3</span>
+              </span>
+            </div>
+            <div class='post' itemprop="text">
+              <p><code>s.youtube.com</code> is actually a commonly whitelisted domain, as it seems to be the one that saves videos to your view history!</p>
+            </div>
+
+
+
+            
+
+<meta itemprop='upvoteCount' content='1'><meta itemprop='url' content='https://discourse.pi-hole.net/t/how-do-i-block-ads-on-youtube/253/3'>
+          </div>
+          <div id='post_4' itemprop="suggestedAnswer" itemscope="itemscope" itemtype="https://schema.org/Answer" class='topic-body crawler-post'>
+            <div class='crawler-post-meta'>
+              <span class="creator" itemprop="author" itemscope="itemscope" itemtype="http://schema.org/Person">
+                <a rel='nofollow' href='https://discourse.pi-hole.net/u/jacob.salmela'><span itemprop="name">jacob.salmela</span></a>
+                  <meta itemprop='url' content='https://discourse.pi-hole.net/u/jacob.salmela'>
+                
+              </span>
+
+
+
+              <span class="crawler-post-infos">
+                  <time itemprop="datePublished" datetime='2016-10-19T17:54:33Z' class='post-time'>
+                    October 19, 2016,  5:54pm
+                  </time>
+                  <meta itemprop='dateModified' content='2016-10-19T17:54:33Z'>
+              <span itemprop="position">4</span>
+              </span>
+            </div>
+            <div class='post' itemprop="text">
+              <p>Thanks!  Blocking video ads is kind of like Whack-A-Mole.  The domain names often change, so it's a moving target.  We'll do our best to keep these lists updated, but feedback from the community is very helpful.</p>
+            </div>
+
+
+
+            
+
+<meta itemprop='upvoteCount' content='1'><meta itemprop='url' content='https://discourse.pi-hole.net/t/how-do-i-block-ads-on-youtube/253/4'>
+          </div>
+          <div id='post_5' itemprop="suggestedAnswer" itemscope="itemscope" itemtype="https://schema.org/Answer" class='topic-body crawler-post'>
+            <div class='crawler-post-meta'>
+              <span class="creator" itemprop="author" itemscope="itemscope" itemtype="http://schema.org/Person">
+                <a rel='nofollow' href='https://discourse.pi-hole.net/u/gandl'><span itemprop="name">gandl</span></a>
+                  <meta itemprop='url' content='https://discourse.pi-hole.net/u/gandl'>
+                
+              </span>
+
+
+
+              <span class="crawler-post-infos">
+                  <time itemprop="datePublished" datetime='2016-10-20T11:15:32Z' class='post-time'>
+                    October 20, 2016, 11:15am
+                  </time>
+                  <meta itemprop='dateModified' content='2016-10-20T11:15:32Z'>
+              <span itemprop="position">5</span>
+              </span>
+            </div>
+            <div class='post' itemprop="text">
+              <p>Hi,</p>
+<p>and thank you for the list. Jeroen1 seems to be right. youtube-ui.l.google.com doesn't need to be blocked. It cripples Youtube.</p>
+<p>And there seems to be another url that is blocked and lowers the user experience: No video that I watched is marked as 'watched'.</p>
+<p>Do you have any clou which url it could be?</p>
+<p>Best regards</p>
+            </div>
+
+
+
+            
+
+<meta itemprop='upvoteCount' content='0'><meta itemprop='url' content='https://discourse.pi-hole.net/t/how-do-i-block-ads-on-youtube/253/5'>
+          </div>
+          <div id='post_6' itemprop="suggestedAnswer" itemscope="itemscope" itemtype="https://schema.org/Answer" class='topic-body crawler-post'>
+            <div class='crawler-post-meta'>
+              <span class="creator" itemprop="author" itemscope="itemscope" itemtype="http://schema.org/Person">
+                <a rel='nofollow' href='https://discourse.pi-hole.net/u/jacob.salmela'><span itemprop="name">jacob.salmela</span></a>
+                  <meta itemprop='url' content='https://discourse.pi-hole.net/u/jacob.salmela'>
+                
+              </span>
+
+
+
+              <span class="crawler-post-infos">
+                  <time itemprop="datePublished" datetime='2016-10-20T11:35:37Z' class='post-time'>
+                    October 20, 2016, 11:35am
+                  </time>
+                  <meta itemprop='dateModified' content='2016-10-20T11:35:37Z'>
+              <span itemprop="position">6</span>
+              </span>
+            </div>
+            <div class='post' itemprop="text">
+              <p>Thanks.  I'll update the original post.</p>
+            </div>
+
+
+
+            
+
+<meta itemprop='upvoteCount' content='0'><meta itemprop='url' content='https://discourse.pi-hole.net/t/how-do-i-block-ads-on-youtube/253/6'>
+          </div>
+          <div id='post_7' itemprop="suggestedAnswer" itemscope="itemscope" itemtype="https://schema.org/Answer" class='topic-body crawler-post'>
+            <div class='crawler-post-meta'>
+              <span class="creator" itemprop="author" itemscope="itemscope" itemtype="http://schema.org/Person">
+                <a rel='nofollow' href='https://discourse.pi-hole.net/u/Jeroen1'><span itemprop="name">Jeroen1</span></a>
+                  <meta itemprop='url' content='https://discourse.pi-hole.net/u/Jeroen1'>
+                
+              </span>
+
+
+
+              <span class="crawler-post-infos">
+                  <time itemprop="datePublished" datetime='2016-10-20T11:35:43Z' class='post-time'>
+                    October 20, 2016, 11:35am
+                  </time>
+                  <meta itemprop='dateModified' content='2016-10-20T11:35:43Z'>
+              <span itemprop="position">7</span>
+              </span>
+            </div>
+            <div class='post' itemprop="text">
+              <aside class="quote no-group" data-username="gandl" data-post="5" data-topic="253">
+<div class="title">
+<div class="quote-controls"></div>
+<img alt="" width="24" height="24" src="https://discourse-cdn.pi-hole.net/letter_avatar_proxy/v4/letter/g/e9a140/60.png" class="avatar"> gandl:</div>
+<blockquote>
+<p>No video that I watched is marked as 'watched'.</p>
+</blockquote>
+</aside>
+<p>See above. That's probably s.youtube.com beeing blocked.<br>
+Have you tried to whitelist and check?</p>
+            </div>
+
+
+
+            
+
+<meta itemprop='upvoteCount' content='0'><meta itemprop='url' content='https://discourse.pi-hole.net/t/how-do-i-block-ads-on-youtube/253/7'>
+          </div>
+          <div id='post_8' itemprop="suggestedAnswer" itemscope="itemscope" itemtype="https://schema.org/Answer" class='topic-body crawler-post'>
+            <div class='crawler-post-meta'>
+              <span class="creator" itemprop="author" itemscope="itemscope" itemtype="http://schema.org/Person">
+                <a rel='nofollow' href='https://discourse.pi-hole.net/u/gandl'><span itemprop="name">gandl</span></a>
+                  <meta itemprop='url' content='https://discourse.pi-hole.net/u/gandl'>
+                
+              </span>
+
+
+
+              <span class="crawler-post-infos">
+                  <time itemprop="datePublished" datetime='2016-10-20T11:41:45Z' class='post-time'>
+                    October 20, 2016, 11:41am
+                  </time>
+                  <meta itemprop='dateModified' content='2016-10-20T11:41:45Z'>
+              <span itemprop="position">8</span>
+              </span>
+            </div>
+            <div class='post' itemprop="text">
+              <p>Oh, you are right. Sorry i missed that.</p>
+<p>Thank you very much <img src="https://discourse-cdn.pi-hole.net/images/emoji/noto/slight_smile.png?v=15" title=":slight_smile:" class="emoji" alt=":slight_smile:" loading="lazy" width="20" height="20"></p>
+            </div>
+
+
+
+            
+
+<meta itemprop='upvoteCount' content='0'><meta itemprop='url' content='https://discourse.pi-hole.net/t/how-do-i-block-ads-on-youtube/253/8'>
+          </div>
+          <div id='post_9' itemprop="suggestedAnswer" itemscope="itemscope" itemtype="https://schema.org/Answer" class='topic-body crawler-post'>
+            <div class='crawler-post-meta'>
+              <span class="creator" itemprop="author" itemscope="itemscope" itemtype="http://schema.org/Person">
+                <a rel='nofollow' href='https://discourse.pi-hole.net/u/dennisfong86'><span itemprop="name">dennisfong86</span></a>
+                  <meta itemprop='url' content='https://discourse.pi-hole.net/u/dennisfong86'>
+                
+              </span>
+
+
+
+              <span class="crawler-post-infos">
+                  <time itemprop="datePublished" datetime='2016-11-04T20:13:24Z' class='post-time'>
+                    November 4, 2016,  8:13pm
+                  </time>
+                  <meta itemprop='dateModified' content='2016-11-04T20:13:24Z'>
+              <span itemprop="position">9</span>
+              </span>
+            </div>
+            <div class='post' itemprop="text">
+              <p><strong>clients6.google.com</strong></p>
+<p>is causing issue for Google Drive.</p>
+<p>When I remove it from blacklist, google drive is loading fine.</p>
+            </div>
+
+
+
+            
+
+<meta itemprop='upvoteCount' content='1'><meta itemprop='url' content='https://discourse.pi-hole.net/t/how-do-i-block-ads-on-youtube/253/9'>
+          </div>
+          <div id='post_10' itemprop="suggestedAnswer" itemscope="itemscope" itemtype="https://schema.org/Answer" class='topic-body crawler-post'>
+            <div class='crawler-post-meta'>
+              <span class="creator" itemprop="author" itemscope="itemscope" itemtype="http://schema.org/Person">
+                <a rel='nofollow' href='https://discourse.pi-hole.net/u/aspecialvisit'><span itemprop="name">aspecialvisit</span></a>
+                  <meta itemprop='url' content='https://discourse.pi-hole.net/u/aspecialvisit'>
+                
+              </span>
+
+
+
+              <span class="crawler-post-infos">
+                  <time itemprop="datePublished" datetime='2016-11-05T14:34:52Z' class='post-time'>
+                    November 5, 2016,  2:34pm
+                  </time>
+                  <meta itemprop='dateModified' content='2016-11-05T14:34:52Z'>
+              <span itemprop="position">10</span>
+              </span>
+            </div>
+            <div class='post' itemprop="text">
+              <p>I had to whitelist clients6.google.com as well --- it was causing issues with google chat. That said, this list doesn't seem to fully block youtube ads. Some ads are blocked, which is indicated by the fact that some videos sit and do nothing for a few seconds before playing. Unfortunately there are still ads that play, and can be skipped with the skip ad button. Has anyone fully blocked youtube ads with Pi Hole?</p>
+            </div>
+
+
+
+            
+
+<meta itemprop='upvoteCount' content='0'><meta itemprop='url' content='https://discourse.pi-hole.net/t/how-do-i-block-ads-on-youtube/253/10'>
+          </div>
+          <div id='post_11' itemprop="suggestedAnswer" itemscope="itemscope" itemtype="https://schema.org/Answer" class='topic-body crawler-post'>
+            <div class='crawler-post-meta'>
+              <span class="creator" itemprop="author" itemscope="itemscope" itemtype="http://schema.org/Person">
+                <a rel='nofollow' href='https://discourse.pi-hole.net/u/Excelerate246'><span itemprop="name">Excelerate246</span></a>
+                  <meta itemprop='url' content='https://discourse.pi-hole.net/u/Excelerate246'>
+                
+              </span>
+
+
+
+              <span class="crawler-post-infos">
+                  <time itemprop="datePublished" datetime='2017-01-06T20:50:54Z' class='post-time'>
+                    January 6, 2017,  8:50pm
+                  </time>
+                  <meta itemprop='dateModified' content='2017-01-06T21:06:47Z'>
+              <span itemprop="position">11</span>
+              </span>
+            </div>
+            <div class='post' itemprop="text">
+              <p>For youtube ads, essentially, Google has an entire array of domains to point to. Which is why it seems hard to pin down YouTube adblocking for Pihole.</p>
+<p>I've been testing out and gathering data about the domains for entire <code>GoogleVideo</code> parent domain (seems to be the only connection for all the ad domains). Using wildcards through the dnsmasq.d doesn't work. Youtube will not playback any video at all. The only way to stop ads from rolling is to blacklist them one by one.</p>
+<p>Luckily, it seems that you only need to add this seemingly simple domain structure in the <code>pihole -b domain1 domain2 ...</code> command :</p>
+<blockquote>
+<p>r{N..M}---<em>fingerprint</em>.googlevideo.com<br>
+and/or<br>
+r{N..M}.<em>fingerprint</em>.googlevideo.com</p>
+</blockquote>
+<blockquote>
+<p>where N is the beginning and M is the end. (Basically recursively adding the domains.)</p>
+</blockquote>
+<p>Explanation:</p>
+<blockquote>
+<p>Each domain starts with an <code>r</code> followed by a number. This number doesn't seem to go beyond 20. It is then followed by either three dashes, its unique ID (<em>fingerprint</em>) then <code>.googlevideo.com</code></p>
+</blockquote>
+<blockquote>
+<p>e.g. <code>r7---sn-vgqs7ne7.googlevideo.com</code></p>
+</blockquote>
+<blockquote>
+<p>Sometimes, the domain doesn't have the three dashes:</p>
+</blockquote>
+<blockquote>
+<p>e.g. <code> r7.sn-vgqs7ne7.googlevideo.com</code></p>
+</blockquote>
+<p>Basically, to block an entire unique ID domain, you have to know the <em>fingerprint</em> of each and every variants (from r1 to r20).</p>
+<p>So far I've found these <em>fingerprints</em>:</p>
+<ol>
+<li>sn-8xgp1vo-xfgk</li>
+<li>sn-8xgp1vo-xfge7</li>
+<li>sn-p5qlsnll</li>
+<li>sn-a5mekner</li>
+<li>sn-vgqs7nez</li>
+<li>sn-vgqs7n7k</li>
+<li>sn-vgqsenes</li>
+</ol>
+<p>By knowing this, you are creating a whole entire array of possible ad-serving DNS for youtube. But using this means that you'll end up having 100s or even 1000s of googlevideo domains.</p>
+<p><strong>Edit: This also takes care of ads going to mobile and Chromecast. But knowing the whole entire <em>fingerprint</em> army is another question.</strong></p>
+<p>Edit 2: You can help ID the <code>fingerprint</code> army by using <code>Whitelist Assistant by DNSThingy</code> for Chrome, and surf youtube and watch cat videos. If you spot an ad, open the extension and take note of the <em>fingerprint</em> and post it here.</p>
+            </div>
+
+
+                <div class='crawler-linkback-list'>
+                    <div>
+                      <a href="https://discourse.pi-hole.net/t/advanced-filtering-for-wild-card-blocking/1244/6">Advanced filtering for wild card blocking</a>
+                    </div>
+                    <div>
+                      <a href="https://discourse.pi-hole.net/t/blacklisting-whitelisting-disallowing-links-with-special-characters/1578">Blacklisting/Whitelisting disallowing links with special characters</a>
+                    </div>
+                </div>
+
+            
+
+<meta itemprop='upvoteCount' content='5'><meta itemprop='url' content='https://discourse.pi-hole.net/t/how-do-i-block-ads-on-youtube/253/11'>
+          </div>
+          <div id='post_12' itemprop="suggestedAnswer" itemscope="itemscope" itemtype="https://schema.org/Answer" class='topic-body crawler-post'>
+            <div class='crawler-post-meta'>
+              <span class="creator" itemprop="author" itemscope="itemscope" itemtype="http://schema.org/Person">
+                <a rel='nofollow' href='https://discourse.pi-hole.net/u/jacob.salmela'><span itemprop="name">jacob.salmela</span></a>
+                  <meta itemprop='url' content='https://discourse.pi-hole.net/u/jacob.salmela'>
+                
+              </span>
+
+
+
+              <span class="crawler-post-infos">
+                  <time itemprop="datePublished" datetime='2017-01-07T05:36:51Z' class='post-time'>
+                    January 7, 2017,  5:36am
+                  </time>
+                  <meta itemprop='dateModified' content='2017-01-07T05:36:51Z'>
+              <span itemprop="position">12</span>
+              </span>
+            </div>
+            <div class='post' itemprop="text">
+              <p>Assuming your information is correct, I couldn't resist the scripting opportunity.  Here is what I came up with to generate the list:</p>
+<pre><code class="lang-auto"># Array of fingerprints
+# Add new ones here and the script below will generate the list
+fingerprints=(sn-8xgp1vo-xfgk
+sn-8xgp1vo-xfge7
+sn-p5qlsnll
+sn-a5mekner
+sn-vgqs7nez
+sn-vgqs7n7k
+sn-vgqsenes)
+
+# For each fingerpint, 
+for ((i = 0; i &lt; "${#fingerprints[@]}"; i++)); do
+  # Generate the list based on https://discourse.pi-hole.net/t/how-do-i-block-ads-on-youtube/253/11?u=jacob.salmela
+  echo r{1..20}---${fingerprints[$i]}.googlevideo.com
+  echo r{1..20}.${fingerprints[$i]}.googlevideo.com
+done
+</code></pre>
+<p>You can also continue to use the brace expansion to calculate every fingerprint possibility with something like this:</p>
+<pre><code class="lang-auto">echo sn-{{a..z},{0..9}}{{a..z},{0..9}}{{a..z},{0..9}}{{a..z},{0..9}}{{a..z},{0..9}}{{a..z},{0..9}}{{a..z},{0..9}}{{a..z},{0..9}}
+</code></pre>
+<p>which will run through every possibility from <code>sn-aaaaaaaa</code> to <code>sn-99999999</code>.  I think...</p>
+<p>Not sure if <code>dnsmasq</code> could even handle all of those <img src="//discourse.pi-hole.net/uploads/default/original/1X/f9b4c18795d2b413373583b773f7cf0f19ed820c.gif?v=15" title=":question:" class="emoji emoji-custom" alt=":question:" loading="lazy" width="20" height="20">...</p>
+            </div>
+
+
+
+            
+
+<meta itemprop='upvoteCount' content='1'><meta itemprop='url' content='https://discourse.pi-hole.net/t/how-do-i-block-ads-on-youtube/253/12'>
+          </div>
+          <div id='post_13' itemprop="suggestedAnswer" itemscope="itemscope" itemtype="https://schema.org/Answer" class='topic-body crawler-post'>
+            <div class='crawler-post-meta'>
+              <span class="creator" itemprop="author" itemscope="itemscope" itemtype="http://schema.org/Person">
+                <a rel='nofollow' href='https://discourse.pi-hole.net/u/Excelerate246'><span itemprop="name">Excelerate246</span></a>
+                  <meta itemprop='url' content='https://discourse.pi-hole.net/u/Excelerate246'>
+                
+              </span>
+
+
+
+              <span class="crawler-post-infos">
+                  <time itemprop="datePublished" datetime='2017-01-07T06:47:57Z' class='post-time'>
+                    January 7, 2017,  6:47am
+                  </time>
+                  <meta itemprop='dateModified' content='2017-01-07T06:47:57Z'>
+              <span itemprop="position">13</span>
+              </span>
+            </div>
+            <div class='post' itemprop="text">
+              <blockquote>
+<p>You can also continue to use the brace expansion to calculate every fingerprint possibility with something like this:</p>
+</blockquote>
+<blockquote>
+<p><code>echo sn-{{a..z},{0..9}}{{a..z},{0..9}}{{a..z},{0..9}}{{a..z},{0..9}}{{a..z},{0..9}}{{a..z},{0..9}}{{a..z},{0..9}}{{a..z},{0..9}}</code><br>
+which will run through every possibility from sn-aaaaaaaa to sn-99999999.</p>
+</blockquote>
+<hr>
+<p>Just curious, if we create this whole entire array of domain (which I would assume, be millions), would that mean the RPi would expend more resource to complete tasks (as in querying, running Gravity, displaying the blacklist on the web server)?</p>
+<p>Here is my loot for today:</p>
+<p>sn-8xgp1vo-xfgd<br>
+sn-hp57kn7e<br>
+sn-p5qlsnz6<br>
+sn-8xgp1vo-xfgr<br>
+sn-aigllnze</p>
+<hr>
+<p>Quick tip: if you google the fingerprints and click on VirusTotal, you can see WhoIs information, the domain's expiry date, and <strong>most importantly <code>Domain Siblings.</code></strong> If we can compile all those domain siblings all at once, we can possibly crack Youtube Adblocking for Pihole.</p>
+            </div>
+
+
+
+            
+
+<meta itemprop='upvoteCount' content='0'><meta itemprop='url' content='https://discourse.pi-hole.net/t/how-do-i-block-ads-on-youtube/253/13'>
+          </div>
+          <div id='post_14' itemprop="suggestedAnswer" itemscope="itemscope" itemtype="https://schema.org/Answer" class='topic-body crawler-post'>
+            <div class='crawler-post-meta'>
+              <span class="creator" itemprop="author" itemscope="itemscope" itemtype="http://schema.org/Person">
+                <a rel='nofollow' href='https://discourse.pi-hole.net/u/jacob.salmela'><span itemprop="name">jacob.salmela</span></a>
+                  <meta itemprop='url' content='https://discourse.pi-hole.net/u/jacob.salmela'>
+                
+              </span>
+
+
+
+              <span class="crawler-post-infos">
+                  <time itemprop="datePublished" datetime='2017-01-07T14:23:43Z' class='post-time'>
+                    January 7, 2017,  2:23pm
+                  </time>
+                  <meta itemprop='dateModified' content='2017-01-07T14:23:43Z'>
+              <span itemprop="position">14</span>
+              </span>
+            </div>
+            <div class='post' itemprop="text">
+              <aside class="quote no-group" data-username="Excelerate246" data-post="13" data-topic="253">
+<div class="title">
+<div class="quote-controls"></div>
+<img alt="" width="24" height="24" src="https://discourse-cdn.pi-hole.net/letter_avatar_proxy/v4/letter/e/edb3f5/60.png" class="avatar"> Excelerate246:</div>
+<blockquote>
+<p>would that mean the RPi would expend more resource to complete tasks</p>
+</blockquote>
+</aside>
+<p>Yes.</p>
+<aside class="quote no-group" data-username="Excelerate246" data-post="13" data-topic="253">
+<div class="title">
+<div class="quote-controls"></div>
+<img alt="" width="24" height="24" src="https://discourse-cdn.pi-hole.net/letter_avatar_proxy/v4/letter/e/edb3f5/60.png" class="avatar"> Excelerate246:</div>
+<blockquote>
+<p>and most importantly Domain Siblings</p>
+</blockquote>
+</aside>
+<p>Very cool.  Thanks!</p>
+<p>We know from past experience that <code>dnsmasq</code> can handle over a million host entries.  Google's reach is vast, so who knows how many fingerprints they use.</p>
+<p>I was thinking about this script last night and if you really wanted to try it, you can put the braced expansion into an array and not have to figure out all of the domains as a community effort.</p>
+<pre><code class="lang-auto"># Brace expanded array of Google Video fingerprints from sn-aaaaaaaa to sn-99999999
+fingerprints=($(echo sn-{{a..z},{0..9}}{{a..z},{0..9}}{{a..z},{0..9}}{{a..z},{0..9}}{{a..z},{0..9}}{{a..z},{0..9}}{{a..z},{0..9}}{{a..z},{0..9}}))
+# For each fingerpint, 
+for ((i = 0; i &lt; "${#fingerprints[@]}"; i++)); do
+  # Generate the list based on https://discourse.pi-hole.net/t/how-do-i-block-ads-on-youtube/253/11?u=jacob.salmela
+  echo r{1..20}---${fingerprints[$i]}.googlevideo.com
+  echo r{1..20}.${fingerprints[$i]}.googlevideo.com
+done
+</code></pre>
+<p>Oh and just a tip, don't try this on an older Pi model as I was experimenting and it locked up my Pi for a good while.  <kbd>Ctrl+C</kbd> couldn't even cancel it <img src="https://discourse-cdn.pi-hole.net/images/emoji/noto/smile.png?v=15" title=":smile:" class="emoji" alt=":smile:" loading="lazy" width="20" height="20"></p>
+            </div>
+
+
+
+            
+
+<meta itemprop='upvoteCount' content='0'><meta itemprop='url' content='https://discourse.pi-hole.net/t/how-do-i-block-ads-on-youtube/253/14'>
+          </div>
+          <div id='post_15' itemprop="suggestedAnswer" itemscope="itemscope" itemtype="https://schema.org/Answer" class='topic-body crawler-post'>
+            <div class='crawler-post-meta'>
+              <span class="creator" itemprop="author" itemscope="itemscope" itemtype="http://schema.org/Person">
+                <a rel='nofollow' href='https://discourse.pi-hole.net/u/Jorith'><span itemprop="name">Jorith</span></a>
+                  <meta itemprop='url' content='https://discourse.pi-hole.net/u/Jorith'>
+                
+              </span>
+
+
+
+              <span class="crawler-post-infos">
+                  <time itemprop="datePublished" datetime='2017-01-07T15:08:35Z' class='post-time'>
+                    January 7, 2017,  3:08pm
+                  </time>
+                  <meta itemprop='dateModified' content='2017-01-07T15:08:35Z'>
+              <span itemprop="position">15</span>
+              </span>
+            </div>
+            <div class='post' itemprop="text">
+              <p>Few additional observations on my end:</p>
+<p>sn- is indeed always the start.<br>
+the following signature is either 8 characters long<br>
+or the signature is 7 long followed by a - and then either 4 letters or 2 letter and 1 number.</p>
+<p>sn-a1b2c3d4<br>
+sn-a1b2c3d-abcd<br>
+sn-a1b2c4d-ab1</p>
+<p>There seems to be no preference to any characters except letter over number due to there being more of them.<br>
+From what i can tell there is no realistic way pihole could handle a list containing all these possible entries, so it might not be possible this way unless we can use regular expressions or something in these lists.</p>
+<p>But i hope we can get this done, because i really dont like ads! xD</p>
+            </div>
+
+
+
+            
+
+<meta itemprop='upvoteCount' content='0'><meta itemprop='url' content='https://discourse.pi-hole.net/t/how-do-i-block-ads-on-youtube/253/15'>
+          </div>
+          <div id='post_16' itemprop="suggestedAnswer" itemscope="itemscope" itemtype="https://schema.org/Answer" class='topic-body crawler-post'>
+            <div class='crawler-post-meta'>
+              <span class="creator" itemprop="author" itemscope="itemscope" itemtype="http://schema.org/Person">
+                <a rel='nofollow' href='https://discourse.pi-hole.net/u/Excelerate246'><span itemprop="name">Excelerate246</span></a>
+                  <meta itemprop='url' content='https://discourse.pi-hole.net/u/Excelerate246'>
+                
+              </span>
+
+
+
+              <span class="crawler-post-infos">
+                  <time itemprop="datePublished" datetime='2017-01-09T13:47:07Z' class='post-time'>
+                    January 9, 2017,  1:47pm
+                  </time>
+                  <meta itemprop='dateModified' content='2017-01-09T13:47:07Z'>
+              <span itemprop="position">16</span>
+              </span>
+            </div>
+            <div class='post' itemprop="text">
+              <pre><code># Brace expanded array of Google Video fingerprints from sn-aaaaaaaa to sn-99999999
+fingerprints=($(echo sn-{{a..z},{0..9}}{{a..z},{0..9}}{{a..z},{0..9}}{{a..z},{0..9}}{{a..z},{0..9}}{{a..z},{0..9}}{{a..z},{0..9}}{{a..z},{0..9}}))
+# For each fingerpint, 
+for ((i = 0; i &lt; "${#fingerprints[@]}"; i++)); do
+  # Generate the list based on https://discourse.pi-hole.net/t/how-do-i-block-ads-on-youtube/253/11?u=jacob.salmela
+  echo r{1..20}---${fingerprints[$i]}.googlevideo.com
+  echo r{1..20}.${fingerprints[$i]}.googlevideo.com
+done
+</code></pre>
+<p><a class="mention" href="/u/jacob.salmela">@jacob.salmela</a> Can you humor me with this idea:</p>
+<p>Create a script to generate the entire array from a more powerful machine (The one from above seems to be a good starting point). Then have a function that pings each of those domains. If the domain gets a response, the script writes that domain in a separate list. If the domain has no response, the script drops that domain.</p>
+<p>The idea is to narrow down the list of possible ad-serving domains that actually responds, as opposed to having millions dud domains on the Pi.</p>
+<p>After that is filtered out, upload it to the Pi and blacklist.</p>
+<hr>
+<p>I want to actually do this but I don't know how to create shell scripts efficiently. I apologize if I sound so bossy and demanding <img src="https://discourse-cdn.pi-hole.net/images/emoji/noto/disappointed.png?v=15" title=":disappointed:" class="emoji" alt=":disappointed:" loading="lazy" width="20" height="20">.</p>
+            </div>
+
+
+
+            
+
+<meta itemprop='upvoteCount' content='2'><meta itemprop='url' content='https://discourse.pi-hole.net/t/how-do-i-block-ads-on-youtube/253/16'>
+          </div>
+          <div id='post_17' itemprop="suggestedAnswer" itemscope="itemscope" itemtype="https://schema.org/Answer" class='topic-body crawler-post'>
+            <div class='crawler-post-meta'>
+              <span class="creator" itemprop="author" itemscope="itemscope" itemtype="http://schema.org/Person">
+                <a rel='nofollow' href='https://discourse.pi-hole.net/u/DL6ER'><span itemprop="name">DL6ER</span></a>
+                  <meta itemprop='url' content='https://discourse.pi-hole.net/u/DL6ER'>
+                
+              </span>
+
+
+
+              <span class="crawler-post-infos">
+                  <time itemprop="datePublished" datetime='2017-01-09T13:50:10Z' class='post-time'>
+                    January 9, 2017,  1:50pm
+                  </time>
+                  <meta itemprop='dateModified' content='2017-01-09T13:50:10Z'>
+              <span itemprop="position">17</span>
+              </span>
+            </div>
+            <div class='post' itemprop="text">
+              <p><a class="mention" href="/u/excelerate246">@Excelerate246</a> We have an implementation for wildcard blocking already available that might make it into the next release:</p>
+<p><a href="https://github.com/pi-hole/AdminLTE/pull/312" class="onebox" target="_blank" rel="noopener">https://github.com/pi-hole/AdminLTE/pull/312</a></p>
+<p>You could maybe find a simple wildcard routine that can do what you want with one single entry?... Just thinking aloud.</p>
+            </div>
+
+
+
+            
+
+<meta itemprop='upvoteCount' content='2'><meta itemprop='url' content='https://discourse.pi-hole.net/t/how-do-i-block-ads-on-youtube/253/17'>
+          </div>
+          <div id='post_18' itemprop="suggestedAnswer" itemscope="itemscope" itemtype="https://schema.org/Answer" class='topic-body crawler-post'>
+            <div class='crawler-post-meta'>
+              <span class="creator" itemprop="author" itemscope="itemscope" itemtype="http://schema.org/Person">
+                <a rel='nofollow' href='https://discourse.pi-hole.net/u/telekrmor'><span itemprop="name">telekrmor</span></a>
+                  <meta itemprop='url' content='https://discourse.pi-hole.net/u/telekrmor'>
+                
+              </span>
+
+
+
+              <span class="crawler-post-infos">
+                  <time itemprop="datePublished" datetime='2017-01-09T13:54:07Z' class='post-time'>
+                    January 9, 2017,  1:54pm
+                  </time>
+                  <meta itemprop='dateModified' content='2017-01-09T13:54:07Z'>
+              <span itemprop="position">18</span>
+              </span>
+            </div>
+            <div class='post' itemprop="text">
+              <p>The PR <a class="mention" href="/u/dl6er">@DL6ER</a> referenced should address this issue.  But it would still be fun to try <a class="mention" href="/u/excelerate246">@Excelerate246</a>'s idea to generate the list and then ping each one to see if it's alive.  It may be inaccurate if they are blocking ICMP though, but I'm sure you could get a good idea.  It actually wouldn't be that difficult.  You just need another <code>for</code> or <code>while</code> loop that goes through the array and pings each one (or use the same one), and then use an <code>if</code> <code>else</code> to see if it's pingable.</p>
+<p>Again, might be more trouble than it's worth since wildcarding may arrive soon, but nonetheless, I'm sure <a class="mention" href="/u/jacob.salmela">@jacob.salmela</a> would think it is fun to write the script.</p>
+            </div>
+
+
+
+            
+
+<meta itemprop='upvoteCount' content='1'><meta itemprop='url' content='https://discourse.pi-hole.net/t/how-do-i-block-ads-on-youtube/253/18'>
+          </div>
+          <div id='post_19' itemprop="suggestedAnswer" itemscope="itemscope" itemtype="https://schema.org/Answer" class='topic-body crawler-post'>
+            <div class='crawler-post-meta'>
+              <span class="creator" itemprop="author" itemscope="itemscope" itemtype="http://schema.org/Person">
+                <a rel='nofollow' href='https://discourse.pi-hole.net/u/Jorith'><span itemprop="name">Jorith</span></a>
+                  <meta itemprop='url' content='https://discourse.pi-hole.net/u/Jorith'>
+                
+              </span>
+
+
+
+              <span class="crawler-post-infos">
+                  <time itemprop="datePublished" datetime='2017-01-29T13:02:44Z' class='post-time'>
+                    January 29, 2017,  1:02pm
+                  </time>
+                  <meta itemprop='dateModified' content='2017-01-29T13:02:44Z'>
+              <span itemprop="position">19</span>
+              </span>
+            </div>
+            <div class='post' itemprop="text">
+              <p>Unfortunately the new wildcards don't seem to work on this, if you wildcard googlevideo.com it simply wont load any video anymore.</p>
+            </div>
+
+
+                <div class='crawler-linkback-list'>
+                    <div>
+                      <a href="https://discourse.pi-hole.net/t/blacklisting-whitelisting-disallowing-links-with-special-characters/1578">Blacklisting/Whitelisting disallowing links with special characters</a>
+                    </div>
+                </div>
+
+            
+
+<meta itemprop='upvoteCount' content='2'><meta itemprop='url' content='https://discourse.pi-hole.net/t/how-do-i-block-ads-on-youtube/253/19'>
+          </div>
+          <div id='post_20' itemprop="suggestedAnswer" itemscope="itemscope" itemtype="https://schema.org/Answer" class='topic-body crawler-post'>
+            <div class='crawler-post-meta'>
+              <span class="creator" itemprop="author" itemscope="itemscope" itemtype="http://schema.org/Person">
+                <a rel='nofollow' href='https://discourse.pi-hole.net/u/jacob.salmela'><span itemprop="name">jacob.salmela</span></a>
+                  <meta itemprop='url' content='https://discourse.pi-hole.net/u/jacob.salmela'>
+                
+              </span>
+
+
+
+              <span class="crawler-post-infos">
+                  <time itemprop="datePublished" datetime='2017-01-29T18:12:57Z' class='post-time'>
+                    January 29, 2017,  6:12pm
+                  </time>
+                  <meta itemprop='dateModified' content='2017-01-29T18:12:57Z'>
+              <span itemprop="position">20</span>
+              </span>
+            </div>
+            <div class='post' itemprop="text">
+              <p>I'm guessing the googlevideo.com domain is used for the videos themselves, and then the fingerprints subdomains are used for the ads.  We might still be able to use <a href="https://discourse.pi-hole.net/t/how-do-i-block-ads-on-youtube/253/14">the script</a> to get the fingerprints and the wildcard the rest of the subdomains.</p>
+<p>This is, of course, assuming <a class="mention" href="/u/excelerate246">@Excelerate246</a>'s findings are true, but I think it's a step in the right direction.</p>
+            </div>
+
+
+
+            
+
+<meta itemprop='upvoteCount' content='1'><meta itemprop='url' content='https://discourse.pi-hole.net/t/how-do-i-block-ads-on-youtube/253/20'>
+          </div>
+
+        </div>
+    </div>
+
+      <div role='navigation' itemscope itemtype='http://schema.org/SiteNavigationElement' class="topic-body crawler-post">
+            <span itemprop='name'><b><a rel="next" itemprop="url" href="/t/how-do-i-block-ads-on-youtube/253?page=2">next page →</a></b></span>
+      </div>
+
+    
+
+
+
+
+    </div>
+    <footer class="container wrap">
+  <nav class='crawler-nav'>
+    <ul>
+      <li itemscope itemtype='http://schema.org/SiteNavigationElement'>
+        <span itemprop='name'>
+          <a href='/' itemprop="url">Home </a>
+        </span>
+      </li>
+      <li itemscope itemtype='http://schema.org/SiteNavigationElement'>
+        <span itemprop='name'>
+          <a href='/categories' itemprop="url">Categories </a>
+        </span>
+      </li>
+      <li itemscope itemtype='http://schema.org/SiteNavigationElement'>
+        <span itemprop='name'>
+          <a href='/guidelines' itemprop="url">Guidelines </a>
+        </span>
+      </li>
+        <li itemscope itemtype='http://schema.org/SiteNavigationElement'>
+          <span itemprop='name'>
+            <a href='/tos' itemprop="url">Terms of Service </a>
+          </span>
+        </li>
+        <li itemscope itemtype='http://schema.org/SiteNavigationElement'>
+          <span itemprop='name'>
+            <a href='/privacy' itemprop="url">Privacy Policy </a>
+          </span>
+        </li>
+    </ul>
+  </nav>
+  <p class='powered-by-link'>Powered by <a href="https://www.discourse.org">Discourse</a>, best viewed with JavaScript enabled</p>
+</footer>
+
+    
+    
+  </body>
+  
+</html>

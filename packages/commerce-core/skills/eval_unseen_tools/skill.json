@@ -1,0 +1,12 @@
+{
+  "name": "eval_unseen_tools",
+  "version": "1.0.0",
+  "description": "Evaluation-only overlay providing 3 unseen tools to test zero-shot tool-schema generalization.",
+  "mode_weights": { "taste": 0.2, "tradeoff": 0.3, "compatibility": 0.5 },
+  "slots": [],
+  "tools": ["estimate_gift_wrap_and_card", "check_power_budget", "check_warranty_eligibility"],
+  "blocks": ["say", "ask", "products", "kit", "answer"],
+  "verifiers": [],
+  "extract": [],
+  "adapter": null
+}

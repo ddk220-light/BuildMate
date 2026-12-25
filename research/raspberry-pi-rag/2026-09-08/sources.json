@@ -1,0 +1,1133 @@
+{
+  "revision": "project-research-v2",
+  "checked_on": "2026-09-08",
+  "sources": [
+    {
+      "id": "v2-c-keyboard",
+      "title": "Keyboard computers",
+      "publisher": "Raspberry Pi",
+      "url": "https://www.raspberrypi.com/documentation/computers/keyboard-computers.html",
+      "checked_on": "2026-09-08",
+      "license_note": "Retain publisher attribution and source notices. No blanket redistribution or training rights asserted; licensing not independently audited.",
+      "sections_of_interest": [
+        "Features",
+        "Keyboard computer kits",
+        "Hardware prerequisites",
+        "Prepare your boot media"
+      ],
+      "snapshot_text": "capture-cache/1f167bc2ef44a9f6/body.txt",
+      "snapshot_metadata": "capture-cache/1f167bc2ef44a9f6/metadata.json",
+      "snapshot_sections": "capture-cache/1f167bc2ef44a9f6/sections.json",
+      "capture_status": "captured"
+    },
+    {
+      "id": "v2-c-cm-hardware",
+      "title": "Compute Module hardware",
+      "publisher": "Raspberry Pi",
+      "url": "https://www.raspberrypi.com/documentation/computers/compute-module.html",
+      "checked_on": "2026-09-08",
+      "license_note": "Retain publisher attribution and source notices. No blanket redistribution or training rights asserted; licensing not independently audited.",
+      "sections_of_interest": [
+        "Compute Module 4",
+        "Compute Module 4 IO Board",
+        "Flash an image to a Compute Module",
+        "Wire peripherals"
+      ],
+      "snapshot_text": "capture-cache/0a6dc356c047df5e/body.txt",
+      "snapshot_metadata": "capture-cache/0a6dc356c047df5e/metadata.json",
+      "snapshot_sections": "capture-cache/0a6dc356c047df5e/sections.json",
+      "capture_status": "captured"
+    },
+    {
+      "id": "v2-c-camera-hardware",
+      "title": "Camera hardware and cables",
+      "publisher": "Raspberry Pi",
+      "url": "https://www.raspberrypi.com/documentation/accessories/camera.html",
+      "checked_on": "2026-09-08",
+      "license_note": "Retain publisher attribution and source notices. No blanket redistribution or training rights asserted; licensing not independently audited.",
+      "sections_of_interest": [
+        "Install a Raspberry Pi camera",
+        "Camera comparison",
+        "Camera connector pinout"
+      ],
+      "snapshot_text": "capture-cache/29f5c95191cdeb10/body.txt",
+      "snapshot_metadata": "capture-cache/29f5c95191cdeb10/metadata.json",
+      "snapshot_sections": "capture-cache/29f5c95191cdeb10/sections.json",
+      "capture_status": "captured"
+    },
+    {
+      "id": "v2-c-camera-software",
+      "title": "Camera software",
+      "publisher": "Raspberry Pi",
+      "url": "https://www.raspberrypi.com/documentation/computers/camera_software.html",
+      "checked_on": "2026-09-08",
+      "license_note": "Retain publisher attribution and source notices. No blanket redistribution or training rights asserted; licensing not independently audited.",
+      "sections_of_interest": [
+        "rpicam-apps",
+        "rpicam-jpeg",
+        "Legacy camera stack",
+        "Use libcamera from Python with Picamera2"
+      ],
+      "snapshot_text": "capture-cache/7537f2a46d8f71d3/body.txt",
+      "snapshot_metadata": "capture-cache/7537f2a46d8f71d3/metadata.json",
+      "snapshot_sections": "capture-cache/7537f2a46d8f71d3/sections.json",
+      "capture_status": "captured"
+    },
+    {
+      "id": "v2-c-libreelec-hardware",
+      "title": "Raspberry Pi HEVC and RAM guidance",
+      "publisher": "LibreELEC",
+      "url": "https://wiki.libreelec.tv/hardware/raspberry-pi",
+      "checked_on": "2026-09-08",
+      "license_note": "Retain publisher attribution and source notices. No blanket redistribution or training rights asserted; licensing not independently audited.",
+      "sections_of_interest": [
+        "HEVC on LibreELEC 9.2.x and 10.x or newer",
+        "Memory"
+      ],
+      "snapshot_text": "capture-cache/bd1a0253af35f189/body.txt",
+      "snapshot_metadata": "capture-cache/bd1a0253af35f189/metadata.json",
+      "snapshot_sections": "capture-cache/bd1a0253af35f189/sections.json",
+      "capture_status": "captured"
+    },
+    {
+      "id": "v2-c-libreelec-downloads",
+      "title": "LibreELEC Raspberry downloads",
+      "publisher": "LibreELEC",
+      "url": "https://libreelec.tv/downloads/raspberry/",
+      "checked_on": "2026-09-08",
+      "license_note": "Retain publisher attribution and source notices. No blanket redistribution or training rights asserted; licensing not independently audited.",
+      "sections_of_interest": [
+        "Latest Stable Version",
+        "Raspberry Pi 400",
+        "Raspberry CM4",
+        "Raspberry Pi 3"
+      ],
+      "snapshot_text": "capture-cache/f9c2c625b597aafa/body.txt",
+      "snapshot_metadata": "capture-cache/f9c2c625b597aafa/metadata.json",
+      "snapshot_sections": "capture-cache/f9c2c625b597aafa/sections.json",
+      "capture_status": "captured"
+    },
+    {
+      "id": "v2-c-os",
+      "title": "Raspberry Pi OS",
+      "publisher": "Raspberry Pi",
+      "url": "https://www.raspberrypi.com/documentation/computers/os.html",
+      "checked_on": "2026-09-08",
+      "license_note": "Retain publisher attribution and source notices. No blanket redistribution or training rights asserted; licensing not independently audited.",
+      "sections_of_interest": [
+        "Editions",
+        "Architecture",
+        "Install software"
+      ],
+      "snapshot_text": "capture-cache/71651e4cd5f6fe10/body.txt",
+      "snapshot_metadata": "capture-cache/71651e4cd5f6fe10/metadata.json",
+      "snapshot_sections": "capture-cache/71651e4cd5f6fe10/sections.json",
+      "capture_status": "captured"
+    },
+    {
+      "id": "v2-c-getting-started",
+      "title": "Getting started with Raspberry Pi",
+      "publisher": "Raspberry Pi",
+      "url": "https://www.raspberrypi.com/documentation/computers/getting-started.html",
+      "checked_on": "2026-09-08",
+      "license_note": "Retain publisher attribution and source notices. No blanket redistribution or training rights asserted; licensing not independently audited.",
+      "sections_of_interest": [
+        "Device series",
+        "Hardware prerequisites",
+        "Install using Imager",
+        "OS customisation",
+        "Set up a headless Raspberry Pi",
+        "Set up your Raspberry Pi",
+        "Storage"
+      ],
+      "snapshot_text": "capture-cache/4a8e2b4b70f278a1/body.txt",
+      "snapshot_metadata": "capture-cache/4a8e2b4b70f278a1/metadata.json",
+      "snapshot_sections": "capture-cache/4a8e2b4b70f278a1/sections.json",
+      "capture_status": "captured"
+    },
+    {
+      "id": "v2-c-hardware",
+      "title": "Raspberry Pi computer hardware",
+      "publisher": "Raspberry Pi",
+      "url": "https://www.raspberrypi.com/documentation/computers/raspberry-pi.html",
+      "checked_on": "2026-09-08",
+      "license_note": "Retain publisher attribution and source notices. No blanket redistribution or training rights asserted; licensing not independently audited.",
+      "sections_of_interest": [
+        "Board specifications",
+        "GPIO",
+        "Power supply",
+        "Raspberry Pi 5",
+        "Raspberry Pi 5 fans",
+        "Temperature management",
+        "Typical power requirements",
+        "USB",
+        "Zero series"
+      ],
+      "snapshot_text": "capture-cache/17291bb529772480/body.txt",
+      "snapshot_metadata": "capture-cache/17291bb529772480/metadata.json",
+      "snapshot_sections": "capture-cache/17291bb529772480/sections.json",
+      "capture_status": "captured"
+    },
+    {
+      "id": "v2-c-picamera2",
+      "title": "Picamera2 official repository README",
+      "publisher": "Raspberry Pi",
+      "url": "https://github.com/raspberrypi/picamera2",
+      "checked_on": "2026-09-08",
+      "license_note": "Retain publisher attribution and source notices. No blanket redistribution or training rights asserted; licensing not independently audited.",
+      "sections_of_interest": [
+        "Installation",
+        "Supported systems",
+        "Examples"
+      ],
+      "snapshot_text": "capture-cache/57a9281851e4a64a/body.txt",
+      "snapshot_metadata": "capture-cache/57a9281851e4a64a/metadata.json",
+      "snapshot_sections": "capture-cache/57a9281851e4a64a/sections.json",
+      "capture_status": "captured"
+    },
+    {
+      "id": "v2-c-pi5",
+      "title": "Raspberry Pi 5 specifications and accessory FAQs",
+      "publisher": "Raspberry Pi",
+      "url": "https://www.raspberrypi.com/products/raspberry-pi-5/",
+      "checked_on": "2026-09-08",
+      "license_note": "Retain publisher attribution and source notices. No blanket redistribution or training rights asserted; licensing not independently audited.",
+      "sections_of_interest": [
+        "Specification",
+        "Your questions answered"
+      ],
+      "snapshot_text": "capture-cache/83944bfa523c0654/body.txt",
+      "snapshot_metadata": "capture-cache/83944bfa523c0654/metadata.json",
+      "snapshot_sections": "capture-cache/83944bfa523c0654/sections.json",
+      "capture_status": "captured"
+    },
+    {
+      "id": "v2-c-cm4",
+      "title": "Compute Module 4 specifications",
+      "publisher": "Raspberry Pi",
+      "url": "https://www.raspberrypi.com/products/compute-module-4/",
+      "checked_on": "2026-09-08",
+      "license_note": "Retain publisher attribution and source notices. No blanket redistribution or training rights asserted; licensing not independently audited.",
+      "sections_of_interest": [
+        "Specification",
+        "Documents"
+      ],
+      "snapshot_text": "capture-cache/38e919f9770a4d8b/body.txt",
+      "snapshot_metadata": "capture-cache/38e919f9770a4d8b/metadata.json",
+      "snapshot_sections": "capture-cache/38e919f9770a4d8b/sections.json",
+      "capture_status": "captured"
+    },
+    {
+      "id": "v2-c-pi4",
+      "title": "Raspberry Pi 4 Model B specifications",
+      "publisher": "Raspberry Pi",
+      "url": "https://www.raspberrypi.com/products/raspberry-pi-4-model-b/specifications/",
+      "checked_on": "2026-09-08",
+      "license_note": "Retain publisher attribution and source notices. No blanket redistribution or training rights asserted; licensing not independently audited.",
+      "sections_of_interest": [
+        "Getting started",
+        "Software & OS",
+        "Specification",
+        "Specifications"
+      ],
+      "snapshot_text": "capture-cache/e17d168b5b8483d2/body.txt",
+      "snapshot_metadata": "capture-cache/e17d168b5b8483d2/metadata.json",
+      "snapshot_sections": "capture-cache/e17d168b5b8483d2/sections.json",
+      "capture_status": "captured"
+    },
+    {
+      "id": "v2-c-zero2",
+      "title": "Raspberry Pi Zero 2 W",
+      "publisher": "Raspberry Pi",
+      "url": "https://www.raspberrypi.com/products/raspberry-pi-zero-2-w/",
+      "checked_on": "2026-09-08",
+      "license_note": "Retain publisher attribution and source notices. No blanket redistribution or training rights asserted; licensing not independently audited.",
+      "sections_of_interest": [
+        "Getting started",
+        "Software & OS",
+        "Specification",
+        "Specifications"
+      ],
+      "snapshot_text": "capture-cache/e12911dd4347d8d7/body.txt",
+      "snapshot_metadata": "capture-cache/e12911dd4347d8d7/metadata.json",
+      "snapshot_sections": "capture-cache/e12911dd4347d8d7/sections.json",
+      "capture_status": "captured"
+    },
+    {
+      "id": "v2-c-zero",
+      "title": "Raspberry Pi Zero",
+      "publisher": "Raspberry Pi",
+      "url": "https://www.raspberrypi.com/products/raspberry-pi-zero/",
+      "checked_on": "2026-09-08",
+      "license_note": "Retain publisher attribution and source notices. No blanket redistribution or training rights asserted; licensing not independently audited.",
+      "sections_of_interest": [
+        "Specifications",
+        "Specification",
+        "Getting started",
+        "Software & OS"
+      ],
+      "snapshot_text": "capture-cache/f3be0ecf81becec8/body.txt",
+      "snapshot_metadata": "capture-cache/f3be0ecf81becec8/metadata.json",
+      "snapshot_sections": "capture-cache/f3be0ecf81becec8/sections.json",
+      "capture_status": "captured"
+    },
+    {
+      "id": "v2-c-zerow",
+      "title": "Raspberry Pi Zero W",
+      "publisher": "Raspberry Pi",
+      "url": "https://www.raspberrypi.com/products/raspberry-pi-zero-w/",
+      "checked_on": "2026-09-08",
+      "license_note": "Retain publisher attribution and source notices. No blanket redistribution or training rights asserted; licensing not independently audited.",
+      "sections_of_interest": [
+        "Getting started",
+        "Software & OS",
+        "Specification",
+        "Specifications"
+      ],
+      "snapshot_text": "capture-cache/1f2408cc96aba330/body.txt",
+      "snapshot_metadata": "capture-cache/1f2408cc96aba330/metadata.json",
+      "snapshot_sections": "capture-cache/1f2408cc96aba330/sections.json",
+      "capture_status": "captured"
+    },
+    {
+      "id": "v2-c-pi3bplus",
+      "title": "Raspberry Pi 3 Model B+",
+      "publisher": "Raspberry Pi",
+      "url": "https://www.raspberrypi.com/products/raspberry-pi-3-model-b-plus/",
+      "checked_on": "2026-09-08",
+      "license_note": "Retain publisher attribution and source notices. No blanket redistribution or training rights asserted; licensing not independently audited.",
+      "sections_of_interest": [
+        "Getting started",
+        "Software & OS",
+        "Specification",
+        "Specifications"
+      ],
+      "snapshot_text": "capture-cache/6e49c07389bb761c/body.txt",
+      "snapshot_metadata": "capture-cache/6e49c07389bb761c/metadata.json",
+      "snapshot_sections": "capture-cache/6e49c07389bb761c/sections.json",
+      "capture_status": "captured"
+    },
+    {
+      "id": "v2-c-pi3b",
+      "title": "Raspberry Pi 3 Model B",
+      "publisher": "Raspberry Pi",
+      "url": "https://www.raspberrypi.com/products/raspberry-pi-3-model-b/",
+      "checked_on": "2026-09-08",
+      "license_note": "Retain publisher attribution and source notices. No blanket redistribution or training rights asserted; licensing not independently audited.",
+      "sections_of_interest": [
+        "Specifications",
+        "Specification",
+        "Getting started",
+        "Software & OS"
+      ],
+      "snapshot_text": "capture-cache/486ba3737556555c/body.txt",
+      "snapshot_metadata": "capture-cache/486ba3737556555c/metadata.json",
+      "snapshot_sections": "capture-cache/486ba3737556555c/sections.json",
+      "capture_status": "captured"
+    },
+    {
+      "id": "v2-c-pi3aplus",
+      "title": "Raspberry Pi 3 Model A+",
+      "publisher": "Raspberry Pi",
+      "url": "https://www.raspberrypi.com/products/raspberry-pi-3-model-a-plus/",
+      "checked_on": "2026-09-08",
+      "license_note": "Retain publisher attribution and source notices. No blanket redistribution or training rights asserted; licensing not independently audited.",
+      "sections_of_interest": [
+        "Specifications",
+        "Specification",
+        "Getting started",
+        "Software & OS"
+      ],
+      "snapshot_text": "capture-cache/7028de1cb51661be/body.txt",
+      "snapshot_metadata": "capture-cache/7028de1cb51661be/metadata.json",
+      "snapshot_sections": "capture-cache/7028de1cb51661be/sections.json",
+      "capture_status": "captured"
+    },
+    {
+      "id": "v2-c-pi1bplus",
+      "title": "Raspberry Pi 1 Model B+",
+      "publisher": "Raspberry Pi",
+      "url": "https://www.raspberrypi.com/products/raspberry-pi-1-model-b-plus/",
+      "checked_on": "2026-09-08",
+      "license_note": "Retain publisher attribution and source notices. No blanket redistribution or training rights asserted; licensing not independently audited.",
+      "sections_of_interest": [
+        "Specifications",
+        "Specification",
+        "Getting started",
+        "Software & OS"
+      ],
+      "snapshot_text": "capture-cache/f2b929eccc9075e8/body.txt",
+      "snapshot_metadata": "capture-cache/f2b929eccc9075e8/metadata.json",
+      "snapshot_sections": "capture-cache/f2b929eccc9075e8/sections.json",
+      "capture_status": "captured"
+    },
+    {
+      "id": "v2-c-arm-architecture",
+      "title": "Raspberry Pi OS (64-bit): processor architecture table",
+      "publisher": "Raspberry Pi",
+      "url": "https://www.raspberrypi.com/news/raspberry-pi-os-64-bit/",
+      "checked_on": "2026-09-08",
+      "license_note": "Use the authored article's architecture table, not reader comments. Preserve publisher notices; no blanket reuse or training rights asserted.",
+      "sections_of_interest": [
+        "Product/processor/ARM core/architecture table",
+        "arm6hf and ARMv7-only instructions"
+      ],
+      "snapshot_text": "capture-cache/86d2bc9282c65a14/body.txt",
+      "snapshot_metadata": "capture-cache/86d2bc9282c65a14/metadata.json",
+      "snapshot_sections": "capture-cache/86d2bc9282c65a14/sections.json",
+      "capture_status": "captured"
+    },
+    {
+      "id": "v2-c-pi3aplus-brief",
+      "title": "Raspberry Pi 3 Model A+ product brief",
+      "publisher": "Raspberry Pi",
+      "url": "https://datasheets.raspberrypi.com/rpi3/raspberry-pi-3-a-plus-product-brief.pdf",
+      "checked_on": "2026-09-08",
+      "license_note": "Manufacturer PDF, published April 2024 as printed. Preserve attribution and notices; no blanket reuse or training rights asserted.",
+      "sections_of_interest": [
+        "Specification (page 3)",
+        "Physical Specification (page 4): 65 × 56 mm outline"
+      ],
+      "snapshot_text": "capture-cache/ecf8b1f1cf879914/body.txt",
+      "snapshot_metadata": "capture-cache/ecf8b1f1cf879914/metadata.json",
+      "snapshot_sections": "capture-cache/ecf8b1f1cf879914/sections.json",
+      "capture_status": "captured"
+    },
+    {
+      "id": "v2-b-pico-series",
+      "title": "Pico microcontroller boards",
+      "publisher": "Raspberry Pi",
+      "url": "https://www.raspberrypi.com/documentation/microcontrollers/pico-series.html",
+      "checked_on": "2026-09-08",
+      "license_note": "Primary reference checked for factual grounding. No redistribution or training licence is asserted; review source terms and any bundled code/assets separately.",
+      "sections_of_interest": [
+        "Board layouts",
+        "Key features",
+        "Pico and Pico 2 variants",
+        "Raspberry Pi Pico 2 W",
+        "Raspberry Pi Pico W and Pico WH",
+        "Wireless interface",
+        "Wireless models"
+      ],
+      "snapshot_text": "capture-cache/39f12ba2be95120e/body.txt",
+      "snapshot_metadata": "capture-cache/39f12ba2be95120e/metadata.json",
+      "snapshot_sections": "capture-cache/39f12ba2be95120e/sections.json",
+      "capture_status": "captured"
+    },
+    {
+      "id": "v2-b-micropython",
+      "title": "MicroPython on Raspberry Pi Pico",
+      "publisher": "Raspberry Pi",
+      "url": "https://www.raspberrypi.com/documentation/microcontrollers/micropython.html",
+      "checked_on": "2026-09-08",
+      "license_note": "Primary reference checked for factual grounding. No redistribution or training licence is asserted; review source terms and any bundled code/assets separately.",
+      "sections_of_interest": [
+        "What is MicroPython?",
+        "Drag-and-drop MicroPython",
+        "MicroPython blink"
+      ],
+      "snapshot_text": "capture-cache/fbaf1ad31baf1d3c/body.txt",
+      "snapshot_metadata": "capture-cache/fbaf1ad31baf1d3c/metadata.json",
+      "snapshot_sections": "capture-cache/fbaf1ad31baf1d3c/sections.json",
+      "capture_status": "captured"
+    },
+    {
+      "id": "v2-b-rp2-quickref",
+      "title": "Quick reference for the RP2",
+      "publisher": "MicroPython",
+      "url": "https://docs.micropython.org/en/latest/rp2/quickref.html",
+      "checked_on": "2026-09-08",
+      "license_note": "Primary reference checked for factual grounding. No redistribution or training licence is asserted; review source terms and any bundled code/assets separately.",
+      "sections_of_interest": [
+        "Pins and GPIO",
+        "PWM",
+        "ADC",
+        "Hardware I2C bus",
+        "Networking"
+      ],
+      "snapshot_text": "capture-cache/30d200efbd2a85ef/body.txt",
+      "snapshot_metadata": "capture-cache/30d200efbd2a85ef/metadata.json",
+      "snapshot_sections": "capture-cache/30d200efbd2a85ef/sections.json",
+      "capture_status": "captured"
+    },
+    {
+      "id": "v2-b-framebuf",
+      "title": "framebuf — frame buffer manipulation",
+      "publisher": "MicroPython",
+      "url": "https://www.micropython.org/resources/docs/en/latest/library/framebuf.html",
+      "checked_on": "2026-09-08",
+      "license_note": "Primary reference checked for factual grounding. No redistribution or training licence is asserted; review source terms and any bundled code/assets separately.",
+      "sections_of_interest": [
+        "FrameBuffer constructor",
+        "RGB565",
+        "Monochrome formats"
+      ],
+      "snapshot_text": "capture-cache/7c060507d145b4ba/body.txt",
+      "snapshot_metadata": "capture-cache/7c060507d145b4ba/metadata.json",
+      "snapshot_sections": "capture-cache/7c060507d145b4ba/sections.json",
+      "capture_status": "captured"
+    },
+    {
+      "id": "v2-b-c-sdk",
+      "title": "The C/C++ SDK",
+      "publisher": "Raspberry Pi",
+      "url": "https://www.raspberrypi.com/documentation/microcontrollers/c_sdk.html",
+      "checked_on": "2026-09-08",
+      "license_note": "Primary reference checked for factual grounding. No redistribution or training licence is asserted; review source terms and any bundled code/assets separately.",
+      "sections_of_interest": [
+        "SDK setup",
+        "Board selection",
+        "Your first binaries",
+        "Quick-start your own project"
+      ],
+      "snapshot_text": "capture-cache/425b49f83ddf4694/body.txt",
+      "snapshot_metadata": "capture-cache/425b49f83ddf4694/metadata.json",
+      "snapshot_sections": "capture-cache/425b49f83ddf4694/sections.json",
+      "capture_status": "captured"
+    },
+    {
+      "id": "v2-b-examples",
+      "title": "pico-examples README",
+      "publisher": "Raspberry Pi",
+      "url": "https://github.com/raspberrypi/pico-examples/blob/master/README.md",
+      "checked_on": "2026-09-08",
+      "license_note": "Primary reference checked for factual grounding. No redistribution or training licence is asserted; review source terms and any bundled code/assets separately.",
+      "sections_of_interest": [
+        "Building the examples",
+        "Board and platform selection",
+        "blink",
+        "adc",
+        "pwm",
+        "i2c",
+        "pio"
+      ],
+      "snapshot_text": "capture-cache/5c5bb19458d68593/body.txt",
+      "snapshot_metadata": "capture-cache/5c5bb19458d68593/metadata.json",
+      "snapshot_sections": "capture-cache/5c5bb19458d68593/sections.json",
+      "capture_status": "captured"
+    },
+    {
+      "id": "v2-b-projects",
+      "title": "Raspberry Pi Pico projects",
+      "publisher": "Raspberry Pi",
+      "url": "https://www.raspberrypi.com/news/raspberry-pi-pico-projects/",
+      "checked_on": "2026-09-08",
+      "license_note": "Primary reference checked for factual grounding. No redistribution or training licence is asserted; review source terms and any bundled code/assets separately.",
+      "sections_of_interest": [
+        "Simple weather dashboard",
+        "IoT sensor",
+        "Robots and drones",
+        "Stair lights"
+      ],
+      "snapshot_text": "capture-cache/d66cae0670a59d85/body.txt",
+      "snapshot_metadata": "capture-cache/d66cae0670a59d85/metadata.json",
+      "snapshot_sections": "capture-cache/d66cae0670a59d85/sections.json",
+      "capture_status": "captured"
+    },
+    {
+      "id": "v2-b-weather",
+      "title": "Pico Weather Dashboard",
+      "publisher": "Pete Cornish / outofcoffee",
+      "url": "https://github.com/outofcoffee/pico-weather",
+      "checked_on": "2026-09-08",
+      "license_note": "Primary reference checked for factual grounding. No redistribution or training licence is asserted; review source terms and any bundled code/assets separately.",
+      "sections_of_interest": [
+        "Hardware",
+        "Dependencies",
+        "Setup",
+        "Deploy and run"
+      ],
+      "retrieval_url": "https://raw.githubusercontent.com/outofcoffee/pico-weather/refs/heads/main/README.md",
+      "snapshot_text": "capture-cache/7e376f8774f6308e/body.txt",
+      "snapshot_metadata": "capture-cache/7e376f8774f6308e/metadata.json",
+      "snapshot_sections": "capture-cache/7e376f8774f6308e/sections.json",
+      "capture_status": "captured"
+    },
+    {
+      "id": "v2-b-soil",
+      "title": "Adafruit STEMMA Soil Sensor — I2C Capacitive Moisture Sensor",
+      "publisher": "Adafruit",
+      "url": "https://learn.adafruit.com/adafruit-stemma-soil-sensor-i2c-capacitive-moisture-sensor?view=all",
+      "checked_on": "2026-09-08",
+      "license_note": "Primary reference checked for factual grounding. No redistribution or training licence is asserted; review source terms and any bundled code/assets separately.",
+      "sections_of_interest": [
+        "Overview",
+        "Pinouts",
+        "Python and CircuitPython",
+        "FAQ"
+      ],
+      "snapshot_text": "capture-cache/837fe37073b852c6/body.txt",
+      "snapshot_metadata": "capture-cache/837fe37073b852c6/metadata.json",
+      "snapshot_sections": "capture-cache/837fe37073b852c6/sections.json",
+      "capture_status": "captured"
+    },
+    {
+      "id": "v2-b-mosfet",
+      "title": "Adafruit MOSFET Driver",
+      "publisher": "Adafruit",
+      "url": "https://learn.adafruit.com/adafruit-mosfet-driver?view=all",
+      "checked_on": "2026-09-08",
+      "license_note": "Primary reference checked for factual grounding. No redistribution or training licence is asserted; review source terms and any bundled code/assets separately.",
+      "sections_of_interest": [
+        "Overview",
+        "Pinouts",
+        "CircuitPython and Python",
+        "Separate motor power"
+      ],
+      "snapshot_text": "capture-cache/ad7e80ff333a81f5/body.txt",
+      "snapshot_metadata": "capture-cache/ad7e80ff333a81f5/metadata.json",
+      "snapshot_sections": "capture-cache/ad7e80ff333a81f5/sections.json",
+      "capture_status": "captured"
+    },
+    {
+      "id": "v2-b-sprinkler",
+      "title": "Sprinkler Controller",
+      "publisher": "ESPHome maintainers",
+      "url": "https://esphome.io/components/sprinkler/",
+      "checked_on": "2026-09-08",
+      "license_note": "Primary reference checked for factual grounding. No redistribution or training licence is asserted; review source terms and any bundled code/assets separately.",
+      "sections_of_interest": [
+        "Controller actions",
+        "Pump and distribution valve coordination",
+        "GPIO switches and control",
+        "Single valve examples"
+      ],
+      "snapshot_text": "capture-cache/def457e6fb32ea61/body.txt",
+      "snapshot_metadata": "capture-cache/def457e6fb32ea61/metadata.json",
+      "snapshot_sections": "capture-cache/def457e6fb32ea61/sections.json",
+      "capture_status": "captured"
+    },
+    {
+      "id": "v2-b-neopixel-power",
+      "title": "Powering NeoPixels",
+      "publisher": "Adafruit",
+      "url": "https://learn.adafruit.com/adafruit-neopixel-uberguide/powering-neopixels",
+      "checked_on": "2026-09-08",
+      "license_note": "Primary reference checked for factual grounding. No redistribution or training licence is asserted; review source terms and any bundled code/assets separately.",
+      "sections_of_interest": [
+        "Estimating power requirements",
+        "Driving 5V NeoPixels from 3.3V microcontrollers",
+        "Distributing power"
+      ],
+      "snapshot_text": "capture-cache/28af4bbb22f8e860/body.txt",
+      "snapshot_metadata": "capture-cache/28af4bbb22f8e860/metadata.json",
+      "snapshot_sections": "capture-cache/28af4bbb22f8e860/sections.json",
+      "capture_status": "captured"
+    },
+    {
+      "id": "v2-b-pir",
+      "title": "PIR Motion Sensor",
+      "publisher": "Adafruit",
+      "url": "https://learn.adafruit.com/pir-passive-infrared-proximity-motion-sensor/overview",
+      "checked_on": "2026-09-08",
+      "license_note": "Primary reference checked for factual grounding. No redistribution or training licence is asserted; review source terms and any bundled code/assets separately.",
+      "sections_of_interest": [
+        "Overview",
+        "Output signal",
+        "Example sensor specifications"
+      ],
+      "snapshot_text": "capture-cache/62f68bfdc2af1fb5/body.txt",
+      "snapshot_metadata": "capture-cache/62f68bfdc2af1fb5/metadata.json",
+      "snapshot_sections": "capture-cache/62f68bfdc2af1fb5/sections.json",
+      "capture_status": "captured"
+    },
+    {
+      "id": "v2-b-picosmars",
+      "title": "PicoSMARS robot",
+      "publisher": "Kevin McAleer / SMARS Fan",
+      "url": "https://www.smarsfan.com/bots/pico/picosmars",
+      "checked_on": "2026-09-08",
+      "license_note": "Primary reference checked for factual grounding. No redistribution or training licence is asserted; review source terms and any bundled code/assets separately.",
+      "sections_of_interest": [
+        "Build and programming resources",
+        "Hardware"
+      ],
+      "snapshot_text": "capture-cache/4a59a51df0080574/body.txt",
+      "snapshot_metadata": "capture-cache/4a59a51df0080574/metadata.json",
+      "snapshot_sections": "capture-cache/4a59a51df0080574/sections.json",
+      "capture_status": "captured"
+    },
+    {
+      "id": "v2-b-pico2-firmware",
+      "title": "MicroPython download for Pico 2",
+      "publisher": "MicroPython",
+      "url": "https://micropython.org/download/RPI_PICO2/",
+      "checked_on": "2026-09-08",
+      "license_note": "Primary reference checked for factual grounding. No redistribution or training licence is asserted; review source terms and any bundled code/assets separately.",
+      "sections_of_interest": [
+        "Firmware",
+        "Installation instructions"
+      ],
+      "snapshot_text": "capture-cache/ac226f5f23e7a01a/body.txt",
+      "snapshot_metadata": "capture-cache/ac226f5f23e7a01a/metadata.json",
+      "snapshot_sections": "capture-cache/ac226f5f23e7a01a/sections.json",
+      "capture_status": "captured"
+    },
+    {
+      "id": "v2-b-weather-config",
+      "title": "Pico Weather configuration example",
+      "publisher": "Pete Cornish / outofcoffee",
+      "url": "https://github.com/outofcoffee/pico-weather/blob/main/config.txt.example",
+      "sections_of_interest": [
+        "Wi-Fi",
+        "Location and API key",
+        "Refresh and cache",
+        "Display selection"
+      ],
+      "checked_on": "2026-09-08",
+      "license_note": "Primary reference for factual grounding; redistribution and training permission not asserted.",
+      "retrieval_url": "https://raw.githubusercontent.com/outofcoffee/pico-weather/refs/heads/main/config.txt.example",
+      "snapshot_text": "capture-cache/e242beb6d43ef8cd/body.txt",
+      "snapshot_metadata": "capture-cache/e242beb6d43ef8cd/metadata.json",
+      "snapshot_sections": "capture-cache/e242beb6d43ef8cd/sections.json",
+      "capture_status": "captured"
+    },
+    {
+      "id": "v2-b-weather-code",
+      "title": "Pico Weather API implementation",
+      "publisher": "Pete Cornish / outofcoffee",
+      "url": "https://github.com/outofcoffee/pico-weather/blob/main/weather.py",
+      "sections_of_interest": [
+        "fetch_weather",
+        "OpenWeather One Call 3.0 endpoint"
+      ],
+      "checked_on": "2026-09-08",
+      "license_note": "Primary reference for factual grounding; redistribution and training permission not asserted.",
+      "snapshot_text": "capture-cache/8007f0fc5fe48037/body.txt",
+      "snapshot_metadata": "capture-cache/8007f0fc5fe48037/metadata.json",
+      "snapshot_sections": "capture-cache/8007f0fc5fe48037/sections.json",
+      "capture_status": "captured"
+    },
+    {
+      "id": "v2-b-circuitpython-pico2",
+      "title": "CircuitPython for Pico 2",
+      "publisher": "Adafruit / CircuitPython",
+      "url": "https://circuitpython.org/board/raspberry_pi_pico2/",
+      "sections_of_interest": [
+        "Board-specific download",
+        "Included modules"
+      ],
+      "checked_on": "2026-09-08",
+      "license_note": "Primary reference for factual grounding; redistribution and training permission not asserted.",
+      "snapshot_text": "capture-cache/4d3e24ddcf2acb88/body.txt",
+      "snapshot_metadata": "capture-cache/4d3e24ddcf2acb88/metadata.json",
+      "snapshot_sections": "capture-cache/4d3e24ddcf2acb88/sections.json",
+      "capture_status": "captured"
+    },
+    {
+      "id": "v2-b-circuitpython-install",
+      "title": "Installing CircuitPython",
+      "publisher": "Adafruit",
+      "url": "https://learn.adafruit.com/welcome-to-circuitpython/installing-circuitpython",
+      "sections_of_interest": [
+        "Firmware installation",
+        "CIRCUITPY"
+      ],
+      "checked_on": "2026-09-08",
+      "license_note": "Primary reference for factual grounding; redistribution and training permission not asserted.",
+      "snapshot_text": "capture-cache/679a1d665394a190/body.txt",
+      "snapshot_metadata": "capture-cache/679a1d665394a190/metadata.json",
+      "snapshot_sections": "capture-cache/679a1d665394a190/sections.json",
+      "capture_status": "captured"
+    },
+    {
+      "id": "v2-b-soil-pinouts",
+      "title": "STEMMA Soil Sensor pinouts",
+      "publisher": "Adafruit",
+      "url": "https://learn.adafruit.com/adafruit-stemma-soil-sensor-i2c-capacitive-moisture-sensor/pinouts",
+      "sections_of_interest": [
+        "VIN and I2C pullups",
+        "JST PH cable",
+        "Default address"
+      ],
+      "checked_on": "2026-09-08",
+      "license_note": "Manufacturer documentation for factual grounding. Example snippets mark MIT where shown; no licence for the complete guide or training is inferred.",
+      "snapshot_text": "capture-cache/4ff94e5db3e96dde/body.txt",
+      "snapshot_metadata": "capture-cache/4ff94e5db3e96dde/metadata.json",
+      "snapshot_sections": "capture-cache/4ff94e5db3e96dde/sections.json",
+      "capture_status": "captured"
+    },
+    {
+      "id": "v2-b-soil-python",
+      "title": "STEMMA Soil Sensor Python and CircuitPython test",
+      "publisher": "Adafruit",
+      "url": "https://learn.adafruit.com/adafruit-stemma-soil-sensor-i2c-capacitive-moisture-sensor/python-circuitpython-test",
+      "sections_of_interest": [
+        "CircuitPython wiring",
+        "Library installation",
+        "Example",
+        "Soil-dependent readings"
+      ],
+      "checked_on": "2026-09-08",
+      "license_note": "Manufacturer documentation for factual grounding. Example snippets mark MIT where shown; no licence for the complete guide or training is inferred.",
+      "snapshot_text": "capture-cache/23336cd56aa65776/body.txt",
+      "snapshot_metadata": "capture-cache/23336cd56aa65776/metadata.json",
+      "snapshot_sections": "capture-cache/23336cd56aa65776/sections.json",
+      "capture_status": "captured"
+    },
+    {
+      "id": "v2-b-soil-faq",
+      "title": "STEMMA Soil Sensor FAQ",
+      "publisher": "Adafruit",
+      "url": "https://learn.adafruit.com/adafruit-stemma-soil-sensor-i2c-capacitive-moisture-sensor/faq",
+      "sections_of_interest": [
+        "Volumetric water-content limitation",
+        "Seesaw registers"
+      ],
+      "checked_on": "2026-09-08",
+      "license_note": "Manufacturer documentation for factual grounding. Example snippets mark MIT where shown; no licence for the complete guide or training is inferred.",
+      "snapshot_text": "capture-cache/ff1f6a4a4455f4f4/body.txt",
+      "snapshot_metadata": "capture-cache/ff1f6a4a4455f4f4/metadata.json",
+      "snapshot_sections": "capture-cache/ff1f6a4a4455f4f4/sections.json",
+      "capture_status": "captured"
+    },
+    {
+      "id": "v2-b-mosfet-pinouts",
+      "title": "MOSFET Driver pinouts",
+      "publisher": "Adafruit",
+      "url": "https://learn.adafruit.com/adafruit-mosfet-driver/pinouts",
+      "sections_of_interest": [
+        "Load voltage",
+        "Logic input",
+        "Common ground",
+        "Output current and connectors"
+      ],
+      "checked_on": "2026-09-08",
+      "license_note": "Manufacturer documentation for factual grounding. Example snippets mark MIT where shown; no licence for the complete guide or training is inferred.",
+      "snapshot_text": "capture-cache/f7de5eb94b398c6a/body.txt",
+      "snapshot_metadata": "capture-cache/f7de5eb94b398c6a/metadata.json",
+      "snapshot_sections": "capture-cache/f7de5eb94b398c6a/sections.json",
+      "capture_status": "captured"
+    },
+    {
+      "id": "v2-b-mosfet-python",
+      "title": "MOSFET Driver CircuitPython and Python",
+      "publisher": "Adafruit",
+      "url": "https://learn.adafruit.com/adafruit-mosfet-driver/circuitpython-python",
+      "sections_of_interest": [
+        "Microcontroller wiring",
+        "CircuitPython digital output example"
+      ],
+      "checked_on": "2026-09-08",
+      "license_note": "Manufacturer documentation for factual grounding. Example snippets mark MIT where shown; no licence for the complete guide or training is inferred.",
+      "snapshot_text": "capture-cache/36590b45e79bc2ee/body.txt",
+      "snapshot_metadata": "capture-cache/36590b45e79bc2ee/metadata.json",
+      "snapshot_sections": "capture-cache/36590b45e79bc2ee/sections.json",
+      "capture_status": "captured"
+    },
+    {
+      "id": "v2-a-ha-pi",
+      "title": "Raspberry Pi installation",
+      "publisher": "Home Assistant",
+      "url": "https://www.home-assistant.io/installation/raspberrypi/",
+      "checked_on": "2026-09-08",
+      "license_note": "Primary documentation consulted and paraphrased. Original notices apply; a blanket redistribution or training license has not been verified.",
+      "sections_of_interest": [
+        "Suggested hardware",
+        "Write the image to your SD card",
+        "Access Home Assistant"
+      ],
+      "snapshot_text": "capture-cache/50a96e1d5a21e260/body.txt",
+      "snapshot_metadata": "capture-cache/50a96e1d5a21e260/metadata.json",
+      "snapshot_sections": "capture-cache/50a96e1d5a21e260/sections.json",
+      "capture_status": "captured"
+    },
+    {
+      "id": "v2-a-ha-install",
+      "title": "Installation types",
+      "publisher": "Home Assistant",
+      "url": "https://www.home-assistant.io/installation/",
+      "checked_on": "2026-09-08",
+      "license_note": "Primary documentation consulted and paraphrased. Original notices apply; a blanket redistribution or training license has not been verified.",
+      "sections_of_interest": [
+        "About installation types",
+        "Bring your own hardware"
+      ],
+      "snapshot_text": "capture-cache/bd55e9a1a96b1202/body.txt",
+      "snapshot_metadata": "capture-cache/bd55e9a1a96b1202/metadata.json",
+      "snapshot_sections": "capture-cache/bd55e9a1a96b1202/sections.json",
+      "capture_status": "captured"
+    },
+    {
+      "id": "v2-a-ha-zha",
+      "title": "Zigbee Home Automation",
+      "publisher": "Home Assistant",
+      "url": "https://www.home-assistant.io/integrations/zha/",
+      "checked_on": "2026-09-08",
+      "license_note": "Primary documentation consulted and paraphrased. Original notices apply; a blanket redistribution or training license has not been verified.",
+      "sections_of_interest": [
+        "Compatible hardware",
+        "Configuration",
+        "Adding devices",
+        "Zigbee interference avoidance and network range/coverage optimization"
+      ],
+      "snapshot_text": "capture-cache/f57c12df95495602/body.txt",
+      "snapshot_metadata": "capture-cache/f57c12df95495602/metadata.json",
+      "snapshot_sections": "capture-cache/f57c12df95495602/sections.json",
+      "capture_status": "captured"
+    },
+    {
+      "id": "v2-a-ha-recorder",
+      "title": "Recorder",
+      "publisher": "Home Assistant",
+      "url": "https://www.home-assistant.io/integrations/recorder/",
+      "checked_on": "2026-09-08",
+      "license_note": "Primary documentation consulted and paraphrased. Original notices apply; a blanket redistribution or training license has not been verified.",
+      "sections_of_interest": [
+        "Configuration Variables",
+        "Configure filter",
+        "Custom database engines"
+      ],
+      "snapshot_text": "capture-cache/ca78b758345c149e/body.txt",
+      "snapshot_metadata": "capture-cache/ca78b758345c149e/metadata.json",
+      "snapshot_sections": "capture-cache/ca78b758345c149e/sections.json",
+      "capture_status": "captured"
+    },
+    {
+      "id": "v2-a-pihole-prerequisites",
+      "title": "Pi-hole prerequisites",
+      "publisher": "Pi-hole",
+      "url": "https://docs.pi-hole.net/main/prerequisites/",
+      "checked_on": "2026-09-08",
+      "license_note": "Primary documentation consulted and paraphrased. Original notices apply; a blanket redistribution or training license has not been verified.",
+      "sections_of_interest": [
+        "Hardware",
+        "Supported Operating Systems",
+        "IP Addressing",
+        "Ports"
+      ],
+      "snapshot_text": "capture-cache/b977092d44e87232/body.txt",
+      "snapshot_metadata": "capture-cache/b977092d44e87232/metadata.json",
+      "snapshot_sections": "capture-cache/b977092d44e87232/sections.json",
+      "capture_status": "captured"
+    },
+    {
+      "id": "v2-a-pihole-install",
+      "title": "Pi-hole installation",
+      "publisher": "Pi-hole",
+      "url": "https://docs.pi-hole.net/main/basic-install/",
+      "checked_on": "2026-09-08",
+      "license_note": "Primary documentation consulted and paraphrased. Original notices apply; a blanket redistribution or training license has not been verified.",
+      "sections_of_interest": [
+        "One-Step Automated Install",
+        "Alternative Install Methods"
+      ],
+      "snapshot_text": "capture-cache/b0c6d90b69c30e81/body.txt",
+      "snapshot_metadata": "capture-cache/b0c6d90b69c30e81/metadata.json",
+      "snapshot_sections": "capture-cache/b0c6d90b69c30e81/sections.json",
+      "capture_status": "captured"
+    },
+    {
+      "id": "v2-a-pihole-post",
+      "title": "Pi-hole post-install",
+      "publisher": "Pi-hole",
+      "url": "https://docs.pi-hole.net/main/post-install/",
+      "checked_on": "2026-09-08",
+      "license_note": "Primary documentation consulted and paraphrased. Original notices apply; a blanket redistribution or training license has not been verified.",
+      "sections_of_interest": [
+        "Making your network take advantage of Pi-hole"
+      ],
+      "snapshot_text": "capture-cache/8578f35d1a4e09d2/body.txt",
+      "snapshot_metadata": "capture-cache/8578f35d1a4e09d2/metadata.json",
+      "snapshot_sections": "capture-cache/8578f35d1a4e09d2/sections.json",
+      "capture_status": "captured"
+    },
+    {
+      "id": "v2-a-rpi-nas",
+      "title": "How to build a Raspberry Pi NAS",
+      "publisher": "Raspberry Pi",
+      "url": "https://www.raspberrypi.com/tutorials/nas-box-raspberry-pi-tutorial/",
+      "checked_on": "2026-09-08",
+      "license_note": "Primary documentation consulted and paraphrased. Original notices apply; a blanket redistribution or training license has not been verified.",
+      "sections_of_interest": [
+        "Supplies",
+        "Choose the right Raspberry Pi",
+        "Choose the right storage",
+        "Mount drive",
+        "Share drive over your network"
+      ],
+      "snapshot_text": "capture-cache/318298a7e38f6e9d/body.txt",
+      "snapshot_metadata": "capture-cache/318298a7e38f6e9d/metadata.json",
+      "snapshot_sections": "capture-cache/318298a7e38f6e9d/sections.json",
+      "capture_status": "captured"
+    },
+    {
+      "id": "v2-a-rpi-remote",
+      "title": "Remote access",
+      "publisher": "Raspberry Pi",
+      "url": "https://www.raspberrypi.com/documentation/computers/remote-access.html",
+      "checked_on": "2026-09-08",
+      "license_note": "Primary documentation consulted and paraphrased. Original notices apply; a blanket redistribution or training license has not been verified.",
+      "sections_of_interest": [
+        "Samba (SMB/CIFS)",
+        "Install Samba on your Raspberry Pi",
+        "Sharing a Folder from your Raspberry Pi"
+      ],
+      "snapshot_text": "capture-cache/c25f2a03d6f249cf/body.txt",
+      "snapshot_metadata": "capture-cache/c25f2a03d6f249cf/metadata.json",
+      "snapshot_sections": "capture-cache/c25f2a03d6f249cf/sections.json",
+      "capture_status": "captured"
+    },
+    {
+      "id": "v2-a-rpi-27w",
+      "title": "Raspberry Pi 27W USB-C Power Supply",
+      "publisher": "Raspberry Pi",
+      "url": "https://www.raspberrypi.com/products/27w-power-supply/",
+      "checked_on": "2026-09-08",
+      "license_note": "Primary documentation consulted and paraphrased. Original notices apply; a blanket redistribution or training license has not been verified.",
+      "sections_of_interest": [
+        "Specification"
+      ],
+      "snapshot_text": "capture-cache/33089ac6215c6ac5/body.txt",
+      "snapshot_metadata": "capture-cache/33089ac6215c6ac5/metadata.json",
+      "snapshot_sections": "capture-cache/33089ac6215c6ac5/sections.json",
+      "capture_status": "captured"
+    },
+    {
+      "id": "v2-a-rpi-cooler",
+      "title": "Raspberry Pi Active Cooler",
+      "publisher": "Raspberry Pi",
+      "url": "https://www.raspberrypi.com/products/active-cooler/",
+      "checked_on": "2026-09-08",
+      "license_note": "Primary documentation consulted and paraphrased. Original notices apply; a blanket redistribution or training license has not been verified.",
+      "sections_of_interest": [
+        "Features",
+        "Specifications",
+        "Important notes"
+      ],
+      "snapshot_text": "capture-cache/471efee620a391a8/body.txt",
+      "snapshot_metadata": "capture-cache/471efee620a391a8/metadata.json",
+      "snapshot_sections": "capture-cache/471efee620a391a8/sections.json",
+      "capture_status": "captured"
+    },
+    {
+      "id": "v2-a-pihole-video-limits",
+      "title": "How do I block ads on YouTube?",
+      "publisher": "Pi-hole Userspace FAQ",
+      "url": "https://discourse.pi-hole.net/t/how-do-i-block-ads-on-youtube/253",
+      "checked_on": "2026-09-08",
+      "license_note": "Use the maintainer FAQ bot's top post and its dated updates, not unreviewed community workarounds. Original notices apply; reuse and training rights have not been verified.",
+      "sections_of_interest": [
+        "FAQ bot top post: Update 2020-10-24",
+        "Update 2018-10-16: same-domain limitation"
+      ],
+      "snapshot_text": "capture-cache/de92d6b8292f4d42/body.txt",
+      "snapshot_metadata": "capture-cache/de92d6b8292f4d42/metadata.json",
+      "snapshot_sections": "capture-cache/de92d6b8292f4d42/sections.json",
+      "capture_status": "captured"
+    },
+    {
+      "id": "v2-a-rpi-storage",
+      "title": "Configuration: external storage",
+      "publisher": "Raspberry Pi",
+      "url": "https://www.raspberrypi.com/documentation/computers/configuration.html",
+      "checked_on": "2026-09-08",
+      "license_note": "Primary documentation consulted and paraphrased. Original notices apply; a blanket redistribution or training license has not been verified.",
+      "sections_of_interest": [
+        "External storage",
+        "Mount a storage device",
+        "Automatically mount a storage device",
+        "Unmount a storage device"
+      ],
+      "snapshot_text": "capture-cache/3f57345174f09617/body.txt",
+      "snapshot_metadata": "capture-cache/3f57345174f09617/metadata.json",
+      "snapshot_sections": "capture-cache/3f57345174f09617/sections.json",
+      "capture_status": "captured"
+    }
+  ],
+  "source_id_aliases": {
+    "v2-c-keyboard": "v2-c-keyboard",
+    "v2-c-cm-hardware": "v2-c-cm-hardware",
+    "v2-c-camera-hardware": "v2-c-camera-hardware",
+    "v2-c-camera-software": "v2-c-camera-software",
+    "v2-c-libreelec-hardware": "v2-c-libreelec-hardware",
+    "v2-c-libreelec-downloads": "v2-c-libreelec-downloads",
+    "v2-c-os": "v2-c-os",
+    "v2-c-getting-started": "v2-c-getting-started",
+    "v2-c-hardware": "v2-c-hardware",
+    "v2-c-picamera2": "v2-c-picamera2",
+    "v2-c-pi5": "v2-c-pi5",
+    "v2-c-cm4": "v2-c-cm4",
+    "v2-c-pi4": "v2-c-pi4",
+    "v2-c-zero2": "v2-c-zero2",
+    "v2-c-zero": "v2-c-zero",
+    "v2-c-zerow": "v2-c-zerow",
+    "v2-c-pi3bplus": "v2-c-pi3bplus",
+    "v2-c-pi3b": "v2-c-pi3b",
+    "v2-c-pi3aplus": "v2-c-pi3aplus",
+    "v2-c-pi1bplus": "v2-c-pi1bplus",
+    "v2-c-arm-architecture": "v2-c-arm-architecture",
+    "v2-c-pi3aplus-brief": "v2-c-pi3aplus-brief",
+    "v2-b-pico-series": "v2-b-pico-series",
+    "v2-b-micropython": "v2-b-micropython",
+    "v2-b-rp2-quickref": "v2-b-rp2-quickref",
+    "v2-b-framebuf": "v2-b-framebuf",
+    "v2-b-c-sdk": "v2-b-c-sdk",
+    "v2-b-examples": "v2-b-examples",
+    "v2-b-projects": "v2-b-projects",
+    "v2-b-weather": "v2-b-weather",
+    "v2-b-soil": "v2-b-soil",
+    "v2-b-mosfet": "v2-b-mosfet",
+    "v2-b-sprinkler": "v2-b-sprinkler",
+    "v2-b-neopixel-power": "v2-b-neopixel-power",
+    "v2-b-pir": "v2-b-pir",
+    "v2-b-picosmars": "v2-b-picosmars",
+    "v2-b-pico2-firmware": "v2-b-pico2-firmware",
+    "v2-b-weather-config": "v2-b-weather-config",
+    "v2-b-weather-code": "v2-b-weather-code",
+    "v2-b-circuitpython-pico2": "v2-b-circuitpython-pico2",
+    "v2-b-circuitpython-install": "v2-b-circuitpython-install",
+    "v2-b-start": "v2-c-getting-started",
+    "v2-b-soil-pinouts": "v2-b-soil-pinouts",
+    "v2-b-soil-python": "v2-b-soil-python",
+    "v2-b-soil-faq": "v2-b-soil-faq",
+    "v2-b-mosfet-pinouts": "v2-b-mosfet-pinouts",
+    "v2-b-mosfet-python": "v2-b-mosfet-python",
+    "v2-a-ha-pi": "v2-a-ha-pi",
+    "v2-a-ha-install": "v2-a-ha-install",
+    "v2-a-ha-zha": "v2-a-ha-zha",
+    "v2-a-ha-recorder": "v2-a-ha-recorder",
+    "v2-a-pihole-prerequisites": "v2-a-pihole-prerequisites",
+    "v2-a-pihole-install": "v2-a-pihole-install",
+    "v2-a-pihole-post": "v2-a-pihole-post",
+    "v2-a-rpi-nas": "v2-a-rpi-nas",
+    "v2-a-rpi-remote": "v2-a-rpi-remote",
+    "v2-a-rpi-start": "v2-c-getting-started",
+    "v2-a-rpi-hardware": "v2-c-hardware",
+    "v2-a-rpi-pi4": "v2-c-pi4",
+    "v2-a-rpi-pi5": "v2-c-pi5",
+    "v2-a-rpi-27w": "v2-a-rpi-27w",
+    "v2-a-rpi-cooler": "v2-a-rpi-cooler",
+    "v2-a-rpi-pico-series": "v2-b-pico-series",
+    "v2-a-rpi-pi3bplus": "v2-c-pi3bplus",
+    "v2-a-pihole-video-limits": "v2-a-pihole-video-limits",
+    "v2-a-rpi-storage": "v2-a-rpi-storage",
+    "v2-a-rpi-zero2": "v2-c-zero2",
+    "v2-a-rpi-zerow": "v2-c-zerow",
+    "rpi-pi3aplus": "v2-c-pi3aplus",
+    "rpi-pi5": "v2-c-pi5",
+    "rpi-pi4": "v2-c-pi4",
+    "rpi-pi3bplus": "v2-c-pi3bplus",
+    "rpi-pi3b": "v2-c-pi3b",
+    "rpi-pi1bplus": "v2-c-pi1bplus",
+    "rpi-zero": "v2-c-zero",
+    "rpi-zerow": "v2-c-zerow",
+    "rpi-zero2": "v2-c-zero2",
+    "rpi-keyboards": "v2-c-keyboard",
+    "rpi-cm4": "v2-c-cm4",
+    "rpi-cm": "v2-c-cm-hardware",
+    "rpi-pico-series": "v2-b-pico-series",
+    "rpi-micropython": "v2-b-micropython",
+    "rpi-csdk": "v2-b-c-sdk",
+    "rpi-start": "v2-c-getting-started",
+    "rpi-os": "v2-c-os",
+    "rpi-power": "v2-a-rpi-27w",
+    "rpi-cooler": "v2-a-rpi-cooler",
+    "rpi-camera": "v2-c-camera-software",
+    "rpi-nas": "v2-a-rpi-nas",
+    "rpi-pico-projects": "v2-b-projects",
+    "home-assistant": "v2-a-ha-pi",
+    "pihole": "v2-a-pihole-prerequisites",
+    "libreelec": "v2-c-libreelec-downloads"
+  }
+}

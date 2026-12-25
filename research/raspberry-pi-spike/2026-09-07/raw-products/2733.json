@@ -1,0 +1,96 @@
+{
+  "retailer": "Adafruit",
+  "source_url": "https://www.adafruit.com/api/product/2733",
+  "fetched_at": "2026-09-07T18:51:07.4000532Z",
+  "product_group": "bundles",
+  "availability_interpretation": "unresolved_negative_code",
+  "reported_stock_quantity": null,
+  "description_text": "The Microsoft Internet of Things Pack for Raspberry Pi 3 is the best way to get started using Windows 10 and your Raspberry Pi as an IoT enabled device.\nA collaboration between Microsoft's IoT division and Adafruit, this pack's the best way to get started using both Windows 10 on your Pi and to start doing some popular projects with the internet of things.\nCheck out https://developer.microsoft.com/en-us/windows/iot for more information on how to set up Windows 10 IoT Core on your Raspberry Pi and download project samples!\nThis pack is certified for use with Microsoft Azure as well as other compatible Azure certified operating systems. Please note: Azure is a paid IoT service, you will be charged for usage. For non-production usage, keep track of the billing & make sure that you shut off any running services if you're not using them.\n\nThis pack does come with a Raspberry Pi 3 Computer! Click here for the version without a Pi.\nThis pack contains:\nAdafruit Raspberry Pi B+ Case - Smoke Base / Clear Top - We think it's the Single Greatest Raspberry Pi 2 Model B Case Ever - though our Pi Box Plus is also nothing to scoff at.\n​Full Size Breadboard - In the past, we've used the half-size breadboard for a lot of Pi projects - but no longer! WIth 40 pins to break out, you're going to need some space - and that's why we're including a full size breadboard in this pack.\nPremium Male/Male Jumper Wires - 20 x 6\" (150mm) - These jumper wires are great for making wire harness or jumpering between headers on PCBs.  We include the longer ones so they work well with the full-size breadboard.\nPremium Female/Male 'Extension' Jumper Wires - 20x6\" - These jumper wires are handy equivalents of the male/male jumper wires - but with female connectors.\n5V 2.4A Switching Power Supply w/ 6' MicroUSB Cable - The 5V 2.4A power adapter is the perfect choice for powering your Raspberry Pi B+ and an extra long cord.\nAssembled Adafruit BME280 Temperature, Pressure & Humidity sensor - The assembled verison of an Adafruit Instant Classic.  This breakout board has a powerful BME280 sensor from Bosch that's good for temperature, barometric pressure, AND humidity sensing.  This version comes with headers already soldered on.\nAssembled TCS34725 RGB Color Sensor - The assembled version of a longstanding Adafruit classic.  This RGB Color Sensor with IR filter and White LED comes fully assembled - with headers already soldered on.\nMCP3008 - 8 Channel 10-Bit ADC With SPI Interface - Easy to use, SPI enabled chip that's perfect for adding 8 channels of 10-bit analog input to your microcontroller or microcomputer project.\nEthernet Cable - 5 foot long - An ethernet cable.\n16GB SD/MicroSD Memory Card w/ NOOBS - This SD card comes pre-loaded with NOOBS which now supports running Windows 10 on your Raspberry Pi 3.\n \nElectronic components1x Photo Cell\n2x Breadboard Trim Potentiometer \n5x 10K 5% 1/4W Resistor\n5x 560 ohm 5% 1/4W Resistor\n2x Diffused 10mm Blue LED\n1x Electrolytic Capacitor - 1.0uF\n2x Diffused 10mm Red LED\n2x Diffused 10mm Green LED\n3x 12mm Tactile Switches\n\nYou can also use this pack with Raspbian Linux & Python, Here's a few Raspbian-based learn guides that are worth checking out to start.  While they're for the Model B, they will all apply to the Raspberry Pi Model B+ and the Raspberry Pi 2 and 3.\nIntroduction to outputs - light up an LED when you get an e-mail\nIntroduction to inputs - play MP3 audio files when three different buttons are pressed\nIntroduction to sensors - reading a photo cell sensor with RC timing to detect light changes",
+  "catalog_listing": {
+    "product_id": "2733",
+    "product_image": "https://cdn-shop.adafruit.com/640x480/2733-01.jpg",
+    "product_image_alt": "Angled shot of a black box with the white Adafruit star-flower logo.",
+    "image_is_video": "0",
+    "product_name": "Microsoft IoT Pack for Raspberry Pi 3 - w/ Raspberry Pi 3",
+    "product_model": "",
+    "product_mpn": "ADA2733",
+    "product_master_category": "363",
+    "product_manufacturer": "Adafruit",
+    "product_price": "114.95",
+    "product_shipping_weight": "403.7",
+    "product_url": "https://www.adafruit.com/product/2733",
+    "product_stock": "-3",
+    "products_hts": "8542.39.00.00",
+    "products_coo": "US",
+    "discontinue_status": "None",
+    "products_coming_soon": "0",
+    "products_rohs": "0",
+    "products_virtual": "0",
+    "date_added": "2016-08-08 12:00:51",
+    "parent_pid": "2737",
+    "discount_pricing": [
+      {
+        "discounted_price": "114.95",
+        "discounted_percent": 0,
+        "show_qty": "1-9",
+        "min_qty": 1
+      },
+      {
+        "discounted_price": "103.46",
+        "discounted_percent": "10",
+        "show_qty": "10-99",
+        "min_qty": 10
+      },
+      {
+        "discounted_price": "91.96",
+        "discounted_percent": "20",
+        "show_qty": "100+",
+        "min_qty": 100
+      }
+    ]
+  },
+  "raw_product": {
+    "product_id": "2733",
+    "product_image": "https://cdn-shop.adafruit.com/640x480/2733-01.jpg",
+    "product_image_alt": "Angled shot of a black box with the white Adafruit star-flower logo.",
+    "image_is_video": "0",
+    "product_name": "Microsoft IoT Pack for Raspberry Pi 3 - w/ Raspberry Pi 3",
+    "product_model": "",
+    "product_mpn": "ADA2733",
+    "product_master_category": "363",
+    "product_manufacturer": "Adafruit",
+    "product_price": "114.95",
+    "product_shipping_weight": "403.7",
+    "product_url": "https://www.adafruit.com/product/2733",
+    "product_stock": "-3",
+    "products_hts": "8542.39.00.00",
+    "products_coo": "US",
+    "discontinue_status": "None",
+    "products_coming_soon": "0",
+    "products_rohs": "0",
+    "products_virtual": "0",
+    "date_added": "2016-08-08 12:00:51",
+    "parent_pid": "2737",
+    "discount_pricing": [
+      {
+        "discounted_price": "114.95",
+        "discounted_percent": 0,
+        "show_qty": "1-9",
+        "min_qty": 1
+      },
+      {
+        "discounted_price": "103.46",
+        "discounted_percent": "10",
+        "show_qty": "10-99",
+        "min_qty": 10
+      },
+      {
+        "discounted_price": "91.96",
+        "discounted_percent": "20",
+        "show_qty": "100+",
+        "min_qty": 100
+      }
+    ],
+    "products_description": "<p>The <strong>Microsoft Internet&nbsp;of Things&nbsp;Pack for Raspberry Pi 3</strong>&nbsp;is the best way to get started using Windows 10 and your Raspberry Pi as an IoT enabled device.</p><p>A collaboration between Microsoft&#39;s IoT division and Adafruit, this pack&#39;s the best way to get started using both Windows 10 on your Pi and to start doing some popular projects with the internet of things.</p><p>Check out&nbsp;<a href=\"https://developer.microsoft.com/en-us/windows/iot\">https://developer.microsoft.com/en-us/windows/iot</a>&nbsp;for more information on how to set up Windows 10 IoT Core on your Raspberry Pi and download project samples!</p><p>This pack is certified for use with&nbsp;<a href=\"https://azure.microsoft.com/en-us/develop/iot/starter-kits/\">Microsoft Azure</a>&nbsp;as well as&nbsp;other compatible Azure certified operating systems. <strong>Please note: Azure is a paid IoT service, you will be charged for usage. For non-production usage, keep track of the billing &amp; make sure that you shut off any running services if you&#39;re not using them.</strong><br /><br /><strong>This pack does come&nbsp;with a&nbsp;Raspberry Pi 3 Computer! </strong><a href=\"https://www.adafruit.com/products/2702\">Click here for the version without a Pi.</a></p><p>This pack&nbsp;contains:</p><ul><li><a href=\"https://www.adafruit.com/product/2258\">Adafruit Raspberry Pi B+ Case - Smoke Base / Clear Top&nbsp;</a>- We think it&#39;s the Single Greatest Raspberry Pi 2 Model B Case Ever - though our <a href=\"https://www.adafruit.com/products/1985\">Pi Box Plus</a> is also nothing to scoff at.</li><li>​<a href=\"https://www.adafruit.com/product/239\">Full Size Breadboard</a> - In the past, we&#39;ve used the half-size breadboard for a lot of Pi projects - but no longer! WIth 40 pins to break out, you&#39;re going to need some space - and that&#39;s why we&#39;re including a full size breadboard in this pack.</li><li><a href=\"https://www.adafruit.com/product/1957\">Premium Male/Male Jumper Wires - 20 x 6&quot; (150mm)</a>&nbsp;- These jumper wires are great for making wire harness or jumpering between headers on PCBs. &nbsp;We include the longer ones so they work well with the full-size breadboard.</li><li><a href=\"https://www.adafruit.com/product/1954\">Premium Female/Male &#39;Extension&#39; Jumper Wires - 20x6&quot;</a>&nbsp;- These jumper wires are handy equivalents of the male/male jumper wires - but with female connectors.</li><li><a href=\"https://www.adafruit.com/product/1995\">5V 2.4A&nbsp;Switching Power Supply w/ 6&#39; MicroUSB Cable</a> - The 5V 2.4A power adapter is the perfect choice for powering your Raspberry Pi B+&nbsp;and an extra long cord.</li><li><a href=\"http://www.adafruit.com/product/2652\">Assembled Adafruit BME280 Temperature,&nbsp;Pressure &amp; Humidity sensor </a>- The assembled verison of an Adafruit Instant Classic. &nbsp;This breakout board has a powerful BME280 sensor from Bosch that&#39;s good for temperature,&nbsp;barometric pressure, AND humidity sensing. &nbsp;This version comes with headers already soldered on.</li><li><a href=\"https://www.adafruit.com/product/1334\">Assembled TCS34725 RGB Color Sensor</a> - The assembled version of a longstanding Adafruit classic. &nbsp;This RGB Color Sensor with IR filter and White LED comes fully assembled - with headers already soldered on.</li><li><a href=\"https://www.adafruit.com/product/856\">MCP3008 - 8 Channel 10-Bit ADC With SPI Interface</a>&nbsp;- Easy to use, SPI enabled chip that&#39;s perfect for adding 8 channels of 10-bit analog input to your microcontroller or microcomputer project.</li><li><a href=\"http://www.adafruit.com/product/994\">Ethernet Cable - 5 foot long</a>&nbsp;- An ethernet cable.</li><li><a href=\"https://www.adafruit.com/product/1583\">16GB SD/MicroSD Memory Card w/ NOOBS </a>- This SD card comes pre-loaded with NOOBS which now supports running Windows 10 on your Raspberry Pi 3.<br />&nbsp;</li><li><strong>Electronic components</strong><ul><li><strong>1x</strong> <a href=\"https://www.adafruit.com/products/161\">Photo Cell</a></li><li><strong>2x</strong> <a href=\"https://www.adafruit.com/product/356\">Breadboard Trim Potentiometer&nbsp;</a></li><li><strong>5x</strong> 10K 5% 1/4W Resistor</li><li><strong>5x</strong> 560 ohm 5% 1/4W Resistor</li><li><strong>2x</strong> Diffused 10mm Blue LED</li><li><strong>1x</strong> Electrolytic Capacitor - 1.0uF</li><li><strong>2x</strong> Diffused 10mm Red LED</li><li><strong>2x </strong>Diffused 10mm Green LED</li><li><strong>3x</strong> 12mm Tactile Switches</li></ul></li></ul><p>You can also use this pack with Raspbian Linux &amp; Python, Here&#39;s a few Raspbian-based learn guides that are worth checking out to start. &nbsp;While they&#39;re for the Model B, they will all apply to the Raspberry Pi Model B+ and the Raspberry Pi 2 and 3.</p><ul><li><a href=\"https://learn.adafruit.com/raspberry-pi-e-mail-notifier-using-leds\">Introduction to outputs - light up an LED when you get an e-mail</a></li><li><a href=\"https://learn.adafruit.com/playing-sounds-and-using-buttons-with-raspberry-pi\">Introduction to inputs - play MP3 audio files when three different buttons are pressed</a></li><li><a href=\"https://learn.adafruit.com/basic-resistor-sensor-reading-on-raspberry-pi\">Introduction to sensors - reading a photo cell sensor with RC timing to detect light changes</a></li></ul><p><img class=\"video-insert\" alt=\"//www.youtube.com/embed/P5DvacEp6sg?start=123\" allowfullscreen=\"true\" frameborder=\"0\" contenteditable=\"false\" src=\"https://img.youtube.com/vi/P5DvacEp6sg/hqdefault.jpg\" /></p>"
+  }
+}

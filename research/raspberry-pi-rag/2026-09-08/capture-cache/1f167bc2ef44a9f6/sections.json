@@ -1,0 +1,2077 @@
+[
+  {
+    "heading": "Keyboard computers",
+    "anchor": "",
+    "text": "Raspberry Pi keyboard computers are complete personal computers built into a keyboard. They include the same system-on-chip (SoC) as Raspberry Pi single-board computers (SBC). Raspberry Pi offers three keyboard computers:"
+  },
+  {
+    "heading": "Keyboard computers",
+    "anchor": "",
+    "text": "Raspberry Pi 400, based on Raspberry Pi 4 (4 GB), released 2020."
+  },
+  {
+    "heading": "Keyboard computers",
+    "anchor": "",
+    "text": "Raspberry Pi 500, based on Raspberry Pi 5 (8 GB), released 2024."
+  },
+  {
+    "heading": "Keyboard computers",
+    "anchor": "",
+    "text": "Raspberry Pi 500+, based on Raspberry Pi 5 (16 GB), released 2025."
+  },
+  {
+    "heading": "Keyboard computers",
+    "anchor": "",
+    "text": "Raspberry Pi keyboard computers come in different regional variants affecting keyboard layout and required power supply."
+  },
+  {
+    "heading": "Keyboard computers / Features",
+    "anchor": "features",
+    "text": "The features of your Raspberry Pi keyboard computer depend on the model."
+  },
+  {
+    "heading": "Keyboard computers / Features",
+    "anchor": "features",
+    "text": "Raspberry Pi 500 and Raspberry Pi 500+ are faster than Raspberry Pi 400 due to the Cortex-A76 CPU, increased RAM, and upgraded GPU. The main differences between the Raspberry Pi 400 keyboard computer and the Raspberry Pi 500 and 500+ keyboard computers are:"
+  },
+  {
+    "heading": "Keyboard computers / Features",
+    "anchor": "features",
+    "text": "Processor. Raspberry Pi 400 uses Cortex-A72 at 1.8 GHz; both Raspberry Pi 500 and 500+ use Cortex-A76 at 2.4 GHz, providing higher performance and efficiency."
+  },
+  {
+    "heading": "Keyboard computers / Features",
+    "anchor": "features",
+    "text": "Memory (RAM). Raspberry Pi 400 includes 4 GB of RAM; Raspberry Pi 500 includes 8 GB of RAM; Raspberry Pi 500+ includes 16 GB of RAM, providing smoother multitasking and support for more demanding applications."
+  },
+  {
+    "heading": "Keyboard computers / Features",
+    "anchor": "features",
+    "text": "GPU. Raspberry Pi 400 includes VideoCore VI at 500 MHz; both Raspberry Pi 500 and 500+ include VideoCore VII at 910 MHz, providing faster graphics and improved video decoding."
+  },
+  {
+    "heading": "Keyboard computers / Features",
+    "anchor": "features",
+    "text": "HDR video. All Raspberry Pi keyboard computers include two micro-HDMI ports, providing 4K displays, but Raspberry Pi 500 and 500+ also support HDR on HDMI outputs."
+  },
+  {
+    "heading": "Keyboard computers / Features",
+    "anchor": "features",
+    "text": "Power button. Raspberry Pi 400 doesn’t have a power button and is instead turned on and off with a combination of key presses (Fn + F10); both Raspberry Pi 500 and 500+ have a dedicated power key."
+  },
+  {
+    "heading": "Keyboard computers / Features",
+    "anchor": "features",
+    "text": "SoC. Raspberry Pi 400 includes the Broadcom chip, BCM2711; both Raspberry Pi 500 and 500+ use the Broadcom chip, BCM2712, in combination with the RP1 I/O controller."
+  },
+  {
+    "heading": "Keyboard computers / Features",
+    "anchor": "features",
+    "text": "Raspberry Pi 500+ offers additional features, including:"
+  },
+  {
+    "heading": "Keyboard computers / Features",
+    "anchor": "features",
+    "text": "Mechanical keys with customisable RGB LEDs and replaceable keycaps. For more information, see Raspberry Pi 500+ mechanical keys. For instructions, see Customise your backlighting and Change your keycaps."
+  },
+  {
+    "heading": "Keyboard computers / Features",
+    "anchor": "features",
+    "text": "Internal 256 GB M.2 SSD, which comes installed with Raspberry Pi OS and is replaceable. For instructions, see Replace your M.2 SSD."
+  },
+  {
+    "heading": "Keyboard computers / Features",
+    "anchor": "features",
+    "text": "More RAM (16 GB). For a comparison, see the following table."
+  },
+  {
+    "heading": "Keyboard computers / Features",
+    "anchor": "features",
+    "text": "Raspberry Pi 400 Raspberry Pi 500 Raspberry Pi 500+"
+  },
+  {
+    "heading": "Keyboard computers / Features",
+    "anchor": "features",
+    "text": "Dimensions"
+  },
+  {
+    "heading": "Keyboard computers / Features",
+    "anchor": "features",
+    "text": "286 × 122 × 23 mm"
+  },
+  {
+    "heading": "Keyboard computers / Features",
+    "anchor": "features",
+    "text": "286 × 122 × 23 mm"
+  },
+  {
+    "heading": "Keyboard computers / Features",
+    "anchor": "features",
+    "text": "312 × 123 × 35 mm"
+  },
+  {
+    "heading": "Keyboard computers / Features",
+    "anchor": "features",
+    "text": "Keys"
+  },
+  {
+    "heading": "Keyboard computers / Features",
+    "anchor": "features",
+    "text": "78, 79, or 83 membrane keys depending on regional variant"
+  },
+  {
+    "heading": "Keyboard computers / Features",
+    "anchor": "features",
+    "text": "78, 79, or 83 membrane keys depending on regional variant"
+  },
+  {
+    "heading": "Keyboard computers / Features",
+    "anchor": "features",
+    "text": "84, 85, or 88 mechanical keys depending on regional variant"
+  },
+  {
+    "heading": "Keyboard computers / Features",
+    "anchor": "features",
+    "text": "Processor"
+  },
+  {
+    "heading": "Keyboard computers / Features",
+    "anchor": "features",
+    "text": "Quad-core 64-bit Arm processor (Cortex-A72 at 1.8 GHz)"
+  },
+  {
+    "heading": "Keyboard computers / Features",
+    "anchor": "features",
+    "text": "Quad-core 64-bit Arm processor (Cortex-A76 at 2.4 GHz)"
+  },
+  {
+    "heading": "Keyboard computers / Features",
+    "anchor": "features",
+    "text": "Quad-core 64-bit Arm processor (Cortex-A76 at 2.4 GHz)"
+  },
+  {
+    "heading": "Keyboard computers / Features",
+    "anchor": "features",
+    "text": "SoC and I/O controller"
+  },
+  {
+    "heading": "Keyboard computers / Features",
+    "anchor": "features",
+    "text": "BCM2711 SoC"
+  },
+  {
+    "heading": "Keyboard computers / Features",
+    "anchor": "features",
+    "text": "BCM2712 SoC and RP1 I/O controller"
+  },
+  {
+    "heading": "Keyboard computers / Features",
+    "anchor": "features",
+    "text": "BCM2712 SoC and RP1 I/O controller"
+  },
+  {
+    "heading": "Keyboard computers / Features",
+    "anchor": "features",
+    "text": "Memory (RAM)"
+  },
+  {
+    "heading": "Keyboard computers / Features",
+    "anchor": "features",
+    "text": "4 GB synchronous dynamic RAM (SDRAM)"
+  },
+  {
+    "heading": "Keyboard computers / Features",
+    "anchor": "features",
+    "text": "8 GB synchronous dynamic RAM (SDRAM)"
+  },
+  {
+    "heading": "Keyboard computers / Features",
+    "anchor": "features",
+    "text": "16 GB synchronous dynamic RAM (SDRAM)"
+  },
+  {
+    "heading": "Keyboard computers / Features",
+    "anchor": "features",
+    "text": "GPU"
+  },
+  {
+    "heading": "Keyboard computers / Features",
+    "anchor": "features",
+    "text": "VideoCore VI at 500 MHz"
+  },
+  {
+    "heading": "Keyboard computers / Features",
+    "anchor": "features",
+    "text": "VideoCore VII at 910 MHz"
+  },
+  {
+    "heading": "Keyboard computers / Features",
+    "anchor": "features",
+    "text": "VideoCore VII at 910 MHz"
+  },
+  {
+    "heading": "Keyboard computers / Features",
+    "anchor": "features",
+    "text": "Video output"
+  },
+  {
+    "heading": "Keyboard computers / Features",
+    "anchor": "features",
+    "text": "Two micro-HDMI ports that provide either a single 4K display at 60 Hz or two 4K displays at 30Hz"
+  },
+  {
+    "heading": "Keyboard computers / Features",
+    "anchor": "features",
+    "text": "Two micro-HDMI ports that provide 4K displays at 60 Hz plus HDR support"
+  },
+  {
+    "heading": "Keyboard computers / Features",
+    "anchor": "features",
+    "text": "Two micro-HDMI ports that provide 4K displays at 60 Hz plus HDR support"
+  },
+  {
+    "heading": "Keyboard computers / Features",
+    "anchor": "features",
+    "text": "Thermal control"
+  },
+  {
+    "heading": "Keyboard computers / Features",
+    "anchor": "features",
+    "text": "Aluminium integrated heatsink"
+  },
+  {
+    "heading": "Keyboard computers / Features",
+    "anchor": "features",
+    "text": "Aluminium integrated heatsink"
+  },
+  {
+    "heading": "Keyboard computers / Features",
+    "anchor": "features",
+    "text": "Aluminium integrated heatsink"
+  },
+  {
+    "heading": "Keyboard computers / Features",
+    "anchor": "features",
+    "text": "Wireless connectivity"
+  },
+  {
+    "heading": "Keyboard computers / Features",
+    "anchor": "features",
+    "text": "Dual-band Wi-Fi and BLE"
+  },
+  {
+    "heading": "Keyboard computers / Features",
+    "anchor": "features",
+    "text": "Dual-band Wi-Fi and BLE"
+  },
+  {
+    "heading": "Keyboard computers / Features",
+    "anchor": "features",
+    "text": "Dual-band Wi-Fi and BLE"
+  },
+  {
+    "heading": "Keyboard computers / Features",
+    "anchor": "features",
+    "text": "USB ports"
+  },
+  {
+    "heading": "Keyboard computers / Features",
+    "anchor": "features",
+    "text": "Two USB 3.0 ports; one USB 2.0 port"
+  },
+  {
+    "heading": "Keyboard computers / Features",
+    "anchor": "features",
+    "text": "Two USB 3.0 ports; one USB 2.0 port"
+  },
+  {
+    "heading": "Keyboard computers / Features",
+    "anchor": "features",
+    "text": "Two USB 3.0 ports; one USB 2.0 port"
+  },
+  {
+    "heading": "Keyboard computers / Features",
+    "anchor": "features",
+    "text": "Gigabit Ethernet"
+  },
+  {
+    "heading": "Keyboard computers / Features",
+    "anchor": "features",
+    "text": "Yes"
+  },
+  {
+    "heading": "Keyboard computers / Features",
+    "anchor": "features",
+    "text": "Yes"
+  },
+  {
+    "heading": "Keyboard computers / Features",
+    "anchor": "features",
+    "text": "Yes"
+  },
+  {
+    "heading": "Keyboard computers / Features",
+    "anchor": "features",
+    "text": "GPIO"
+  },
+  {
+    "heading": "Keyboard computers / Features",
+    "anchor": "features",
+    "text": "Horizontal 40-pin GPIO header"
+  },
+  {
+    "heading": "Keyboard computers / Features",
+    "anchor": "features",
+    "text": "Horizontal 40-pin GPIO header"
+  },
+  {
+    "heading": "Keyboard computers / Features",
+    "anchor": "features",
+    "text": "Horizontal 40-pin GPIO header"
+  },
+  {
+    "heading": "Keyboard computers / Features",
+    "anchor": "features",
+    "text": "Storage"
+  },
+  {
+    "heading": "Keyboard computers / Features",
+    "anchor": "features",
+    "text": "microSD card slot"
+  },
+  {
+    "heading": "Keyboard computers / Features",
+    "anchor": "features",
+    "text": "microSD card slot"
+  },
+  {
+    "heading": "Keyboard computers / Features",
+    "anchor": "features",
+    "text": "microSD card slot and M.2 SSD drive"
+  },
+  {
+    "heading": "Keyboard computers / Features",
+    "anchor": "features",
+    "text": "Power input"
+  },
+  {
+    "heading": "Keyboard computers / Features",
+    "anchor": "features",
+    "text": "5 V at 3 A (15 W) through USB-C"
+  },
+  {
+    "heading": "Keyboard computers / Features",
+    "anchor": "features",
+    "text": "5 V at 5 A (25 W) through USB-C"
+  },
+  {
+    "heading": "Keyboard computers / Features",
+    "anchor": "features",
+    "text": "5 V at 5 A (25 W) through USB-C"
+  },
+  {
+    "heading": "Keyboard computers / Features",
+    "anchor": "features",
+    "text": "Power button"
+  },
+  {
+    "heading": "Keyboard computers / Features",
+    "anchor": "features",
+    "text": "Key combination (Fn + F10)"
+  },
+  {
+    "heading": "Keyboard computers / Features",
+    "anchor": "features",
+    "text": "Dedicated button"
+  },
+  {
+    "heading": "Keyboard computers / Features",
+    "anchor": "features",
+    "text": "Dedicated button"
+  },
+  {
+    "heading": "Keyboard computers / Features",
+    "anchor": "features",
+    "text": "Customisability"
+  },
+  {
+    "heading": "Keyboard computers / Features",
+    "anchor": "features",
+    "text": "–"
+  },
+  {
+    "heading": "Keyboard computers / Features",
+    "anchor": "features",
+    "text": "Key remapping"
+  },
+  {
+    "heading": "Keyboard computers / Features",
+    "anchor": "features",
+    "text": "Key remapping; RGB backlighting; ability to change keycaps"
+  },
+  {
+    "heading": "Keyboard computers / Keyboard computer kits",
+    "anchor": "keyboard-computer-kits",
+    "text": "Raspberry Pi keyboard computers are available as standalone keyboards or as part of a kit, including basic accessories to get started."
+  },
+  {
+    "heading": "Keyboard computers / Keyboard computer kits / Raspberry Pi 400 kit",
+    "anchor": "raspberry-pi-400-kit",
+    "text": "Raspberry Pi 400 keyboard computer."
+  },
+  {
+    "heading": "Keyboard computers / Keyboard computer kits / Raspberry Pi 400 kit",
+    "anchor": "raspberry-pi-400-kit",
+    "text": "15 W Raspberry Pi USB-C power supply."
+  },
+  {
+    "heading": "Keyboard computers / Keyboard computer kits / Raspberry Pi 400 kit",
+    "anchor": "raspberry-pi-400-kit",
+    "text": "Raspberry Pi USB mouse."
+  },
+  {
+    "heading": "Keyboard computers / Keyboard computer kits / Raspberry Pi 400 kit",
+    "anchor": "raspberry-pi-400-kit",
+    "text": "16 GB microSD card, preprogrammed with Raspberry Pi OS."
+  },
+  {
+    "heading": "Keyboard computers / Keyboard computer kits / Raspberry Pi 400 kit",
+    "anchor": "raspberry-pi-400-kit",
+    "text": "micro-HDMI cable."
+  },
+  {
+    "heading": "Keyboard computers / Keyboard computer kits / Raspberry Pi 400 kit",
+    "anchor": "raspberry-pi-400-kit",
+    "text": "Beginner’s Guide book."
+  },
+  {
+    "heading": "Keyboard computers / Keyboard computer kits / Raspberry Pi 500 kit",
+    "anchor": "raspberry-pi-500-kit",
+    "text": "Raspberry Pi 500 keyboard computer."
+  },
+  {
+    "heading": "Keyboard computers / Keyboard computer kits / Raspberry Pi 500 kit",
+    "anchor": "raspberry-pi-500-kit",
+    "text": "27 W Raspberry Pi USB-C power supply."
+  },
+  {
+    "heading": "Keyboard computers / Keyboard computer kits / Raspberry Pi 500 kit",
+    "anchor": "raspberry-pi-500-kit",
+    "text": "Raspberry Pi USB mouse."
+  },
+  {
+    "heading": "Keyboard computers / Keyboard computer kits / Raspberry Pi 500 kit",
+    "anchor": "raspberry-pi-500-kit",
+    "text": "32 GB A2-class microSD card, preprogrammed with Raspberry Pi OS."
+  },
+  {
+    "heading": "Keyboard computers / Keyboard computer kits / Raspberry Pi 500 kit",
+    "anchor": "raspberry-pi-500-kit",
+    "text": "micro-HDMI cable."
+  },
+  {
+    "heading": "Keyboard computers / Keyboard computer kits / Raspberry Pi 500 kit",
+    "anchor": "raspberry-pi-500-kit",
+    "text": "Beginner’s Guide book."
+  },
+  {
+    "heading": "Keyboard computers / Keyboard computer kits / Raspberry Pi 500+ kit",
+    "anchor": "raspberry-pi-500-kit-2",
+    "text": "Raspberry Pi 500+ keyboard computer, including an SSD preprogrammed with Raspberry Pi OS."
+  },
+  {
+    "heading": "Keyboard computers / Keyboard computer kits / Raspberry Pi 500+ kit",
+    "anchor": "raspberry-pi-500-kit-2",
+    "text": "27 W Raspberry Pi USB-C power supply."
+  },
+  {
+    "heading": "Keyboard computers / Keyboard computer kits / Raspberry Pi 500+ kit",
+    "anchor": "raspberry-pi-500-kit-2",
+    "text": "Raspberry Pi USB mouse."
+  },
+  {
+    "heading": "Keyboard computers / Keyboard computer kits / Raspberry Pi 500+ kit",
+    "anchor": "raspberry-pi-500-kit-2",
+    "text": "micro-HDMI cable."
+  },
+  {
+    "heading": "Keyboard computers / Keyboard computer kits / Raspberry Pi 500+ kit",
+    "anchor": "raspberry-pi-500-kit-2",
+    "text": "Spudger (opening tool) for access to the M.2 SSD (also provided with the standalone keyboard)."
+  },
+  {
+    "heading": "Keyboard computers / Keyboard computer kits / Raspberry Pi 500+ kit",
+    "anchor": "raspberry-pi-500-kit-2",
+    "text": "Keycap puller for removing keycaps (also provided with the standalone keyboard)."
+  },
+  {
+    "heading": "Keyboard computers / Keyboard computer kits / Raspberry Pi 500+ kit",
+    "anchor": "raspberry-pi-500-kit-2",
+    "text": "Beginner’s Guide book."
+  },
+  {
+    "heading": "Keyboard computers / Getting started",
+    "anchor": "getting-started",
+    "text": "This section guides you through setting up your Raspberry Pi keyboard computer with a Raspberry Pi operating system (OS), Wi-Fi, and peripherals (mouse and display) so that you can use it as a desktop computer. For more detailed guidance on setting up your Raspberry Pi, or if you want to get started with a different setup, see Getting started."
+  },
+  {
+    "heading": "Keyboard computers / Getting started",
+    "anchor": "getting-started",
+    "text": "You can skip Step 1. Prepare your boot media and start from Step 2. Connect peripherals instead if:"
+  },
+  {
+    "heading": "Keyboard computers / Getting started",
+    "anchor": "getting-started",
+    "text": "You have a Raspberry Pi 500+, which comes with an M.2 SSD preprogrammed with Raspberry Pi OS."
+  },
+  {
+    "heading": "Keyboard computers / Getting started",
+    "anchor": "getting-started",
+    "text": "You got your Raspberry Pi 400 or 500 as part of a kit that includes a microSD card preprogrammed with Raspberry Pi OS."
+  },
+  {
+    "heading": "Keyboard computers / Getting started",
+    "anchor": "getting-started",
+    "text": "Note The first releases of Raspberry Pi 500+ keyboard computers came with the previous Raspberry Pi OS, Bookworm. Newer Raspberry Pi 500+ keyboard computers come with the most recent Raspberry Pi OS, Trixie."
+  },
+  {
+    "heading": "Keyboard computers / Getting started / Hardware prerequisites",
+    "anchor": "hardware-prerequisites",
+    "text": "If you aren’t setting up a Raspberry Pi keyboard computer as part of a keyboard computer kit, you need the following hardware:"
+  },
+  {
+    "heading": "Keyboard computers / Getting started / Hardware prerequisites",
+    "anchor": "hardware-prerequisites",
+    "text": "A Raspberry Pi 400, 500, or 500+."
+  },
+  {
+    "heading": "Keyboard computers / Getting started / Hardware prerequisites",
+    "anchor": "hardware-prerequisites",
+    "text": "An official Raspberry Pi power supply suitable for your Raspberry Pi keyboard computer."
+  },
+  {
+    "heading": "Keyboard computers / Getting started / Hardware prerequisites",
+    "anchor": "hardware-prerequisites",
+    "text": "A microSD card with at least 32 GB of storage and a way to connect it to another computer. You need a microSD if:"
+  },
+  {
+    "heading": "Keyboard computers / Getting started / Hardware prerequisites",
+    "anchor": "hardware-prerequisites",
+    "text": "You aren’t using a keyboard computer kit to set up a Raspberry Pi 400 or 500."
+  },
+  {
+    "heading": "Keyboard computers / Getting started / Hardware prerequisites",
+    "anchor": "hardware-prerequisites",
+    "text": "You have a Raspberry Pi 500+ and want to use a microSD card instead of the preinstalled M.2 SSD as your boot media."
+  },
+  {
+    "heading": "Keyboard computers / Getting started / Hardware prerequisites",
+    "anchor": "hardware-prerequisites",
+    "text": "Another computer running Windows, macOS, or Linux to prepare the microSD card. This isn’t required if you’re booting from the preinstalled M.2 SSD inside a Raspberry Pi 500+."
+  },
+  {
+    "heading": "Keyboard computers / Getting started / Hardware prerequisites",
+    "anchor": "hardware-prerequisites",
+    "text": "If you want to connect to a network, one or both of the following:"
+  },
+  {
+    "heading": "Keyboard computers / Getting started / Hardware prerequisites",
+    "anchor": "hardware-prerequisites",
+    "text": "Your Wi-Fi credentials (SSID and password)."
+  },
+  {
+    "heading": "Keyboard computers / Getting started / Hardware prerequisites",
+    "anchor": "hardware-prerequisites",
+    "text": "An Ethernet cable."
+  },
+  {
+    "heading": "Keyboard computers / Getting started / Hardware prerequisites",
+    "anchor": "hardware-prerequisites",
+    "text": "A USB mouse to connect to your Raspberry Pi keyboard computer."
+  },
+  {
+    "heading": "Keyboard computers / Getting started / Hardware prerequisites",
+    "anchor": "hardware-prerequisites",
+    "text": "A monitor or display (and appropriate power cable) to connect to your Raspberry Pi keyboard computer. For ease, we recommend the Raspberry Pi Monitor, which you can connect to power through your Raspberry Pi keyboard computer."
+  },
+  {
+    "heading": "Keyboard computers / Getting started / Hardware prerequisites",
+    "anchor": "hardware-prerequisites",
+    "text": "A micro-HDMI-to-HDMI cable to connect your monitor or display to your Raspberry Pi keyboard computer."
+  },
+  {
+    "heading": "Keyboard computers / Getting started / Step 1. Prepare your boot media",
+    "anchor": "step1-bootmedia",
+    "text": "This is a necessary step only if your keyboard computer didn’t come as part of a kit, or if you’re setting up a Raspberry Pi 500+ and want to use a microSD card instead of the preinstalled M.2 SSD."
+  },
+  {
+    "heading": "Keyboard computers / Getting started / Step 1. Prepare your boot media",
+    "anchor": "step1-bootmedia",
+    "text": "On your computer, install and launch Raspberry Pi Imager. You use this tool to write Raspberry Pi OS to your microSD card, which transforms it into boot media for your Raspberry Pi keyboard computer."
+  },
+  {
+    "heading": "Keyboard computers / Getting started / Step 1. Prepare your boot media",
+    "anchor": "step1-bootmedia",
+    "text": "Follow the instructions in Imager to configure the Raspberry Pi device, OS, storage, customisation, and Imager options. For guidance on what to configure, see steps 2 to 4 in Install using Imager."
+  },
+  {
+    "heading": "Keyboard computers / Getting started / Step 1. Prepare your boot media",
+    "anchor": "step1-bootmedia",
+    "text": "Write the image to your microSD card. This transforms the storage device into your boot media."
+  },
+  {
+    "heading": "Keyboard computers / Getting started / Step 1. Prepare your boot media",
+    "anchor": "step1-bootmedia",
+    "text": "After Raspberry Pi Imager has completed writing the boot media, safely remove the microSD card from your computer and then insert it into your Raspberry Pi keyboard computer. Looking at the back of your keyboard computer, the microSD card slot is located to the right of the USB ports and to the left of the power port."
+  },
+  {
+    "heading": "Keyboard computers / Getting started / Step 1. Prepare your boot media",
+    "anchor": "step1-bootmedia",
+    "text": "If you experience any issues, want to go through a more detailed setup of your device, or want to get started with a different setup of your Raspberry Pi, see Getting started."
+  },
+  {
+    "heading": "Keyboard computers / Getting started / Step 2. Connect peripherals",
+    "anchor": "step2-peripherals",
+    "text": "For a desktop computer setup, you can connect the following peripherals directly into the back of your keyboard computer:"
+  },
+  {
+    "heading": "Keyboard computers / Getting started / Step 2. Connect peripherals",
+    "anchor": "step2-peripherals",
+    "text": "A USB mouse, which you can connect to the white USB 2.0 port, leaving the faster USB 3.0 ports available for any faster peripherals you might want to connect."
+  },
+  {
+    "heading": "Keyboard computers / Getting started / Step 2. Connect peripherals",
+    "anchor": "step2-peripherals",
+    "text": "One or two displays as required."
+  },
+  {
+    "heading": "Keyboard computers / Getting started / Step 2. Connect peripherals",
+    "anchor": "step2-peripherals",
+    "text": "Connect the larger (full-size HDMI) end of the cable to your display."
+  },
+  {
+    "heading": "Keyboard computers / Getting started / Step 2. Connect peripherals",
+    "anchor": "step2-peripherals",
+    "text": "Both micro HDMI ports support up to 4K resolutions, though at different refresh rates depending on model; for more detailed information about the resolution options for Raspberry Pi 400, 500, and 500+, see Configure display settings."
+  },
+  {
+    "heading": "Keyboard computers / Getting started / Step 2. Connect peripherals",
+    "anchor": "step2-peripherals",
+    "text": "Displays typically require their own power source. If you’re using an official Raspberry Pi Monitor, you can connect your monitor to power through a USB cable connected to your Raspberry Pi keyboard computer. When you power on your keyboard computer, it then provides power to the Raspberry Pi Monitor."
+  },
+  {
+    "heading": "Keyboard computers / Getting started / Step 2. Connect peripherals",
+    "anchor": "step2-peripherals",
+    "text": "Optionally, speakers or headphones for audio output."
+  },
+  {
+    "heading": "Keyboard computers / Getting started / Step 2. Connect peripherals",
+    "anchor": "step2-peripherals",
+    "text": "You can output audio over micro HDMI, USB, or Bluetooth."
+  },
+  {
+    "heading": "Keyboard computers / Getting started / Step 2. Connect peripherals",
+    "anchor": "step2-peripherals",
+    "text": "The official Raspberry Pi Monitor has two front-facing speakers. You can also connect speakers or headphones through the 3.5 mm audio jack at the back of the monitor."
+  },
+  {
+    "heading": "Keyboard computers / Getting started / Step 3. Connect to power",
+    "anchor": "step3-power",
+    "text": "Connect your Raspberry Pi keyboard computer to power to turn it on."
+  },
+  {
+    "heading": "Keyboard computers / Getting started / Step 3. Connect to power",
+    "anchor": "step3-power",
+    "text": "On a Raspberry Pi 400 and 500, the LED status light turns on and Raspberry Pi OS goes through its first-time boot setup process."
+  },
+  {
+    "heading": "Keyboard computers / Getting started / Step 3. Connect to power",
+    "anchor": "step3-power",
+    "text": "On a Raspberry Pi 500+, the keyboard lights up and Raspberry Pi OS goes through its first-time boot setup process."
+  },
+  {
+    "heading": "Keyboard computers / Getting started / Step 3. Connect to power",
+    "anchor": "step3-power",
+    "text": "Your Raspberry Pi keyboard computer can take 60 to 90 seconds to boot, and you don’t need to do anything while it does this."
+  },
+  {
+    "heading": "Keyboard computers / Getting started / Step 3. Connect to power",
+    "anchor": "step3-power",
+    "text": "Note If you’re using a preprogrammed SD card or SSD, the configuration wizard opens to help you configure your keyboard computer on first boot. For more information, see Configuration on first boot."
+  },
+  {
+    "heading": "Keyboard computers / Getting started / Step 3. Connect to power",
+    "anchor": "step3-power",
+    "text": "You can then turn your keyboard computer on and off using Fn + F10 on Raspberry Pi 400 or the power button in the top-right corner on Raspberry Pi 500 and 500+."
+  },
+  {
+    "heading": "Keyboard computers / Getting started / Step 4. Connect to a network (optional)",
+    "anchor": "step4-network",
+    "text": "After you’ve set up your keyboard computer with the above instructions, you can connect it to a network. This can be a wired (Ethernet) connection or a wireless (Wi-Fi) connection. For detailed instructions about both, see Connect to a network in the Getting started page."
+  },
+  {
+    "heading": "Keyboard computers / Getting started / Step 4. Connect to a network (optional)",
+    "anchor": "step4-network",
+    "text": "Configuring your wireless network typically happens during Step 1. Prepare your boot media, but you can also configure a wireless connection from the desktop or the command line."
+  },
+  {
+    "heading": "Keyboard computers / Getting started / Step 4. Connect to a network (optional)",
+    "anchor": "step4-network",
+    "text": "If you skipped Step 1. Prepare your boot media because you’re using a preprogrammed SD card or SSD, you can configure Wi-Fi with the configuration wizard on first boot. For more information, see Configuration on first boot."
+  },
+  {
+    "heading": "Keyboard computers / Raspberry Pi 500+ mechanical keys",
+    "anchor": "mechanical-keys",
+    "text": "Each key on Raspberry Pi 500+ has its own mechanical switch underneath the keycap that registers a key press. Raspberry Pi 500+ uses Gateron KS-33 low-profile mechanical switches. By default, Gateron KS-33 switches use coloured stems to indicate switch type (clicky, tactile, or linear). Raspberry Pi 500+ uses clicky Gateron KS-33 switches with a custom grey stem."
+  },
+  {
+    "heading": "Keyboard computers / Raspberry Pi 500+ mechanical keys",
+    "anchor": "mechanical-keys",
+    "text": "Keycaps attach to the cross-shaped stem on top of the Gateron switches. These switches have Cherry MX-compatible, cross-shaped stems, which is the industry standard. For guidance and instructions on removing and replacing keycaps on your Raspberry Pi 500+, see Change your keycaps on this page."
+  },
+  {
+    "heading": "Keyboard computers / Raspberry Pi 500+ customisation",
+    "anchor": "raspberry-pi-500-customisation",
+    "text": "Raspberry Pi 500+ is the most recent keyboard computer. It offers the following customisation options:"
+  },
+  {
+    "heading": "Keyboard computers / Raspberry Pi 500+ customisation",
+    "anchor": "raspberry-pi-500-customisation",
+    "text": "Replaceable M.2 SSD storage. For instructions, see Replace your M.2 SSD."
+  },
+  {
+    "heading": "Keyboard computers / Raspberry Pi 500+ customisation",
+    "anchor": "raspberry-pi-500-customisation",
+    "text": "Keycap set changes. For instructions, see Change your keycaps."
+  },
+  {
+    "heading": "Keyboard computers / Raspberry Pi 500+ customisation",
+    "anchor": "raspberry-pi-500-customisation",
+    "text": "Backlighting presets, colours, and brightness. For instructions, see Customise your backlighting."
+  },
+  {
+    "heading": "Keyboard computers / Raspberry Pi 500+ customisation",
+    "anchor": "raspberry-pi-500-customisation",
+    "text": "For more advanced users, Raspberry Pi 500+ also allows:"
+  },
+  {
+    "heading": "Keyboard computers / Raspberry Pi 500+ customisation",
+    "anchor": "raspberry-pi-500-customisation",
+    "text": "LED configuration beyond the built-in presets."
+  },
+  {
+    "heading": "Keyboard computers / Raspberry Pi 500+ customisation",
+    "anchor": "raspberry-pi-500-customisation",
+    "text": "On-the-fly key remapping."
+  },
+  {
+    "heading": "Keyboard computers / Raspberry Pi 500+ customisation",
+    "anchor": "raspberry-pi-500-customisation",
+    "text": "For more information, see Advanced software settings."
+  },
+  {
+    "heading": "Keyboard computers / Raspberry Pi 500+ customisation / Replace your M.2 SSD",
+    "anchor": "replace-m2",
+    "text": "You can expand storage capacity by replacing the M.2 SSD in your Raspberry Pi 500+. You can also use this slot to install a different PCIe peripheral. The Raspberry Pi 500+ supports devices that use the M.2 M key edge connector in the form factors 2230, 2242, 2260, and 2280."
+  },
+  {
+    "heading": "Keyboard computers / Raspberry Pi 500+ customisation / Replace your M.2 SSD",
+    "anchor": "replace-m2",
+    "text": "To complete this procedure, you need a cross head screwdriver, a flat head screwdriver, and the provided plastic opening tool (spudger)."
+  },
+  {
+    "heading": "Keyboard computers / Raspberry Pi 500+ customisation / Replace your M.2 SSD",
+    "anchor": "replace-m2",
+    "text": "Unscrew the keyboard. Locate the five screws on the bottom of the keyboard and unscrew them using a cross head screwdriver. Keep the screws in a safe place."
+  },
+  {
+    "heading": "Keyboard computers / Raspberry Pi 500+ customisation / Replace your M.2 SSD",
+    "anchor": "replace-m2",
+    "text": "Loosen the top of the keyboard from the bottom of the keyboard. Position the spudger into the indentation at the front of the keyboard and then angle the spudger upwards to start splitting the keyboard."
+  },
+  {
+    "heading": "Keyboard computers / Raspberry Pi 500+ customisation / Replace your M.2 SSD",
+    "anchor": "replace-m2",
+    "text": "Detach the top of the keyboard from the bottom of the keyboard. Wedge and swipe the spudger along the opening groove at the front of the keyboard to detach the top of the keyboard from the bottom."
+  },
+  {
+    "heading": "Keyboard computers / Raspberry Pi 500+ customisation / Replace your M.2 SSD",
+    "anchor": "replace-m2",
+    "text": "Open the keyboard. Place the bottom of the keyboard on a flat surface and fold (don’t lift) the top of the keyboard over to lay it face down on the same surface. Be careful not to pull the top and bottom parts away from each other entirely because they’re attached with a flexible cable."
+  },
+  {
+    "heading": "Keyboard computers / Raspberry Pi 500+ customisation / Replace your M.2 SSD",
+    "anchor": "replace-m2",
+    "text": "Release the M.2 SSD. By hand or with a flat head screwdriver, turn the screw on the right side of the M.2 SSD anticlockwise to loosen it. Remove the screw and keep it in a safe place. The M.2 SSD springs up when you remove the screw."
+  },
+  {
+    "heading": "Keyboard computers / Raspberry Pi 500+ customisation / Replace your M.2 SSD",
+    "anchor": "replace-m2",
+    "text": "Pull out the M.2 SSD. Pull the M.2 SSD away from and then out of the keyboard."
+  },
+  {
+    "heading": "Keyboard computers / Raspberry Pi 500+ customisation / Replace your M.2 SSD",
+    "anchor": "replace-m2",
+    "text": "Add a new M.2 SSD. Insert another M.2 SSD by sliding it into the slot at the left side. The SSD fits in only one orientation. Hold down the newly inserted M.2 SSD and replace the screw on the right side of it, turning the screw clockwise to tighten."
+  },
+  {
+    "heading": "Keyboard computers / Raspberry Pi 500+ customisation / Replace your M.2 SSD",
+    "anchor": "replace-m2",
+    "text": "Close the keyboard. Fold the top of the keyboard back onto the bottom of the keyboard and click it back into place."
+  },
+  {
+    "heading": "Keyboard computers / Raspberry Pi 500+ customisation / Replace your M.2 SSD",
+    "anchor": "replace-m2",
+    "text": "Screw the keyboard shut. Place and turn the five screws back into place with your cross head screwdriver."
+  },
+  {
+    "heading": "Keyboard computers / Raspberry Pi 500+ customisation / Change your keycaps",
+    "anchor": "replace-keycaps",
+    "text": "You can swap out the default keycaps on your Raspberry Pi 500+ for custom sets. Because the Gateron KS-33 switches on Raspberry Pi 500+ use the industry standard Cherry MX stem shape, most third-party keycaps that are designed for Cherry MX are compatible. Avoid taller profiles that could hit the keyboard frame or produce too much noise. For more guidance on choosing alternative keycaps, see Keyboard layout, Keycap profiles, and Lighting in this section."
+  },
+  {
+    "heading": "Keyboard computers / Raspberry Pi 500+ customisation / Change your keycaps",
+    "anchor": "replace-keycaps",
+    "text": "To remove a keycap:"
+  },
+  {
+    "heading": "Keyboard computers / Raspberry Pi 500+ customisation / Change your keycaps",
+    "anchor": "replace-keycaps",
+    "text": "Insert the prongs of the keycap puller on opposite sides of a keycap that you want to remove or replace. Allow the prongs to fall below the keycap."
+  },
+  {
+    "heading": "Keyboard computers / Raspberry Pi 500+ customisation / Change your keycaps",
+    "anchor": "replace-keycaps",
+    "text": "Press the sides of the prongs to grip the keycap, ensuring equal pressure on both sides."
+  },
+  {
+    "heading": "Keyboard computers / Raspberry Pi 500+ customisation / Change your keycaps",
+    "anchor": "replace-keycaps",
+    "text": "Gently pull the keycap straight up off of the keyboard. Avoid pulling at an angle."
+  },
+  {
+    "heading": "Keyboard computers / Raspberry Pi 500+ customisation / Change your keycaps",
+    "anchor": "replace-keycaps",
+    "text": "Note You can also remove keycaps to allow you to clean underneath them."
+  },
+  {
+    "heading": "Keyboard computers / Raspberry Pi 500+ customisation / Change your keycaps",
+    "anchor": "replace-keycaps",
+    "text": "You can now replace the keycap with another one, or reinstall the same keycap in its original place:"
+  },
+  {
+    "heading": "Keyboard computers / Raspberry Pi 500+ customisation / Change your keycaps",
+    "anchor": "replace-keycaps",
+    "text": "Align the keycap by lining up its cross-shaped stem underneath it with the cross-shaped stem on the corresponding switch."
+  },
+  {
+    "heading": "Keyboard computers / Raspberry Pi 500+ customisation / Change your keycaps",
+    "anchor": "replace-keycaps",
+    "text": "Press the keycap down gently but firmly until the keycap is fully seated and feels secure."
+  },
+  {
+    "heading": "Keyboard computers / Raspberry Pi 500+ customisation / Change your keycaps / Keyboard layout",
+    "anchor": "layout",
+    "text": "Keycaps are available in various languages, with US layouts being the most widely available, followed by UK layouts. Other languages can be harder to source."
+  },
+  {
+    "heading": "Keyboard computers / Raspberry Pi 500+ customisation / Change your keycaps / Keyboard layout",
+    "anchor": "layout",
+    "text": "The Raspberry Pi 500+ keyboard has a modified 75% layout, which means that some keys are non-standard and might not have matching keycaps in typical sets:"
+  },
+  {
+    "heading": "Keyboard computers / Raspberry Pi 500+ customisation / Change your keycaps / Keyboard layout",
+    "anchor": "layout",
+    "text": "Power key. The power key in the top-right corner of the keyboard might not be included in other keycap sets."
+  },
+  {
+    "heading": "Keyboard computers / Raspberry Pi 500+ customisation / Change your keycaps / Keyboard layout",
+    "anchor": "layout",
+    "text": "Lighting labels. The lighting labels on the F4, F5, and F6 keys of Raspberry Pi 500+ are non-standard."
+  },
+  {
+    "heading": "Keyboard computers / Raspberry Pi 500+ customisation / Change your keycaps / Keyboard layout",
+    "anchor": "layout",
+    "text": "Volume labels. The volume labels on the F10, F11, and F12 keys of Raspberry Pi 500+ are non-standard."
+  },
+  {
+    "heading": "Keyboard computers / Raspberry Pi 500+ customisation / Change your keycaps / Keyboard layout",
+    "anchor": "layout",
+    "text": "System Request key. The SysRq key on Raspberry Pi 500+ is non-standard."
+  },
+  {
+    "heading": "Keyboard computers / Raspberry Pi 500+ customisation / Change your keycaps / Keyboard layout",
+    "anchor": "layout",
+    "text": "Insert key. The Ins key on Raspberry Pi 500+ is non-standard."
+  },
+  {
+    "heading": "Keyboard computers / Raspberry Pi 500+ customisation / Change your keycaps / Keyboard layout",
+    "anchor": "layout",
+    "text": "Command key. The Cmd key typically says Win on keycap sets, and third-party keycap sets don’t include the Raspberry Pi logo."
+  },
+  {
+    "heading": "Keyboard computers / Raspberry Pi 500+ customisation / Change your keycaps / Keycap profiles",
+    "anchor": "profiles",
+    "text": "The low-profile keycaps included on Raspberry Pi 500+ perform like traditional mechanical keys while also keeping the keyboard compact. We recommend DSA or Cherry profiles for replacement keycaps:"
+  },
+  {
+    "heading": "Keyboard computers / Raspberry Pi 500+ customisation / Change your keycaps / Keycap profiles",
+    "anchor": "profiles",
+    "text": "DSA keycaps have a flat profile and can be swapped across rows."
+  },
+  {
+    "heading": "Keyboard computers / Raspberry Pi 500+ customisation / Change your keycaps / Keycap profiles",
+    "anchor": "profiles",
+    "text": "Cherry keycaps are generally compatible, but have different sculpted profiles for ergonomics. This means that each row can have a slightly different height or angle. For a consistent feel, check row alignment."
+  },
+  {
+    "heading": "Keyboard computers / Raspberry Pi 500+ customisation / Change your keycaps / Keycap profiles",
+    "anchor": "profiles",
+    "text": "Note XDA, OEM, and SA keycaps aren’t recommended because they’re taller, and can therefore produce more noise or come into contact with the keyboard frame."
+  },
+  {
+    "heading": "Keyboard computers / Raspberry Pi 500+ customisation / Change your keycaps / Lighting",
+    "anchor": "lighting",
+    "text": "The LEDs on the Raspberry Pi 500+ keyboard light the top half of the keycaps, which means that fully opaque keycaps might block illumination."
+  },
+  {
+    "heading": "Keyboard computers / Raspberry Pi 500+ customisation / Customise your backlighting",
+    "anchor": "backlighting",
+    "text": "Raspberry Pi 500+ has most backlighting turned off by default. The only lighting that’s enabled by default includes:"
+  },
+  {
+    "heading": "Keyboard computers / Raspberry Pi 500+ customisation / Customise your backlighting",
+    "anchor": "backlighting",
+    "text": "The activity LED behind the power button when the Raspberry Pi 500+ keyboard is on. This LED:"
+  },
+  {
+    "heading": "Keyboard computers / Raspberry Pi 500+ customisation / Customise your backlighting",
+    "anchor": "backlighting",
+    "text": "Is red when Raspberry Pi 500+ is receiving power but is turned off."
+  },
+  {
+    "heading": "Keyboard computers / Raspberry Pi 500+ customisation / Customise your backlighting",
+    "anchor": "backlighting",
+    "text": "Is green when Raspberry Pi 500+ is turned on."
+  },
+  {
+    "heading": "Keyboard computers / Raspberry Pi 500+ customisation / Customise your backlighting",
+    "anchor": "backlighting",
+    "text": "Blinks with SD card activity."
+  },
+  {
+    "heading": "Keyboard computers / Raspberry Pi 500+ customisation / Customise your backlighting",
+    "anchor": "backlighting",
+    "text": "The rainbow lighting animation that travels through the keys when you start up the Raspberry Pi 500+ keyboard. Advanced users can turn this off for particular backlighting presets using the configuration software. For more information, see Change preset startup animation in Advanced software settings."
+  },
+  {
+    "heading": "Keyboard computers / Raspberry Pi 500+ customisation / Customise your backlighting",
+    "anchor": "backlighting",
+    "text": "The Caps Lock indicator that lights up when active."
+  },
+  {
+    "heading": "Keyboard computers / Raspberry Pi 500+ customisation / Customise your backlighting",
+    "anchor": "backlighting",
+    "text": "Raspberry Pi 500+ supports other RGB backlighting presets, powered by Vial QMK firmware. For instructions, see Choose backlight preset."
+  },
+  {
+    "heading": "Keyboard computers / Raspberry Pi 500+ customisation / Customise your backlighting / Choose backlight preset",
+    "anchor": "choose-presets",
+    "text": "Raspberry Pi 500+ comes with seven presets, which are the saved lighting profiles on your Raspberry Pi 500+ keyboard. To cycle forwards through these presets, press Fn + F4 on the keyboard; to cycle backwards through these presets, press Fn + Shift + F4 on the keyboard."
+  },
+  {
+    "heading": "Keyboard computers / Raspberry Pi 500+ customisation / Customise your backlighting / Choose backlight preset",
+    "anchor": "choose-presets",
+    "text": "Preset name Description"
+  },
+  {
+    "heading": "Keyboard computers / Raspberry Pi 500+ customisation / Customise your backlighting / Choose backlight preset",
+    "anchor": "choose-presets",
+    "text": "0"
+  },
+  {
+    "heading": "Keyboard computers / Raspberry Pi 500+ customisation / Customise your backlighting / Choose backlight preset",
+    "anchor": "choose-presets",
+    "text": "Off"
+  },
+  {
+    "heading": "Keyboard computers / Raspberry Pi 500+ customisation / Customise your backlighting / Choose backlight preset",
+    "anchor": "choose-presets",
+    "text": "The default preset that only lights the power key, the startup animation, and the Caps Lock indicator."
+  },
+  {
+    "heading": "Keyboard computers / Raspberry Pi 500+ customisation / Customise your backlighting / Choose backlight preset",
+    "anchor": "choose-presets",
+    "text": "1"
+  },
+  {
+    "heading": "Keyboard computers / Raspberry Pi 500+ customisation / Customise your backlighting / Choose backlight preset",
+    "anchor": "choose-presets",
+    "text": "Solid Colour White"
+  },
+  {
+    "heading": "Keyboard computers / Raspberry Pi 500+ customisation / Customise your backlighting / Choose backlight preset",
+    "anchor": "choose-presets",
+    "text": "Solid white backlight."
+  },
+  {
+    "heading": "Keyboard computers / Raspberry Pi 500+ customisation / Customise your backlighting / Choose backlight preset",
+    "anchor": "choose-presets",
+    "text": "2"
+  },
+  {
+    "heading": "Keyboard computers / Raspberry Pi 500+ customisation / Customise your backlighting / Choose backlight preset",
+    "anchor": "choose-presets",
+    "text": "Solid Colour"
+  },
+  {
+    "heading": "Keyboard computers / Raspberry Pi 500+ customisation / Customise your backlighting / Choose backlight preset",
+    "anchor": "choose-presets",
+    "text": "Solid colour backlight, which you can change using Fn + F3."
+  },
+  {
+    "heading": "Keyboard computers / Raspberry Pi 500+ customisation / Customise your backlighting / Choose backlight preset",
+    "anchor": "choose-presets",
+    "text": "3"
+  },
+  {
+    "heading": "Keyboard computers / Raspberry Pi 500+ customisation / Customise your backlighting / Choose backlight preset",
+    "anchor": "choose-presets",
+    "text": "Gradient Left Right"
+  },
+  {
+    "heading": "Keyboard computers / Raspberry Pi 500+ customisation / Customise your backlighting / Choose backlight preset",
+    "anchor": "choose-presets",
+    "text": "Fixed rainbow backlight."
+  },
+  {
+    "heading": "Keyboard computers / Raspberry Pi 500+ customisation / Customise your backlighting / Choose backlight preset",
+    "anchor": "choose-presets",
+    "text": "4"
+  },
+  {
+    "heading": "Keyboard computers / Raspberry Pi 500+ customisation / Customise your backlighting / Choose backlight preset",
+    "anchor": "choose-presets",
+    "text": "Cycle Pinwheel"
+  },
+  {
+    "heading": "Keyboard computers / Raspberry Pi 500+ customisation / Customise your backlighting / Choose backlight preset",
+    "anchor": "choose-presets",
+    "text": "Animated rainbow backlight, where the keys cycle through different colours in a rainbow pattern across the keyboard."
+  },
+  {
+    "heading": "Keyboard computers / Raspberry Pi 500+ customisation / Customise your backlighting / Choose backlight preset",
+    "anchor": "choose-presets",
+    "text": "5"
+  },
+  {
+    "heading": "Keyboard computers / Raspberry Pi 500+ customisation / Customise your backlighting / Choose backlight preset",
+    "anchor": "choose-presets",
+    "text": "Typing Heatmap"
+  },
+  {
+    "heading": "Keyboard computers / Raspberry Pi 500+ customisation / Customise your backlighting / Choose backlight preset",
+    "anchor": "choose-presets",
+    "text": "The more you press a key, the closer to red it gets and the more the keys around it light up."
+  },
+  {
+    "heading": "Keyboard computers / Raspberry Pi 500+ customisation / Customise your backlighting / Choose backlight preset",
+    "anchor": "choose-presets",
+    "text": "6"
+  },
+  {
+    "heading": "Keyboard computers / Raspberry Pi 500+ customisation / Customise your backlighting / Choose backlight preset",
+    "anchor": "choose-presets",
+    "text": "Solid Reactive Simple"
+  },
+  {
+    "heading": "Keyboard computers / Raspberry Pi 500+ customisation / Customise your backlighting / Choose backlight preset",
+    "anchor": "choose-presets",
+    "text": "Reactive keyboard, where the keys light up when you press them. You can choose which colour using Fn + F3."
+  },
+  {
+    "heading": "Keyboard computers / Raspberry Pi 500+ customisation / Customise your backlighting / Backlight controls",
+    "anchor": "backlight-controls",
+    "text": "You can customise the RGB backlighting colour (depending on the preset) and brightness using the following keyboard shortcuts:"
+  },
+  {
+    "heading": "Keyboard computers / Raspberry Pi 500+ customisation / Customise your backlighting / Backlight controls",
+    "anchor": "backlight-controls",
+    "text": "Change colour. Press Fn + F3 to cycle forwards through 16 backlight colours; press Fn + Shift + F3 to cycle backwards through the colours."
+  },
+  {
+    "heading": "Keyboard computers / Raspberry Pi 500+ customisation / Customise your backlighting / Backlight controls",
+    "anchor": "backlight-controls",
+    "text": "Adjust brightness. Press Fn + F5 to reduce the brightness; press Fn + F6 to increase the brightness."
+  },
+  {
+    "heading": "Keyboard computers / Raspberry Pi 500+ customisation / Customise your backlighting / Backlight controls",
+    "anchor": "backlight-controls",
+    "text": "Note The Shift key on your keyboard either cycles backwards through available options, or inverts the key function. For example, Fn + Shift + F5 increases the brightness instead of decreasing it."
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings",
+    "anchor": "advanced",
+    "text": "Raspberry Pi offers firmware that controls the built-in keyboard on Raspberry Pi 500 and 500+. With this tool, you can:"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings",
+    "anchor": "advanced",
+    "text": "Enable and configure advanced LED settings for Raspberry Pi 500+. For more information, see Advanced led settings."
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings",
+    "anchor": "advanced",
+    "text": "Remap keys on both Raspberry Pi 500 and 500+. For more information, see Remap keys on your keyboard."
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings",
+    "anchor": "advanced",
+    "text": "Play a Flappy Bird-style game on Raspberry Pi 500+. For information, see Flappy Bird game."
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings",
+    "anchor": "advanced",
+    "text": "For more information and options beyond those described in this page, see the README for the configurator tool on GitHub."
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Firmware setup",
+    "anchor": "firmware-setup",
+    "text": "To use software-controlled lighting and to remap keys, you must first update the keyboard firmware and install the configuration tool:"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Firmware setup",
+    "anchor": "firmware-setup",
+    "text": "Install the firmware update package. Run the following command: sudo apt install rpi-keyboard-fw-update."
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Firmware setup",
+    "anchor": "firmware-setup",
+    "text": "Update to the latest keyboard firmware update, which checks for and installs the firmware required for advanced functionality. Run the following command: sudo rpi-keyboard-fw-update."
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Firmware setup",
+    "anchor": "firmware-setup",
+    "text": "Install the configuration tool, which allows you to adjust LEDs and remap keys. Run the following command: sudo apt install rpi-keyboard-config."
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Firmware setup",
+    "anchor": "firmware-setup",
+    "text": "You can see the keyboard firmware source code in the Vial QMK repository on GitHub."
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Basic information commands",
+    "anchor": "basic-information-commands",
+    "text": "Use the following commands as appropriate to view the current state of your keyboard computer before customising its lighting or remapping its keys."
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Basic information commands",
+    "anchor": "basic-information-commands",
+    "text": "Command Description"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Basic information commands",
+    "anchor": "basic-information-commands",
+    "text": "rpi-keyboard-config info --ascii"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Basic information commands",
+    "anchor": "basic-information-commands",
+    "text": "View keyboard model, lock status, and layout diagram. If you don’t need the layout diagram, remove --ascii from the command."
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Basic information commands",
+    "anchor": "basic-information-commands",
+    "text": "rpi-keyboard-config help"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Basic information commands",
+    "anchor": "basic-information-commands",
+    "text": "List all available commands with brief descriptions."
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Basic information commands",
+    "anchor": "basic-information-commands",
+    "text": "rpi-keyboard-config list-effects"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Basic information commands",
+    "anchor": "basic-information-commands",
+    "text": "List all available lighting effects, which can be applied temporarily or to a preset."
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Basic information commands",
+    "anchor": "basic-information-commands",
+    "text": "rpi-keyboard-config preset get"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Basic information commands",
+    "anchor": "basic-information-commands",
+    "text": "List all current presets, numbered 0 to 6."
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings",
+    "anchor": "advanced-led",
+    "text": "Advanced users can customise Raspberry Pi 500+ backlighting beyond the basic presets. Specifically, the rpi-keyboard-config software allows you to:"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings",
+    "anchor": "advanced-led",
+    "text": "Add other lighting effects to your Raspberry Pi 500+, temporarily or as presets. For information, see Lighting effects."
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings",
+    "anchor": "advanced-led",
+    "text": "Set a different startup animation for each preset. For information, see Change preset startup animation."
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings",
+    "anchor": "advanced-led",
+    "text": "Add speed, saturation, and hue parameters to an effect or preset. For information, see Effect and preset parameters."
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings",
+    "anchor": "advanced-led",
+    "text": "Control global hue and brightness. For information, see Global lighting controls."
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings",
+    "anchor": "advanced-led",
+    "text": "Control individual LED lighting by configuring and then applying the direct effect. For information, see Individual LED controls."
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings",
+    "anchor": "advanced-led",
+    "text": "Note Advanced LED settings are only available for Raspberry Pi 500+ because only this model of keyboard computer has backlit keys."
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / Lighting effects",
+    "anchor": "effects",
+    "text": "You can control Raspberry Pi 500+ backlighting through various effects and parameters. With the exception of the power button, which is unaffected by any effect, keyboard lighting effects are controlled through the configuration software. With this software, you can:"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / Lighting effects",
+    "anchor": "effects",
+    "text": "Temporarily apply an effect to the keyboard until you shut down and restart the keyboard, or until you start to cycle through the presets again. Cycling through the presets continues from the last preset before you applied a temporary effect."
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / Lighting effects",
+    "anchor": "effects",
+    "text": "Assign an effect to one of the seven keyboard presets. The default presets are listed in Choose backlight preset. You can also add parameters and startup animations to presets."
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / Lighting effects",
+    "anchor": "effects",
+    "text": "Use the following commands to choose, apply, and view a temporary effect on your keyboard."
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / Lighting effects",
+    "anchor": "effects",
+    "text": "Command Description"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / Lighting effects",
+    "anchor": "effects",
+    "text": "rpi-keyboard-config list-effects"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / Lighting effects",
+    "anchor": "effects",
+    "text": "List available lighting effects."
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / Lighting effects",
+    "anchor": "effects",
+    "text": "rpi-keyboard-config effect \"effect-name\""
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / Lighting effects",
+    "anchor": "effects",
+    "text": "Temporarily apply an effect, replacing effect-name with the name of the effect, as listed in the output of the previous command."
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / Lighting effects",
+    "anchor": "effects",
+    "text": "rpi-keyboard-config effect"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / Lighting effects",
+    "anchor": "effects",
+    "text": "View the currently active effect."
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / Lighting effects",
+    "anchor": "effects",
+    "text": "You can also adjust the following parameters for an effect: speed, saturation, and hue. For example, the following command changes the speed of the \"Cycle Spiral\" effect to 42."
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / Lighting effects",
+    "anchor": "effects",
+    "text": "Copy to Clipboard"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / Lighting effects",
+    "anchor": "effects",
+    "text": "$ rpi-keyboard-config effect \"Cycle Spiral\" --speed 42"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / Lighting effects",
+    "anchor": "effects",
+    "text": "Any parameter you add must be a number between 0 and 255. For more information about these parameters, including when they are and aren’t useful to add, see Effect and preset parameters."
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / View presets",
+    "anchor": "view-presets",
+    "text": "You can use the configuration software to check which preset you’re on, move between them, or see details about each one. Each preset has an index number between 0 and 6, representing the seven available slots."
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / View presets",
+    "anchor": "view-presets",
+    "text": "Command Description Example (assuming default presets)"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / View presets",
+    "anchor": "view-presets",
+    "text": "rpi-keyboard-config preset index"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / View presets",
+    "anchor": "view-presets",
+    "text": "Show the index of the current preset."
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / View presets",
+    "anchor": "view-presets",
+    "text": "If you’re currently on the Gradient Left Right preset, this command tells you that you’re on preset 3."
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / View presets",
+    "anchor": "view-presets",
+    "text": "rpi-keyboard-config preset index X"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / View presets",
+    "anchor": "view-presets",
+    "text": "Skip to a different position in the preset cycle, where X is the index of the preset (a number between 0 and 6)."
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / View presets",
+    "anchor": "view-presets",
+    "text": "The following command takes you to the Typing Heatmap preset: rpi-keyboard-config preset index 5."
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / View presets",
+    "anchor": "view-presets",
+    "text": "rpi-keyboard-config preset get"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / View presets",
+    "anchor": "view-presets",
+    "text": "List all current presets."
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / View presets",
+    "anchor": "view-presets",
+    "text": "This command lists the seven presets, numbered 0 to 6. Default presets are summarised in Choose backlight preset."
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / View presets",
+    "anchor": "view-presets",
+    "text": "rpi-keyboard-config preset get X"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / View presets",
+    "anchor": "view-presets",
+    "text": "Show details about a specific preset, where X is the index of the preset (a number between 0 and 6)."
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / View presets",
+    "anchor": "view-presets",
+    "text": "The following command tells you that preset 5 is the Typing Heatmap preset: rpi-keyboard-config preset get 5."
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / Reassign presets",
+    "anchor": "reassign",
+    "text": "You can reassign presets to use different effects. For information about effects, including how to obtain a list of available effects, see Lighting effects."
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / Reassign presets",
+    "anchor": "reassign",
+    "text": "Note Changes you make to presets persist every time you restart your Raspberry Pi 500+. You can reset your presets to default at any time using the instructions in Reset presets and LED customisations."
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / Reassign presets",
+    "anchor": "reassign",
+    "text": "The following example changes the Gradient Left Right (3) preset to an effect that you specify in the quotation marks."
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / Reassign presets",
+    "anchor": "reassign",
+    "text": "Copy to Clipboard"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / Reassign presets",
+    "anchor": "reassign",
+    "text": "$ rpi-keyboard-config preset set 3 \"effect-name\""
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / Reassign presets",
+    "anchor": "reassign",
+    "text": "While reassigning a preset, you can add one or more of the following parameters: speed, hue, or saturation. You can also set a specific startup animation for that preset. For information about these options, see Effect and preset parameters and Change preset startup animation."
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / Reassign presets",
+    "anchor": "reassign",
+    "text": "For example, the following command replaces the default Gradient Left Right preset with the Rainbow Beacon effect at a speed of 140. It would also replace the default startup animation for that preset so that the startup animation finishes on white LEDs and then fades into the Rainbow Beacon effect."
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / Reassign presets",
+    "anchor": "reassign",
+    "text": "Copy to Clipboard"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / Reassign presets",
+    "anchor": "reassign",
+    "text": "$ rpi-keyboard-config preset set 3 \"Rainbow Beacon\" --speed 140 --startup-animation \"START_ANIM_W_FADE_SAT\""
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / Change preset startup animation",
+    "anchor": "startup",
+    "text": "For each preset, you can specify a startup animation with the following command:"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / Change preset startup animation",
+    "anchor": "startup",
+    "text": "Copy to Clipboard"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / Change preset startup animation",
+    "anchor": "startup",
+    "text": "$ --startup-animation \"name_of_animation\""
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / Change preset startup animation",
+    "anchor": "startup",
+    "text": "Replace name_of_animation with one of the following five possible startup animations:"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / Change preset startup animation",
+    "anchor": "startup",
+    "text": "Startup animation name Description"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / Change preset startup animation",
+    "anchor": "startup",
+    "text": "START_ANIM_NONE"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / Change preset startup animation",
+    "anchor": "startup",
+    "text": "No startup animation."
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / Change preset startup animation",
+    "anchor": "startup",
+    "text": "START_ANIM_B_NO_FADE"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / Change preset startup animation",
+    "anchor": "startup",
+    "text": "Pulsing rainbow animation followed by blank LEDs and then immediately into the chosen effect."
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / Change preset startup animation",
+    "anchor": "startup",
+    "text": "START_ANIM_B_FADE_VAL"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / Change preset startup animation",
+    "anchor": "startup",
+    "text": "Pulsing rainbow animation followed by blank LEDs fading into the chosen effect. This is the default startup animation."
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / Change preset startup animation",
+    "anchor": "startup",
+    "text": "START_ANIM_W_NO_FADE"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / Change preset startup animation",
+    "anchor": "startup",
+    "text": "Pulsing rainbow animation followed by white LEDs and then immediately into the chosen effect."
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / Change preset startup animation",
+    "anchor": "startup",
+    "text": "START_ANIM_W_FADE_SAT"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / Change preset startup animation",
+    "anchor": "startup",
+    "text": "Pulsing rainbow animation followed by white LEDs fading into the chosen effect."
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / Change preset startup animation",
+    "anchor": "startup",
+    "text": "For example, the following command would replace the startup animation for preset 3 with a pulsing rainbow animation that finishes on white LEDs and then fades into the preset:"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / Change preset startup animation",
+    "anchor": "startup",
+    "text": "Copy to Clipboard"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / Change preset startup animation",
+    "anchor": "startup",
+    "text": "$ rpi-keyboard-config preset set 3 --startup-animation \"START_ANIM_W_FADE_SAT\""
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / Effect and preset parameters",
+    "anchor": "parameters",
+    "text": "You can add the following speed, saturation, and hue parameters to any effect or preset:"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / Effect and preset parameters",
+    "anchor": "parameters",
+    "text": "Speed. To set the speed, add --speed X to the command, where X is a number between 0 and 255. If you don’t add the speed parameter, the default speed is 128."
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / Effect and preset parameters",
+    "anchor": "parameters",
+    "text": "Saturation. To set the saturation, add --sat X to the command, where X is a number between 0 and 255. If you don’t add the saturation parameter, the default is 255 (maximum saturation)."
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / Effect and preset parameters",
+    "anchor": "parameters",
+    "text": "Hue. To set the hue, add --hue X to the command, where X is a number between 0 and 255. If you don’t set a hue, the default is to use the global hue of the keyboard, which is set with Fn + F3 on the keyboard. For more information, see Backlight controls."
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / Effect and preset parameters",
+    "anchor": "parameters",
+    "text": "Some effects and presets are unaffected by some parameters. For example, a solid colour is a static effect and so isn’t affected by a speed change."
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / Global lighting controls",
+    "anchor": "global-lighting",
+    "text": "Hue and brightness are managed on a range of 0 to 255. You can view and set the hue and brightness of your Raspberry Pi 500+ by adding hue and brightness to the rpi-keyboard-config command."
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / Global lighting controls",
+    "anchor": "global-lighting",
+    "text": "Command Description"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / Global lighting controls",
+    "anchor": "global-lighting",
+    "text": "rpi-keyboard-config hue"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / Global lighting controls",
+    "anchor": "global-lighting",
+    "text": "Show the current global hue (colour) of your Raspberry Pi 500+."
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / Global lighting controls",
+    "anchor": "global-lighting",
+    "text": "rpi-keyboard-config hue X"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / Global lighting controls",
+    "anchor": "global-lighting",
+    "text": "Set the global hue, where X is a number between 0 and 255."
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / Global lighting controls",
+    "anchor": "global-lighting",
+    "text": "rpi-keyboard-config brightness"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / Global lighting controls",
+    "anchor": "global-lighting",
+    "text": "Show the current lighting brightness of your Raspberry Pi 500+."
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / Global lighting controls",
+    "anchor": "global-lighting",
+    "text": "rpi-keyboard-config brightness X"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / Global lighting controls",
+    "anchor": "global-lighting",
+    "text": "Set the lighting brightness, where X is a number between 0 and 255."
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / Individual LED controls",
+    "anchor": "direct",
+    "text": "You can customise the backlighting of individual LEDs on your Raspberry Pi 500+. This is useful for precise visual tweaks and for creating unique backlight patterns."
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / Individual LED controls",
+    "anchor": "direct",
+    "text": "All the individual LED customisations that you can make are applied to an effect called direct. You then apply the direct effect either:"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / Individual LED controls",
+    "anchor": "direct",
+    "text": "Temporarily using the instructions in Lighting effects."
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / Individual LED controls",
+    "anchor": "direct",
+    "text": "By assigning it to a preset using the instructions on Reassign presets."
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / Individual LED controls",
+    "anchor": "direct",
+    "text": "If the direct effect is not already applied by one of the preceding methods, it is automatically temporarily applied when running any of the individual LED customisations."
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / Individual LED controls",
+    "anchor": "direct",
+    "text": "The following table lists commands to set LED colours (globally or for each LED), and save and load LED configurations."
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / Individual LED controls",
+    "anchor": "direct",
+    "text": "Command Description"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / Individual LED controls",
+    "anchor": "direct",
+    "text": "rpi-keyboard-config leds clear"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / Individual LED controls",
+    "anchor": "direct",
+    "text": "Turn off all LEDs except the power button."
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / Individual LED controls",
+    "anchor": "direct",
+    "text": "rpi-keyboard-config leds set --colour <colour>"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / Individual LED controls",
+    "anchor": "direct",
+    "text": "Specify the colour of all the LEDs. Replace <colour> with either with the common colour name (for example, red), HSV numbers ranging from 0 to 255 in quotation marks (for example, \"0,255,255\"), or RGB numbers in quotation marks (for example, \"rgb(255,0,0)\")."
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / Individual LED controls",
+    "anchor": "direct",
+    "text": "rpi-keyboard-config led set \"<row>,<column>\" --colour <colour>"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / Individual LED controls",
+    "anchor": "direct",
+    "text": "Specify the colour of a specific LED, where the LED is the row and column co-ordinates (\"<row>,<column>\"). You can check the LED row and column co-ordinates, as well as what each of the keys is currently set to, with the following command: rpi-keyboard-config info --ascii."
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / Individual LED controls",
+    "anchor": "direct",
+    "text": "rpi-keyboard-config leds save"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / Individual LED controls",
+    "anchor": "direct",
+    "text": "Save your LED configuration. To use the saved configuration, you can then either assign the direct effect to a preset using the instructions in Reassign presets, or load the configuration directly using the load command, below."
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / Individual LED controls",
+    "anchor": "direct",
+    "text": "rpi-keyboard-config leds load"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / Individual LED controls",
+    "anchor": "direct",
+    "text": "Temporarily apply the direct effect to load the saved LED configuration. This is useful if you haven’t assigned the direct effect to a preset."
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / Individual LED controls",
+    "anchor": "direct",
+    "text": "In the following example, the specific LED referenced by the row and column co-ordinates (\"2,6\") is set to green with hue-saturation-value (HSV) numbers (\"85,255,255\"):"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / Individual LED controls",
+    "anchor": "direct",
+    "text": "Copy to Clipboard"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / Individual LED controls",
+    "anchor": "direct",
+    "text": "$ rpi-keyboard-config led set \"2,6\" --colour \"85,255,255\""
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / Reset presets and LED customisations",
+    "anchor": "reset-presets",
+    "text": "The following command resets your presets to the default settings and clears your saved LED customisations:"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / Reset presets and LED customisations",
+    "anchor": "reset-presets",
+    "text": "Copy to Clipboard"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Advanced LED settings / Reset presets and LED customisations",
+    "anchor": "reset-presets",
+    "text": "$ rpi-keyboard-config reset-presets"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Remap keys on your keyboard",
+    "anchor": "remapping",
+    "text": "Advanced users can remap the keys on both a Raspberry Pi 500 and 500+, allowing you to customise your keyboard layout to match your workflow or gaming needs."
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Remap keys on your keyboard",
+    "anchor": "remapping",
+    "text": "Use the rpi-keyboard-config software to:"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Remap keys on your keyboard",
+    "anchor": "remapping",
+    "text": "List all keycodes available for remapping. For information, see List keycodes."
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Remap keys on your keyboard",
+    "anchor": "remapping",
+    "text": "Check the current keymap. For information, see View keymap."
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Remap keys on your keyboard",
+    "anchor": "remapping",
+    "text": "Remap the keys on your keyboard. For information, see Remap keys."
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Remap keys on your keyboard",
+    "anchor": "remapping",
+    "text": "Watch key presses in the configuration software. For information, see Watch key presses."
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Remap keys on your keyboard",
+    "anchor": "remapping",
+    "text": "Edit up to four key-mapping layers. For information, see Manage layers."
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Remap keys on your keyboard",
+    "anchor": "remapping",
+    "text": "Remap your keys with Vial on Raspberry Pi 500 and 500+. For information, see Remap keys with Vial."
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Remap keys on your keyboard",
+    "anchor": "remapping",
+    "text": "Reset your keyboard to the default key mapping. For information, see Reset to default keyboard layout."
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Remap keys on your keyboard / List keycodes",
+    "anchor": "keycodes",
+    "text": "To remap your keyboard, you need to know the keycodes for the keys you want to assign on your Raspberry Pi 500 or 500+. The following command lists all possible keycodes:"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Remap keys on your keyboard / List keycodes",
+    "anchor": "keycodes",
+    "text": "Copy to Clipboard"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Remap keys on your keyboard / List keycodes",
+    "anchor": "keycodes",
+    "text": "$ rpi-keyboard-config list-keycodes"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Remap keys on your keyboard / List keycodes",
+    "anchor": "keycodes",
+    "text": "You can also list only the keycodes in a specific category using --category. For example, the following command lists all the keycodes for the basic category:"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Remap keys on your keyboard / List keycodes",
+    "anchor": "keycodes",
+    "text": "Copy to Clipboard"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Remap keys on your keyboard / List keycodes",
+    "anchor": "keycodes",
+    "text": "$ rpi-keyboard-config list-keycodes --category basic"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Remap keys on your keyboard / View keymap",
+    "anchor": "keymap",
+    "text": "Use the following command to see how keys are currently mapped on all positions on your keyboard:"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Remap keys on your keyboard / View keymap",
+    "anchor": "keymap",
+    "text": "Copy to Clipboard"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Remap keys on your keyboard / View keymap",
+    "anchor": "keymap",
+    "text": "$ rpi-keyboard-config key get-all"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Remap keys on your keyboard / View keymap",
+    "anchor": "keymap",
+    "text": "Use the following command to see the keycode for a specific key at a position that you specify with the key’s row and column co-ordinates. Replace <row> and <column> with the appropriate numbers:"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Remap keys on your keyboard / View keymap",
+    "anchor": "keymap",
+    "text": "Copy to Clipboard"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Remap keys on your keyboard / View keymap",
+    "anchor": "keymap",
+    "text": "$ rpi-keyboard-config key get <row> <column>"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Remap keys on your keyboard / View keymap",
+    "anchor": "keymap",
+    "text": "Note You can check a key’s row-column co-ordinates using rpi-keyboard-config info --ascii. This provides a layout diagram of the keyboard."
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Remap keys on your keyboard / View keymap",
+    "anchor": "keymap",
+    "text": "For example, to get the keycode for the Q key (with the row-column co-ordinates 2 2) on your keyboard:"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Remap keys on your keyboard / View keymap",
+    "anchor": "keymap",
+    "text": "Copy to Clipboard"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Remap keys on your keyboard / View keymap",
+    "anchor": "keymap",
+    "text": "$ rpi-keyboard-config key 2 2"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Remap keys on your keyboard / Remap keys",
+    "anchor": "remap",
+    "text": "Use the following command to set a different keycode at a position that you specify with the key’s row and column. Replace <row> and <column> with the appropriate numbers, and replace <keycode> with the keycode that you want to map to the specified key."
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Remap keys on your keyboard / Remap keys",
+    "anchor": "remap",
+    "text": "Copy to Clipboard"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Remap keys on your keyboard / Remap keys",
+    "anchor": "remap",
+    "text": "$ rpi-keyboard-config key set <row> <column> <keycode>"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Remap keys on your keyboard / Remap keys",
+    "anchor": "remap",
+    "text": "Note You can check a key’s row-column co-ordinates using rpi-keyboard-config info --ascii. You can check a key’s keycode using rpi-keyboard-config list-keycodes."
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Remap keys on your keyboard / Remap keys",
+    "anchor": "remap",
+    "text": "For example, if you wanted to remap Q (with the row-column co-ordinates 2 2) on your keyboard as R (with the keycode KC_R):"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Remap keys on your keyboard / Remap keys",
+    "anchor": "remap",
+    "text": "Copy to Clipboard"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Remap keys on your keyboard / Remap keys",
+    "anchor": "remap",
+    "text": "$ rpi-keyboard-config key set 2 2 KC_R"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Remap keys on your keyboard / Watch key presses",
+    "anchor": "watch",
+    "text": "You can read the state of keys to monitor key activity inside the configuration tool to tell you which keys are pressed and released. Before you can do this, you must unlock the keyboard."
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Remap keys on your keyboard / Watch key presses",
+    "anchor": "watch",
+    "text": "To check the lock status of your keyboard:"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Remap keys on your keyboard / Watch key presses",
+    "anchor": "watch",
+    "text": "Copy to Clipboard"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Remap keys on your keyboard / Watch key presses",
+    "anchor": "watch",
+    "text": "$ rpi-keyboard-config info"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Remap keys on your keyboard / Watch key presses",
+    "anchor": "watch",
+    "text": "To unlock your keyboard so that you can then watch key presses:"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Remap keys on your keyboard / Watch key presses",
+    "anchor": "watch",
+    "text": "Copy to Clipboard"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Remap keys on your keyboard / Watch key presses",
+    "anchor": "watch",
+    "text": "$ rpi-keyboard-config unlock"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Remap keys on your keyboard / Watch key presses",
+    "anchor": "watch",
+    "text": "The configuration tool guides you through holding down specific keys until a countdown completes. By default, the keys are Enter + Escape, which light up in red to guide you. If you’ve remapped these keys, the unlock sequence uses the physical positions of those keys, not their new labels; the command tells you which remapped keys to press for your setup."
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Remap keys on your keyboard / Watch key presses",
+    "anchor": "watch",
+    "text": "When the keyboard is unlocked, you can monitor key activity with the following command:"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Remap keys on your keyboard / Watch key presses",
+    "anchor": "watch",
+    "text": "Copy to Clipboard"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Remap keys on your keyboard / Watch key presses",
+    "anchor": "watch",
+    "text": "$ rpi-keyboard-config key watch"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Remap keys on your keyboard / Watch key presses",
+    "anchor": "watch",
+    "text": "This prints to the terminal whenever a key is pressed or released. For LED feedback, the keys on the keyboard also light up red as you press them. To remove the light-up functionality while watching key presses, add --no-leds to the above command:"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Remap keys on your keyboard / Watch key presses",
+    "anchor": "watch",
+    "text": "Copy to Clipboard"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Remap keys on your keyboard / Watch key presses",
+    "anchor": "watch",
+    "text": "$ rpi-keyboard-config key watch --no-leds"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Remap keys on your keyboard / Watch key presses",
+    "anchor": "watch",
+    "text": "Lock your keyboard when you’re done. The following lock command doesn’t require any confirmation; it locks the keyboard immediately."
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Remap keys on your keyboard / Watch key presses",
+    "anchor": "watch",
+    "text": "Copy to Clipboard"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Remap keys on your keyboard / Watch key presses",
+    "anchor": "watch",
+    "text": "$ rpi-keyboard-config lock"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Remap keys on your keyboard / Manage layers",
+    "anchor": "layers",
+    "text": "You can set different key mappings on different layers. There are four layers that you can edit, numbered 0–3; the default layer is 0. By default, the Fn key changes the keyboard from layer 0 to layer 1. You can add --layer to any of the following commands, as appropriate:"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Remap keys on your keyboard / Manage layers",
+    "anchor": "layers",
+    "text": "rpi-keyboard-config key get-all"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Remap keys on your keyboard / Manage layers",
+    "anchor": "layers",
+    "text": "rpi-keyboard-config key get"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Remap keys on your keyboard / Manage layers",
+    "anchor": "layers",
+    "text": "rpi-keyboard-config key set"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Remap keys on your keyboard / Remap keys with Vial",
+    "anchor": "vial",
+    "text": "You can use the Vial web UI to remap your keys. Vial works with your keyboard firmware to configure your keyboard in real time."
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Remap keys on your keyboard / Remap keys with Vial",
+    "anchor": "vial",
+    "text": "On your Raspberry Pi 500 or 500+, go to Vial web interface."
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Remap keys on your keyboard / Remap keys with Vial",
+    "anchor": "vial",
+    "text": "In the window that appears, select your keyboard and then select Connect."
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Remap keys on your keyboard / Remap keys with Vial",
+    "anchor": "vial",
+    "text": "Use the Vial web interface to change your key mappings."
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Remap keys on your keyboard / Remap keys with Vial",
+    "anchor": "vial",
+    "text": "For information about how to use Vial, see the Vial documentation."
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Remap keys on your keyboard / Remap keys with Vial",
+    "anchor": "vial",
+    "text": "Important We recommend that you use Vial only for working with the key mapping and not for customising the RGB LEDs."
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Remap keys on your keyboard / Reset to default keyboard layout",
+    "anchor": "reset-keymap",
+    "text": "The following command resets your keyboard layout to the default key mappings, including resetting all layers:"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Remap keys on your keyboard / Reset to default keyboard layout",
+    "anchor": "reset-keymap",
+    "text": "Copy to Clipboard"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Remap keys on your keyboard / Reset to default keyboard layout",
+    "anchor": "reset-keymap",
+    "text": "$ rpi-keyboard-config reset-keymap"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Return to default settings",
+    "anchor": "return-to-default-settings",
+    "text": "Your software-controlled preferences are saved in flash memory and persist after reboot and firmware updates. To reset your backlight settings and keyboard layout, wipe the flash area that they’re stored in with the following command:"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Return to default settings",
+    "anchor": "return-to-default-settings",
+    "text": "Copy to Clipboard"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Return to default settings",
+    "anchor": "return-to-default-settings",
+    "text": "$ sudo rpi-keyboard-fw-update -w -i"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Return to default settings",
+    "anchor": "return-to-default-settings",
+    "text": "This clears all customisations and restores the keyboard to default backlighting and key mapping."
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Return to default settings",
+    "anchor": "return-to-default-settings",
+    "text": "If the keyboard layout has been misconfigured to the extent that input on the Raspberry Pi 500+ is no longer possible, you can still complete a reset to default settings by connecting an external USB keyboard to one of the available USB ports and entering the command from that device instead."
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Flappy Bird game",
+    "anchor": "flappy-bird",
+    "text": "For a bit of fun, the following command allows you to use the keyboard backlighting to play a basic Flappy Bird-style game on Raspberry Pi 500+:"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Flappy Bird game",
+    "anchor": "flappy-bird",
+    "text": "Copy to Clipboard"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Flappy Bird game",
+    "anchor": "flappy-bird",
+    "text": "$ rpi-keyboard-config game"
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Flappy Bird game",
+    "anchor": "flappy-bird",
+    "text": "The game uses your keyboard backlighting as the \"screen\", and the lights flash in patterns to represent the bird and pipes. Your goal is to keep the bird from hitting pipes, similar to the original Flappy Bird. Press the space bar to fly over pipes (lit-up LEDs). Your \"bird\" continues to drop until you press the space bar. Your score is determined by the number of pipes you’ve successfully passed, which is indicated by the number of purple LEDs along the top of the keyboard."
+  },
+  {
+    "heading": "Keyboard computers / Advanced software settings / Flappy Bird game",
+    "anchor": "flappy-bird",
+    "text": "To exit the game, press Q on your keyboard."
+  }
+]

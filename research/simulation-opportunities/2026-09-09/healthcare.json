@@ -1,0 +1,592 @@
+{
+  "domain": "healthcare",
+  "summary": "Healthcare supports defensible simulations of quoted costs, benefits, calendars, geometry and inventory. Recommended first wedge: supplier-embedded cash rental-versus-purchase for an already-approved equipment item. Strong comparison candidates: Medicare payment timing and home-care shift coverage; consumable cadence is the simplest commerce fallback. Source access was checked on 2026-09-09 in a U.S./California context. Scores are analyst judgments using the shared weights, not measured outcomes. None of the opportunities establishes treatment suitability, diagnosis, recovery, health benefit or insurance entitlement. No willingness-to-pay, conversion, market-size or licensing claims were inferred from incumbent existence.",
+  "sources": [
+    {
+      "id": "HC-S01",
+      "title": "Your total costs for health care",
+      "publisher": "HealthCare.gov",
+      "url": "https://www.healthcare.gov/choose-a-plan/your-total-costs/",
+      "published_or_updated": "Undated; current page accessed",
+      "accessed": "2026-09-09",
+      "claim_supported": "Premiums and cost sharing both matter; Marketplace already offers utilization-level yearly-cost comparisons.",
+      "access_notes": "Opened and read. Public explanatory page; no plan-specific claims feed or reuse license verified."
+    },
+    {
+      "id": "HC-S02",
+      "title": "How much does it cost to buy insurance through Covered California?",
+      "publisher": "Covered California",
+      "url": "https://www.coveredca.com/support/before-you-buy/cost-of-health-insurance/",
+      "published_or_updated": "Undated; current page accessed",
+      "accessed": "2026-09-09",
+      "claim_supported": "Shop and Compare exists; price inputs include coverage-year income, ZIP, household size and age.",
+      "access_notes": "Opened and read. Public estimator; no API, bulk catalog permission, or underwriting/eligibility integration verified."
+    },
+    {
+      "id": "HC-S03",
+      "title": "Durable medical equipment (DME) coverage",
+      "publisher": "Medicare.gov / CMS",
+      "url": "https://www.medicare.gov/coverage/durable-medical-equipment-dme-coverage",
+      "published_or_updated": "Undated; current page accessed",
+      "accessed": "2026-09-09",
+      "claim_supported": "Rental versus purchase depends on equipment and coverage; Original Medicare assignment and deductible affect member costs.",
+      "access_notes": "Opened and read. Public coverage explanation, not a personal coverage authorization or supplier quote."
+    },
+    {
+      "id": "HC-S04",
+      "title": "Know your medical bill rights when not using insurance",
+      "publisher": "CMS",
+      "url": "https://www.cms.gov/initiatives/your-patient-rights/medical-bill-rights/know-your-medical-bill-rights/know-your-medical-bill-rights-when-not-using-insurance",
+      "published_or_updated": "2026-08-25",
+      "accessed": "2026-09-09",
+      "claim_supported": "Self-pay good-faith estimates currently cover a single provider/facility; separate participants need separate estimates.",
+      "access_notes": "Opened and read. Official public guidance; no personalized quote API. Citation is context, not legal advice."
+    },
+    {
+      "id": "HC-S05",
+      "title": "Hospital Price Transparency",
+      "publisher": "CMS",
+      "url": "https://www.cms.gov/priorities/key-initiatives/hospital-price-transparency",
+      "published_or_updated": "2026-08-21",
+      "accessed": "2026-09-09",
+      "claim_supported": "Hospitals publish machine-readable prices and consumer displays; enforcement of revised 2026 requirements began April 1, 2026.",
+      "access_notes": "Opened and read. Links to CMS schema/resources; individual hospital file quality, applicable rate, coding rights and reuse terms require review."
+    },
+    {
+      "id": "HC-S06",
+      "title": "Risk-Free, Shoppable Episodes of Care - MDsave Direct",
+      "publisher": "MDsave",
+      "url": "https://www.mdsave.com/providers",
+      "published_or_updated": "Undated; current page accessed",
+      "accessed": "2026-09-09",
+      "claim_supported": "Existing marketplace/provider product assembles procedure bundles and upfront pricing.",
+      "access_notes": "Opened and read. Vendor feature evidence only; commercial performance claims not adopted; API or commercial reuse not verified."
+    },
+    {
+      "id": "HC-S07",
+      "title": "Frequently Asked Questions for Medi-Cal Transportation Services",
+      "publisher": "California DHCS",
+      "url": "https://www.dhcs.ca.gov/services/medi-cal-resources/frequently-asked-questions-for-medi-cal-transportation-services/",
+      "published_or_updated": "Undated; current page accessed",
+      "accessed": "2026-09-09",
+      "claim_supported": "Medi-Cal transportation includes covered appointments, prescription and supply pickup; NEMT requires a provider prescription; request lead time matters.",
+      "access_notes": "Opened and read. Public process guidance; eligibility, contracted rides and actual availability require plan/provider confirmation."
+    },
+    {
+      "id": "HC-S08",
+      "title": "Using the Wellthy Platform",
+      "publisher": "Wellthy",
+      "url": "https://wellthy.com/faq-categories/using-the-wellthy-platform",
+      "published_or_updated": "Undated; current page accessed",
+      "accessed": "2026-09-09",
+      "claim_supported": "Existing care coordination includes care projects, shared care circles, tasks and a calendar.",
+      "access_notes": "Opened and read. Vendor feature documentation; no public integration or license verified."
+    },
+    {
+      "id": "HC-S09",
+      "title": "Before using this payment option",
+      "publisher": "Medicare.gov / CMS",
+      "url": "https://www.medicare.gov/prescription-payment-plan/before-payment-option",
+      "published_or_updated": "2026 benefit year; page undated",
+      "accessed": "2026-09-09",
+      "claim_supported": "Prescription Payment Plan changes payment timing, not total costs; covered Part D out-of-pocket cap is $2,100 in 2026.",
+      "access_notes": "Opened and read. Public guidance. Use confirmed member liability inputs; no formulary/pricing feed acquired."
+    },
+    {
+      "id": "HC-S10",
+      "title": "Examples of this payment option",
+      "publisher": "Medicare.gov / CMS",
+      "url": "https://www.medicare.gov/prescription-payment-plan/examples",
+      "published_or_updated": "2026 examples; page undated",
+      "accessed": "2026-09-09",
+      "claim_supported": "First-month payment cap differs from later remaining-balance allocation; Medicare supplies three numerical examples and links to its estimator.",
+      "access_notes": "Opened and read. Public reference examples suitable for arithmetic checks; general claims adjustments need current plan rules."
+    },
+    {
+      "id": "HC-S11",
+      "title": "In-Home Supportive Services (IHSS) Program",
+      "publisher": "California CDSS",
+      "url": "https://www.cdss.ca.gov/in-home-supportive-services",
+      "published_or_updated": "Undated; current page accessed",
+      "accessed": "2026-09-09",
+      "claim_supported": "County assessment determines authorized tasks/hours; recipients hire providers; county rates vary.",
+      "access_notes": "Opened and read. Public program description; use the recipient's actual notice and agency quote, not inferred eligibility or clinical needs."
+    },
+    {
+      "id": "HC-S12",
+      "title": "Blue Streak Wheelchair, BLS18FBD-SF specifications",
+      "publisher": "Drive DeVilbiss Healthcare",
+      "url": "https://shop.drivemedical.com/us/en/products/mobility/wheelchairs/standard-wheelchairs/blue-streak-wheelchair/p/BLS18FBD-SF",
+      "published_or_updated": "Undated; current page accessed",
+      "accessed": "2026-09-09",
+      "claim_supported": "Manufacturer publishes distinct open/folded dimensions and model variants; product price requires sign-in.",
+      "access_notes": "Opened and read. Variant identity must be verified: page contains an inconsistent header item identifier. No geometry/CAD or catalog redistribution license verified."
+    },
+    {
+      "id": "HC-S13",
+      "title": "FAQs on COBRA Continuation Health Coverage for Workers",
+      "publisher": "U.S. Department of Labor",
+      "url": "https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/resource-center/faqs/cobra-continuation-health-coverage-workers",
+      "published_or_updated": "Undated; current indexed page accessed",
+      "accessed": "2026-09-09",
+      "claim_supported": "Federal COBRA election and initial-payment windows depend on event/notice/election dates.",
+      "access_notes": "Official search extraction read, including questions 12-13; direct page opening returned an error. Use actual notice before any personalized deadline calculation."
+    },
+    {
+      "id": "HC-S14",
+      "title": "Special Enrollment",
+      "publisher": "Covered California",
+      "url": "https://www.coveredca.com/special-enrollment/",
+      "published_or_updated": "Undated; current page accessed",
+      "accessed": "2026-09-09",
+      "claim_supported": "Loss of job coverage and COBRA exhaustion are listed events; failure to pay COBRA is not a qualifying loss of coverage.",
+      "access_notes": "Opened and read. Public guidance; no eligibility engine or individualized enrollment confirmation obtained."
+    },
+    {
+      "id": "HC-S15",
+      "title": "Healthcare Simulation Software",
+      "publisher": "Simul8",
+      "url": "https://www.simul8.com/applications/healthcare/",
+      "published_or_updated": "Undated; current page accessed",
+      "accessed": "2026-09-09",
+      "claim_supported": "Commercial healthcare process simulation already addresses outpatient flow, staff schedules, equipment and bottlenecks.",
+      "access_notes": "Opened and read. Licensed product precedent, not an open-source engine; vendor outcome/ROI claims not used."
+    },
+    {
+      "id": "HC-S16",
+      "title": "Subscription Informational Page",
+      "publisher": "Medline at Home",
+      "url": "https://athome.medline.com/en/subscription-info-page",
+      "published_or_updated": "Undated; current page accessed",
+      "accessed": "2026-09-09",
+      "claim_supported": "Continence supplies have recurring-delivery options; site states cash sales and buyer payment responsibility.",
+      "access_notes": "Opened and read. Weekly/biweekly/monthly options and current discount are vendor terms, not permanent assumptions; no API or catalog reuse permission verified."
+    },
+    {
+      "id": "HC-S17",
+      "title": "Medline Extended Wear High-Capacity Disposable Brief, Large, 15 count",
+      "publisher": "Medline at Home",
+      "url": "https://athome.medline.com/en/medline-ext-wear-high-capacity-disposable-brief-l-15ct-mtb80500z",
+      "published_or_updated": "Undated; current page accessed",
+      "accessed": "2026-09-09",
+      "claim_supported": "A real catalog item specifies a 15-unit bag, demonstrating usable pack-size input.",
+      "access_notes": "Opened and read. Page shows out-of-stock messaging; used only as pack-data precedent. Price, stock and suitability not assumed; clinical marketing claims not adopted."
+    },
+    {
+      "id": "HC-S18",
+      "title": "Town Hall - Clinical Decision Support Software, Final Guidance",
+      "publisher": "U.S. FDA",
+      "url": "https://www.fda.gov/medical-devices/medical-devices-news-and-events/town-hall-clinical-decision-support-software-final-guidance-03112026",
+      "published_or_updated": "2026-03-11; discusses 2026-01-29 guidance",
+      "accessed": "2026-09-09",
+      "claim_supported": "FDA's current CDS policy distinguishes excluded non-device functions and device software, including patient/caregiver uses.",
+      "access_notes": "Opened and read. Supports a regulatory boundary, not a legal determination that proposed software is exempt."
+    },
+    {
+      "id": "HC-S19",
+      "title": "Resources for Mobile Health Apps Developers",
+      "publisher": "U.S. HHS",
+      "url": "https://www.hhs.gov/hipaa/for-professionals/special-topics/health-apps/index.html",
+      "published_or_updated": "2026-04-22",
+      "accessed": "2026-09-09",
+      "claim_supported": "Applicable laws depend on app function, data and relationships; official resources cover HIPAA and other health-app laws.",
+      "access_notes": "Opened and read. Local-first architecture alone does not establish legal exemption; no legal compliance review performed."
+    },
+    {
+      "id": "HC-S20",
+      "title": "Timely Access to Care",
+      "publisher": "California DMHC",
+      "url": "https://www.dmhc.ca.gov/healthcareincalifornia/yourhealthcarerights/timelyaccesstocare.aspx",
+      "published_or_updated": "Undated; current page accessed",
+      "accessed": "2026-09-09",
+      "claim_supported": "Appointment-access standards and clinician-documented exceptions exist; urgency belongs to a qualified professional.",
+      "access_notes": "Opened and read. Applicability must be confirmed for the plan; published access targets are not real appointment inventory."
+    }
+  ],
+  "ideas": [
+    {
+      "id": "HEALTHCARE-01",
+      "title": "Health-plan cost and cash-demand explorer",
+      "goal": "Understand which of two offered plans stays affordable across explicit service-use scenarios.",
+      "buyer": "Individual choosing employer or marketplace coverage; navigator supporting that person.",
+      "payer": "Potential benefits platform or employer; direct consumer willingness to pay unproven.",
+      "inputs": [
+        "Two confirmed plan-year benefit summaries and net premium quotes",
+        "Covered in-network service types, allowed charges and dates entered as scenarios",
+        "Deductible and out-of-pocket accumulators",
+        "Budget ceiling and services exempt from deductible"
+      ],
+      "engine": "Event-ordered benefit ledger. In a restricted single-deductible coinsurance plan: d=min(allowed_charge,deductible_remaining); member_charge=min(out_of_pocket_remaining,d+c*(allowed_charge-d)). Apply explicit copay/exemption rules, update accumulators, add premiums separately. No treatment-use forecast; initial engine is a small custom rules calculator.",
+      "visual": "Scrub a 12-month timeline to fill deductible and spending-limit bars; toggle a service bundle and watch two cumulative-cost curves cross. Hover shows the exact rule and source.",
+      "decision_changed": "Whether a higher premium changes annual exposure or the month requiring the largest cash reserve.",
+      "agent_role": "Convert pasted benefit language and a user's hypothetical visit list into confirmed service rules and dated events; surface missing allowed prices rather than invent them.",
+      "uncertainty": "Claim adjudication, network participation, separate drug/family limits and future service use are unresolved unless supplied. The capped line covers modeled covered in-network spending, not every possible expense.",
+      "data_access": "Public official comparisons explain structure; the MVP uses user-provided summaries and quotes. No insurer API, subsidy engine or bulk plan reuse permission verified.",
+      "competition": "HealthCare.gov already estimates yearly costs at utilization levels; Covered California has Shop and Compare. Differentiation is an inspectable event path and budget timing, which must outperform those free tools.",
+      "mvp": "Compare two single-adult employer plans with one deductible, coinsurance and a small fixed event list; no family, tax-credit or out-of-network calculation.",
+      "validation": "Have a benefits specialist independently calculate the same scripted claim sequence; compare comprehension and choice stability against the current plan-comparison table.",
+      "source_ids": [
+        "HC-S01",
+        "HC-S02"
+      ],
+      "scores": {
+        "decision_value": 5,
+        "fidelity": 4,
+        "data": 3,
+        "visual": 4,
+        "scope": 3,
+        "commercial": 3,
+        "trust": 3
+      },
+      "gate": "conditional",
+      "gate_reason": "Proceed only with verified benefit rules and prices; free incumbents and claims complexity weaken an initial independent market.",
+      "confidence": "medium"
+    },
+    {
+      "id": "HEALTHCARE-02",
+      "title": "Self-pay episode quote completeness map",
+      "goal": "Compare the full quoted cash commitment for the same already-ordered outpatient service at two locations.",
+      "buyer": "Self-pay patient or caregiver with a clinician-specified service.",
+      "payer": "Potential patient-navigation service, employer benefit or participating provider; payer demand untested.",
+      "inputs": [
+        "Provider-specified service identity and scope",
+        "Written facility, clinician and ancillary estimates",
+        "Included/excluded services and quote expiry",
+        "Known appointment dates, travel costs and lost-work assumptions"
+      ],
+      "engine": "A bill-of-services graph attaches each quoted line to provider and episode; total=sum(nonduplicated quotes)+user-entered travel/time costs. Unknown components remain unpriced, with explicit user-entered low/high scenarios. Do not infer medical billing codes or apply population prices as personal quotes.",
+      "visual": "Each location becomes a stacked episode diagram: facility, professional and ancillary blocks; unquoted blocks remain visibly open. Drag a quoted range to see whether the ranking changes.",
+      "decision_changed": "Whether an apparently cheaper quote remains cheaper when separately billed participants and access costs are included.",
+      "agent_role": "Extract estimate lines and exclusions from pasted documents into a shared schema; ask for the specific missing quote that could reverse the comparison.",
+      "uncertainty": "Quotes can omit unanticipated care; clinical equivalence and appropriateness must be confirmed externally. A good-faith estimate is not a guarantee of the final bill.",
+      "data_access": "CMS offers public transparency resources, but hospital files are not personalized adjudicated quotes. Start with user-supplied documents; CPT terminology/catalog rights and provider quote integration remain unresolved.",
+      "competition": "MDsave already sells bundled upfront procedures. The proposed gap is comparing independently obtained quotes with visible missing components, not claiming a novel price marketplace.",
+      "mvp": "Two written self-pay estimates for the identical clinician-ordered imaging service, with clinician-confirmed protocol and radiologist-fee inclusion.",
+      "validation": "Compare extracted lines and totals with the facilities' billing desks; measure whether users correctly identify incomplete estimates versus a simple sorted-price list.",
+      "source_ids": [
+        "HC-S04",
+        "HC-S05",
+        "HC-S06"
+      ],
+      "scores": {
+        "decision_value": 5,
+        "fidelity": 4,
+        "data": 3,
+        "visual": 4,
+        "scope": 4,
+        "commercial": 3,
+        "trust": 3
+      },
+      "gate": "conditional",
+      "gate_reason": "Requires documented comparable scope and explicit missing-cost display; no clinical choice or predicted final bill.",
+      "confidence": "medium"
+    },
+    {
+      "id": "HEALTHCARE-03",
+      "title": "Medical-equipment rental versus purchase timeline",
+      "goal": "Choose how to obtain an already-approved item with acceptable total cash cost and delivery timing.",
+      "buyer": "Caregiver or patient obtaining a prescribed/approved manual wheelchair or home-care item.",
+      "payer": "Potential DME supplier embedding the comparison in its quote flow; referral or consumer payment unproven.",
+      "inputs": [
+        "Exact approved equipment configuration",
+        "Cash rental and purchase quotes",
+        "Billing increment, deposit, delivery, collection and cancellation fees",
+        "User-chosen duration range and storage plan",
+        "Optional insurer/supplier-confirmed member-payment schedule"
+      ],
+      "engine": "For cash rental C(t)=delivery+pickup+nonrefundable_fees+rent_per_period*ceil(t/billing_period); show refundable deposit separately as tied-up cash. Purchase C=purchase+delivery+known maintenance minus only explicitly entered resale assumption. Enumerate dates and break-even periods. Insurance is a separately supplied payment schedule, not an automatic rental entitlement.",
+      "visual": "Move the expected-use end date along a calendar; monthly rental steps cross the purchase line, delivery and return windows appear, and deposit cash separates from actual expense.",
+      "decision_changed": "The duration or delivery constraint at which the purchasing route changes, without guessing recovery time.",
+      "agent_role": "Turn inconsistent supplier quotes into normalized periods and fee fields; resolve whether quoted rent includes collection, accessories or ownership transfer.",
+      "uncertainty": "Needed duration is an external scenario, never recovery prediction. Insurance eligibility, rental obligations, assignment and eventual ownership depend on the confirmed item and plan.",
+      "data_access": "Medicare's public page establishes conditional coverage; manufacturer specifications support exact SKU identification. Current local rental prices and stock require supplier quotes; no supplier API or catalog license verified.",
+      "competition": "Drive publishes product options/specifications and Medicare provides DME guidance. Supplier quote workflows and retail catalogs are the verified adjacent alternatives; absence of an identical simulator has not been established.",
+      "mvp": "One supplier's cash rental and purchase offers for the same clinician-approved manual wheelchair; 2-16 week user-selected duration; confirmed fee and delivery fields.",
+      "validation": "Reproduce the supplier's invoices for several fixed durations and test whether customers find the true break-even date faster than with the two quotes alone.",
+      "source_ids": [
+        "HC-S03",
+        "HC-S12"
+      ],
+      "scores": {
+        "decision_value": 5,
+        "fidelity": 5,
+        "data": 4,
+        "visual": 4,
+        "scope": 4,
+        "commercial": 3,
+        "trust": 4
+      },
+      "gate": "pass",
+      "gate_reason": "Bounded cash-quote comparison is feasible; defer automatic insurance adjudication and all clinical equipment selection.",
+      "confidence": "medium"
+    },
+    {
+      "id": "HEALTHCARE-04",
+      "title": "Appointment and transportation commitment planner",
+      "goal": "Choose among confirmed nonurgent appointment options while preserving required timing and caregiver availability.",
+      "buyer": "Patient or family coordinator with several existing referrals/appointments.",
+      "payer": "Potential navigation vendor or clinic; payer integration and willingness to pay unverified.",
+      "inputs": [
+        "Offered appointment slots and clinician-supplied timing constraints",
+        "Addresses and manually confirmed travel durations",
+        "Caregiver availability, pickup windows and travel costs",
+        "Plan-confirmed transport mode and booking requirements"
+      ],
+      "engine": "Enumerate small sets of offered slots; reject interval overlaps and precedence violations; compute total travel time, unpaid time, outlay and unused buffers. Show normal and explicitly delayed travel schedules deterministically. No appointment-availability prediction or clinical prioritization.",
+      "visual": "Parallel lanes for patient, driver and appointment blocks; selecting a different slot redraws travel legs, reveals an impossible connection and shows weekly hours saved.",
+      "decision_changed": "Whether bundling visits actually saves a trip or creates infeasible transport/caregiver overlap.",
+      "agent_role": "Convert referral messages and appointment offers into dated tasks and dependencies; separate booking deadlines from clinical timing instructions.",
+      "uncertainty": "Only providers establish urgency and safe timing. Rides and appointments remain unbooked until confirmed; access standards do not imply a slot exists.",
+      "data_access": "DHCS publishes transportation processes and DMHC publishes access standards. Real slots, eligibility and travel data must be user/partner supplied; no appointment, ride or mapping API acquired.",
+      "competition": "Wellthy already offers coordinated care projects and calendars. The hypothesis is that alternative-schedule comparison adds value beyond booking support.",
+      "mvp": "A caregiver comparing three already-offered nonurgent appointments in one California metro, with manually supplied trip durations and approved transport.",
+      "validation": "Have a coordinator review feasibility and compare selected itinerary against manual scheduling for missed constraints and total time.",
+      "source_ids": [
+        "HC-S07",
+        "HC-S08",
+        "HC-S20"
+      ],
+      "scores": {
+        "decision_value": 4,
+        "fidelity": 4,
+        "data": 3,
+        "visual": 5,
+        "scope": 3,
+        "commercial": 3,
+        "trust": 4
+      },
+      "gate": "conditional",
+      "gate_reason": "Useful only with confirmed slots and externally set clinical constraints; never recommend delaying needed care.",
+      "confidence": "medium"
+    },
+    {
+      "id": "HEALTHCARE-05",
+      "title": "Medicare drug-payment cash-flow replay",
+      "goal": "Understand the monthly budget effect of using the Medicare Prescription Payment Plan for an unchanged drug-cost scenario.",
+      "buyer": "Part D member or caregiver evaluating payment timing.",
+      "payer": "Potential drug plan, benefits counselor or pharmacy service; standalone consumer payment unlikely without evidence.",
+      "inputs": [
+        "Coverage year and confirmed participant start month",
+        "Monthly member-liability amounts for the same prescriptions",
+        "Qualifying costs before enrollment and outstanding balance",
+        "Household monthly cash budget; premiums as a separate stream"
+      ],
+      "engine": "For the simple official-example scope: first-month bill=min(new_member_liability,(annual_cap-prior_qualifying_costs)/remaining_months_including_current). Later bill=(previous_unpaid_balance+new_member_liability)/remaining_months_including_current; update balance and reconcile cents in the last month. Use already-determined covered member liability; 2026 cap parameter is $2,100. No drug pricing or treatment recommendation engine.",
+      "visual": "Twin monthly payment bars share an unchanged annual-total marker; a balance ribbon shows deferred obligations. Move participation month to reveal higher later bills and budget crossings.",
+      "decision_changed": "Whether the same annual liability has a manageable timing profile and what late-year obligations remain.",
+      "agent_role": "Convert plan estimates and pharmacy receipts into dated cost events, clarify current versus outstanding amounts and expose the special first-month rule.",
+      "uncertainty": "Future refill costs and claim adjustments can change bills; savings programs and complex TrOOP adjustments are outside MVP. Payment timing does not make a drug medically suitable or cheaper.",
+      "data_access": "Medicare publishes formulas/examples and an existing estimator. Use user/plan-confirmed monthly amounts; no personal formulary, prescription or claims API required for the prototype.",
+      "competition": "Medicare.gov already has examples, a guided suitability questionnaire and linked plan/drug estimates. This is an interactive budget explanation hypothesis, not a whitespace claim.",
+      "mvp": "A 2026 educational replay of the three official examples plus user-entered monthly liability; unchanged prescription timing and no assistance coordination.",
+      "validation": "Reconcile every monthly amount to Medicare's examples and test whether users understand unchanged annual totals and remaining balances better than the official table.",
+      "source_ids": [
+        "HC-S09",
+        "HC-S10"
+      ],
+      "scores": {
+        "decision_value": 4,
+        "fidelity": 5,
+        "data": 4,
+        "visual": 4,
+        "scope": 5,
+        "commercial": 2,
+        "trust": 4
+      },
+      "gate": "pass",
+      "gate_reason": "A precise educational cash-flow model is feasible; market differentiation and distribution remain weak.",
+      "confidence": "high"
+    },
+    {
+      "id": "HEALTHCARE-06",
+      "title": "Home-care shift coverage and household budget planner",
+      "goal": "See whether an existing care schedule can be staffed and funded before committing to an agency package.",
+      "buyer": "Family caregiver arranging paid and unpaid support.",
+      "payer": "Potential employer caregiving benefit or home-care agency; family subscription demand unproven.",
+      "inputs": [
+        "Tasks, required staffing and time windows from an existing care plan",
+        "Confirmed family availability and paid-worker capabilities",
+        "Agency hourly rates, minimum shifts and travel charges",
+        "Existing benefit authorization and confirmed task/hour limits"
+      ],
+      "engine": "Interval coverage engine: uncovered_minutes=sum(required_intervals minus qualified_assigned_intervals). Enumerate small shift combinations; cost=sum(rate*max(actual_shift,quoted_minimum))+fees; maintain separate paid/private/benefit ledgers and flag double counting. Required hours are supplied, never clinically inferred.",
+      "visual": "A weekly coverage heatmap shows uncovered periods and caregiver overlaps; dragging an agency minimum-length shift fills gaps and updates both household cost and remaining authorized hours.",
+      "decision_changed": "Whether a seemingly affordable hourly rate produces workable shifts, and where additional paid coverage is actually needed.",
+      "agent_role": "Translate agency quotes and family messages into minimum-shift rules and available blocks; help reconcile an authorization notice with the proposed roster.",
+      "uncertainty": "The model cannot determine adequate care, worker availability or benefit eligibility. It visualizes an externally established plan; unfilled periods must not imply that leaving someone alone is safe.",
+      "data_access": "CDSS explains that authorization comes from county assessment; actual notices and agency contracts are private user-provided inputs. No IHSS API, payroll rules implementation or agency feed acquired.",
+      "competition": "Wellthy already combines care coordination, tasks and calendars. Proposed differentiation is comparing alternative paid/unpaid rosters before an agency commitment.",
+      "mvp": "One week for one adult, two known family helpers and one agency quote, with the required care intervals already specified; no payroll submission or eligibility calculation.",
+      "validation": "Have the family and care coordinator independently verify every required interval and fee; compare gap detection and total cost with their current spreadsheet.",
+      "source_ids": [
+        "HC-S11",
+        "HC-S08"
+      ],
+      "scores": {
+        "decision_value": 5,
+        "fidelity": 4,
+        "data": 4,
+        "visual": 5,
+        "scope": 3,
+        "commercial": 3,
+        "trust": 3
+      },
+      "gate": "conditional",
+      "gate_reason": "Promising visual decision value, contingent on a professionally/user-established required schedule and verified contractual limits.",
+      "confidence": "medium"
+    },
+    {
+      "id": "HEALTHCARE-07",
+      "title": "Approved mobility-equipment delivery and home-fit rehearsal",
+      "goal": "Identify obvious physical conflicts before ordering an already-approved equipment model.",
+      "buyer": "Patient, caregiver or DME delivery coordinator.",
+      "payer": "Potential supplier reducing avoidable delivery mismatch; savings and willingness to pay unmeasured.",
+      "inputs": [
+        "Clinician-approved exact item and accessory configuration",
+        "Manufacturer open/folded dimensions",
+        "Measured doorway, corridor, storage and delivery-path geometry",
+        "User-supplied measurement tolerance and professional clearance requirements"
+      ],
+      "engine": "2D oriented bounding-box collision checks against a measured path, with configurable measurement envelopes; compare folded delivery footprint separately from occupied-use footprint. Report geometric intersections and unmodeled factors, not a safety/accessibility certification.",
+      "visual": "Drag a scale outline along a floor plan; rotate it at the hall corner, fold for delivery and show the clearance envelope contacting a wall. Compare two externally approved variants.",
+      "decision_changed": "Whether the specified item can plausibly be delivered/stored through measured openings, or which measurements require a supplier visit before purchase.",
+      "agent_role": "Extract model/variant dimensions from specifications, turn prose room descriptions into a measured sketch and ask for the one dimension causing uncertainty.",
+      "uncertainty": "Real turning requires caster, footrest, occupant, hand and caregiver clearances; floor levels and transfers are unmodeled. A passing outline does not establish safe use or clinical fit.",
+      "data_access": "Drive publishes open/folded dimensions but page identifier inconsistencies require SKU verification. No usable licensed CAD library found; use simple own-drawn outlines and supplied measurements.",
+      "competition": "Manufacturer specification tables and supplier assessment are established alternatives. This research did not establish a directly matching independent browser simulator.",
+      "mvp": "Unoccupied folded-chair delivery/storage screening for a single verified manual-wheelchair SKU, followed by supplier measurement confirmation.",
+      "validation": "Compare modeled dimensions and conflicts with physical measurement and one observed delivery route; record where simple footprints fail.",
+      "source_ids": [
+        "HC-S12",
+        "HC-S03"
+      ],
+      "scores": {
+        "decision_value": 5,
+        "fidelity": 3,
+        "data": 3,
+        "visual": 5,
+        "scope": 3,
+        "commercial": 3,
+        "trust": 2
+      },
+      "gate": "conditional",
+      "gate_reason": "Restrict to geometric screening; a general safe-use simulator would be misleading and is unsuitable as a first MVP.",
+      "confidence": "medium"
+    },
+    {
+      "id": "HEALTHCARE-08",
+      "title": "Coverage-transition dates and cash commitment map",
+      "goal": "Compare documented coverage-continuation options during a job change without overlooking dates and cash obligations.",
+      "buyer": "Person losing employer coverage, assisted by a benefits counselor.",
+      "payer": "Potential employer offboarding benefit or navigator; commercial demand unproven.",
+      "inputs": [
+        "Coverage-end date, actual COBRA notice and election deadlines",
+        "Quoted continuation premiums and confirmed employer contribution dates",
+        "Confirmed alternative coverage start date and premium",
+        "Existing deductible balance and separate new-plan rules"
+      ],
+      "engine": "Dated interval model overlays each confirmed policy's active period, election/payment milestones and premium stream. Calculate overlap/gap days and cumulative premiums; display deductible reset as an explicit event. General federal rules are explanatory checks; actual notice/plan confirmation controls personalized output.",
+      "visual": "Drag a proposed new coverage start date across parallel policy bands; gaps, double-premium months and an initial catch-up payment become visible immediately.",
+      "decision_changed": "Whether the cheaper monthly offer creates a coverage gap, larger upfront payment or loss of an existing accumulator.",
+      "agent_role": "Convert termination letters, continuation notices and employer emails into traceable dates; distinguish an election deadline from payment and coverage-start dates.",
+      "uncertainty": "Eligibility and enrollment acceptance require administrator/exchange confirmation. Federal COBRA, Cal-COBRA and other transitions differ; no recommendation to defer enrollment or gamble on retroactivity.",
+      "data_access": "Official DOL guidance was readable in search extraction but failed direct opening; Covered California's public special-enrollment page was opened. Actual notice and confirmed dates are essential; no enrollment API acquired.",
+      "competition": "Covered California already offers enrollment information and Shop and Compare; administrators supply notices. The hypothesis is a better visual reconciliation aid inside an existing counseling service.",
+      "mvp": "Counselor-assisted comparison of a supplied federal COBRA notice and a confirmed Covered California offer for one California adult; no automatic eligibility or deadline advice.",
+      "validation": "A qualified navigator verifies every date and option against the source notices; compare user recognition of gaps and upfront obligations to documents alone.",
+      "source_ids": [
+        "HC-S13",
+        "HC-S14",
+        "HC-S02"
+      ],
+      "scores": {
+        "decision_value": 5,
+        "fidelity": 4,
+        "data": 3,
+        "visual": 5,
+        "scope": 2,
+        "commercial": 3,
+        "trust": 2
+      },
+      "gate": "conditional",
+      "gate_reason": "High consequence but rule-sensitive; keep counselor-assisted and exclude automated enrollment/eligibility determinations.",
+      "confidence": "medium"
+    },
+    {
+      "id": "HEALTHCARE-09",
+      "title": "Small-clinic equipment and appointment capacity sandbox",
+      "goal": "Determine whether purchasing another resource addresses a measured operational bottleneck.",
+      "buyer": "Owner or operations manager of a small outpatient practice.",
+      "payer": "The practice; equipment-vendor embedding is plausible but unvalidated.",
+      "inputs": [
+        "De-identified appointment arrival trace and fixed service-stage durations",
+        "Room, staff and equipment calendars",
+        "Manufacturer/clinic-confirmed turnover times and process order",
+        "Equipment purchase/lease quotes and planned operating hours"
+      ],
+      "engine": "Deterministic discrete-event replay: stage_start=max(patient_ready_time,required_resources_next_available); stage_finish=start+duration; allocate jointly required staff/room/device and release by specified rules. Compare fixed observed days and explicitly stressed schedules; compute queue minutes, resource utilization and incremental cost per additional feasible slot.",
+      "visual": "Patients appear as anonymous tokens moving through a simple stage map; a time scrubber exposes queues while equipment and staff occupation lanes reveal the bottleneck. Toggle a second resource and compare capacity.",
+      "decision_changed": "Whether another device, longer staffed hours or a different appointment template changes throughput under the same demand trace.",
+      "agent_role": "Translate a manager's workflow description and export columns into stages, resource requirements and cost scenarios; identify missing turnover duration.",
+      "uncertainty": "Demand, no-shows and service duration vary; observed/stressed traces are scenarios, not forecasts. Clinical urgency, patient outcomes and required staffing standards are outside the optimizer.",
+      "data_access": "Simul8 demonstrates available commercial process-simulation software. Local clinic traces and contracts are required; no open clinical dataset or licensed production engine integrated.",
+      "competition": "Simul8 already sells healthcare/outpatient process simulation. The opportunity is a narrowly templated small-clinic buying workflow; lower acquisition cost or unmet demand is unproven.",
+      "mvp": "One nonurgent appointment workflow with two stages and a single shared device, replaying one anonymized historical day; no live scheduling connection.",
+      "validation": "Replay the actual day and compare stage timestamps/queues with observed logs; have staff verify the resource constraints before evaluating purchase scenarios.",
+      "source_ids": [
+        "HC-S15",
+        "HC-S19"
+      ],
+      "scores": {
+        "decision_value": 5,
+        "fidelity": 4,
+        "data": 2,
+        "visual": 5,
+        "scope": 2,
+        "commercial": 4,
+        "trust": 3
+      },
+      "gate": "conditional",
+      "gate_reason": "Strong process visual but requires partner data and workflow calibration; wider clinical operations is too broad for the first MVP.",
+      "confidence": "medium"
+    },
+    {
+      "id": "HEALTHCARE-10",
+      "title": "Home-care consumable supply cadence planner",
+      "goal": "Choose pack size and reorder cadence for an already-used product without creating stock gaps or excessive inventory.",
+      "buyer": "Family caregiver or person routinely purchasing non-drug care supplies.",
+      "payer": "Potential supply retailer embedding a planner next to its subscription selector; willingness to pay unverified.",
+      "inputs": [
+        "User-observed daily usage of an already-selected SKU",
+        "Units per pack and current stock",
+        "Confirmed price, shipping terms, subscription intervals and delivery lead time",
+        "Storage capacity, budget and explicit higher/lower usage scenarios"
+      ],
+      "engine": "Daily inventory balance I[t+1]=I[t]+delivered_units[t]-entered_use[t]. Order whole packs; enumerate available delivery cadences and compare minimum stock, maximum stored units, upfront outlay and total cost. Never reduce appropriate use to meet a budget.",
+      "visual": "A stock stair-step curve descends between delivery markers; changing pack quantity or cadence immediately exposes gaps, storage overflow and payment spikes. A calendar shows exact reorder-by dates under each supplied lead time.",
+      "decision_changed": "Whether bulk purchasing or a subscription actually fits consumption, storage and cash availability.",
+      "agent_role": "Normalize pack/case units from product descriptions, turn 'one pack lasts about a week' into a confirmable usage rate and translate retailer terms into cadence controls.",
+      "uncertainty": "Future usage and deliveries are uncertain; show user-defined scenarios, not biological forecasts. Product absorbency, hygiene frequency and substitution suitability are outside the engine.",
+      "data_access": "Medline publishes subscription choices and real pack counts. Example SKU is not treated as available stock; current prices, availability and terms must come from a confirmed cart or partner feed. No catalog API/reuse license verified.",
+      "competition": "Medline at Home already offers recurring deliveries. Hypothesis: a visible inventory and cost consequence helps choose quantity/cadence more effectively than the existing selector.",
+      "mvp": "One existing continence-supply SKU and two available pack/cadence choices over eight weeks, using manually confirmed checkout terms.",
+      "validation": "Check inventory arithmetic against a household's observed usage log; compare cadence decisions and projected stock gaps with the retailer's current selector.",
+      "source_ids": [
+        "HC-S16",
+        "HC-S17"
+      ],
+      "scores": {
+        "decision_value": 3,
+        "fidelity": 5,
+        "data": 4,
+        "visual": 4,
+        "scope": 5,
+        "commercial": 3,
+        "trust": 5
+      },
+      "gate": "pass",
+      "gate_reason": "Small, defensible inventory arithmetic for an already-chosen product; easy MVP but lower decision value than equipment or care coverage.",
+      "confidence": "high"
+    }
+  ]
+}

@@ -1,0 +1,268 @@
+{
+  "sources": [
+    {
+      "id": "v2-a-ha-pi",
+      "title": "Raspberry Pi installation",
+      "publisher": "Home Assistant",
+      "url": "https://www.home-assistant.io/installation/raspberrypi/",
+      "checked_on": "2026-09-08",
+      "license_note": "Primary documentation consulted and paraphrased. Original notices apply; a blanket redistribution or training license has not been verified.",
+      "sections_of_interest": [
+        "Suggested hardware",
+        "Write the image to your SD card",
+        "Access Home Assistant"
+      ]
+    },
+    {
+      "id": "v2-a-ha-install",
+      "title": "Installation types",
+      "publisher": "Home Assistant",
+      "url": "https://www.home-assistant.io/installation/",
+      "checked_on": "2026-09-08",
+      "license_note": "Primary documentation consulted and paraphrased. Original notices apply; a blanket redistribution or training license has not been verified.",
+      "sections_of_interest": [
+        "About installation types",
+        "Bring your own hardware"
+      ]
+    },
+    {
+      "id": "v2-a-ha-zha",
+      "title": "Zigbee Home Automation",
+      "publisher": "Home Assistant",
+      "url": "https://www.home-assistant.io/integrations/zha/",
+      "checked_on": "2026-09-08",
+      "license_note": "Primary documentation consulted and paraphrased. Original notices apply; a blanket redistribution or training license has not been verified.",
+      "sections_of_interest": [
+        "Compatible hardware",
+        "Configuration",
+        "Adding devices",
+        "Zigbee interference avoidance and network range/coverage optimization"
+      ]
+    },
+    {
+      "id": "v2-a-ha-recorder",
+      "title": "Recorder",
+      "publisher": "Home Assistant",
+      "url": "https://www.home-assistant.io/integrations/recorder/",
+      "checked_on": "2026-09-08",
+      "license_note": "Primary documentation consulted and paraphrased. Original notices apply; a blanket redistribution or training license has not been verified.",
+      "sections_of_interest": [
+        "Configuration Variables",
+        "Configure filter",
+        "Custom database engines"
+      ]
+    },
+    {
+      "id": "v2-a-pihole-prerequisites",
+      "title": "Pi-hole prerequisites",
+      "publisher": "Pi-hole",
+      "url": "https://docs.pi-hole.net/main/prerequisites/",
+      "checked_on": "2026-09-08",
+      "license_note": "Primary documentation consulted and paraphrased. Original notices apply; a blanket redistribution or training license has not been verified.",
+      "sections_of_interest": [
+        "Hardware",
+        "Supported Operating Systems",
+        "IP Addressing",
+        "Ports"
+      ]
+    },
+    {
+      "id": "v2-a-pihole-install",
+      "title": "Pi-hole installation",
+      "publisher": "Pi-hole",
+      "url": "https://docs.pi-hole.net/main/basic-install/",
+      "checked_on": "2026-09-08",
+      "license_note": "Primary documentation consulted and paraphrased. Original notices apply; a blanket redistribution or training license has not been verified.",
+      "sections_of_interest": [
+        "One-Step Automated Install",
+        "Alternative Install Methods"
+      ]
+    },
+    {
+      "id": "v2-a-pihole-post",
+      "title": "Pi-hole post-install",
+      "publisher": "Pi-hole",
+      "url": "https://docs.pi-hole.net/main/post-install/",
+      "checked_on": "2026-09-08",
+      "license_note": "Primary documentation consulted and paraphrased. Original notices apply; a blanket redistribution or training license has not been verified.",
+      "sections_of_interest": [
+        "Making your network take advantage of Pi-hole"
+      ]
+    },
+    {
+      "id": "v2-a-rpi-nas",
+      "title": "How to build a Raspberry Pi NAS",
+      "publisher": "Raspberry Pi",
+      "url": "https://www.raspberrypi.com/tutorials/nas-box-raspberry-pi-tutorial/",
+      "checked_on": "2026-09-08",
+      "license_note": "Primary documentation consulted and paraphrased. Original notices apply; a blanket redistribution or training license has not been verified.",
+      "sections_of_interest": [
+        "Supplies",
+        "Choose the right Raspberry Pi",
+        "Choose the right storage",
+        "Mount drive",
+        "Share drive over your network"
+      ]
+    },
+    {
+      "id": "v2-a-rpi-remote",
+      "title": "Remote access",
+      "publisher": "Raspberry Pi",
+      "url": "https://www.raspberrypi.com/documentation/computers/remote-access.html",
+      "checked_on": "2026-09-08",
+      "license_note": "Primary documentation consulted and paraphrased. Original notices apply; a blanket redistribution or training license has not been verified.",
+      "sections_of_interest": [
+        "Samba (SMB/CIFS)",
+        "Install Samba on your Raspberry Pi",
+        "Sharing a Folder from your Raspberry Pi"
+      ]
+    },
+    {
+      "id": "v2-a-rpi-start",
+      "title": "Getting started",
+      "publisher": "Raspberry Pi",
+      "url": "https://www.raspberrypi.com/documentation/computers/getting-started.html",
+      "checked_on": "2026-09-08",
+      "license_note": "Primary documentation consulted and paraphrased. Original notices apply; a blanket redistribution or training license has not been verified.",
+      "sections_of_interest": [
+        "Hardware prerequisites",
+        "Set up your Raspberry Pi",
+        "Set up a headless Raspberry Pi"
+      ]
+    },
+    {
+      "id": "v2-a-rpi-hardware",
+      "title": "Raspberry Pi computer hardware",
+      "publisher": "Raspberry Pi",
+      "url": "https://www.raspberrypi.com/documentation/computers/raspberry-pi.html",
+      "checked_on": "2026-09-08",
+      "license_note": "Primary documentation consulted and paraphrased. Original notices apply; a blanket redistribution or training license has not been verified.",
+      "sections_of_interest": [
+        "Power supply",
+        "Raspberry Pi 5",
+        "USB",
+        "Temperature management",
+        "Zero series",
+        "Raspberry Pi 5 fans"
+      ]
+    },
+    {
+      "id": "v2-a-rpi-pi4",
+      "title": "Raspberry Pi 4 Model B specifications",
+      "publisher": "Raspberry Pi",
+      "url": "https://www.raspberrypi.com/products/raspberry-pi-4-model-b/specifications/",
+      "checked_on": "2026-09-08",
+      "license_note": "Primary documentation consulted and paraphrased. Original notices apply; a blanket redistribution or training license has not been verified.",
+      "sections_of_interest": [
+        "Specification"
+      ]
+    },
+    {
+      "id": "v2-a-rpi-pi5",
+      "title": "Raspberry Pi 5",
+      "publisher": "Raspberry Pi",
+      "url": "https://www.raspberrypi.com/products/raspberry-pi-5/",
+      "checked_on": "2026-09-08",
+      "license_note": "Primary documentation consulted and paraphrased. Original notices apply; a blanket redistribution or training license has not been verified.",
+      "sections_of_interest": [
+        "Specification"
+      ]
+    },
+    {
+      "id": "v2-a-rpi-27w",
+      "title": "Raspberry Pi 27W USB-C Power Supply",
+      "publisher": "Raspberry Pi",
+      "url": "https://www.raspberrypi.com/products/27w-power-supply/",
+      "checked_on": "2026-09-08",
+      "license_note": "Primary documentation consulted and paraphrased. Original notices apply; a blanket redistribution or training license has not been verified.",
+      "sections_of_interest": [
+        "Specification"
+      ]
+    },
+    {
+      "id": "v2-a-rpi-cooler",
+      "title": "Raspberry Pi Active Cooler",
+      "publisher": "Raspberry Pi",
+      "url": "https://www.raspberrypi.com/products/active-cooler/",
+      "checked_on": "2026-09-08",
+      "license_note": "Primary documentation consulted and paraphrased. Original notices apply; a blanket redistribution or training license has not been verified.",
+      "sections_of_interest": [
+        "Features",
+        "Specifications",
+        "Important notes"
+      ]
+    },
+    {
+      "id": "v2-a-rpi-pico-series",
+      "title": "Pico microcontroller boards",
+      "publisher": "Raspberry Pi",
+      "url": "https://www.raspberrypi.com/documentation/microcontrollers/pico-series.html",
+      "checked_on": "2026-09-08",
+      "license_note": "Primary documentation consulted and paraphrased. Original notices apply; a blanket redistribution or training license has not been verified.",
+      "sections_of_interest": [
+        "Raspberry Pi Pico W and Pico WH",
+        "Raspberry Pi Pico 2 W",
+        "Wireless interface"
+      ]
+    },
+    {
+      "id": "v2-a-rpi-pi3bplus",
+      "title": "Raspberry Pi 3 Model B+",
+      "publisher": "Raspberry Pi",
+      "url": "https://www.raspberrypi.com/products/raspberry-pi-3-model-b-plus/",
+      "checked_on": "2026-09-08",
+      "license_note": "Primary documentation consulted and paraphrased. Original notices apply; a blanket redistribution or training license has not been verified.",
+      "sections_of_interest": [
+        "Specification"
+      ]
+    },
+    {
+      "id": "v2-a-pihole-video-limits",
+      "title": "How do I block ads on YouTube?",
+      "publisher": "Pi-hole Userspace FAQ",
+      "url": "https://discourse.pi-hole.net/t/how-do-i-block-ads-on-youtube/253",
+      "checked_on": "2026-09-08",
+      "license_note": "Use the maintainer FAQ bot's top post and its dated updates, not unreviewed community workarounds. Original notices apply; reuse and training rights have not been verified.",
+      "sections_of_interest": [
+        "FAQ bot top post: Update 2020-10-24",
+        "Update 2018-10-16: same-domain limitation"
+      ]
+    },
+    {
+      "id": "v2-a-rpi-storage",
+      "title": "Configuration: external storage",
+      "publisher": "Raspberry Pi",
+      "url": "https://www.raspberrypi.com/documentation/computers/configuration.html",
+      "checked_on": "2026-09-08",
+      "license_note": "Primary documentation consulted and paraphrased. Original notices apply; a blanket redistribution or training license has not been verified.",
+      "sections_of_interest": [
+        "External storage",
+        "Mount a storage device",
+        "Automatically mount a storage device",
+        "Unmount a storage device"
+      ]
+    },
+    {
+      "id": "v2-a-rpi-zero2",
+      "title": "Raspberry Pi Zero 2 W",
+      "publisher": "Raspberry Pi",
+      "url": "https://www.raspberrypi.com/products/raspberry-pi-zero-2-w/",
+      "checked_on": "2026-09-08",
+      "license_note": "Manufacturer specifications consulted and paraphrased. Original notices apply; reuse and training rights have not been verified.",
+      "sections_of_interest": [
+        "Specification"
+      ]
+    },
+    {
+      "id": "v2-a-rpi-zerow",
+      "title": "Raspberry Pi Zero W",
+      "publisher": "Raspberry Pi",
+      "url": "https://www.raspberrypi.com/products/raspberry-pi-zero-w/",
+      "checked_on": "2026-09-08",
+      "license_note": "Manufacturer specifications consulted and paraphrased. Original notices apply; reuse and training rights have not been verified.",
+      "sections_of_interest": [
+        "Specification"
+      ]
+    }
+  ]
+}

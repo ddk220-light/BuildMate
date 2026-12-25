@@ -1,0 +1,649 @@
+{
+  "id": "smart-home",
+  "title": "Smart-home and camera ecosystem selection",
+  "summary": "Conditional small-team opportunity: a curated cross-brand dependency, storage and installed-cost planner. Strong public capability schemas and worked configurations exist; retail/model joins, live-offer access and commercial documentation reuse are the main blockers. Matter camera specification support does not imply universal ecosystem or NVR interoperability.",
+  "catalog_routes": [
+    {
+      "name": "Best Buy Products API",
+      "url": "https://bestbuyapis.github.io/api-documentation/",
+      "access": "Developer registration and API key; documented GET https://api.bestbuy.com/v1/products?apiKey=KEY&format=json. No registration or authenticated call made.",
+      "fields": [
+        "sku",
+        "manufacturer",
+        "modelNumber",
+        "upc",
+        "salePrice",
+        "categoryPath",
+        "itemUpdateDate",
+        "availability"
+      ],
+      "limitations": "5 calls/second; 50,000/day. Content cache capped at 72 hours, attribution/commerce restrictions; current key issuance and catalog coverage untested. Commerce Gateway separately preapproved. Terms: https://developers.bestbuy.com/legal",
+      "status": "docs_verified_key_gated"
+    },
+    {
+      "name": "CSA DCL model and certification data",
+      "url": "https://github.com/zigbee-alliance/distributed-compliance-ledger/blob/master/docs/transactions.md",
+      "access": "Public observer origin https://on.dcl.csa-iot.org. Documented GET /dcl/model/models/{vid}/{pid}; /dcl/model/versions/{vid}/{pid}; /dcl/compliance/certified-models; /dcl/compliance/revoked-models. Reads documented publicly; writes require authorized roles.",
+      "fields": [
+        "vid",
+        "pid",
+        "deviceTypeID",
+        "productName",
+        "partNumber",
+        "softwareVersion",
+        "certification status",
+        "userManualURL",
+        "supportURL"
+      ],
+      "limitations": "Live API response not tested. Manufacturer-record completeness, node limits, retail joins and data redistribution rights unresolved. Repository software license is not a blanket license for all ledger content.",
+      "status": "public_api_documented_not_live_tested"
+    },
+    {
+      "name": "CSA Certified Products Search",
+      "url": "https://csa-iot.org/csa-iot_products/",
+      "access": "Public searchable HTML directory, no login used.",
+      "fields": [
+        "manufacturer",
+        "product",
+        "certificate ID",
+        "certification program",
+        "end product/platform"
+      ],
+      "limitations": "Certification is not current retail availability or every optional feature. No documented public bulk API or permission to scrape/republish established.",
+      "status": "public_page_verified"
+    },
+    {
+      "name": "Thread certified products",
+      "url": "https://threadgroup.org/What-is-Thread/Certified-Products",
+      "access": "Public filtered directory.",
+      "fields": [
+        "company",
+        "product type",
+        "model/SKU",
+        "Thread spec version",
+        "last certified",
+        "supported ecosystems"
+      ],
+      "limitations": "Not an application-feature guarantee or complete retail catalog; bulk route/reuse permission unverified.",
+      "status": "public_page_verified"
+    },
+    {
+      "name": "Home Assistant integration manifests",
+      "url": "https://developers.home-assistant.io/docs/creating_integration_manifest/",
+      "access": "Public schema and Core source repository. File convention homeassistant/components/DOMAIN/manifest.json.",
+      "fields": [
+        "domain",
+        "name",
+        "documentation",
+        "dependencies",
+        "integration_type",
+        "iot_class",
+        "supported_by",
+        "iot_standards"
+      ],
+      "limitations": "Integration-level coverage, not a universal product registry. The specific Reolink manifest fetch failed; metadata schema and integration documentation were readable. Core and website licenses differ.",
+      "status": "schema_verified_specific_manifest_fetch_failed"
+    },
+    {
+      "name": "Reolink protocol and hardware table",
+      "url": "https://support.reolink.com/articles/900000617826-Which-Reolink-Products-Support-CGI-RTSP-ONVIF/",
+      "access": "Public manufacturer table.",
+      "fields": [
+        "product type",
+        "example model",
+        "CGI",
+        "RTSP",
+        "ONVIF",
+        "hub/NVR condition",
+        "hardware version",
+        "power mode"
+      ],
+      "limitations": "Some battery devices require Home Hub; no-UID kit cameras require NVR; exceptions exist. Do not infer full support from brand or radio alone. No catalog API established.",
+      "status": "public_table_verified"
+    },
+    {
+      "name": "ONVIF conformant product search",
+      "url": "https://www.onvif.org/conformant-products/",
+      "access": "Public official search.",
+      "fields": [
+        "product",
+        "application type",
+        "profile",
+        "firmware/software version",
+        "approval date"
+      ],
+      "limitations": "Conformance belongs to the listed version and profile. No public bulk export/API or redistribution grant verified.",
+      "status": "public_directory_verified"
+    },
+    {
+      "name": "Manufacturer offers, kits and plans",
+      "url": "https://ring.com/plans",
+      "access": "Public pages and user-pasted quotes can seed a small sample; Google plan https://store.google.com/product/google_home_premium?hl=en-us and Reolink bundle https://reolink.com/us/product/rlk8-800b4/ also reviewed.",
+      "fields": [
+        "model/bundle",
+        "region",
+        "included hardware",
+        "price",
+        "billing term",
+        "per-camera add-ons",
+        "retention",
+        "eligibility",
+        "observed date"
+      ],
+      "limitations": "Dynamic prices and entitlements need rechecking. Reolink bundle price was not exposed in retrieved text; leave unknown. No general authorized manufacturer catalog API established; public readability is not bulk scrape/redistribution permission.",
+      "status": "public_sample_only"
+    }
+  ],
+  "reference_examples": [
+    {
+      "name": "Reolink RLK8-800B4 finished PoE kit",
+      "url": "https://reolink.com/us/product/rlk8-800b4/",
+      "usable_for": "Four B800 cameras into RLN8-410 NVR with 2TB; connection instructions and declared bitrate anchor a storage calculation.",
+      "limits": "No measured retention or installation quote. Under decimal constant-bitrate assumptions, 4 x 6.144 Mb/s gives 265.4208 GB/day and 7.5352 ideal days on 2TB; overhead and actual bitrate reduce/change this."
+    },
+    {
+      "name": "Frigate split camera streams",
+      "url": "https://docs.frigate.video/configuration/cameras/",
+      "usable_for": "Completed YAML pattern assigns low-resolution detection and high-resolution recording roles; configuration can anchor a dependency graph.",
+      "limits": "Must replace addresses/credentials and choose compatible streams. Does not establish detector accuracy or hardware capacity."
+    },
+    {
+      "name": "Frigate retention policies",
+      "url": "https://docs.frigate.video/configuration/record/",
+      "usable_for": "Worked continuous/motion/event retention settings supply deterministic timeline fixtures.",
+      "limits": "A configured retention period does not guarantee capacity; simulate supplied event times and segment sizes rather than predict activity."
+    },
+    {
+      "name": "Home Assistant Thread setup cases",
+      "url": "https://www.home-assistant.io/integrations/thread/",
+      "usable_for": "Existing-network and first-network procedures anchor border-router/controller topology.",
+      "limits": "Local commissioning/network requirements and version matter; source is CC BY-NC-SA user documentation."
+    },
+    {
+      "name": "UniFi camera adoption",
+      "url": "https://help.ui.com/hc/en-us/articles/26301104828439-Third-Party-Cameras-in-UniFi-Protect",
+      "usable_for": "Official steps for integrating an existing ONVIF camera; current motion, PTZ and audio support boundaries.",
+      "limits": "Other advanced features excluded; behavior depends on camera firmware and console resources."
+    }
+  ],
+  "rag_resources": [
+    {
+      "name": "Frigate configuration and retention docs",
+      "url": "https://docs.frigate.video/configuration/record/",
+      "structure": "Separate camera input roles, codec requirements, recording modes, retention policies and examples; preserve version and YAML context.",
+      "reuse_notes": "Repository MIT license covers software and associated docs: https://github.com/blakeblackshear/frigate/blob/dev/LICENSE. Retain notices; no training proposed."
+    },
+    {
+      "name": "Home Assistant integration guides",
+      "url": "https://www.home-assistant.io/integrations/reolink/",
+      "structure": "Per integration: prerequisites, supported entities, examples, limitations, transport and account dependency.",
+      "reuse_notes": "User-documentation repo is CC BY-NC-SA 4.0: https://github.com/home-assistant/home-assistant.io/blob/current/LICENSE.md. Commercial corpus permission cannot be assumed; use reviewed factual notes and links pending appropriate rights."
+    },
+    {
+      "name": "Core manifest schema/source",
+      "url": "https://developers.home-assistant.io/docs/creating_integration_manifest/",
+      "structure": "Typed dependency and IoT-class metadata; join domain to documentation but preserve source provenance.",
+      "reuse_notes": "Core source is Apache 2.0; do not apply that license to all website text. Verify scope/notices for each imported file."
+    },
+    {
+      "name": "Google supported Matter types",
+      "url": "https://developers.home.google.com/matter/supported-devices",
+      "structure": "Device type, cluster, version and ecosystem feature support; do not mix with cloud-camera or Home API tables.",
+      "reuse_notes": "Google developer site supports CC BY 4.0 documentation and Apache-2.0 code where notices apply; https://developers.google.com/terms/site-policies. Check exceptions."
+    },
+    {
+      "name": "Manufacturer capability/support pages",
+      "url": "https://support.reolink.com/articles/900000617826-Which-Reolink-Products-Support-CGI-RTSP-ONVIF/",
+      "structure": "Model/hardware/firmware + feature + operating mode + dependency + evidence date; include Ring Edge and Nest offline conditions.",
+      "reuse_notes": "Store concise original paraphrases and references; public access does not establish commercial corpus, image, bulk scraping, redistribution or training rights."
+    },
+    {
+      "name": "Subscription plans and feature eligibility",
+      "url": "https://ring.com/support/articles/wtr7r/24-7-recording-security-cams",
+      "structure": "Region, billing period, cameras/location, add-on eligibility, history mode, power/network requirements, effective/observed date.",
+      "reuse_notes": "Keep offer snapshots only where permitted; separate plan features from hardware capability. Ring plan page contains an inconsistent Solo FAQ sentence; main plan cards and other FAQ establish one-device coverage."
+    }
+  ],
+  "scenarios": [
+    {
+      "opener": "We use iPhones and Alexa; make six lamps and two sensors work locally.",
+      "inputs": [
+        "existing phone/hub generations",
+        "device model and version",
+        "required app features",
+        "budget",
+        "WAN state"
+      ],
+      "visual": "Controller/border-router/bridge graph, feature-by-app matrix and WAN-off toggle.",
+      "decision": "Reuse an existing border router, add a controller/bridge, or choose devices whose required features are explicitly supported.",
+      "limits": "Local control does not prove offline voice service or RF reach; qualifying iPhone local-control exceptions matter."
+    },
+    {
+      "opener": "I need four outdoor cameras and two weeks of footage through internet outages.",
+      "inputs": [
+        "wiring permission",
+        "exact camera/NVR models",
+        "event versus continuous target",
+        "configured/measured bitrate",
+        "usable storage",
+        "labor quote",
+        "power continuity",
+        "shipping and tax"
+      ],
+      "visual": "Retention timeline, recording-path animation and itemized installed/three-year cost bars.",
+      "decision": "Local PoE/NVR with sufficient storage versus eligible cloud cameras; larger drive versus event-only retention.",
+      "limits": "WAN and power outages are separate. Night recognition, actual bitrate and event density require measurements. Unknown installation prices remain unknown."
+    },
+    {
+      "opener": "Keep my existing cameras, but put them in one app without surprise fees.",
+      "inputs": [
+        "model/hardware/firmware inventory",
+        "existing NVR/hubs",
+        "live/PTZ/audio/event needs",
+        "current subscriptions",
+        "number of locations",
+        "migration effort"
+      ],
+      "visual": "Feature-by-integration-path matrix and incremental ownership-cost comparison.",
+      "decision": "Keep direct local integration, add a necessary hub/recorder, or replace selected cameras whose features cannot be supplied.",
+      "limits": "Matter certification alone is insufficient; do not equate a working live stream with supported events, two-way audio, storage or remote access."
+    }
+  ],
+  "spike": {
+    "scope": "12 curated models, three recorder paths, three scenarios. A purchase planner only; no device control, accounts, paid APIs, bulk scraping, deployments or training.",
+    "inputs": "Manually reviewed model/firmware capability records, declared bitrates, supplied actual configuration, dated manufacturer plans, user-entered offers/labor/tax/power. Store identity and offer records separately.",
+    "engine": "Versioned deterministic graph of feature prerequisites and network paths; explicit WAN/power state; bitrate x recording duration to bytes; supplied event-segment retention; itemized installed and subscription costs. LLM translates conversation to editable typed inputs. Same versioned inputs and external scenario yield the same arithmetic.",
+    "validation": "Proposed: hand-check one manufacturer kit topology, Frigate retention fixtures and one supplied configuration. Research arithmetic checked separately. Measure real retention/compatibility before calling a prediction validated. No radio propagation, detector-accuracy or reliability claims.",
+    "first_blocker": "Map retail bundles and exact hardware/firmware revisions to capability evidence; complete offers require allowed price access or user quotes. Best Buy's caching/license conditions and HA documentation's noncommercial license constrain a fully automated commercial catalog/corpus.",
+    "worked_cost_example": {
+      "currency": "USD",
+      "scope": "Recurring service only, four eligible non-Elite Ring cameras or eligible Nest setup; constant prices for 3 years; excludes devices, installation, tax and entitlement discounts",
+      "ring_multi_annual": 99.99,
+      "ring_continuous_per_camera_monthly": 3,
+      "ring_three_years": 731.97,
+      "google_advanced_annual": 200,
+      "google_three_years": 600,
+      "limits": "Services have different retention/features and are not equivalent bundles."
+    },
+    "competition": "UniFi Design Center already covers camera/floor-plan planning; UniFi Capacity Calculator estimates recorder load/storage. HA/Frigate operate systems. Cross-brand pre-purchase compatibility, outage consequences and installed offers remain a hypothesis to validate."
+  },
+  "readiness": {
+    "catalog": "conditional",
+    "simulation": "ready",
+    "rag": "conditional",
+    "overall": "conditional",
+    "reason": "Public schemas and worked configurations support a small dependency/storage/cost engine. Catalog breadth, retail-to-model joins, commercial source rights and fresh offers are unresolved. Start with a curated useful slice, not universal compatibility."
+  },
+  "sources": [
+    {
+      "id": "S01",
+      "title": "Best Buy Developer API Documentation",
+      "publisher": "Best Buy",
+      "url": "https://bestbuyapis.github.io/api-documentation/",
+      "accessed": "2026-09-10",
+      "status": "public_primary_source_opened",
+      "claim_supported": "Products endpoint, fields, pagination and update queries.",
+      "access_notes": "Public documentation read; no key or listing response tested."
+    },
+    {
+      "id": "S02",
+      "title": "Best Buy API Terms of Service and Operational Policy",
+      "publisher": "Best Buy",
+      "url": "https://developers.bestbuy.com/legal",
+      "accessed": "2026-09-10",
+      "status": "public_primary_source_opened",
+      "claim_supported": "Account/key requirement, 5 requests/second, 50,000/day, 72-hour cache cap and commerce conditions.",
+      "access_notes": "Public terms read; dated February 23, 2021. Application eligibility and current key issuance not tested."
+    },
+    {
+      "id": "S03",
+      "title": "Distributed Compliance Ledger README",
+      "publisher": "Connectivity Standards Alliance",
+      "url": "https://github.com/zigbee-alliance/distributed-compliance-ledger",
+      "accessed": "2026-09-10",
+      "status": "public_primary_source_opened",
+      "claim_supported": "Public read REST, role-controlled writes, trusted observer requirement and Apache-2.0 repository.",
+      "access_notes": "Public repository read; software license does not establish reuse rights for every manufacturer record."
+    },
+    {
+      "id": "S04",
+      "title": "DCL transactions and queries",
+      "publisher": "Connectivity Standards Alliance",
+      "url": "https://github.com/zigbee-alliance/distributed-compliance-ledger/blob/master/docs/transactions.md",
+      "accessed": "2026-09-10",
+      "status": "public_primary_source_opened",
+      "claim_supported": "Model, version, certified-model and revoked-model REST routes.",
+      "access_notes": "Documentation read; live payload and pagination completeness not tested."
+    },
+    {
+      "id": "S05",
+      "title": "DCL model transactions",
+      "publisher": "Connectivity Standards Alliance",
+      "url": "https://github.com/zigbee-alliance/distributed-compliance-ledger/blob/master/docs/transactions/model.md",
+      "accessed": "2026-09-10",
+      "status": "public_primary_source_opened",
+      "claim_supported": "VID/PID, productName, partNumber, deviceTypeID and manual/support URLs.",
+      "access_notes": "Public schema read; record completeness varies and retail stock is outside scope."
+    },
+    {
+      "id": "S06",
+      "title": "Mainnet CSA public endpoints",
+      "publisher": "Connectivity Standards Alliance",
+      "url": "https://github.com/zigbee-alliance/distributed-compliance-ledger/blob/master/deployment/persistent_chains/main-net/main-net-csa-endpoints.md",
+      "accessed": "2026-09-10",
+      "status": "public_primary_source_opened",
+      "claim_supported": "Public observer REST origin https://on.dcl.csa-iot.org.",
+      "access_notes": "Endpoint documentation read; no direct API payload requested."
+    },
+    {
+      "id": "S07",
+      "title": "Certified Products Search",
+      "publisher": "Connectivity Standards Alliance",
+      "url": "https://csa-iot.org/csa-iot_products/",
+      "accessed": "2026-09-10",
+      "status": "public_primary_source_opened",
+      "claim_supported": "Public product/company/certificate directory.",
+      "access_notes": "Public page read; no documented bulk API, scrape permission or database redistribution grant established."
+    },
+    {
+      "id": "S08",
+      "title": "Certified Products",
+      "publisher": "Thread Group",
+      "url": "https://threadgroup.org/What-is-Thread/Certified-Products",
+      "accessed": "2026-09-10",
+      "status": "public_primary_source_opened",
+      "claim_supported": "Directory exposes model/SKU, Thread version, last certification and ecosystems.",
+      "access_notes": "Public page read; transport certification is not application-feature certification."
+    },
+    {
+      "id": "S09",
+      "title": "Integration manifest",
+      "publisher": "Home Assistant",
+      "url": "https://developers.home-assistant.io/docs/creating_integration_manifest/",
+      "accessed": "2026-09-10",
+      "status": "public_primary_source_opened",
+      "claim_supported": "Metadata schema and local/cloud IoT classes.",
+      "access_notes": "Public documentation read; integration-level facts do not enumerate every supported retail model."
+    },
+    {
+      "id": "S10",
+      "title": "Matter",
+      "publisher": "Home Assistant",
+      "url": "https://www.home-assistant.io/integrations/matter/",
+      "accessed": "2026-09-10",
+      "status": "public_primary_source_opened",
+      "claim_supported": "Local control, commissioning prerequisites and native-integration feature differences.",
+      "access_notes": "Public user documentation read; commercial reuse cannot be inferred from Core source license."
+    },
+    {
+      "id": "S11",
+      "title": "Thread",
+      "publisher": "Home Assistant",
+      "url": "https://www.home-assistant.io/integrations/thread/",
+      "accessed": "2026-09-10",
+      "status": "public_primary_source_opened",
+      "claim_supported": "Transport versus application protocol, border routers, network setup guides.",
+      "access_notes": "Public user documentation read; Thread integration described as work in progress."
+    },
+    {
+      "id": "S12",
+      "title": "Matter 1.5 Introduces Cameras, Closures, and Enhanced Energy Management Capabilities",
+      "publisher": "Connectivity Standards Alliance",
+      "url": "https://csa-iot.org/newsroom/matter-1-5-introduces-cameras-closures-and-enhanced-energy-management-capabilities/",
+      "accessed": "2026-09-10",
+      "status": "public_primary_source_opened",
+      "claim_supported": "Camera specification support introduced November 20, 2025.",
+      "access_notes": "Public announcement read; implementation/certification availability is not deployed ecosystem support."
+    },
+    {
+      "id": "S13",
+      "title": "Alexa Supported Matter Device Categories and Clusters",
+      "publisher": "Amazon",
+      "url": "https://developer.amazon.com/docs/alexaplus/smarthome/supported-matter-device-categories.html",
+      "accessed": "2026-09-10",
+      "status": "public_primary_source_opened",
+      "claim_supported": "Feature/category table for Alexa's supported Matter capabilities.",
+      "access_notes": "Public developer page read; no general Matter camera support established by retrieved table."
+    },
+    {
+      "id": "S14",
+      "title": "Supported device types",
+      "publisher": "Google Home Developers",
+      "url": "https://developers.home.google.com/matter/supported-devices",
+      "accessed": "2026-09-10",
+      "status": "public_primary_source_opened",
+      "claim_supported": "Matter device/cluster support table and feature limitations.",
+      "access_notes": "Public developer page read; different from cloud camera or Home API device support."
+    },
+    {
+      "id": "S15",
+      "title": "Pair and manage your Matter accessories",
+      "publisher": "Apple",
+      "url": "https://support.apple.com/en-us/102135",
+      "accessed": "2026-09-10",
+      "status": "public_primary_source_opened",
+      "claim_supported": "Supported accessory types and qualifying iPhone local control without a hub.",
+      "access_notes": "Public support page read; general Matter camera support not established."
+    },
+    {
+      "id": "S16",
+      "title": "Which Reolink Products Support CGI/RTSP/ONVIF",
+      "publisher": "Reolink",
+      "url": "https://support.reolink.com/articles/900000617826-Which-Reolink-Products-Support-CGI-RTSP-ONVIF/",
+      "accessed": "2026-09-10",
+      "status": "public_primary_source_opened",
+      "claim_supported": "Model/type/hardware protocol matrix and hub/NVR dependencies.",
+      "access_notes": "Public table read after redirect; verify exact hardware and power mode."
+    },
+    {
+      "id": "S17",
+      "title": "Reolink integration",
+      "publisher": "Home Assistant",
+      "url": "https://www.home-assistant.io/integrations/reolink/",
+      "accessed": "2026-09-10",
+      "status": "public_primary_source_opened",
+      "claim_supported": "Local operation, supported integration paths, setup and example sections.",
+      "access_notes": "Public page read; no physical device or local credentials used."
+    },
+    {
+      "id": "S18",
+      "title": "Third-Party Cameras in UniFi Protect",
+      "publisher": "Ubiquiti",
+      "url": "https://help.ui.com/hc/en-us/articles/26301104828439-Third-Party-Cameras-in-UniFi-Protect",
+      "accessed": "2026-09-10",
+      "status": "public_primary_source_opened",
+      "claim_supported": "ONVIF adoption; motion/PTZ/audio support; other advanced features excluded.",
+      "access_notes": "Public article body readable despite sign-in chrome. Exact camera behavior not bench-tested."
+    },
+    {
+      "id": "S19",
+      "title": "How UniFi Protect Protects Your Data",
+      "publisher": "Ubiquiti",
+      "url": "https://help.ui.com/hc/en-us/articles/31234972188951-How-UniFi-Protect-Protects-Your-Data",
+      "accessed": "2026-09-10",
+      "status": "public_primary_source_opened",
+      "claim_supported": "Console-local recording and Site Manager-assisted remote sessions.",
+      "access_notes": "Public article read; avoid extrapolating every AI capability to every camera generation."
+    },
+    {
+      "id": "S20",
+      "title": "Ring Protect Plans",
+      "publisher": "Ring",
+      "url": "https://ring.com/plans",
+      "accessed": "2026-09-10",
+      "status": "public_primary_source_opened",
+      "claim_supported": "Current Solo/Multi/Pro prices, per-camera continuous-recording add-ons.",
+      "access_notes": "Public U.S. page read. One FAQ sentence contradicts Solo coverage; use main plan cards and corroborating coverage FAQ."
+    },
+    {
+      "id": "S21",
+      "title": "Store and process videos locally with Ring Edge and Ring Alarm Pro",
+      "publisher": "Ring",
+      "url": "https://ring.com/support/articles/t6xbc/Store-and-Process-Videos-Locally-with-Ring-Edge-and-Ring-Alarm-Pro",
+      "accessed": "2026-09-10",
+      "status": "public_primary_source_opened",
+      "claim_supported": "Alarm Pro/microSD/subscription/account/network prerequisites; 1080p-only Edge.",
+      "access_notes": "Public article read; no blanket offline playback claim inferred."
+    },
+    {
+      "id": "S22",
+      "title": "24/7 Recording",
+      "publisher": "Ring",
+      "url": "https://ring.com/support/articles/wtr7r/24-7-recording-security-cams",
+      "accessed": "2026-09-10",
+      "status": "public_primary_source_opened",
+      "claim_supported": "Eligible powered devices, up-to-14-day cloud retention, Edge incompatibility.",
+      "access_notes": "Public article read; model eligibility and Elite pricing differ."
+    },
+    {
+      "id": "S23",
+      "title": "Google Home Premium Subscription",
+      "publisher": "Google Store",
+      "url": "https://store.google.com/product/google_home_premium?hl=en-us",
+      "accessed": "2026-09-10",
+      "status": "public_primary_source_opened",
+      "claim_supported": "Standard $100/year; Advanced $200/year and differentiated event/continuous history.",
+      "access_notes": "Public U.S.-language page read; another /us variant returned limited text. Offers/entitlements require rechecking."
+    },
+    {
+      "id": "S24",
+      "title": "Learn how Nest cameras store recorded video",
+      "publisher": "Google Home and Nest Help",
+      "url": "https://support.google.com/googlehome/answer/16589367?hl=en",
+      "accessed": "2026-09-10",
+      "status": "public_primary_source_opened",
+      "claim_supported": "Supported offline event buffers, inaccessible internal memory and power limits.",
+      "access_notes": "Public article read; buffer behavior is model-specific and is not local NVR access."
+    },
+    {
+      "id": "S25",
+      "title": "Reolink RLK8-800B4 Smart 4K Ultra HD Security System",
+      "publisher": "Reolink",
+      "url": "https://reolink.com/us/product/rlk8-800b4/",
+      "accessed": "2026-09-10",
+      "status": "public_primary_source_opened",
+      "claim_supported": "Four B800/RLN8-410/2TB bundle, setup topology and declared 6144 Kbps default.",
+      "access_notes": "Public specifications read; current price absent from retrieved text. Capacity prose varies; pin hardware revision."
+    },
+    {
+      "id": "S26",
+      "title": "Camera Configuration",
+      "publisher": "Frigate",
+      "url": "https://docs.frigate.video/configuration/cameras/",
+      "accessed": "2026-09-10",
+      "status": "public_primary_source_opened",
+      "claim_supported": "Worked detection/record stream configuration and ONVIF controls.",
+      "access_notes": "Public docs read; configuration example, not independent measured performance."
+    },
+    {
+      "id": "S27",
+      "title": "Recording",
+      "publisher": "Frigate",
+      "url": "https://docs.frigate.video/configuration/record/",
+      "accessed": "2026-09-10",
+      "status": "public_primary_source_opened",
+      "claim_supported": "Worked continuous/motion/event retention policies.",
+      "access_notes": "Public docs read; actual retained capacity depends on workload and free storage."
+    },
+    {
+      "id": "S28",
+      "title": "All-New UniFi Design Center",
+      "publisher": "Ubiquiti",
+      "url": "https://blog.ui.com/article/all-new-unifi-design-center",
+      "accessed": "2026-09-10",
+      "status": "public_primary_source_opened",
+      "claim_supported": "Existing floor-plan/camera planning competitor and vendor-described simulation.",
+      "access_notes": "Public official announcement read; app project/account not used, claimed accuracy not independently verified."
+    },
+    {
+      "id": "S29",
+      "title": "UniFi Capacity Calculator",
+      "publisher": "Ubiquiti",
+      "url": "https://www.ui.com/cloud-gateways/resource-calculator",
+      "accessed": "2026-09-10",
+      "status": "public_primary_source_opened",
+      "claim_supported": "Existing recorder resource and storage calculator with estimate caveat.",
+      "access_notes": "Public calculator page read; no completed interactive calculation executed."
+    },
+    {
+      "id": "S30",
+      "title": "Home Assistant website LICENSE.md",
+      "publisher": "Home Assistant",
+      "url": "https://github.com/home-assistant/home-assistant.io/blob/current/LICENSE.md",
+      "accessed": "2026-09-10",
+      "status": "public_primary_source_opened",
+      "claim_supported": "User documentation repository uses CC BY-NC-SA 4.0.",
+      "access_notes": "Public license read; do not label it freely reusable for commercial RAG."
+    },
+    {
+      "id": "S31",
+      "title": "The Apache 2.0 License",
+      "publisher": "Home Assistant",
+      "url": "https://www.home-assistant.io/developers/license/",
+      "accessed": "2026-09-10",
+      "status": "public_primary_source_opened",
+      "claim_supported": "Core source code license differs from website documentation.",
+      "access_notes": "Public license read; honor notices for licensed source reuse."
+    },
+    {
+      "id": "S32",
+      "title": "Frigate LICENSE",
+      "publisher": "Frigate, Inc.",
+      "url": "https://github.com/blakeblackshear/frigate/blob/dev/LICENSE",
+      "accessed": "2026-09-10",
+      "status": "public_primary_source_opened",
+      "claim_supported": "MIT license for software and associated documentation.",
+      "access_notes": "Public license read; retain copyright/permission notice for covered reuse."
+    },
+    {
+      "id": "S33",
+      "title": "Site Policies",
+      "publisher": "Google for Developers",
+      "url": "https://developers.google.com/terms/site-policies",
+      "accessed": "2026-09-10",
+      "status": "public_primary_source_opened",
+      "claim_supported": "CC BY 4.0 documentation and Apache-2.0 code notices where indicated.",
+      "access_notes": "Public policy read; check page exceptions and excluded branding/media."
+    },
+    {
+      "id": "S34",
+      "title": "Conformant Products",
+      "publisher": "ONVIF",
+      "url": "https://www.onvif.org/conformant-products/",
+      "accessed": "2026-09-10",
+      "status": "public_primary_source_opened",
+      "claim_supported": "Official conformant-device/client search route.",
+      "access_notes": "Public page read; no documented public bulk feed verified."
+    },
+    {
+      "id": "S35",
+      "title": "Conformance FAQ",
+      "publisher": "ONVIF",
+      "url": "https://www.onvif.org/conformance-faq/",
+      "accessed": "2026-09-10",
+      "status": "public_primary_source_opened",
+      "claim_supported": "Conformance is profile- and firmware/software-version-specific.",
+      "access_notes": "Public FAQ read; preserve version/profile when joining to retailer models."
+    },
+    {
+      "id": "S36",
+      "title": "Eve Energy",
+      "publisher": "Eve Systems",
+      "url": "https://www.evehome.com/en-us/eve-energy",
+      "accessed": "2026-09-10",
+      "status": "public_primary_source_opened",
+      "claim_supported": "Manufacturer hub requirements, local schedules and app/platform feature conditions.",
+      "access_notes": "Public U.S. product page read; icon-only matrix extraction needs careful column mapping."
+    },
+    {
+      "id": "S37",
+      "title": "Reolink manifest.json",
+      "publisher": "Home Assistant",
+      "url": "https://github.com/home-assistant/core/blob/dev/homeassistant/components/reolink/manifest.json",
+      "accessed": "2026-09-10",
+      "status": "fetch_failed",
+      "claim_supported": "Attempted direct manifest source access.",
+      "access_notes": "Specific fetch failed with browser DisabledError; no contents claimed from it."
+    }
+  ]
+}

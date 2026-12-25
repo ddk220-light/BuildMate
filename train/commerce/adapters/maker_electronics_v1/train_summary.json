@@ -1,0 +1,13 @@
+{
+  "base_model": "train/commerce/core_v1/merged",
+  "lora_r": 16,
+  "sft_rows": 196,
+  "sft_loss": 0.5515,
+  "sft_secs": 451.9,
+  "sft_peak_vram_gb": 28.23,
+  "dpo_pairs": 51,
+  "dpo_loss": 0.6492,
+  "dpo_secs": 221.8,
+  "dpo_peak_vram_gb": 28.23,
+  "trained_at": "2026-12-25T03:30:53Z"
+}

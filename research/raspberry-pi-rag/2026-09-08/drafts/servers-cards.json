@@ -1,0 +1,613 @@
+{
+  "cards": [
+    {
+      "id": "P01",
+      "category": "reference_projects",
+      "title": "A local Home Assistant hub for lights, motion and door sensors",
+      "families": [
+        "pi4",
+        "pi5"
+      ],
+      "facts": "The Home Assistant OS installation path for Raspberry Pi specifies Pi 4 or Pi 5 with at least 2 GB RAM, a microSD card of at least 32 GB (A2 preferred), a card reader and suitable power. Ethernet is required during installation and recommended afterward. Home Assistant OS is the recommended installation type for most people and manages the host environment and apps; Container requires maintaining a separate host and container environment. ZHA connects compatible Zigbee devices through a supported coordinator, normally a USB radio. The Pi's Wi-Fi or Bluetooth does not replace that coordinator. Recorder stores entity state changes and events; its history retention and filters affect the amount of data written. Recorder's default history retention is ten days.",
+      "guidance": "For a beginner automating hallway lights and logging door openings, establish the actual device models, whether an existing bridge will stay in use, and whether cameras, local voice or other servers share the computer. A dedicated Pi 4 4 GB is a reasonable starting selection if already owned or the suitable available offer; the extra RAM is our headroom/availability judgment, not Home Assistant's minimum or a promise of a device count. Use Imager's Home Assistant OS image matching Pi 4 or Pi 5, write the boot card, attach Ethernet and power, then open homeassistant.local:8123 from the same LAN and finish onboarding. Add the relevant integration; for direct Zigbee, attach the coordinator and complete ZHA setup before pairing a sensor and testing one automation. Use a USB extension and USB 2 port for the radio, separated from USB 3 equipment as ZHA recommends. Choose history retention intentionally instead of assuming RAM makes long histories free. Keep an existing usable Pi before buying larger memory solely because the user is new.",
+      "clarifying_question": "Which lights/sensors and bridge or radio do you own, how much history matters, and will camera or voice processing run on this same machine?",
+      "limitations": "No source here establishes a universal sensors-per-GB limit, a camera capacity, or guaranteed automation latency. Specific device compatibility and all accessory prices remain separate checks.",
+      "sources": [
+        {
+          "source_id": "v2-a-ha-pi",
+          "section": "Suggested hardware; Write the image to your SD card; Access Home Assistant"
+        },
+        {
+          "source_id": "v2-a-ha-install",
+          "section": "About installation types"
+        },
+        {
+          "source_id": "v2-a-ha-zha",
+          "section": "Introduction; Configuration; interference avoidance"
+        },
+        {
+          "source_id": "v2-a-ha-recorder",
+          "section": "Configuration Variables; Configure filter"
+        }
+      ],
+      "checked_on": "2026-09-08",
+      "review_status": "agent_source_checked_human_review_pending",
+      "evidence_claims": [
+        {
+          "claim": "The documented Home Assistant OS Raspberry Pi path starts at 2 GB RAM and 32 GB boot storage.",
+          "source_id": "v2-a-ha-pi",
+          "section": "Suggested hardware",
+          "kind": "documented"
+        },
+        {
+          "claim": "Direct Zigbee integration needs a compatible coordinator.",
+          "source_id": "v2-a-ha-zha",
+          "section": "Introduction; Configuration requirements",
+          "kind": "documented"
+        },
+        {
+          "claim": "4 GB is a reasonable initial headroom choice for the described dedicated hub, not a published device-count capacity.",
+          "source_id": "v2-a-ha-pi",
+          "section": "Suggested hardware",
+          "kind": "inference"
+        }
+      ],
+      "project_questions": [
+        "Is this a dedicated hub or a shared server?",
+        "Are devices Zigbee through ZHA, on an existing bridge, or connected through another integration?",
+        "Which accessories are already owned and does the budget include a radio?"
+      ],
+      "bill_of_materials": [
+        "Pi 4/5 with at least 2 GB RAM",
+        "Board-appropriate supply",
+        "At least 32 GB A2 microSD and reader",
+        "Ethernet cable and LAN port",
+        "Compatible Zigbee coordinator and USB extension only for direct Zigbee",
+        "Board-fitting enclosure; cooling chosen for board/load"
+      ]
+    },
+    {
+      "id": "P02",
+      "category": "reference_projects",
+      "title": "Reuse a Pi 3 as a household DNS filter",
+      "families": [
+        "zero2w",
+        "pi3b",
+        "pi3bplus",
+        "pi4",
+        "pi5"
+      ],
+      "facts": "Pi-hole's prerequisites list 512 MB RAM and 2 GB free disk space, with 4 GB free recommended. The space is what remains for Pi-hole on the installed OS, not the label printed on the card. Maintained Raspberry Pi OS releases are supported. Pi-hole requires a stable address; a DHCP reservation is acceptable. Its post-install instructions require configuring clients to use Pi-hole as DNS: advertise its address through the router's DHCP settings, configure individual clients, or use Pi-hole DHCP if the router's DHCP can be disabled. Installing Pi-hole by itself does not redirect the household's queries. The maintainer FAQ says it cannot reliably remove YouTube in-video ads; DNS cannot selectively distinguish an ad from wanted content on the same domain.",
+      "guidance": "For a household that already has a Pi 3 B, a working supply, Ethernet and a 16 GB microSD, start with reuse for Pi-hole alone. This is a practical recommendation based on the requirement and the owned 1 GB board, not a benchmark or guaranteed household size. Flash a maintained Raspberry Pi OS Lite image, enable SSH in Imager for headless administration, boot on Ethernet and confirm available storage. Reserve its LAN address, follow the official normal installer, select the upstream resolver and retain the displayed administration details. First point one test client at Pi-hole and confirm its requests appear in the query log; then set the router to advertise that DNS address and renew client leases. Treat the count of clients as context rather than an automatic RAM formula: query activity, lists, logging and simultaneous services matter. A new Pi 5 or 16 GB RAM does not solve an inability to change DNS or extend DNS filtering to ads on the same content domain.",
+      "clarifying_question": "Can your router advertise a custom DNS server to clients, and are Pi-hole, its lists and logging the only intended workloads?",
+      "limitations": "Clients using other DNS services are outside this filtering path. No throughput, latency, saved bandwidth or reliability measurements are supplied. An owned board and card still need a normal boot/setup check.",
+      "sources": [
+        {
+          "source_id": "v2-a-pihole-prerequisites",
+          "section": "Hardware; Supported Operating Systems; IP Addressing"
+        },
+        {
+          "source_id": "v2-a-pihole-install",
+          "section": "Installation"
+        },
+        {
+          "source_id": "v2-a-pihole-post",
+          "section": "Making your network take advantage of Pi-hole"
+        },
+        {
+          "source_id": "v2-a-pihole-video-limits",
+          "section": "FAQ bot top post"
+        },
+        {
+          "source_id": "v2-a-rpi-start",
+          "section": "Set up a headless Raspberry Pi"
+        }
+      ],
+      "checked_on": "2026-09-08",
+      "review_status": "agent_source_checked_human_review_pending",
+      "evidence_claims": [
+        {
+          "claim": "Pi-hole documents 512 MB RAM, 2 GB free space and 4 GB free recommended.",
+          "source_id": "v2-a-pihole-prerequisites",
+          "section": "Hardware",
+          "kind": "documented"
+        },
+        {
+          "claim": "Clients must be configured to use Pi-hole DNS.",
+          "source_id": "v2-a-pihole-post",
+          "section": "Making your network take advantage of Pi-hole",
+          "kind": "documented"
+        },
+        {
+          "claim": "Trying an owned Pi 3 B first is a workload and reuse judgment.",
+          "source_id": "v2-a-pihole-prerequisites",
+          "section": "Hardware",
+          "kind": "inference"
+        }
+      ],
+      "project_questions": [
+        "Who controls router DHCP/DNS?",
+        "Does the Pi already have suitable power, storage and Ethernet?",
+        "Is the expectation domain filtering or removal of every video ad?"
+      ],
+      "bill_of_materials": [
+        "Owned supported Linux Pi or other supported host",
+        "Suitable supply",
+        "Boot card with adequate free space after OS installation",
+        "Ethernet cable for the wired plan",
+        "Another computer for imaging and administration"
+      ]
+    },
+    {
+      "id": "P03",
+      "category": "reference_projects",
+      "title": "A two-person photo and document share over Samba",
+      "families": [
+        "pi4",
+        "pi5"
+      ],
+      "facts": "Raspberry Pi's NAS tutorial demonstrates a Pi 4 8 GB with external USB storage, separate peripheral power through a powered USB hub, Ethernet and Samba. That is a worked configuration, not a universal 8 GB requirement. Pi 4 provides two USB 3 ports and Gigabit Ethernet. Samba shares folders with Windows, macOS and Linux. The current Raspberry Pi storage documentation explains mounting a partition at a chosen directory and using its UUID in /etc/fstab for mounting at startup. The NAS tutorial's partition/format steps erase the chosen drive; existing files must not be treated as expendable just because the example starts with an empty disk.",
+      "guidance": "A concrete starting project is two laptops copying photo folders and office documents to one separately powered USB drive, with no video transcoding or camera analysis. Reuse an owned Pi 4 4 GB and use Raspberry Pi OS Lite; choosing 4 GB for this modest service is inference from scope and reuse, not a measured minimum. Image the boot microSD with a hostname, user and SSH access, connect wired Ethernet, and connect the data drive through USB 3 using its existing power arrangement. Identify the actual disk and filesystem, create a mount point and configure its persistent mount. Only prepare/format an empty drive when that is intended. Install Samba, add a Samba login for the intended OS user, and point a share in smb.conf at a folder on the mounted data drive. Connect from each laptop using that account, write/read a test file and confirm the drive/share return after a reboot. Compare a representative large file and a folder of small files, including the expected two-client overlap. Those checks answer this household's needs better than assuming more RAM guarantees line-rate transfers. Keep originals elsewhere if this share is meant to be a backup destination.",
+      "clarifying_question": "How many simultaneous clients, what file sizes, which drive/interface/power supply, and is this file sharing only or also media processing?",
+      "limitations": "Interface labels are upper-level capabilities, not measured Samba results. Client Wi-Fi, drive/USB bridge, filesystem and concurrent work affect transfers. A lone copy on a NAS is not a second copy; drive capacity and accessory costs are not included in a bare-board quote.",
+      "sources": [
+        {
+          "source_id": "v2-a-rpi-nas",
+          "section": "Supplies; Choose the right Raspberry Pi; Configure storage; Share drive over your network"
+        },
+        {
+          "source_id": "v2-a-rpi-remote",
+          "section": "Samba (SMB/CIFS); Sharing a Folder from your Raspberry Pi"
+        },
+        {
+          "source_id": "v2-a-rpi-storage",
+          "section": "Mount a storage device; Automatically mount a storage device"
+        },
+        {
+          "source_id": "v2-a-rpi-pi4",
+          "section": "Specification"
+        }
+      ],
+      "checked_on": "2026-09-08",
+      "review_status": "agent_source_checked_human_review_pending",
+      "evidence_claims": [
+        {
+          "claim": "The 8 GB Pi 4 is the tutorial's selected example.",
+          "source_id": "v2-a-rpi-nas",
+          "section": "Choose the right Raspberry Pi",
+          "kind": "documented"
+        },
+        {
+          "claim": "UUID-based startup mounting is documented.",
+          "source_id": "v2-a-rpi-storage",
+          "section": "Automatically mount a storage device",
+          "kind": "documented"
+        },
+        {
+          "claim": "Start with an owned 4 GB Pi for this specific modest share and measure the real transfers.",
+          "source_id": "v2-a-rpi-pi4",
+          "section": "Specification",
+          "kind": "inference"
+        }
+      ],
+      "project_questions": [
+        "Are files already on the drive?",
+        "Are laptop links wired or wireless?",
+        "Is the $ budget for the board or storage and power too?"
+      ],
+      "bill_of_materials": [
+        "Pi 4 or Pi 5",
+        "Appropriate Pi supply and boot microSD",
+        "External USB data drive and compatible cable/bridge",
+        "Existing external drive power or a powered USB hub when needed",
+        "Ethernet cable and router/switch port",
+        "Matching enclosure; Pi 5 cooling for sustained processing"
+      ]
+    },
+    {
+      "id": "T02",
+      "category": "tradeoffs",
+      "title": "Choose Pi 4 or Pi 5 from the actual server job",
+      "families": [
+        "pi4",
+        "pi5"
+      ],
+      "facts": "Pi 4 has an Arm Cortex-A72 processor, USB 3 and Gigabit Ethernet. Pi 5 uses Cortex-A76 cores and adds a PCIe 2.0 x1 interface. Its PCIe connector needs a suitable adapter for devices such as M.2 storage; a bare Pi is not an NVMe drive enclosure. Pi 5's official cooling options and power requirements are separate parts of a usable sustained-load system. Pi 3 B+ Ethernet is routed over USB 2, with a manufacturer-stated 300 Mbps maximum.",
+      "guidance": "For a simple Samba share or dedicated automation hub, an owned Pi 4 can avoid replacing working power, case and storage arrangements. Prefer a Pi 5 candidate when the project has substantial concurrent CPU work, such as a file server that also runs a long compression task, or explicitly needs its PCIe expansion. That preference is inference from processor/interface capabilities; the manufacturer's general performance comparison cannot supply the duration of this particular job. Choose the OS and application architecture before selecting an exact memory SKU. Add a Pi 5-compatible cooling and power arrangement to the comparison. More RAM within a board family does not create additional Ethernet ports or improve the drive's interface. Compare complete practical baskets after subtracting only verified owned equipment.",
+      "clarifying_question": "Which programs run at the same time, what is the slow or missing capability, and which board-specific accessories are already owned?",
+      "limitations": "No matching application benchmark or complete-basket price is available. Do not promise faster end-to-end NAS transfers or compression completion times.",
+      "sources": [
+        {
+          "source_id": "v2-a-rpi-pi4",
+          "section": "Specification"
+        },
+        {
+          "source_id": "v2-a-rpi-pi5",
+          "section": "Specification"
+        },
+        {
+          "source_id": "v2-a-rpi-cooler",
+          "section": "Features"
+        },
+        {
+          "source_id": "v2-a-rpi-hardware",
+          "section": "Power supply"
+        },
+        {
+          "source_id": "v2-a-rpi-pi3bplus",
+          "section": "Specification"
+        }
+      ],
+      "checked_on": "2026-09-08",
+      "review_status": "agent_source_checked_human_review_pending",
+      "evidence_claims": [
+        {
+          "claim": "Pi 4 provides USB 3 and Gigabit Ethernet.",
+          "source_id": "v2-a-rpi-pi4",
+          "section": "Specification",
+          "kind": "documented"
+        },
+        {
+          "claim": "Prefer the newer CPU for a candidate with sustained processing, subject to the actual workload.",
+          "source_id": "v2-a-rpi-pi5",
+          "section": "Specification",
+          "kind": "inference"
+        },
+        {
+          "claim": "Pi 3 B+ Ethernet runs over USB 2 with a stated maximum of 300 Mbps.",
+          "source_id": "v2-a-rpi-pi3bplus",
+          "section": "Specification",
+          "kind": "documented"
+        }
+      ]
+    },
+    {
+      "id": "T03",
+      "category": "tradeoffs",
+      "title": "Separate a documented RAM floor from a suggested working margin",
+      "families": [
+        "pi4",
+        "pi5"
+      ],
+      "facts": "Home Assistant's recommended Home Assistant OS route on Pi calls for a Pi 4/5 with at least 2 GB RAM. Pi-hole documents 512 MB RAM. These statements describe different applications and installation paths, not a general rule for every Linux server. Home Assistant Recorder retains state history in a database, and its retention/filter settings affect storage activity.",
+      "guidance": "First list what runs concurrently: Home Assistant core, installed apps, a database, camera processing, voice services, file serving or a desktop. Then separate the publisher's requirement from our proposed margin. A 4 GB Home Assistant shortlist may be justified by owned hardware or the available catalog variant; label that reason explicitly instead of changing the documented 2 GB floor. A Pi 3 B's 1 GB exceeds Pi-hole's stated requirement and supports trying an owned board for Pi-hole alone. A user's measured memory usage is useful when attributed to the user and to that run. Do not multiply a nominal per-device allowance by a count of sensors or cameras to fabricate capacity. Likewise, long file/history storage belongs in the disk plan; it cannot be satisfied by buying RAM.",
+      "clarifying_question": "Is this one service, or which additional programs and database/history settings will be active simultaneously?",
+      "limitations": "Published minima do not establish latency under load. No workload-specific memory profile, safe camera count or universal headroom percentage is supplied.",
+      "sources": [
+        {
+          "source_id": "v2-a-ha-pi",
+          "section": "Suggested hardware"
+        },
+        {
+          "source_id": "v2-a-pihole-prerequisites",
+          "section": "Hardware"
+        },
+        {
+          "source_id": "v2-a-ha-recorder",
+          "section": "Configuration Variables; Configure filter"
+        }
+      ],
+      "checked_on": "2026-09-08",
+      "review_status": "agent_source_checked_human_review_pending",
+      "evidence_claims": [
+        {
+          "claim": "Home Assistant Pi guidance and Pi-hole publish different memory starting points.",
+          "source_id": "v2-a-ha-pi",
+          "section": "Suggested hardware",
+          "kind": "documented"
+        },
+        {
+          "claim": "4 GB as available or owned Home Assistant hardware is a selection judgment.",
+          "source_id": "v2-a-ha-pi",
+          "section": "Suggested hardware",
+          "kind": "inference"
+        }
+      ]
+    },
+    {
+      "id": "S05",
+      "category": "software_compatibility",
+      "title": "Install Home Assistant OS for the selected Pi, or knowingly choose Container",
+      "families": [
+        "pi4",
+        "pi5"
+      ],
+      "facts": "Home Assistant offers Home Assistant OS and Home Assistant Container as distinct installation types. OS is recommended for most users and includes management of the environment and apps. Container uses a host and container runtime managed by the user, who also handles updates; it has no Home Assistant apps. The Home Assistant Raspberry Pi installation guide offers separate OS images for Pi 4 and Pi 5.",
+      "guidance": "For a beginner who wants a dedicated home hub, choose the matching Home Assistant OS image in Raspberry Pi Imager, write it to the intended boot card, boot with Ethernet and reach the web interface from a computer on the same LAN. The image supplies its own operating system; installing Raspberry Pi OS first is not an additional required step for this path. Retain the board distinction when replacing hardware: do not blindly copy the Pi 4 image choice to a Pi 5 order. If an experienced user wants general Linux software alongside Home Assistant, explain the Container maintenance and app differences before recommending it. Integrations and apps are different concepts, so missing the app system does not mean that all device integrations disappear.",
+      "clarifying_question": "Do you want a dedicated managed hub or to administer your own Linux and container host?",
+      "limitations": "These Pi 4/5 instructions do not make Pico firmware boards compatible. Older supported board images and Container routes must not be silently substituted for the user's chosen beginner OS path.",
+      "sources": [
+        {
+          "source_id": "v2-a-ha-install",
+          "section": "About installation types"
+        },
+        {
+          "source_id": "v2-a-ha-pi",
+          "section": "Write the image to your SD card; Install Home Assistant Container"
+        }
+      ],
+      "checked_on": "2026-09-08",
+      "review_status": "agent_source_checked_human_review_pending",
+      "evidence_claims": [
+        {
+          "claim": "OS and Container differ in host maintenance and Home Assistant app support.",
+          "source_id": "v2-a-ha-install",
+          "section": "About installation types",
+          "kind": "documented"
+        },
+        {
+          "claim": "Choose the image matching RPi 4 or RPi 5.",
+          "source_id": "v2-a-ha-pi",
+          "section": "Write the image to your SD card",
+          "kind": "documented"
+        }
+      ]
+    },
+    {
+      "id": "E01",
+      "category": "extras_total_cost",
+      "title": "Build a project basket from what is actually missing",
+      "families": [
+        "linux_pi"
+      ],
+      "facts": "A usable Pi computer requires suitable power and boot media. Raspberry Pi's getting-started guide distinguishes headless setup from a desktop with display and input devices. Home Assistant's Pi route additionally names at least 32 GB microSD storage, a reader and Ethernet. A file server needs data storage beyond whatever boot card was selected. Direct Zigbee devices require a compatible coordinator for ZHA.",
+      "guidance": "Ask which items are already owned, including their board fit and capacities, then make a short missing-parts list. A Pi 4 household hub might need the board, Pi 4 supply, A2 card, case and radio extension, while the laptop, Ethernet lead and coordinator are already owned. A Pi 5 processing server also needs a compatible cooling plan; an old Pi 4 case is not a verified substitute. A headless project need not buy a dedicated display just to follow an imaging guide. Quote a bare-board price as a board price, and compare kits only after reading the actual bill of materials: a kit with a 16 GB card does not by itself meet Home Assistant's 32 GB card path. Date retailer evidence and leave unpriced extras as a list rather than inventing a total.",
+      "clarifying_question": "Does the budget cover just the board or the complete setup, and which exact parts can be reused?",
+      "limitations": "A dated online stock flag does not show a local store's inventory, pickup slot, current checkout total, or that every required accessory is in a kit.",
+      "sources": [
+        {
+          "source_id": "v2-a-rpi-start",
+          "section": "Hardware prerequisites; Set up a headless Raspberry Pi"
+        },
+        {
+          "source_id": "v2-a-ha-pi",
+          "section": "Suggested hardware"
+        },
+        {
+          "source_id": "v2-a-ha-zha",
+          "section": "Introduction"
+        },
+        {
+          "source_id": "v2-a-rpi-nas",
+          "section": "Supplies"
+        }
+      ],
+      "checked_on": "2026-09-08",
+      "review_status": "agent_source_checked_human_review_pending",
+      "evidence_claims": [
+        {
+          "claim": "Headless setup can use another computer and network instead of a dedicated display.",
+          "source_id": "v2-a-rpi-start",
+          "section": "Set up a headless Raspberry Pi",
+          "kind": "documented"
+        },
+        {
+          "claim": "A kit must be reconciled against the application's required parts.",
+          "source_id": "v2-a-ha-pi",
+          "section": "Suggested hardware",
+          "kind": "inference"
+        }
+      ]
+    },
+    {
+      "id": "E02",
+      "category": "extras_total_cost",
+      "title": "Pi 5 supply profiles, USB disks and the shared peripheral budget",
+      "families": [
+        "pi5"
+      ],
+      "facts": "The official 27 W Pi supply specifies 5.1 V at 5 A. Raspberry Pi's hardware documentation says Pi 5 can boot from a good 5 V/3 A supply, but then restricts downstream USB current to 600 mA. A detected suitable 5 V/5 A supply permits 1.6 A for peripherals. The USB ports and fan header share the peripheral power budget; it is not a separate full allowance per USB port.",
+      "guidance": "A laptop charger's 65 W headline is insufficient to approve a Pi 5 plus bus-powered SSD. Ask for its output table at 5 V, the cable and the SSD/enclosure power requirements. Its largest wattage may be available at a higher voltage. A known official Pi supply is a concrete alternative when the user wants to finish a parts list without researching that charger, but it does not prove that every combination of disks fits the available USB budget. A powered drive/enclosure or appropriate powered USB hub can provide the drive's power separately. Keep memory selection independent of this issue: more RAM cannot make a weak supply power an SSD. For a sustained server, evaluate the fan and storage together rather than approving each against an imagined separate budget.",
+      "clarifying_question": "What does the supply label offer at 5 V, which cable is used, and is the SSD bus-powered or independently powered?",
+      "limitations": "An unknown charger may be usable, but wattage alone does not verify it. No SSD startup/current measurement or complete accessory price is supplied.",
+      "sources": [
+        {
+          "source_id": "v2-a-rpi-27w",
+          "section": "Specification"
+        },
+        {
+          "source_id": "v2-a-rpi-hardware",
+          "section": "Power supply; USB; Raspberry Pi 5"
+        }
+      ],
+      "checked_on": "2026-09-08",
+      "review_status": "agent_source_checked_human_review_pending",
+      "evidence_claims": [
+        {
+          "claim": "Pi 5 has a 600 mA or 1.6 A peripheral limit depending on supply capability.",
+          "source_id": "v2-a-rpi-hardware",
+          "section": "USB; Raspberry Pi 5",
+          "kind": "documented"
+        },
+        {
+          "claim": "The USB ports and fan header share the power budget.",
+          "source_id": "v2-a-rpi-hardware",
+          "section": "USB; Raspberry Pi 5",
+          "kind": "documented"
+        },
+        {
+          "claim": "An unknown 65 W laptop charger cannot yet be approved for an SSD workload.",
+          "source_id": "v2-a-rpi-27w",
+          "section": "Specification",
+          "kind": "inference"
+        }
+      ]
+    },
+    {
+      "id": "E03",
+      "category": "extras_total_cost",
+      "title": "Cooling a Pi 5 that also processes files for long periods",
+      "families": [
+        "pi5"
+      ],
+      "facts": "The Raspberry Pi Active Cooler is made for Pi 5 and combines an aluminium heatsink, thermal pads and a temperature-controlled blower. It mounts with push pins and connects to the Pi 5 four-pin fan header. Raspberry Pi documents thermal throttling when the processor becomes hot; cooling can reduce throttling. Its hardware guide lists the Active Cooler and the Pi 5 fan case as official options, and notes that the fan draws from the same current budget as USB peripherals.",
+      "guidance": "For a server that spends long periods compressing backups while Samba remains available, include a Pi 5-compatible cooling option in the initial parts list. That is an inference from a sustained workload, not evidence that its particular job will run at a fixed clock or complete within a stated time. Confirm whether a fan is acceptable and choose the enclosure and cooler together so their mounting and airflow work. Do not silently reuse a Pi 4 enclosure or assume every HAT/case leaves the cooler enough room. If the user wants passive-only operation, leave performance conditional on the actual enclosure and load instead of promising an unmeasured silent equivalent. RAM capacity does not remove thermal limits.",
+      "clarifying_question": "Will the processing run for long periods, is a fan acceptable, and which enclosure or expansion board must fit?",
+      "limitations": "No temperature, noise, throttling or processing-time measurements exist for the proposed finished enclosure. Cooling is not proof of sufficient power for the attached disks.",
+      "sources": [
+        {
+          "source_id": "v2-a-rpi-cooler",
+          "section": "Features; Specifications"
+        },
+        {
+          "source_id": "v2-a-rpi-hardware",
+          "section": "Temperature management; Add heat sinks; Raspberry Pi 5 fans"
+        }
+      ],
+      "checked_on": "2026-09-08",
+      "review_status": "agent_source_checked_human_review_pending",
+      "evidence_claims": [
+        {
+          "claim": "Active Cooler uses a heatsink and temperature-controlled blower on Pi 5.",
+          "source_id": "v2-a-rpi-cooler",
+          "section": "Features",
+          "kind": "documented"
+        },
+        {
+          "claim": "Include cooling for a sustained file-processing workload.",
+          "source_id": "v2-a-rpi-hardware",
+          "section": "Add heat sinks",
+          "kind": "inference"
+        }
+      ]
+    },
+    {
+      "id": "E06",
+      "category": "extras_total_cost",
+      "title": "Keep the NAS boot card, data disk and disk power distinct",
+      "families": [
+        "pi4",
+        "pi5"
+      ],
+      "facts": "The Raspberry Pi NAS tutorial lists a microSD boot card, external USB storage, powered USB hub and Ethernet. A powered hub in that example is a way to supply the disk independently; it is not a statement that every separately powered enclosure needs an additional hub. Pi 4's total USB peripheral allowance is 1.2 A. Pi 5's allowance depends on the supply, so a USB connector alone does not establish adequate disk power.",
+      "guidance": "Inventory the data drive's capacity, USB bridge/cable and its actual power arrangement before spending on a board. For one already independently powered USB SSD, reuse that supply and connect its data path to USB 3 on the selected Pi; do not add a hub solely because it appears in the tutorial. Keep the OS on a boot microSD for the straightforward setup and mount the data partition at its own persistent path. Check whether the disk already holds files before selecting a preparation step. Include an Ethernet lead and a usable LAN port, while remembering that a laptop still connected through slow Wi-Fi can limit the transfer. Charge only missing items to the project budget and leave their prices unknown until a retailer basket exists.",
+      "clarifying_question": "Which drive, bridge and power supply are owned, and must the existing data remain on the disk?",
+      "limitations": "USB link rates and current allowances are not measured copy performance. A boot card is not automatically enough data capacity, and a single stored copy is not an independent backup.",
+      "sources": [
+        {
+          "source_id": "v2-a-rpi-nas",
+          "section": "Supplies; Choose the right storage"
+        },
+        {
+          "source_id": "v2-a-rpi-hardware",
+          "section": "Power supply"
+        },
+        {
+          "source_id": "v2-a-rpi-storage",
+          "section": "External storage; Mount a storage device"
+        }
+      ],
+      "checked_on": "2026-09-08",
+      "review_status": "agent_source_checked_human_review_pending",
+      "evidence_claims": [
+        {
+          "claim": "External storage and its power supply are separate NAS planning items.",
+          "source_id": "v2-a-rpi-nas",
+          "section": "Supplies; Choose the right storage",
+          "kind": "documented"
+        },
+        {
+          "claim": "Do not add a hub when the chosen drive already has sufficient independent power.",
+          "source_id": "v2-a-rpi-nas",
+          "section": "Choose the right storage",
+          "kind": "inference"
+        }
+      ]
+    },
+    {
+      "id": "C03",
+      "category": "constraints",
+      "title": "Verify the sensor's Wi-Fi band before choosing its controller",
+      "families": [
+        "picow",
+        "pico2w",
+        "zero2w",
+        "zerow"
+      ],
+      "facts": "Raspberry Pi documents single-band 2.4 GHz Wi-Fi for Pico W/WH and Pico 2 W variants, including versions with headers. More SRAM in Pico 2 W does not change that radio band. Zero W and Zero 2 W also have 2.4 GHz single-band wireless; they are Linux computers, so their software role is different from a Pico. Pi 4/5 have dual-band Wi-Fi.",
+      "guidance": "For a workshop temperature node sending readings to an existing home server, ask about the access point's available bands, whether a separate 2.4 GHz network can reach that server, and whether the board must remain a Pico. A phone using 5 GHz does not itself prove the router is 5-GHz-only; get the actual network constraint. Once the user confirms that only 5 GHz is allowed and excludes a network change, bridge or additional radio, stop recommending Pico variants: there is no onboard-radio match. This is a radio mismatch, not a memory shortage, and no firmware image changes it. If they later relax the constraint, a 2.4 GHz connection can reopen the Pico shortlist; a dual-band Linux board is a different project basket, with boot storage, power and OS work.",
+      "clarifying_question": "Is 2.4 GHz available to this sensor and able to reach its destination, or is direct 5 GHz a fixed requirement?",
+      "limitations": "These specifications do not establish coverage through walls or compatibility with an unexamined login/captive portal. Do not silently change the network or board-family constraint.",
+      "sources": [
+        {
+          "source_id": "v2-a-rpi-pico-series",
+          "section": "Wireless connectivity; Wireless models"
+        },
+        {
+          "source_id": "v2-a-rpi-hardware",
+          "section": "Zero series"
+        },
+        {
+          "source_id": "v2-a-rpi-zero2",
+          "section": "Specification"
+        },
+        {
+          "source_id": "v2-a-rpi-pi4",
+          "section": "Specification"
+        },
+        {
+          "source_id": "v2-a-rpi-pi5",
+          "section": "Specification"
+        }
+      ],
+      "checked_on": "2026-09-08",
+      "review_status": "agent_source_checked_human_review_pending",
+      "evidence_claims": [
+        {
+          "claim": "Pico W and Pico 2 W list 2.4 GHz single-band Wi-Fi.",
+          "source_id": "v2-a-rpi-pico-series",
+          "section": "Wireless connectivity",
+          "kind": "documented"
+        },
+        {
+          "claim": "A fixed direct-5-GHz Pico project has no onboard-radio match.",
+          "source_id": "v2-a-rpi-pico-series",
+          "section": "Wireless connectivity",
+          "kind": "inference"
+        }
+      ]
+    },
+    {
+      "id": "C04",
+      "category": "constraints",
+      "title": "Read an example configuration without turning it into a hardware rule",
+      "families": [
+        "all"
+      ],
+      "facts": "Raspberry Pi's NAS tutorial says it uses a Pi 4 8 GB for its demonstration. The supplies and walkthrough do not publish 8 GB as the minimum for every Samba installation. Home Assistant, separately, explicitly directs the Home Assistant OS installation reader to a Pi 4/5 with at least 2 GB. Pi-hole's prerequisites publish their own 512 MB RAM requirement. These are different kinds of evidence.",
+      "guidance": "When extracting a project, record the demonstrated board, a documented requirement if one is stated, and the reason for our recommendation as separate claims. For two people sharing documents from one USB disk, an owned Pi 4 4 GB is a reasonable trial; label that as our scope-and-reuse judgment. Do not cite the NAS shopping list to insist on 8 GB or claim an 8 GB board guarantees twice the transfer speed. Conversely, do not lower an application's explicit requirements just to fit an offer. Ask about concurrent work, drive, network and budget, then give an installable parts plan. A tutorial is valuable for the software sequence and connections even when its chosen memory variant is unnecessary for the user's narrower task.",
+      "clarifying_question": "Is the cited capacity explicitly a requirement, a tested configuration, or simply what the tutorial author used?",
+      "limitations": "No universal Samba RAM floor or benchmark for the user's exact file mix is established. A tutorial's age and concrete OS instructions should be distinguished from current installation documentation.",
+      "sources": [
+        {
+          "source_id": "v2-a-rpi-nas",
+          "section": "Choose the right Raspberry Pi"
+        },
+        {
+          "source_id": "v2-a-ha-pi",
+          "section": "Suggested hardware"
+        },
+        {
+          "source_id": "v2-a-pihole-prerequisites",
+          "section": "Hardware"
+        }
+      ],
+      "checked_on": "2026-09-08",
+      "review_status": "agent_source_checked_human_review_pending",
+      "evidence_claims": [
+        {
+          "claim": "Pi 4 8 GB is an example in the NAS tutorial.",
+          "source_id": "v2-a-rpi-nas",
+          "section": "Choose the right Raspberry Pi",
+          "kind": "documented"
+        },
+        {
+          "claim": "An owned 4 GB board can be proposed as a scoped trial without presenting it as a published minimum.",
+          "source_id": "v2-a-rpi-nas",
+          "section": "Choose the right Raspberry Pi",
+          "kind": "inference"
+        }
+      ]
+    }
+  ]
+}

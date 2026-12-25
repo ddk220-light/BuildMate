@@ -1,0 +1,394 @@
+Web research extraction (partial page), captured 2026-09-07. This is not a complete HTML snapshot.
+Keyboard computers - Raspberry Pi Documentation (https://www.raspberrypi.com/documentation/computers/keyboard-computers.html)
+ [wordlim: 200] Crawled: today; Content type: text/html; Source: open({"ref_id":"https://www.raspberrypi.com/documentation/computers/keyboard-computers.html","lineno":23}); Total lines: 679
+L0: [Input]
+L1: 
+L2: We use some essential cookies to make our website work.
+L3: 
+L4: We use optional cookies, as detailed in our  , to remember your settings and understand how you use our website.
+L5: 
+L6: [Button: Accept optional cookies ] [Button: Reject optional cookies ]
+L7: 
+L8: [Input]
+L9: 
+L10:   *  L11:   *  L12: 
+L13:   *  L14:   *  L15:   *  L16:   *  L17:   *  L18:   *  L19:   *  L20: ##  L21: 
+L22: or Ask a question Ask
+L23: # Keyboard computers
+L24: 
+L25: Raspberry Pi keyboard computers are complete personal computers built into a keyboard. They include the same system-on-chip (SoC) as Raspberry Pi single-board computers (SBC). Raspberry Pi offers three keyboard computers:
+L26: 
+L27:   * Raspberry Pi 400, based on Raspberry Pi 4 (4 GB), released 2020.
+L28: 
+L29:   * Raspberry Pi 500, based on Raspberry Pi 5 (8 GB), released 2024.
+L30: 
+L31:   * Raspberry Pi 500+, based on Raspberry Pi 5 (16 GB), released 2025.
+L32: Raspberry Pi keyboard computers come in different regional variants affecting keyboard layout and required power supply.
+L33: ## Features
+L34: 
+L35: Edit this  L36: 
+L37: The features of your Raspberry Pi keyboard computer depend on the model.
+L38: 
+L39: Raspberry Pi 500 and Raspberry Pi 500+ are faster than Raspberry Pi 400 due to the Cortex-A76 CPU, increased RAM, and upgraded GPU. The main differences between the Raspberry Pi 400 keyboard computer and the Raspberry Pi 500 and 500+ keyboard computers are:
+L40:   * Processor. Raspberry Pi 400 uses Cortex-A72 at 1.8 GHz; both Raspberry Pi 500 and 500+ use Cortex-A76 at 2.4 GHz, providing higher performance and efficiency.
+L41: 
+L42:   * Memory (RAM). Raspberry Pi 400 includes 4 GB of RAM; Raspberry Pi 500 includes 8 GB of RAM; Raspberry Pi 500+ includes 16 GB of RAM, providing smoother multitasking and support for more demanding applications.
+L43:   * GPU. Raspberry Pi 400 includes VideoCore VI at 500 MHz; both Raspberry Pi 500 and 500+ include VideoCore VII at 910 MHz, providing faster graphics and improved video decoding.
+L44: 
+L45:   * HDR video. All Raspberry Pi keyboard computers include two micro-HDMI ports, providing 4K displays, but Raspberry Pi 500 and 500+ also support HDR on HDMI outputs.
+L46:   * Power button. Raspberry Pi 400 doesn’t have a power button and is instead turned on and off with a combination of key presses (Fn + F10); both Raspberry Pi 500 and 500+ have a dedicated power key.
+L47: 
+L48:   * SoC. Raspberry Pi 400 includes the Broadcom chip, BCM2711; both Raspberry Pi 500 and 500+ use the Broadcom chip, BCM2712, in combination with the RP1 I/O controller.
+L49: 
+L50: Raspberry Pi 500+ offers additional features, including:
+L51:   * Mechanical keys with customisable RGB LEDs and replaceable keycaps. For more information, see  . For instructions, see  and  .
+L52: 
+L53:   * Internal 256 GB M.2 SSD, which comes installed with Raspberry Pi OS and is replaceable. For instructions, see  .
+L54: 
+L55:   * More RAM (16 GB). For a comparison, see the following table.
+L56:  | Raspberry Pi 400  | Raspberry Pi 500  | Raspberry Pi 500+
+L57: --- | --- | --- | ---
+L58: Dimensions  | 286 × 122 × 23 mm  | 286 × 122 × 23 mm  | 312 × 123 × 35 mm
+L59: Keys  | 78, 79, or 83 membrane keys depending on regional variant  | 78, 79, or 83 membrane keys depending on regional variant  | 84, 85, or 88 mechanical keys depending on regional variant
+L60: Processor  | Quad-core 64-bit Arm processor (Cortex-A72 at 1.8 GHz)  | Quad-core 64-bit Arm processor (Cortex-A76 at 2.4 GHz)  | Quad-core 64-bit Arm processor (Cortex-A76 at 2.4 GHz)
+L61: SoC and I/O controller  | BCM2711 SoC  | BCM2712 SoC and RP1 I/O controller  | BCM2712 SoC and RP1 I/O controller
+L62: Memory (RAM)  | 4 GB synchronous dynamic RAM (SDRAM)  | 8 GB synchronous dynamic RAM (SDRAM)  | 16 GB synchronous dynamic RAM (SDRAM)
+L63: GPU  | VideoCore VI at 500 MHz  | VideoCore VII at 910 MHz  | VideoCore VII at 910 MHz
+L64: Video output  | Two micro-HDMI ports that provide either a single 4K display at 60 Hz or two 4K displays at 30Hz  | Two micro-HDMI ports that provide 4K displays at 60 Hz plus HDR support  | Two micro-HDMI ports that provide 4K displays at 60 Hz plus HDR support
+L65: Thermal control  | Aluminium integrated heatsink  | Aluminium integrated heatsink  | Aluminium integrated heatsink
+L66: Wireless connectivity  | Dual-band Wi-Fi and BLE  | Dual-band Wi-Fi and BLE  | Dual-band Wi-Fi and BLE
+L67: USB ports  | Two USB 3.0 ports; one USB 2.0 port  | Two USB 3.0 ports; one USB 2.0 port  | Two USB 3.0 ports; one USB 2.0 port
+L68: Gigabit Ethernet  | Yes  | Yes  | Yes
+L69: GPIO  | Horizontal 40-pin GPIO header  | Horizontal 40-pin GPIO header  | Horizontal 40-pin GPIO header
+L70: Storage  | microSD card slot  | microSD card slot  | microSD card slot and M.2 SSD drive
+L71: Power input  | 5 V at 3 A (15 W) through USB-C  | 5 V at 5 A (25 W) through USB-C  | 5 V at 5 A (25 W) through USB-C
+L72: Power button  | Key combination (Fn + F10)  | Dedicated button  | Dedicated button
+L73: Customisability  | –  | Key remapping  | Key remapping; RGB backlighting; ability to change keycaps
+L74: ## Keyboard computer kits
+L75: 
+L76: Raspberry Pi keyboard computers are available as standalone keyboards or as part of a kit, including basic accessories to get started.
+L77: 
+L78: ### Raspberry Pi 400 kit
+L79: 
+L80:   * Raspberry Pi 400 keyboard computer.
+L81: 
+L82:   * 15 W Raspberry Pi USB-C power supply.
+L83: 
+L84:   * Raspberry Pi USB mouse.
+L85: 
+L86:   * 16 GB microSD card, preprogrammed with Raspberry Pi OS.
+L87: 
+L88:   * micro-HDMI cable.
+L89: 
+L90:   * Beginner’s Guide book.
+L91: ### Raspberry Pi 500 kit
+L92: 
+L93:   * Raspberry Pi 500 keyboard computer.
+L94: 
+L95:   * 27 W Raspberry Pi USB-C power supply.
+L96: 
+L97:   * Raspberry Pi USB mouse.
+L98: 
+L99:   * 32 GB A2-class microSD card, preprogrammed with Raspberry Pi OS.
+L100: 
+L101:   * micro-HDMI cable.
+L102: 
+L103:   * Beginner’s Guide book.
+L104: ### Raspberry Pi 500+ kit
+L105: 
+L106:   * Raspberry Pi 500+ keyboard computer, including an SSD preprogrammed with Raspberry Pi OS.
+L107: 
+L108:   * 27 W Raspberry Pi USB-C power supply.
+L109: 
+L110:   * Raspberry Pi USB mouse.
+L111: 
+L112:   * micro-HDMI cable.
+L113: 
+L114:   * Spudger (opening tool) for access to the M.2 SSD (also provided with the standalone keyboard).
+L115: 
+L116:   * Keycap puller for removing keycaps (also provided with the standalone keyboard).
+L117: 
+L118:   * Beginner’s Guide book.
+L119: ## Getting started
+L120: 
+L121: This section guides you through setting up your Raspberry Pi keyboard computer with a  , Wi-Fi, and peripherals (mouse and display) so that you can use it as a desktop computer. For more detailed guidance on setting up your Raspberry Pi, or if you want to get started with a different setup, see  .
+L122: 
+L123: You can skip  and start from  instead if:
+L124:   * You have a Raspberry Pi 500+, which comes with an M.2 SSD preprogrammed with Raspberry Pi OS.
+L125: 
+L126:   * You got your Raspberry Pi 400 or 500 as part of a kit that includes a microSD card preprogrammed with Raspberry Pi OS.
+L127: 
+L128: Note  | The first releases of Raspberry Pi 500+ keyboard computers came with the previous Raspberry Pi OS, Bookworm. Newer Raspberry Pi 500+ keyboard computers come with the most recent Raspberry Pi OS, Trixie.
+L129: ### Hardware prerequisites
+L130: 
+L131: If you aren’t setting up a Raspberry Pi keyboard computer as part of a keyboard computer kit, you need the following hardware:
+L132: 
+L133:   * A Raspberry Pi 400, 500, or 500+.
+L134: 
+L135:   * An official Raspberry Pi  suitable for your Raspberry Pi keyboard computer.
+L136: 
+L137:   * A  with at least 32 GB of storage and a way to connect it to another computer. You need a microSD if:
+L138: 
+L139:     * You aren’t using a keyboard computer kit to set up a Raspberry Pi 400 or 500.
+L140:     * You have a Raspberry Pi 500+ and want to use a microSD card instead of the preinstalled M.2 SSD as your boot media.
+L141: 
+L142:   * Another computer running Windows, macOS, or Linux to prepare the microSD card. This isn’t required if you’re booting from the preinstalled M.2 SSD inside a Raspberry Pi 500+.
+L143: 
+L144:   * If you want to connect to a network, one or both of the following:
+L145: 
+L146:     * Your Wi-Fi credentials (SSID and password).
+L147: 
+L148:     * An Ethernet cable.
+L149:   * A USB mouse to connect to your Raspberry Pi keyboard computer.
+L150: 
+L151:   * A monitor or display (and appropriate power cable) to connect to your Raspberry Pi keyboard computer. For ease, we recommend the  , which you can connect to power through your Raspberry Pi keyboard computer.
+L152: 
+L153:   * A micro-HDMI-to-HDMI cable to connect your monitor or display to your Raspberry Pi keyboard computer.
+L154: ### Step 1. Prepare your boot media
+L155: 
+L156: This is a necessary step only if your keyboard computer didn’t come as part of a kit, or if you’re setting up a Raspberry Pi 500+ and want to use a microSD card instead of the preinstalled M.2 SSD.
+L157: 
+L158:   1. On your computer,  . You use this tool to write  to your microSD card, which transforms it into boot media for your Raspberry Pi keyboard computer.
+L159:   2. Follow the instructions in Imager to configure the Raspberry Pi device, OS, storage, customisation, and Imager options. For guidance on what to configure, see steps 2 to 4 in  .
+L160: 
+L161:   3. Write the image to your microSD card. This transforms the storage device into your boot media.
+L162:   4. After Raspberry Pi Imager has completed writing the boot media, safely remove the microSD card from your computer and then insert it into your Raspberry Pi keyboard computer. Looking at the back of your keyboard computer, the microSD card slot is located to the right of the USB ports and to the left of the power port.
+L163: 
+L164: If you experience any issues, want to go through a more detailed setup of your device, or want to get started with a different setup of your Raspberry Pi, see  .
+L165: ### Step 2. Connect peripherals
+L166: 
+L167: For a desktop computer setup, you can connect the following peripherals directly into the back of your keyboard computer:
+L168: 
+L169:   * A USB mouse, which you can connect to the white USB 2.0 port, leaving the faster USB 3.0 ports available for any faster peripherals you might want to connect.
+L170: 
+L171:   * One or two displays as required.
+L172: 
+L173:     * Connect the larger (full-size HDMI) end of the cable to your display.
+L174:     * Both micro HDMI ports support up to 4K resolutions, though at different refresh rates depending on model; for more detailed information about the resolution options for Raspberry Pi 400, 500, and 500+, see  .
+L175:     * Displays typically require their own power source. If you’re using an official  , you can connect your monitor to power through a USB cable connected to your Raspberry Pi keyboard computer. When you power on your keyboard computer, it then provides power to the Raspberry Pi Monitor.
+L176: 
+L177:   * Optionally, speakers or headphones for audio output.
+L178: 
+L179:     * You can output audio over micro HDMI, USB, or Bluetooth.
+L180:     * The official  has two front-facing speakers. You can also connect speakers or headphones through the 3.5 mm audio jack at the back of the monitor.
+L181: ### Step 3. Connect to power
+L182: 
+L183: Connect your Raspberry Pi keyboard computer to power to turn it on.
+L184: 
+L185:   * On a Raspberry Pi 400 and 500, the LED status light turns on and Raspberry Pi OS goes through its first-time boot setup process.
+L186: 
+L187:   * On a Raspberry Pi 500+, the keyboard lights up and Raspberry Pi OS goes through its first-time boot setup process.
+L188: 
+L189: Your Raspberry Pi keyboard computer can take 60 to 90 seconds to boot, and you don’t need to do anything while it does this.
+L190: Note  | If you’re using a preprogrammed SD card or SSD, the configuration wizard opens to help you configure your keyboard computer on first boot. For more information, see  .
+L191: 
+L192: You can then turn your keyboard computer on and off using Fn + F10 on Raspberry Pi 400 or the power button in the top-right corner on Raspberry Pi 500 and 500+.
+L193: ### Step 4. Connect to a network (optional)
+L194: 
+L195: After you’ve set up your keyboard computer with the above instructions, you can connect it to a network. This can be a wired (Ethernet) connection or a wireless (Wi-Fi) connection. For detailed instructions about both, see  in the Getting started page.
+L196: 
+L197: Configuring your wireless network typically happens during  , but you can also configure a wireless connection from the desktop or the command line.
+L198: If you skipped  because you’re using a preprogrammed SD card or SSD, you can configure Wi-Fi with the configuration wizard on first boot. For more information, see  .
+L199: ## Raspberry Pi 500+ mechanical keys
+L200: 
+L201: Each key on Raspberry Pi 500+ has its own mechanical switch underneath the keycap that registers a key press. Raspberry Pi 500+ uses Gateron KS-33 low-profile mechanical switches. By default, Gateron KS-33 switches use coloured stems to indicate switch type (clicky, tactile, or linear). Raspberry Pi 500+ uses clicky Gateron KS-33 switches with a custom grey stem.
+L202: Keycaps attach to the cross-shaped stem on top of the Gateron switches. These switches have Cherry MX-compatible, cross-shaped stems, which is the industry standard. For guidance and instructions on removing and replacing keycaps on your Raspberry Pi 500+, see  on this page.
+L203: ## Raspberry Pi 500+ customisation
+L204: 
+L205: Raspberry Pi 500+ is the most recent keyboard computer. It offers the following customisation options:
+L206: 
+L207:   * Replaceable M.2 SSD storage. For instructions, see  .
+L208: 
+L209:   * Keycap set changes. For instructions, see  .
+L210: 
+L211:   * Backlighting presets, colours, and brightness. For instructions, see  .
+L212: 
+L213: For more advanced users, Raspberry Pi 500+ also allows:
+L214:   * LED configuration beyond the built-in presets.
+L215: 
+L216:   * On-the-fly key remapping.
+L217: 
+L218: For more information, see  .
+L219: ### Replace your M.2 SSD
+L220: 
+L221: You can expand storage capacity by replacing the M.2 SSD in your Raspberry Pi 500+. You can also use this slot to install a different PCIe peripheral. The Raspberry Pi 500+ supports devices that use the M.2 M key edge connector in the form factors 2230, 2242, 2260, and 2280.
+L222: 
+L223: To complete this procedure, you need a cross head screwdriver, a flat head screwdriver, and the provided plastic opening tool (spudger).
+L224:   1. Unscrew the keyboard. Locate the five screws on the bottom of the keyboard and unscrew them using a cross head screwdriver. Keep the screws in a safe place.
+L225: 
+L226:  L227: 
+L228:   2. Loosen the top of the keyboard from the bottom of the keyboard. Position the spudger into the indentation at the front of the keyboard and then angle the spudger upwards to start splitting the keyboard.
+L229: 
+L230:  L231:   3. Detach the top of the keyboard from the bottom of the keyboard. Wedge and swipe the spudger along the opening groove at the front of the keyboard to detach the top of the keyboard from the bottom.
+L232: 
+L233:  L234:   4. Open the keyboard. Place the bottom of the keyboard on a flat surface and fold (don’t lift) the top of the keyboard over to lay it face down on the same surface. Be careful not to pull the top and bottom parts away from each other entirely because they’re attached with a flexible cable.
+L235: 
+L236:  L237:   5. Release the M.2 SSD. By hand or with a flat head screwdriver, turn the screw on the right side of the M.2 SSD anticlockwise to loosen it. Remove the screw and keep it in a safe place. The M.2 SSD springs up when you remove the screw.
+L238: 
+L239:  L240: 
+L241:   6. Pull out the M.2 SSD. Pull the M.2 SSD away from and then out of the keyboard.
+L242: 
+L243:  L244:   7. Add a new M.2 SSD. Insert another M.2 SSD by sliding it into the slot at the left side. The SSD fits in only one orientation. Hold down the newly inserted M.2 SSD and replace the screw on the right side of it, turning the screw clockwise to tighten.
+L245: 
+L246:   8. Close the keyboard. Fold the top of the keyboard back onto the bottom of the keyboard and click it back into place.
+L247: 
+L248:   9. Screw the keyboard shut. Place and turn the five screws back into place with your cross head screwdriver.
+L249: ### Change your keycaps
+L250: 
+L251: You can swap out the default keycaps on your Raspberry Pi 500+ for custom sets. Because the Gateron KS-33 switches on Raspberry Pi 500+ use the industry standard Cherry MX stem shape, most third-party keycaps that are designed for Cherry MX are compatible. Avoid taller profiles that could hit the keyboard frame or produce too much noise. For more guidance on choosing alternative keycaps, see  ,  , and  in this section.
+L252: To remove a keycap:
+L253: 
+L254:   1. Insert the prongs of the keycap puller on opposite sides of a keycap that you want to remove or replace. Allow the prongs to fall below the keycap.
+L255: 
+L256:   2. Press the sides of the prongs to grip the keycap, ensuring equal pressure on both sides.
+L257: 
+L258:   3. Gently pull the keycap straight up off of the keyboard. Avoid pulling at an angle.
+L259: 
+L260: Note  | You can also remove keycaps to allow you to clean underneath them.
+L261: You can now replace the keycap with another one, or reinstall the same keycap in its original place:
+L262: 
+L263:   1. Align the keycap by lining up its cross-shaped stem underneath it with the cross-shaped stem on the corresponding switch.
+L264: 
+L265:   2. Press the keycap down gently but firmly until the keycap is fully seated and feels secure.
+L266: #### Keyboard layout
+L267: 
+L268: Keycaps are available in various languages, with US layouts being the most widely available, followed by UK layouts. Other languages can be harder to source.
+L269: 
+L270: The Raspberry Pi 500+ keyboard has a modified 75% layout, which means that some keys are non-standard and might not have matching keycaps in typical sets:
+L271: 
+L272:   * Power key. The power key in the top-right corner of the keyboard might not be included in other keycap sets.
+L273:   * Lighting labels. The lighting labels on the F4, F5, and F6 keys of Raspberry Pi 500+ are non-standard.
+L274: 
+L275:   * Volume labels. The volume labels on the F10, F11, and F12 keys of Raspberry Pi 500+ are non-standard.
+L276: 
+L277:   * System Request key. The SysRq key on Raspberry Pi 500+ is non-standard.
+L278: 
+L279:   * Insert key. The Ins key on Raspberry Pi 500+ is non-standard.
+L280: 
+L281:   * Command key. The Cmd key typically says Win on keycap sets, and third-party keycap sets don’t include the Raspberry Pi logo.
+L282: #### Keycap profiles
+L283: 
+L284: The low-profile keycaps included on Raspberry Pi 500+ perform like traditional mechanical keys while also keeping the keyboard compact. We recommend DSA or Cherry profiles for replacement keycaps:
+L285: 
+L286:   * DSA keycaps have a flat profile and can be swapped across rows.
+L287: 
+L288:   * Cherry keycaps are generally compatible, but have different sculpted profiles for ergonomics. This means that each row can have a slightly different height or angle. For a consistent feel, check row alignment.
+L289: Note  | XDA, OEM, and SA keycaps aren’t recommended because they’re taller, and can therefore produce more noise or come into contact with the keyboard frame.
+L290: #### Lighting
+L291: 
+L292: The LEDs on the Raspberry Pi 500+ keyboard light the top half of the keycaps, which means that fully opaque keycaps might block illumination.
+L293: ### Customise your backlighting
+L294: 
+L295: Raspberry Pi 500+ has most backlighting turned off by default. The only lighting that’s enabled by default includes:
+L296: 
+L297:   * The activity LED behind the power button when the Raspberry Pi 500+ keyboard is on. This LED:
+L298: 
+L299:     * Is red when Raspberry Pi 500+ is receiving power but is turned off.
+L300: 
+L301:     * Is green when Raspberry Pi 500+ is turned on.
+L302: 
+L303:     * Blinks with SD card activity.
+L304:   * The rainbow lighting animation that travels through the keys when you start up the Raspberry Pi 500+ keyboard. Advanced users can turn this off for particular backlighting presets using the configuration software. For more information, see  in  .
+L305: 
+L306:   * The Caps Lock indicator that lights up when active.
+L307: Raspberry Pi 500+ supports other RGB backlighting presets, powered by  . For instructions, see  .
+L308: #### Choose backlight preset
+L309: 
+L310: Raspberry Pi 500+ comes with seven presets, which are the saved lighting profiles on your Raspberry Pi 500+ keyboard. To cycle forwards through these presets, press Fn + F4 on the keyboard; to cycle backwards through these presets, press Fn + Shift + F4 on the keyboard.
+L311:  | Preset name  | Description
+L312: --- | --- | ---
+L313: 0  | Off  | The default preset that only lights the power key, the startup animation, and the Caps Lock indicator.
+L314: 1  | Solid Colour White  | Solid white backlight.
+L315: 2  | Solid Colour  | Solid colour backlight, which you can change using Fn + F3.
+L316: 3  | Gradient Left Right  | Fixed rainbow backlight.
+L317: 4  | Cycle Pinwheel  | Animated rainbow backlight, where the keys cycle through different colours in a rainbow pattern across the keyboard.
+L318: 5  | Typing Heatmap  | The more you press a key, the closer to red it gets and the more the keys around it light up.
+L319: 6  | Solid Reactive Simple  | Reactive keyboard, where the keys light up when you press them. You can choose which colour using Fn + F3.
+L320: #### Backlight controls
+L321: 
+L322: You can customise the RGB backlighting colour (depending on the preset) and brightness using the following keyboard shortcuts:
+L323: 
+L324:   * Change colour. Press Fn + F3 to cycle forwards through 16 backlight colours; press Fn + Shift + F3 to cycle backwards through the colours.
+L325: 
+L326:   * Adjust brightness. Press Fn + F5 to reduce the brightness; press Fn + F6 to increase the brightness.
+L327: Note  | The Shift key on your keyboard either cycles backwards through available options, or inverts the key function. For example, Fn + Shift + F5 increases the brightness instead of decreasing it.
+L328: ## Advanced software settings
+L329: 
+L330: Raspberry Pi offers firmware that controls the built-in keyboard on Raspberry Pi 500 and 500+. With this tool, you can:
+L331: 
+L332:   * Enable and configure advanced LED settings for Raspberry Pi 500+. For more information, see  .
+L333: 
+L334:   * Remap keys on both Raspberry Pi 500 and 500+. For more information, see  .
+L335: 
+L336:   * Play a Flappy Bird-style game on Raspberry Pi 500+. For information, see  .
+L337: For more information and options beyond those described in this page, see the  on GitHub.
+L338: ### Firmware setup
+L339: 
+L340: To use software-controlled lighting and to remap keys, you must first update the keyboard firmware and install the configuration tool:
+L341: 
+L342:   1. Install the firmware update package. Run the following command: `sudo apt install rpi-keyboard-fw-update`.
+L343: 
+L344:   2. Update to the latest keyboard firmware update, which checks for and installs the firmware required for advanced functionality. Run the following command: `sudo rpi-keyboard-fw-update`.
+L345:   3. Install the configuration tool, which allows you to adjust LEDs and remap keys. Run the following command: `sudo apt install rpi-keyboard-config`.
+L346: 
+L347: You can see the keyboard firmware source code in the  repository on GitHub.
+L348: ### Basic information commands
+L349: 
+L350: Use the following commands as appropriate to view the current state of your keyboard computer before customising its lighting or remapping its keys.
+L351: Command  | Description
+L352: --- | ---
+L353: `rpi-keyboard-config info --ascii`  | View keyboard model, lock status, and layout diagram. If you don’t need the layout diagram, remove `--ascii` from the command.
+L354: `rpi-keyboard-config help`  | List all available commands with brief descriptions.
+L355: `rpi-keyboard-config list-effects`  | List all available lighting effects, which can be applied temporarily or to a preset.
+L356: `rpi-keyboard-config preset get`  | List all current presets, numbered 0 to 6.
+L357: ### Advanced LED settings
+L358: 
+L359: Advanced users can customise Raspberry Pi 500+ backlighting beyond the basic presets. Specifically, the `rpi-keyboard-config` software allows you to:
+L360: 
+L361:   * Add other lighting effects to your Raspberry Pi 500+, temporarily or as presets. For information, see  .
+L362: 
+L363:   * Set a different startup animation for each preset. For information, see  .
+L364:   * Add speed, saturation, and hue parameters to an effect or preset. For information, see  .
+L365: 
+L366:   * Control global hue and brightness. For information, see  .
+L367: 
+L368:   * Control individual LED lighting by configuring and then applying the `direct` effect. For information, see  .
+L369: 
+L370: Note  | Advanced LED settings are only available for Raspberry Pi 500+ because only this model of keyboard computer has backlit keys.
+L371: #### Lighting effects
+L372: 
+L373: You can control Raspberry Pi 500+ backlighting through various effects and parameters. With the exception of the power button, which is unaffected by any effect, keyboard lighting effects are controlled through the configuration software. With this software, you can:
+L374:   * Temporarily apply an effect to the keyboard until you shut down and restart the keyboard, or until you start to cycle through the presets again. Cycling through the presets continues from the last preset before you applied a temporary effect.
+L375: 
+L376:   * Assign an effect to one of the seven keyboard presets. The default presets are listed in  . You can also add parameters and startup animations to presets.
+L377: Use the following commands to choose, apply, and view a temporary effect on your keyboard.
+L378: 
+L379: Command  | Description
+L380: --- | ---
+L381: `rpi-keyboard-config list-effects`  | List available lighting effects.
+L382: `rpi-keyboard-config effect "effect-name"`  | Temporarily apply an effect, replacing `effect-name` with the name of the effect, as listed in the output of the previous command.
+L383: `rpi-keyboard-config effect`  | View the currently active effect.
+L384: You can also adjust the following parameters for an effect: speed, saturation, and hue. For example, the following command changes the speed of the `"Cycle Spiral"` effect to 42.
+L385: 
+L386:     `$ rpi-keyboard-config effect "Cycle Spiral" --speed 42`
+L387: 
+L388: Any parameter you add must be a number between 0 and 255. For more information about these parameters, including when they are and aren’t useful to add, see  .
+L389: #### View presets
+L390: 
+L391: You can use the configuration software to check which preset you’re on, move between them, or see details about each one. Each preset has an index number between 0 and 6, representing the seven available slots.
+L392: Command  | Description  | Example (assuming default presets)
+L393: --- | --- | ---
+L394: `rpi-keyboard-config preset index`  | Show the index of the current preset.  | If you’re currently on the Gradient Left Right preset, this command tells you that you’re on preset 3.
+L395: `rpi-keyboard-config preset index X`  | Skip to a different position in the preset cycle, where `X` is the index of the preset (a number between `0` and `6`).  | The following command takes you to the Typing Heatmap preset: `rpi-keyboard-config preset index 5`.
+L396: `rpi-keyboard-config preset get`  | List all current presets.  | This command lists the seven presets, numbered 0 to 6. Default presets are summarised in  .
+L397: `rpi-keyboard-config preset get X`  | Show details about a specific preset, where `X` is the index of the preset (a number between `0` and `6`).  | The following command tells you that preset 5 is the Typing Heatmap preset: `rpi-keyboard-config preset get 5`.
+L398: #### Reassign presets
+L399: 
+L400: You can reassign presets to use different effects. For information about effects, including how to obtain a list of available effects, see  .
+L401: 
+L402: Note  | Changes you make to presets persist every time you restart your Raspberry Pi 500+. You can reset your presets to default at any time using the instructions in  .
+L403: The following example changes the Gradient Left Right (`3`) preset to an effect that you specify in the quotation marks.
+L404: 
+L405:     `$ rpi-keyboard-config preset set 3 "effect-name"`
+L406: 
+

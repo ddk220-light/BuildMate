@@ -1,0 +1,1947 @@
+[
+  {
+    "heading": "Getting started",
+    "anchor": "",
+    "text": "A Raspberry Pi device is a compact computer that is commonly used in two main ways: either as a desktop computer or as a headless (remote) computer. For more information about these options, see Set up your Raspberry Pi."
+  },
+  {
+    "heading": "Getting started",
+    "anchor": "",
+    "text": "Raspberry Pi devices are available in several series:"
+  },
+  {
+    "heading": "Getting started",
+    "anchor": "",
+    "text": "Raspberry Pi single-board computers (SBC). Classic or 'flagship' Raspberry Pi devices that you can connect to a monitor, keyboard, and mouse like a desktop computer."
+  },
+  {
+    "heading": "Getting started",
+    "anchor": "",
+    "text": "Raspberry Pi Zero. A smaller version of flagship Raspberry Pi devices with fewer USB ports and lower power consumption."
+  },
+  {
+    "heading": "Getting started",
+    "anchor": "",
+    "text": "Raspberry Pi keyboard computers. Devices that have the computer built into a keyboard case, designed to be plugged into a monitor and mouse."
+  },
+  {
+    "heading": "Getting started",
+    "anchor": "",
+    "text": "Raspberry Pi compute modules. Small system-on-module versions of Raspberry Pi computers designed for industrial and embedded applications."
+  },
+  {
+    "heading": "Getting started",
+    "anchor": "",
+    "text": "Raspberry Pi Pico. A microcontroller board that uses Raspberry Pi microcontrollers (RP2040 or RP2350)."
+  },
+  {
+    "heading": "Getting started",
+    "anchor": "",
+    "text": "This page focuses on flagship SBCs, but much of the information also applies to Raspberry Pi Zero and keyboard computers. For detailed information about the full range of Raspberry Pi computer devices, see Raspberry Pi computer hardware."
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites",
+    "anchor": "hardware-prerequisites",
+    "text": "To set up a Raspberry Pi device, you need the following hardware. These components are prepared and assembled in the order listed:"
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites",
+    "anchor": "hardware-prerequisites",
+    "text": "Boot media with an OS installed on it."
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites",
+    "anchor": "hardware-prerequisites",
+    "text": "For a desktop setup, input and output peripherals, listed in Equipment."
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites",
+    "anchor": "hardware-prerequisites",
+    "text": "For a headless setup, another computer and a network connection."
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites",
+    "anchor": "hardware-prerequisites",
+    "text": "A power supply. For guidance, see Power supply."
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites",
+    "anchor": "hardware-prerequisites",
+    "text": "Additionally, you can use:"
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites",
+    "anchor": "hardware-prerequisites",
+    "text": "A Raspberry Pi case. This helps to protect your Raspberry Pi device from damage or from short-circuiting if it’s placed on a metal surface."
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites",
+    "anchor": "hardware-prerequisites",
+    "text": "An Ethernet (RJ45) cable to connect your Raspberry Pi to a wired network. You don’t need this to connect to a wireless network. You can connect to Wi-Fi with its SSID and password instead."
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Boot media",
+    "anchor": "boot-media",
+    "text": "To function as a computer, your Raspberry Pi requires non-volatile storage containing an operating system (OS) image. This storage is called boot media, and the most common type is a microSD card. Some newer Raspberry Pi models can boot from other media, such as USB Mass Storage, network boot (PXE), and NVMe storage through PCIe."
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Boot media",
+    "anchor": "boot-media",
+    "text": "You must configure your boot media before you assemble your Raspberry Pi, unless you are using a network install on Raspberry Pi 4B, 5, 500, or 500+, in which case you use the Raspberry Pi itself to configure the boot media."
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Boot media",
+    "anchor": "boot-media",
+    "text": "Whichever storage device you choose for your boot media, it must have enough storage and speed to act as a hard-drive that holds your OS image. An OS image is pre-packaged software that, when installed onto your boot image, transforms your Raspberry Pi from a blank board into a working computer."
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Boot media",
+    "anchor": "boot-media",
+    "text": "For step-by-step guidance on configuring the boot media for your Raspberry Pi, see Install an OS onto boot media."
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Boot media",
+    "anchor": "boot-media",
+    "text": "Faster storage devices with higher read and write speeds improve the overall performance of your Raspberry Pi, making it run more smoothly. If you’re unsure which SD card to buy, consider an official Raspberry Pi microSD card. You might also need an SD card reader so that you can connect your microSD card to your computer to install an OS."
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Boot media",
+    "anchor": "boot-media",
+    "text": "An official 128 GB Raspberry Pi microSD card"
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Boot media",
+    "anchor": "boot-media",
+    "text": "All models since Raspberry Pi Model B+ have a microSD card slot; these Raspberry Pi devices automatically boot from an inserted microSD card with a valid OS image."
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Boot media",
+    "anchor": "boot-media",
+    "text": "If you have a Raspberry Pi keyboard computer (Raspberry Pi 400, 500, or 500+), or if you have a Raspberry Pi computer as part of a kit, your OS is already configured. You can change your configuration from the Control Centre or using raspi-config from the Terminal. For instructions, see Configuration."
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Boot media / Recommended minimum storage requirements",
+    "anchor": "recommended-capacity",
+    "text": "The boot media storage that you need depends on how much software is included in the OS version you install."
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Boot media / Recommended minimum storage requirements",
+    "anchor": "recommended-capacity",
+    "text": "The following recommendations are enough to get started based on your chosen OS, but we recommend choosing more storage space to allow room to grow:"
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Boot media / Recommended minimum storage requirements",
+    "anchor": "recommended-capacity",
+    "text": "For Raspberry Pi OS (desktop with basic software), we recommend using an SD card with at least 32 GB of storage."
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Boot media / Recommended minimum storage requirements",
+    "anchor": "recommended-capacity",
+    "text": "For Raspberry Pi OS Full (desktop with basic software and recommended applications), we recommend using an SD card with at least 32 GB of storage."
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Boot media / Recommended minimum storage requirements",
+    "anchor": "recommended-capacity",
+    "text": "For Raspberry Pi OS Lite (a command-line-only version for headless setups), we recommend using an SD card with at least 8 GB of storage."
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Boot media / Recommended minimum storage requirements",
+    "anchor": "recommended-capacity",
+    "text": "Other operating systems might have different storage requirements, so always check the documentation for the OS you plan to install."
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Boot media / Maximum supported capacity",
+    "anchor": "maximum-supported-capacity",
+    "text": "You can use any SD card with a capacity of less than 2 TB. Cards with capacities above 2 TB aren’t supported because they exceed the limitations of the Master Boot Record (MBR). MBR is a partitioning system used on the SD card that tells your Raspberry Pi where to find the OS so that it can start up."
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Boot media / Maximum supported capacity",
+    "anchor": "maximum-supported-capacity",
+    "text": "Some older Raspberry Pi devices can only boot from a boot partition of 256 GB or less. These include:"
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Boot media / Maximum supported capacity",
+    "anchor": "maximum-supported-capacity",
+    "text": "Raspberry Pi Zero."
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Boot media / Maximum supported capacity",
+    "anchor": "maximum-supported-capacity",
+    "text": "The first flagship Raspberry Pi device."
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Boot media / Maximum supported capacity",
+    "anchor": "maximum-supported-capacity",
+    "text": "Early Raspberry Pi 2 models with the BCM2836 SoC."
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Boot media / Inserting a microSD card",
+    "anchor": "inserting-a-microsd-card",
+    "text": "You must configure your microSD card before inserting it into your Raspberry Pi. For step-by-step guidance on configuring the boot media for your Raspberry Pi, see Install an OS onto boot media."
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Boot media / Inserting a microSD card",
+    "anchor": "inserting-a-microsd-card",
+    "text": "When you’ve configured your microSD card with an OS, insert it into the microSD slot with the label facing away from the Raspberry Pi."
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Boot media / Inserting a microSD card",
+    "anchor": "inserting-a-microsd-card",
+    "text": "Inserting a microSD card into a Raspberry Pi"
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Boot media / Inserting a microSD card",
+    "anchor": "inserting-a-microsd-card",
+    "text": "For Raspberry Pi 3 and later, and for all Raspberry Pi Zero models, the microSD card slides in and stops without a click, and is removed by gently pulling on it. Older models require you to first push the microSD card to unlock it."
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Equipment",
+    "anchor": "equipment",
+    "text": "A headless setup only requires another computer with a network connection. For more information, see Headless (remote) setup."
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Equipment",
+    "anchor": "equipment",
+    "text": "Depending on your device and use case, most desktop setups require input and output peripherals (like a keyboard, mouse, and monitor). You must also have the appropriate cables for connecting these peripherals to your Raspberry Pi."
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Equipment",
+    "anchor": "equipment",
+    "text": "To connect to a monitor, Raspberry Pi 4B, 400, 5, 500, and 500+ need a micro-HDMI-to-HDMI cable; Raspberry Pi Zero and Zero 2 need a mini-HDMI-to-HDMI cable. You can also use an adapter."
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Equipment / Input peripherals (keyboard and mouse)",
+    "anchor": "input-peripherals",
+    "text": "You can use any of the USB ports on your Raspberry Pi to connect a wired keyboard and a wired mouse. If you want to save the high-speed USB 3.0 (blue) ports for other, high-speed accessories, use the USB 2.0 (black) ports on your Raspberry Pi for your peripherals."
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Equipment / Input peripherals (keyboard and mouse)",
+    "anchor": "input-peripherals",
+    "text": "Plugging a keyboard into a Raspberry Pi Plugging a mouse into a Raspberry Pi"
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Equipment / Input peripherals (keyboard and mouse)",
+    "anchor": "input-peripherals",
+    "text": "If you’re using an official Raspberry Pi keyboard or a Raspberry Pi keyboard computer, you can connect a wired mouse to one of the USB ports at the back. This keeps more USB ports available on your Raspberry Pi device."
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Equipment / Input peripherals (keyboard and mouse) / Raspberry Pi Zero USB devices",
+    "anchor": "raspberry-pi-zero-usb-devices",
+    "text": "Raspberry Pi Zero models use micro USB instead of full-size USB, and so require a micro USB OTG adapter. One of the micro-USB ports is labelled PWR IN and is reserved for power input only, but you can use any of those labelled USB."
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Equipment / Input peripherals (keyboard and mouse) / Raspberry Pi Zero USB devices",
+    "anchor": "raspberry-pi-zero-usb-devices",
+    "text": "Raspberry Pi Zero devices don’t supply enough power for both a keyboard and a mouse (unless the keyboard has a built-in touchpad). For this reason, you need to plug a powered USB hub into the micro USB OTG adapter connected to your Raspberry Pi Zero. You can then plug a mouse into the USB hub."
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Equipment / Input peripherals (keyboard and mouse) / Raspberry Pi Zero USB devices",
+    "anchor": "raspberry-pi-zero-usb-devices",
+    "text": "Note Plugging in a USB device to a Raspberry Pi Zero after it has booted can cause the voltage to drop enough that it causes the CPU to reboot. We therefore recommend that you use a powered USB hub, or that you connect USB devices before booting up."
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Equipment / Input peripherals (keyboard and mouse) / Wireless input devices",
+    "anchor": "wireless-input-devices",
+    "text": "If you want to use a wireless keyboard or mouse, we recommend setting this up after you’ve configured and assembled your Raspberry Pi for the first time with a wired keyboard and mouse. You can then either use:"
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Equipment / Input peripherals (keyboard and mouse) / Wireless input devices",
+    "anchor": "wireless-input-devices",
+    "text": "A keyboard or mouse with a USB Bluetooth receiver. Plug the USB dongle for the keyboard or mouse into a USB port on your Raspberry Pi to connect it."
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Equipment / Input peripherals (keyboard and mouse) / Wireless input devices",
+    "anchor": "wireless-input-devices",
+    "text": "A keyboard or mouse with built-in Bluetooth to connect to your Raspberry Pi. If your Raspberry Pi model supports Bluetooth, pair the keyboard with your Raspberry Pi."
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Equipment / Input peripherals (keyboard and mouse) / Wireless input devices",
+    "anchor": "wireless-input-devices",
+    "text": "For instructions, see Connect Bluetooth peripherals in the Configuration page. For a list of Raspberry Pi models that come with Bluetooth, see Networking."
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Equipment / Output peripherals (display and audio)",
+    "anchor": "output-peripherals",
+    "text": "If you’re setting your Raspberry Pi up as a desktop computer, it needs a display so that you can see what you’re doing. Additionally, you can connect speakers or headphones for audio output. If you’re using an official Raspberry Pi Monitor, you can connect speakers or headphones through the 3.5 mm audio jack at the back of the display."
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Equipment / Output peripherals (display and audio) / Displays",
+    "anchor": "displays",
+    "text": "You can use the display outputs available on your Raspberry Pi to connect monitors. If your Raspberry Pi has more than one HDMI port, plug your primary monitor into the port marked HDMI0."
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Equipment / Output peripherals (display and audio) / Displays",
+    "anchor": "displays",
+    "text": "Note Displays typically require their own source of power. If you’re using an official Raspberry Pi Monitor, you can connect your monitor to power through a USB power cable connected to your Raspberry Pi. When you power on your Raspberry Pi, it then provides power to the Raspberry Pi monitor."
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Equipment / Output peripherals (display and audio) / Displays",
+    "anchor": "displays",
+    "text": "On Raspberry Pi 4 and later, both HDMI outputs support up to 4K resolution, though at different refresh rates depending on model."
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Equipment / Output peripherals (display and audio) / Displays",
+    "anchor": "displays",
+    "text": "Plugging a micro HDMI cable into a Raspberry Pi"
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Equipment / Output peripherals (display and audio) / Displays",
+    "anchor": "displays",
+    "text": "While newer Raspberry Pi models use micro HDMI, and Raspberry Pi Zero models use mini HDMI, most displays use full-size HDMI. You can use a micro-HDMI-to-HDMI cable or mini-HDMI-to-HDMI cable (or an mini-HDMI-to-HDMI adaptor) to connect these models to an HDMI display. If your display doesn’t have an HDMI connector, use an adapter cable to convert the HDMI end into a DVI-D, DisplayPort or VGA connector."
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Equipment / Output peripherals (display and audio) / Displays",
+    "anchor": "displays",
+    "text": "The following table lists the available display outputs and recommended cable adapters for different Raspberry Pi models."
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Equipment / Output peripherals (display and audio) / Displays",
+    "anchor": "displays",
+    "text": "Available display outputs and cable adapters"
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Equipment / Output peripherals (display and audio) / Displays",
+    "anchor": "displays",
+    "text": "Model Display outputs Cables and adapters for displays using full-size HDMI"
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Equipment / Output peripherals (display and audio) / Displays",
+    "anchor": "displays",
+    "text": "Raspberry Pi 5, 400, 500, and 500+"
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Equipment / Output peripherals (display and audio) / Displays",
+    "anchor": "displays",
+    "text": "Two micro-HDMI ports for dual display support."
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Equipment / Output peripherals (display and audio) / Displays",
+    "anchor": "displays",
+    "text": "Use a micro-HDMI-to-HDMI cable; connect the larger (full HDMI) end of the cable to your display."
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Equipment / Output peripherals (display and audio) / Displays",
+    "anchor": "displays",
+    "text": "Raspberry Pi 4 Model B"
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Equipment / Output peripherals (display and audio) / Displays",
+    "anchor": "displays",
+    "text": "Two micro-HDMI ports, plus a 3.5 mm TRRS jack for audio and composite video."
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Equipment / Output peripherals (display and audio) / Displays",
+    "anchor": "displays",
+    "text": "Use a micro-HDMI-to-HDMI cable; connect the larger (full HDMI) end of the cable to your display."
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Equipment / Output peripherals (display and audio) / Displays",
+    "anchor": "displays",
+    "text": "Raspberry Pi 3 (all models)"
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Equipment / Output peripherals (display and audio) / Displays",
+    "anchor": "displays",
+    "text": "HDMI port plus a 3.5 mm TRRS jack for audio and composite video."
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Equipment / Output peripherals (display and audio) / Displays",
+    "anchor": "displays",
+    "text": "Use a standard HDMI cable."
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Equipment / Output peripherals (display and audio) / Displays",
+    "anchor": "displays",
+    "text": "Raspberry Pi 2 Model B"
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Equipment / Output peripherals (display and audio) / Displays",
+    "anchor": "displays",
+    "text": "HDMI port plus a 3.5 mm TRRS jack for audio and composite video."
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Equipment / Output peripherals (display and audio) / Displays",
+    "anchor": "displays",
+    "text": "Use a standard HDMI cable."
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Equipment / Output peripherals (display and audio) / Displays",
+    "anchor": "displays",
+    "text": "Raspberry Pi 1 Model A+ and B+"
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Equipment / Output peripherals (display and audio) / Displays",
+    "anchor": "displays",
+    "text": "HDMI port plus a 3.5 mm TRRS jack for audio and composite video."
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Equipment / Output peripherals (display and audio) / Displays",
+    "anchor": "displays",
+    "text": "Use a standard HDMI cable."
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Equipment / Output peripherals (display and audio) / Displays",
+    "anchor": "displays",
+    "text": "Raspberry Pi 1 Model A and B"
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Equipment / Output peripherals (display and audio) / Displays",
+    "anchor": "displays",
+    "text": "HDMI port plus a 3.5 mm TRRS jack for audio, and phono jack for composite video."
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Equipment / Output peripherals (display and audio) / Displays",
+    "anchor": "displays",
+    "text": "Use a standard HDMI cable."
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Equipment / Output peripherals (display and audio) / Displays",
+    "anchor": "displays",
+    "text": "Raspberry Pi Zero (all models)"
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Equipment / Output peripherals (display and audio) / Displays",
+    "anchor": "displays",
+    "text": "Mini HDMI port."
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Equipment / Output peripherals (display and audio) / Displays",
+    "anchor": "displays",
+    "text": "Use a mini-HDMI-to-HDMI cable; connect the larger (full HDMI) end of the cable to your display."
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Equipment / Output peripherals (display and audio) / Displays",
+    "anchor": "displays",
+    "text": "Note No Raspberry Pi models support video over USB-C (DisplayPort Alt Mode). No USB-C port on a Raspberry Pi can be used to connect a monitor."
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Equipment / Output peripherals (display and audio) / Displays",
+    "anchor": "displays",
+    "text": "If your display has more than one HDMI connector, check the number of the port that you connect to. This number represents the input that you need to switch to in order to see what your Raspberry Pi is displaying."
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Equipment / Output peripherals (display and audio) / Audio",
+    "anchor": "audio",
+    "text": "Depending on your Raspberry Pi model, you can output audio over HDMI, USB, Bluetooth, or 3.5 mm jack. You can also connect to audio through the 3.5 mm jack at the back of an official Raspberry Pi Monitor."
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Equipment / Output peripherals (display and audio) / Audio",
+    "anchor": "audio",
+    "text": "All Raspberry Pi models with HDMI, micro HDMI, or mini HDMI support audio output over HDMI."
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Equipment / Output peripherals (display and audio) / Audio",
+    "anchor": "audio",
+    "text": "All Raspberry Pi models support audio over USB."
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Equipment / Output peripherals (display and audio) / Audio",
+    "anchor": "audio",
+    "text": "All Raspberry Pi models that are equipped with Bluetooth support Bluetooth audio."
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Equipment / Output peripherals (display and audio) / Audio",
+    "anchor": "audio",
+    "text": "All variants of Raspberry Pi 1, 2, 3, and 4 include a 3.5 mm auxiliary TRRS jack, which might require amplification for sufficient output volume. The TRRS jack provides line-level output, not amplified speaker-level output."
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Power supply",
+    "anchor": "power",
+    "text": "Connecting your Raspberry Pi to power is the last step in setting up your hardware. We recommend using an official Raspberry Pi power supply suitable for the Raspberry Pi model you’re powering."
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Power supply",
+    "anchor": "power",
+    "text": "Your Raspberry Pi turns on as soon as you connect it to power. This is true unless you’ve edited your EEPROM settings to keep your Raspberry Pi 5 device powered off until you press the power button."
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Power supply / Recommended power supply",
+    "anchor": "recommended-power-supply",
+    "text": "We recommend using an official Raspberry Pi power supply."
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Power supply / Recommended power supply",
+    "anchor": "recommended-power-supply",
+    "text": "Different Raspberry Pi models require different amounts of power to run properly. The following table lists which USB Power Delivery mode is required for each model."
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Power supply / Recommended power supply",
+    "anchor": "recommended-power-supply",
+    "text": "Note The recommended voltage requirements shown here are measured at the plug, not the supply. Allow for voltage loss in the cable, especially if your power supply cable is removable."
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Power supply / Recommended power supply",
+    "anchor": "recommended-power-supply",
+    "text": "Recommended power supply depending on Raspberry Pi model"
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Power supply / Recommended power supply",
+    "anchor": "recommended-power-supply",
+    "text": "Model Recommended voltage at current Recommended Raspberry Pi power supply"
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Power supply / Recommended power supply",
+    "anchor": "recommended-power-supply",
+    "text": "Raspberry Pi 500+"
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Power supply / Recommended power supply",
+    "anchor": "recommended-power-supply",
+    "text": "5 V at 5 A"
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Power supply / Recommended power supply",
+    "anchor": "recommended-power-supply",
+    "text": "27 W USB-C power supply"
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Power supply / Recommended power supply",
+    "anchor": "recommended-power-supply",
+    "text": "Raspberry Pi 5 and Raspberry Pi 500"
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Power supply / Recommended power supply",
+    "anchor": "recommended-power-supply",
+    "text": "5 V at 5 A; 5 V at 3 A limits peripherals to 600 mA"
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Power supply / Recommended power supply",
+    "anchor": "recommended-power-supply",
+    "text": "27 W USB-C power supply"
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Power supply / Recommended power supply",
+    "anchor": "recommended-power-supply",
+    "text": "Raspberry Pi 4 Model B and Raspberry Pi 400"
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Power supply / Recommended power supply",
+    "anchor": "recommended-power-supply",
+    "text": "5 V at 3 A"
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Power supply / Recommended power supply",
+    "anchor": "recommended-power-supply",
+    "text": "15 W USB-C power supply"
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Power supply / Recommended power supply",
+    "anchor": "recommended-power-supply",
+    "text": "Raspberry Pi 3 (all models)"
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Power supply / Recommended power supply",
+    "anchor": "recommended-power-supply",
+    "text": "5 V at 2.5 A"
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Power supply / Recommended power supply",
+    "anchor": "recommended-power-supply",
+    "text": "12.5 W Micro USB power supply"
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Power supply / Recommended power supply",
+    "anchor": "recommended-power-supply",
+    "text": "Raspberry Pi 2 Model B"
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Power supply / Recommended power supply",
+    "anchor": "recommended-power-supply",
+    "text": "5 V at 2.5 A"
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Power supply / Recommended power supply",
+    "anchor": "recommended-power-supply",
+    "text": "12.5 W Micro USB power supply"
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Power supply / Recommended power supply",
+    "anchor": "recommended-power-supply",
+    "text": "Raspberry Pi 1 (all models)"
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Power supply / Recommended power supply",
+    "anchor": "recommended-power-supply",
+    "text": "5 V at 2.5 A"
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Power supply / Recommended power supply",
+    "anchor": "recommended-power-supply",
+    "text": "12.5 W Micro USB power supply"
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Power supply / Recommended power supply",
+    "anchor": "recommended-power-supply",
+    "text": "Raspberry Pi Zero (all models)"
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Power supply / Recommended power supply",
+    "anchor": "recommended-power-supply",
+    "text": "5 V at 2.5 A"
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Power supply / Recommended power supply",
+    "anchor": "recommended-power-supply",
+    "text": "12.5 W Micro USB power supply"
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Power supply / Connecting to power",
+    "anchor": "connecting-to-power",
+    "text": "Before powering on your Raspberry Pi you must flash (write) the operating system (OS) image onto the storage for your device, otherwise your Raspberry Pi won’t start. For more information, see Boot media."
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Power supply / Connecting to power",
+    "anchor": "connecting-to-power",
+    "text": "After configuring your boot media, inserting it into your Raspberry Pi, and assembling all the necessary peripherals, plug your power supply into the port on your Raspberry Pi labelled either POWER IN, PWR IN, or PWR. Some Raspberry Pi models, such as the Zero series, have output USB ports with the same form factor as the power port. Use the correct port on your Raspberry Pi. Then, plug the other end of the power supply into an electrical socket and turn it on."
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Power supply / Connecting to power",
+    "anchor": "connecting-to-power",
+    "text": "The Raspberry Pi then powers on, indicated by the power or status LED lighting up. It then shows you an information screen with the Raspberry Pi logo on it. Next, your Raspberry Pi loads its operating system from your boot media."
+  },
+  {
+    "heading": "Getting started / Hardware prerequisites / Power supply / Connecting to power",
+    "anchor": "connecting-to-power",
+    "text": "Plugging a power supply into a Raspberry Pi"
+  },
+  {
+    "heading": "Getting started / Networking",
+    "anchor": "networking",
+    "text": "The following table lists the connectivity specifications for Raspberry Pi devices."
+  },
+  {
+    "heading": "Getting started / Networking",
+    "anchor": "networking",
+    "text": "If your Raspberry Pi device doesn’t have an Ethernet port, you can still connect to a wired internet connection using a USB-to-Ethernet adapter."
+  },
+  {
+    "heading": "Getting started / Networking",
+    "anchor": "networking",
+    "text": "Similarly, if your Raspberry Pi device doesn’t have built-in Wi-Fi, you can still connect to a wireless internet connection using a USB-to-Wi-Fi adapter."
+  },
+  {
+    "heading": "Getting started / Networking",
+    "anchor": "networking",
+    "text": "Raspberry Pi models with built-in connectivity"
+  },
+  {
+    "heading": "Getting started / Networking",
+    "anchor": "networking",
+    "text": "Model Name Wireless Ethernet"
+  },
+  {
+    "heading": "Getting started / Networking",
+    "anchor": "networking",
+    "text": "Raspberry Pi 3B+ and newer"
+  },
+  {
+    "heading": "Getting started / Networking",
+    "anchor": "networking",
+    "text": "Yes. Dual-band Wi-Fi (2.4/5 GHz)"
+  },
+  {
+    "heading": "Getting started / Networking",
+    "anchor": "networking",
+    "text": "Yes. 300 Mb/s for Rasberry Pi 3B+, and Gigabit Ethernet for Raspberry Pi 4B and newer"
+  },
+  {
+    "heading": "Getting started / Networking",
+    "anchor": "networking",
+    "text": "Raspberry Pi 3B"
+  },
+  {
+    "heading": "Getting started / Networking",
+    "anchor": "networking",
+    "text": "Yes, 2.4 GHz only"
+  },
+  {
+    "heading": "Getting started / Networking",
+    "anchor": "networking",
+    "text": "Yes"
+  },
+  {
+    "heading": "Getting started / Networking",
+    "anchor": "networking",
+    "text": "Raspberry Pi 3A+"
+  },
+  {
+    "heading": "Getting started / Networking",
+    "anchor": "networking",
+    "text": "Yes. Dual-band Wi-Fi (2.4/5 GHz)"
+  },
+  {
+    "heading": "Getting started / Networking",
+    "anchor": "networking",
+    "text": "No"
+  },
+  {
+    "heading": "Getting started / Networking",
+    "anchor": "networking",
+    "text": "Raspberry Pi 1B, 1B+, and 2B"
+  },
+  {
+    "heading": "Getting started / Networking",
+    "anchor": "networking",
+    "text": "No"
+  },
+  {
+    "heading": "Getting started / Networking",
+    "anchor": "networking",
+    "text": "Yes"
+  },
+  {
+    "heading": "Getting started / Networking",
+    "anchor": "networking",
+    "text": "All keyboard computers (Raspberry Pi 400, 500, and 500+)"
+  },
+  {
+    "heading": "Getting started / Networking",
+    "anchor": "networking",
+    "text": "Yes. Dual-band Wi-Fi (2.4/5 GHz)"
+  },
+  {
+    "heading": "Getting started / Networking",
+    "anchor": "networking",
+    "text": "Yes. Gigabit Ethernet"
+  },
+  {
+    "heading": "Getting started / Networking",
+    "anchor": "networking",
+    "text": "Raspberry Pi Zero W and Zero 2 W"
+  },
+  {
+    "heading": "Getting started / Networking",
+    "anchor": "networking",
+    "text": "Yes, 2.4 GHz only"
+  },
+  {
+    "heading": "Getting started / Networking",
+    "anchor": "networking",
+    "text": "No"
+  },
+  {
+    "heading": "Getting started / Networking",
+    "anchor": "networking",
+    "text": "Compute Module 5 (CM5) and Compute Module 4 (CM4)"
+  },
+  {
+    "heading": "Getting started / Networking",
+    "anchor": "networking",
+    "text": "Optional dual-band Wi-Fi (2.4/5 GHz)"
+  },
+  {
+    "heading": "Getting started / Networking",
+    "anchor": "networking",
+    "text": "Yes. Gigabit Ethernet."
+  },
+  {
+    "heading": "Getting started / Networking",
+    "anchor": "networking",
+    "text": "Compute Modules 3+ (CM3+) and older"
+  },
+  {
+    "heading": "Getting started / Networking",
+    "anchor": "networking",
+    "text": "No"
+  },
+  {
+    "heading": "Getting started / Networking",
+    "anchor": "networking",
+    "text": "Optional"
+  },
+  {
+    "heading": "Getting started / Set up your Raspberry Pi",
+    "anchor": "setup",
+    "text": "A Raspberry Pi is commonly used in two ways:"
+  },
+  {
+    "heading": "Getting started / Set up your Raspberry Pi",
+    "anchor": "setup",
+    "text": "As a desktop computer. An interactive system with a desktop environment. This setup requires a display, a cable to connect your Raspberry Pi to the display, a keyboard, and a mouse. For information about these accessories, see Equipment."
+  },
+  {
+    "heading": "Getting started / Set up your Raspberry Pi",
+    "anchor": "setup",
+    "text": "As a headless computer. A system that operates without traditional peripherals (display, keyboard, and mouse). You access it through Raspberry Pi Connect or from another computer on the same network using SSH over Wi-Fi or Ethernet. You can preconfigure the hostname, user account, network connection, and SSH access when you install an operating system."
+  },
+  {
+    "heading": "Getting started / Set up your Raspberry Pi / Standard (desktop) setup",
+    "anchor": "desktop-setup",
+    "text": "Broadly, a desktop setup for your Raspberry Pi involves boot media, peripherals, and power, implemented in order. Network connection is optional."
+  },
+  {
+    "heading": "Getting started / Set up your Raspberry Pi / Standard (desktop) setup / Step 1. Prepare your boot media",
+    "anchor": "step-1-prepare-your-boot-media",
+    "text": "Use Raspberry Pi Imager to install the OS onto your boot media."
+  },
+  {
+    "heading": "Getting started / Set up your Raspberry Pi / Standard (desktop) setup / Step 1. Prepare your boot media",
+    "anchor": "step-1-prepare-your-boot-media",
+    "text": "This is a prerequisite for using your Raspberry Pi and is where you configure most of its key settings for the first time, including hostname, localisation, user credentials, Wi-Fi connection, and remote access."
+  },
+  {
+    "heading": "Getting started / Set up your Raspberry Pi / Standard (desktop) setup / Step 1. Prepare your boot media",
+    "anchor": "step-1-prepare-your-boot-media",
+    "text": "Other settings can be configured later. For instructions, see Install an OS onto boot media."
+  },
+  {
+    "heading": "Getting started / Set up your Raspberry Pi / Standard (desktop) setup / Step 1. Prepare your boot media",
+    "anchor": "step-1-prepare-your-boot-media",
+    "text": "After installing an OS onto your boot media, connect it into your Raspberry Pi. On newer models, this is typically a microSD card inserted into the slot on the underside of the device. If you installed the OS on any other storage device, you can connect it to your Raspberry Pi using other compatible connectors."
+  },
+  {
+    "heading": "Getting started / Set up your Raspberry Pi / Standard (desktop) setup / Step 2. Connect peripherals",
+    "anchor": "step-2-connect-peripherals",
+    "text": "To use your Raspberry Pi as a desktop computer, you can connect the following peripherals:"
+  },
+  {
+    "heading": "Getting started / Set up your Raspberry Pi / Standard (desktop) setup / Step 2. Connect peripherals",
+    "anchor": "step-2-connect-peripherals",
+    "text": "Input peripherals:"
+  },
+  {
+    "heading": "Getting started / Set up your Raspberry Pi / Standard (desktop) setup / Step 2. Connect peripherals",
+    "anchor": "step-2-connect-peripherals",
+    "text": "Keyboard. Required for a desktop computer using a flagship Raspberry Pi or Raspberry Pi Zero; not required if your Raspberry Pi is a keyboard computer (Raspberry Pi 400, 500, or 500+)."
+  },
+  {
+    "heading": "Getting started / Set up your Raspberry Pi / Standard (desktop) setup / Step 2. Connect peripherals",
+    "anchor": "step-2-connect-peripherals",
+    "text": "Mouse. Required for a desktop computer."
+  },
+  {
+    "heading": "Getting started / Set up your Raspberry Pi / Standard (desktop) setup / Step 2. Connect peripherals",
+    "anchor": "step-2-connect-peripherals",
+    "text": "Output peripherals:"
+  },
+  {
+    "heading": "Getting started / Set up your Raspberry Pi / Standard (desktop) setup / Step 2. Connect peripherals",
+    "anchor": "step-2-connect-peripherals",
+    "text": "Display. Required for a desktop computer."
+  },
+  {
+    "heading": "Getting started / Set up your Raspberry Pi / Standard (desktop) setup / Step 2. Connect peripherals",
+    "anchor": "step-2-connect-peripherals",
+    "text": "Audio. Optional."
+  },
+  {
+    "heading": "Getting started / Set up your Raspberry Pi / Standard (desktop) setup / Step 2. Connect peripherals",
+    "anchor": "step-2-connect-peripherals",
+    "text": "Connecting peripherals to a Raspberry Pi"
+  },
+  {
+    "heading": "Getting started / Set up your Raspberry Pi / Standard (desktop) setup / Step 3. Connect to power",
+    "anchor": "step-3-connect-to-power",
+    "text": "After connecting your peripherals, plug the power supply onto the USB-C (or micro USB on older models) power port on your Raspberry Pi."
+  },
+  {
+    "heading": "Getting started / Set up your Raspberry Pi / Standard (desktop) setup / Step 3. Connect to power",
+    "anchor": "step-3-connect-to-power",
+    "text": "Ensure that your power supply meets the voltage and current requirements of your Raspberry Pi model. For more information, see Power supply."
+  },
+  {
+    "heading": "Getting started / Set up your Raspberry Pi / Standard (desktop) setup / Step 3. Connect to power",
+    "anchor": "step-3-connect-to-power",
+    "text": "When your Raspberry Pi powers on, a status LED lights up, and if your Raspberry Pi is connected to a monitor, a boot screen appears. This can take a few minutes."
+  },
+  {
+    "heading": "Getting started / Set up your Raspberry Pi / Standard (desktop) setup / Step 4. Connect to a network (optional)",
+    "anchor": "step-4-connect-to-a-network-optional",
+    "text": "After you’ve installed an OS onto your boot media and inserted it into your Raspberry Pi, you can set up network connectivity. This can be a wired (Ethernet) connection or a wireless (Wi-Fi) connection."
+  },
+  {
+    "heading": "Getting started / Set up your Raspberry Pi / Standard (desktop) setup / Step 4. Connect to a network (optional) / Connect to a wireless network",
+    "anchor": "connect-to-a-wireless-network",
+    "text": "Connecting to a wireless network typically happens during boot media configuration. For instructions on configuring your boot media, see Install an OS onto boot media. You can also configure a wireless network later from the desktop or from the command line. For instructions, see Connect to a wireless network in the Configuration page."
+  },
+  {
+    "heading": "Getting started / Set up your Raspberry Pi / Standard (desktop) setup / Step 4. Connect to a network (optional) / Connect to a wireless network",
+    "anchor": "connect-to-a-wireless-network",
+    "text": "Some wireless adapters and some Raspberry Pi models don’t support 5 GHz networks; check the Raspberry Pi Product page for your wireless module to ensure compatibility with your preferred network. For information about which Raspberry Pi models support wireless networks, see Networking."
+  },
+  {
+    "heading": "Getting started / Set up your Raspberry Pi / Standard (desktop) setup / Step 4. Connect to a network (optional) / Connect to a wired network",
+    "anchor": "connect-to-a-wired-network",
+    "text": "To connect your Raspberry Pi to a wired network, insert an Ethernet cable into your Raspberry Pi device’s Ethernet port until you hear a click. You can use a USB Ethernet adapter if your Raspberry Pi model doesn’t include an Ethernet port."
+  },
+  {
+    "heading": "Getting started / Set up your Raspberry Pi / Standard (desktop) setup / Step 4. Connect to a network (optional) / Connect to a wired network",
+    "anchor": "connect-to-a-wired-network",
+    "text": "Connect the other end of the cable to a port in your network hub, switch, or router. Raspberry Pi OS automatically connects to the network."
+  },
+  {
+    "heading": "Getting started / Set up your Raspberry Pi / Standard (desktop) setup / Step 4. Connect to a network (optional) / Connect to a wired network",
+    "anchor": "connect-to-a-wired-network",
+    "text": "To remove the Ethernet cable, press on the clip at the bottom of the connector and gently slide the cable out from the port."
+  },
+  {
+    "heading": "Getting started / Set up your Raspberry Pi / Standard (desktop) setup / Step 4. Connect to a network (optional) / Connect to a wired network",
+    "anchor": "connect-to-a-wired-network",
+    "text": "Plugging an Ethernet cable into a Raspberry Pi"
+  },
+  {
+    "heading": "Getting started / Set up your Raspberry Pi / Headless (remote) setup",
+    "anchor": "headless-setup",
+    "text": "A headless Raspberry Pi operates without a monitor, keyboard, or mouse. You control it remotely over a network. For this, you must have:"
+  },
+  {
+    "heading": "Getting started / Set up your Raspberry Pi / Headless (remote) setup",
+    "anchor": "headless-setup",
+    "text": "A network connection (Wi-Fi or Ethernet). Some wireless adapters and some Raspberry Pi models don’t support 5 GHz networks; check the documentation for your wireless module to ensure compatibility with your preferred network. For information about which Raspberry Pi models support wireless networks, see Networking."
+  },
+  {
+    "heading": "Getting started / Set up your Raspberry Pi / Headless (remote) setup",
+    "anchor": "headless-setup",
+    "text": "Remote access using either SSH or Raspberry Pi Connect for the first boot of the device. After first boot, you can also use VNC for remote desktop access."
+  },
+  {
+    "heading": "Getting started / Set up your Raspberry Pi / Headless (remote) setup",
+    "anchor": "headless-setup",
+    "text": "Note VNC is incompatible with the Lite versions of Raspberry Pi OS."
+  },
+  {
+    "heading": "Getting started / Set up your Raspberry Pi / Headless (remote) setup",
+    "anchor": "headless-setup",
+    "text": "We recommend that you set up a headless device using Raspberry Pi Imager. This allows you to:"
+  },
+  {
+    "heading": "Getting started / Set up your Raspberry Pi / Headless (remote) setup",
+    "anchor": "headless-setup",
+    "text": "Choose between Raspberry Pi OS and Raspberry Pi OS Lite."
+  },
+  {
+    "heading": "Getting started / Set up your Raspberry Pi / Headless (remote) setup",
+    "anchor": "headless-setup",
+    "text": "Configure networking."
+  },
+  {
+    "heading": "Getting started / Set up your Raspberry Pi / Headless (remote) setup",
+    "anchor": "headless-setup",
+    "text": "Configure remote access."
+  },
+  {
+    "heading": "Getting started / Set up your Raspberry Pi / Headless (remote) setup",
+    "anchor": "headless-setup",
+    "text": "Set user credentials (username and password)."
+  },
+  {
+    "heading": "Getting started / Set up your Raspberry Pi / Headless (remote) setup",
+    "anchor": "headless-setup",
+    "text": "You can additionally enable VNC and Raspberry Pi Connect either from the desktop or by using the interactive raspi-config tool. For instructions, see Remote access."
+  },
+  {
+    "heading": "Getting started / Set up your Raspberry Pi / Headless (remote) setup / Step 1. Prepare your boot media",
+    "anchor": "step-1-prepare-your-boot-media-2",
+    "text": "Use Raspberry Pi Imager to transform your storage device into bootable media with the Raspberry Pi operating system installed. During this process, you also also configure the networking, remote access, and user credentials (username and password) required for a headless setup."
+  },
+  {
+    "heading": "Getting started / Set up your Raspberry Pi / Headless (remote) setup / Step 1. Prepare your boot media",
+    "anchor": "step-1-prepare-your-boot-media-2",
+    "text": "Follow the instructions to install an OS onto boot media using Raspberry Pi Imager."
+  },
+  {
+    "heading": "Getting started / Set up your Raspberry Pi / Headless (remote) setup / Step 1. Prepare your boot media",
+    "anchor": "step-1-prepare-your-boot-media-2",
+    "text": "Because a headless setup doesn’t require a desktop environment, we recommend choosing Raspberry Pi OS Lite as your operating system in Raspberry Pi Imager."
+  },
+  {
+    "heading": "Getting started / Set up your Raspberry Pi / Headless (remote) setup / Step 1. Prepare your boot media",
+    "anchor": "step-1-prepare-your-boot-media-2",
+    "text": "On first boot, only SSH and Raspberry Pi Connect are available for remote access. Ensure that you configure one of these options when customising your operating system with Imager. If you choose not to customise the image using Raspberry Pi Imager, you can instead set up SSH manually."
+  },
+  {
+    "heading": "Getting started / Set up your Raspberry Pi / Headless (remote) setup / Step 1. Prepare your boot media",
+    "anchor": "step-1-prepare-your-boot-media-2",
+    "text": "After installing an OS, connect your boot media to your Raspberry Pi."
+  },
+  {
+    "heading": "Getting started / Set up your Raspberry Pi / Headless (remote) setup / Step 1. Prepare your boot media",
+    "anchor": "step-1-prepare-your-boot-media-2",
+    "text": "For most models, this is typically a microSD card inserted into the slot on the underside of the device."
+  },
+  {
+    "heading": "Getting started / Set up your Raspberry Pi / Headless (remote) setup / Step 1. Prepare your boot media",
+    "anchor": "step-1-prepare-your-boot-media-2",
+    "text": "If you installed the OS on any other storage device, you can connect it to your Raspberry Pi using the appropriate adapter or a compatible connector."
+  },
+  {
+    "heading": "Getting started / Set up your Raspberry Pi / Headless (remote) setup / Step 2. Connect to power",
+    "anchor": "step-2-connect-to-power",
+    "text": "After preparing your boot media and connecting it to your Raspberry Pi, plug the power supply into the USB-C (or micro USB on older models) power port on your Raspberry Pi. Ensure that your power supply meets the voltage and current requirements of your Raspberry Pi model. For more information, see Power supply."
+  },
+  {
+    "heading": "Getting started / Set up your Raspberry Pi / Headless (remote) setup / Step 2. Connect to power",
+    "anchor": "step-2-connect-to-power",
+    "text": "When your Raspberry Pi powers on, a status LED lights up."
+  },
+  {
+    "heading": "Getting started / Set up your Raspberry Pi / Headless (remote) setup / Step 3. Connect to a network",
+    "anchor": "step-3-connect-to-a-network",
+    "text": "After you’ve installed an OS onto your boot media, inserted it into your Raspberry Pi, and connected your Raspberry Pi to power, you can set up network connectivity so that it can communicate with your computer. This can be a wireless (Wi-Fi) connection (typically set up during step 1 using Imager) or a wired (Ethernet) connection."
+  },
+  {
+    "heading": "Getting started / Set up your Raspberry Pi / Headless (remote) setup / Step 3. Connect to a network / Connect to a wireless network",
+    "anchor": "connect-to-a-wireless-network-2",
+    "text": "Note Some wireless adapters and Raspberry Pi models don’t support 5 GHz networks, so check the documentation for your wireless model to ensure compatibility with your preferred network. For more information, see Networking."
+  },
+  {
+    "heading": "Getting started / Set up your Raspberry Pi / Headless (remote) setup / Step 3. Connect to a network / Connect to a wireless network",
+    "anchor": "connect-to-a-wireless-network-2",
+    "text": "If you used Imager to set up your SSID and wireless network details in Step 1, your Raspberry Pi attempts to connect to the wireless network on first boot."
+  },
+  {
+    "heading": "Getting started / Set up your Raspberry Pi / Headless (remote) setup / Step 3. Connect to a network / Connect to a wireless network",
+    "anchor": "connect-to-a-wireless-network-2",
+    "text": "If you didn’t set up a wireless network connection in Step 1, connect the headless Raspberry Pi device to a wired network instead. For instructions, see Connect to a wired network."
+  },
+  {
+    "heading": "Getting started / Set up your Raspberry Pi / Headless (remote) setup / Step 3. Connect to a network / Connect to a wireless network",
+    "anchor": "connect-to-a-wireless-network-2",
+    "text": "Note Previous versions of Raspberry Pi OS made use of a wpa_supplicant.conf file, which can be placed into the boot folder to configure wireless network settings. This functionality isn’t available from Raspberry Pi OS Bookworm and onwards."
+  },
+  {
+    "heading": "Getting started / Set up your Raspberry Pi / Headless (remote) setup / Step 3. Connect to a network / Connect to a wired network",
+    "anchor": "headless-ethernet",
+    "text": "If you used Imager to set up your SSID and wireless network details in Step 1, you can skip this step and go to Step 4."
+  },
+  {
+    "heading": "Getting started / Set up your Raspberry Pi / Headless (remote) setup / Step 3. Connect to a network / Connect to a wired network",
+    "anchor": "headless-ethernet",
+    "text": "Attach an Ethernet cable into your Raspberry Pi device’s Ethernet port until you hear a click. If your Raspberry Pi model doesn’t include an Ethernet port, use a USB Ethernet adapter."
+  },
+  {
+    "heading": "Getting started / Set up your Raspberry Pi / Headless (remote) setup / Step 3. Connect to a network / Connect to a wired network",
+    "anchor": "headless-ethernet",
+    "text": "Connect the other end of the cable to a port in your router. Raspberry Pi OS automatically connects to the network."
+  },
+  {
+    "heading": "Getting started / Set up your Raspberry Pi / Headless (remote) setup / Step 3. Connect to a network / Connect to a wired network",
+    "anchor": "headless-ethernet",
+    "text": "Plugging an Ethernet cable into a Raspberry Pi"
+  },
+  {
+    "heading": "Getting started / Set up your Raspberry Pi / Headless (remote) setup / Step 4. Access your Raspberry Pi",
+    "anchor": "step-4-access-your-raspberry-pi",
+    "text": "On first boot, the only remote access options to your headless Raspberry Pi are SSH or Raspberry Pi Connect."
+  },
+  {
+    "heading": "Getting started / Set up your Raspberry Pi / Headless (remote) setup / Step 4. Access your Raspberry Pi",
+    "anchor": "step-4-access-your-raspberry-pi",
+    "text": "For information about using SSH from another computer, see Connect to an SSH server."
+  },
+  {
+    "heading": "Getting started / Set up your Raspberry Pi / Headless (remote) setup / Step 4. Access your Raspberry Pi",
+    "anchor": "step-4-access-your-raspberry-pi",
+    "text": "For information about using Raspberry Pi Connect, see the Raspberry Pi Connect documentation."
+  },
+  {
+    "heading": "Getting started / Set up your Raspberry Pi / Headless (remote) setup / Step 4. Access your Raspberry Pi",
+    "anchor": "step-4-access-your-raspberry-pi",
+    "text": "If you installed a version of Raspberry Pi OS that includes the desktop (Raspberry Pi OS or Raspberry Pi OS Full), you can now enable VNC for subsequent connections. For instructions, see Remote access."
+  },
+  {
+    "heading": "Getting started / Set up your Raspberry Pi / Headless (remote) setup / Manual setup for SSH",
+    "anchor": "manual-ssh-setup",
+    "text": "If you didn’t customise the image for remote access using Raspberry Pi Imager in Step 1, you can instead set up SSH manually. On your boot media’s bootfs partition:"
+  },
+  {
+    "heading": "Getting started / Set up your Raspberry Pi / Headless (remote) setup / Manual setup for SSH",
+    "anchor": "manual-ssh-setup",
+    "text": "Create an empty file named ssh."
+  },
+  {
+    "heading": "Getting started / Set up your Raspberry Pi / Headless (remote) setup / Manual setup for SSH",
+    "anchor": "manual-ssh-setup",
+    "text": "Create a file named userconf.txt with a single line of text: <username>:<encrypted-password>."
+  },
+  {
+    "heading": "Getting started / Set up your Raspberry Pi / Headless (remote) setup / Manual setup for SSH",
+    "anchor": "manual-ssh-setup",
+    "text": "Replace <username> with your username and <encrypted-password> with an encrypted representation of your password."
+  },
+  {
+    "heading": "Getting started / Set up your Raspberry Pi / Headless (remote) setup / Manual setup for SSH",
+    "anchor": "manual-ssh-setup",
+    "text": "Username. Your username must start with a letter and can only contain lowercase letters, digits, underscores, and hyphens. Your username can be a maximum of 31 characters."
+  },
+  {
+    "heading": "Getting started / Set up your Raspberry Pi / Headless (remote) setup / Manual setup for SSH",
+    "anchor": "manual-ssh-setup",
+    "text": "Encrypted password. Use OpenSSL to generate an encrypted password. From the command line, run openssl passwd -6 and then, when prompted, enter your password and verify it. This command outputs an encrypted version of the supplied password."
+  },
+  {
+    "heading": "Getting started / Set up your Raspberry Pi / Headless (remote) setup / Manual setup for SSH",
+    "anchor": "manual-ssh-setup",
+    "text": "Note On macOS, ensure that you use OpenSSL to run the command. The default SSL application on macOS is LibreSSL, which doesn’t support the -6 parameter. To verify whether you’re running OpenSSL or LibreSSL, run openssl version. You can install OpenSSL with brew install openssl. For more information, see the documentation for OpenSSL, brew, and macOS."
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media",
+    "anchor": "install",
+    "text": "To use your Raspberry Pi, you must first install (flash) an operating system (OS) onto your storage device, making it a boot device. By default, Raspberry Pi devices check for an OS on any SD card inserted into the SD card slot. Some Raspberry Pi models allow you to boot an OS from other storage devices, such as USB drives, storage connected through a HAT, and network storage. The following instructions assume that you’re using a microSD card."
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media",
+    "anchor": "install",
+    "text": "We recommend installing an OS to your storage device using Raspberry Pi Imager on another computer. For instructions, see Install using Imager. If you don’t have access to another computer for writing an OS image to the storage device, you might be able to install an operating system directly on your Raspberry Pi from the internet. For instructions, see Install over the network."
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Exceptions",
+    "anchor": "exceptions",
+    "text": "Raspberry Pi 500 and some Raspberry Pi desktop and personal computer kits come with a microSD card that’s pre-installed with Raspberry Pi OS. Raspberry Pi 500+ also includes an SSD with Raspberry Pi OS pre-installed. In these cases, you don’t have to follow the installation instructions on this page. However, we recommend that you update the pre-installed OS to the latest version. For instructions, see Update your current Raspberry Pi software."
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Exceptions",
+    "anchor": "exceptions",
+    "text": "If you want to reconfigure your Raspberry Pi, you can do so from the menu at the top of the display attached to your Raspberry Pi. For example, you can set or change your wireless network from the Wi-Fi icon in the top-right corner. For instructions, see Connect to a wireless network in the Configuration page."
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Prerequisites",
+    "anchor": "prerequisites",
+    "text": "To install an OS on a storage device, you need:"
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Prerequisites",
+    "anchor": "prerequisites",
+    "text": "A blank storage device to be your boot media, typically a microSD card. For more information, see Boot media."
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Prerequisites",
+    "anchor": "prerequisites",
+    "text": "A computer you can use to write the OS image onto your storage device so that your Raspberry Pi can boot from it."
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Prerequisites",
+    "anchor": "prerequisites",
+    "text": "A way to plug your storage device into that computer."
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install using Imager",
+    "anchor": "imager-install",
+    "text": "Raspberry Pi Imager is a tool you use to download and write OS images for your Raspberry Pi on Mac, Windows, and Linux."
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install using Imager",
+    "anchor": "imager-install",
+    "text": "Imager includes many popular OS images for Raspberry Pi devices, and supports loading images that have been manually downloaded from either Raspberry Pi or third-party vendors such as Ubuntu."
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install using Imager",
+    "anchor": "imager-install",
+    "text": "During configuration with Imager, you can also preconfigure credentials and remote access settings for your Raspberry Pi device."
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install using Imager / Step 1. Install and launch Imager",
+    "anchor": "step-1-install-and-launch-imager",
+    "text": "Download and install Raspberry Pi Imager on to your computer (Windows, Mac, or Linux)."
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install using Imager / Step 1. Install and launch Imager",
+    "anchor": "step-1-install-and-launch-imager",
+    "text": "Install imager in of the following ways:"
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install using Imager / Step 1. Install and launch Imager",
+    "anchor": "step-1-install-and-launch-imager",
+    "text": "On Windows and Mac, download the latest version from the Raspberry Pi website and run the installer."
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install using Imager / Step 1. Install and launch Imager",
+    "anchor": "step-1-install-and-launch-imager",
+    "text": "On Raspberry Pi OS, run sudo apt install rpi-imager."
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install using Imager / Step 1. Install and launch Imager",
+    "anchor": "step-1-install-and-launch-imager",
+    "text": "On other Linux operating systems, download the latest version as an AppImage from the Raspberry Pi website and make the AppImage executable."
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install using Imager / Step 1. Install and launch Imager",
+    "anchor": "step-1-install-and-launch-imager",
+    "text": "Launch the Raspberry Pi Imager application in one of the following ways:"
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install using Imager / Step 1. Install and launch Imager",
+    "anchor": "step-1-install-and-launch-imager",
+    "text": "Find Imager in your Applications menu."
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install using Imager / Step 1. Install and launch Imager",
+    "anchor": "step-1-install-and-launch-imager",
+    "text": "Select the Raspberry Pi Imager icon on your computer’s desktop."
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install using Imager / Step 1. Install and launch Imager",
+    "anchor": "step-1-install-and-launch-imager",
+    "text": "From the command line, run the AppImage file as root. For example, with the command: sudo ./Raspberry_Pi_Imager-<version>-desktop-x86_64.AppImage, where <version> is a number representing the most recent Imager version."
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install using Imager / Step 2. Configure the fundamentals",
+    "anchor": "step-2-configure-the-fundamentals",
+    "text": "Tell Raspberry Pi Imager what combination of hardware and OS you want to use:"
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install using Imager / Step 2. Configure the fundamentals",
+    "anchor": "step-2-configure-the-fundamentals",
+    "text": "In the Device tab, select your Raspberry Pi model from the list and then select Next."
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install using Imager / Step 2. Configure the fundamentals",
+    "anchor": "step-2-configure-the-fundamentals",
+    "text": "In the OS tab, choose an operating system and then select Next."
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install using Imager / Step 2. Configure the fundamentals",
+    "anchor": "step-2-configure-the-fundamentals",
+    "text": "You can either choose an existing OS to install (the recommended OS for your Raspberry Pi model is at the top of the list) or select Use Custom to install an OS from an image on your computer."
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install using Imager / Step 2. Configure the fundamentals",
+    "anchor": "step-2-configure-the-fundamentals",
+    "text": "Connect your storage device to your computer. For example, plug a microSD card into your computer using an external or built-in SD card reader."
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install using Imager / Step 2. Configure the fundamentals",
+    "anchor": "step-2-configure-the-fundamentals",
+    "text": "In the Storage tab, select your storage device and then select Next."
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install using Imager / Step 2. Configure the fundamentals",
+    "anchor": "step-2-configure-the-fundamentals",
+    "text": "If you have more than one storage device connected to your computer, take care to choose the correct storage device. You can often identify the correct storage device by size. If you’re unsure, disconnect the other devices until you’ve identified the device that you want to image."
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install using Imager / Step 2. Configure the fundamentals",
+    "anchor": "step-2-configure-the-fundamentals",
+    "text": "If the OS you’re writing is customisable, the Customisation tab opens."
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install using Imager / Step 2. Configure the fundamentals",
+    "anchor": "step-2-configure-the-fundamentals",
+    "text": "Warning We strongly recommend that you keep Exclude system drives selected. This prevents you from permanently erasing your data and rendering your host computer inoperable."
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install using Imager / Step 2. Configure the fundamentals",
+    "anchor": "step-2-configure-the-fundamentals",
+    "text": "We recommend that you now follow the instructions in Step 3. Customise your operating system (recommended). If you don’t want to do this now, you’re asked for the same information again at first boot. For Raspberry Pi OS, this first-boot configuration happens in the configuration wizard."
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install using Imager / Step 3. Customise your operating system (recommended)",
+    "anchor": "customisation",
+    "text": "Raspberry Pi OS and some third-party operating systems support customisation."
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install using Imager / Step 3. Customise your operating system (recommended)",
+    "anchor": "customisation",
+    "text": "We strongly recommend that you set up your Raspberry Pi now, but you can skip this by choosing Skip customisation."
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install using Imager / Step 3. Customise your operating system (recommended)",
+    "anchor": "customisation",
+    "text": "If you don’t configure your Raspberry Pi now, the OS asks you for the same information after first boot."
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install using Imager / Step 3. Customise your operating system (recommended)",
+    "anchor": "customisation",
+    "text": "If you’re installing an OS that supports customisation, you can preconfigure:"
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install using Imager / Step 3. Customise your operating system (recommended)",
+    "anchor": "customisation",
+    "text": "The device hostname"
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install using Imager / Step 3. Customise your operating system (recommended)",
+    "anchor": "customisation",
+    "text": "The time zone"
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install using Imager / Step 3. Customise your operating system (recommended)",
+    "anchor": "customisation",
+    "text": "A username and password"
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install using Imager / Step 3. Customise your operating system (recommended)",
+    "anchor": "customisation",
+    "text": "Wi-Fi credentials"
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install using Imager / Step 3. Customise your operating system (recommended)",
+    "anchor": "customisation",
+    "text": "Remote connectivity"
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install using Imager / Step 3. Customise your operating system (recommended)",
+    "anchor": "customisation",
+    "text": "Raspberry Pi Connect"
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install using Imager / Step 3. Customise your operating system (recommended)",
+    "anchor": "customisation",
+    "text": "If you’ve already completed the customisation steps with Imager, the values for some of these settings might already be filled in."
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install using Imager / Step 3. Customise your operating system (recommended)",
+    "anchor": "customisation",
+    "text": "To customise your operating system, open the Customisation tab of Imager and then follow the instructions for each of the following subtabs:"
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install using Imager / Step 3. Customise your operating system (recommended) / Hostname",
+    "anchor": "hostname",
+    "text": "In the Hostname subtab, enter a name for your Raspberry Pi that includes only letters, numbers, and hyphens, then select Next."
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install using Imager / Step 3. Customise your operating system (recommended) / Hostname",
+    "anchor": "hostname",
+    "text": "Your Raspberry Pi broadcasts this hostname to the network using mDNS. When you connect your Raspberry Pi to your network, other devices on that network can communicate with your Raspberry Pi using <hostname>.local or <hostname>.lan."
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install using Imager / Step 3. Customise your operating system (recommended) / Localisation",
+    "anchor": "localisation",
+    "text": "In the Localisation subtab, choose your capital city. Imager autocompletes the time zone and keyboard layout for that city. You can also change these settings independtly of one another."
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install using Imager / Step 3. Customise your operating system (recommended) / Localisation",
+    "anchor": "localisation",
+    "text": "Your selection also sets the Wi-Fi regulatory domain; the regulatory domain always corresponds to the selected capital city."
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install using Imager / Step 3. Customise your operating system (recommended) / Localisation",
+    "anchor": "localisation",
+    "text": "When you’re done, select Next."
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install using Imager / Step 3. Customise your operating system (recommended) / User",
+    "anchor": "user",
+    "text": "In the User subtab, enter a username and password for the admin user of your Raspberry Pi, then select Next."
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install using Imager / Step 3. Customise your operating system (recommended) / User",
+    "anchor": "user",
+    "text": "The username must be lowercase and contain only letters, numbers, underscores, and hyphens."
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install using Imager / Step 3. Customise your operating system (recommended) / User",
+    "anchor": "user",
+    "text": "For a headless setup, these are the credentials used to connect to your Raspberry Pi over the network."
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install using Imager / Step 3. Customise your operating system (recommended) / User",
+    "anchor": "user",
+    "text": "Creating a username and password at this stage doesn’t require these credentials to be entered whenever you boot your Raspberry Pi. To require a password on boot, turn off Auto Login. For instructions, see Require a password from startup."
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install using Imager / Step 3. Customise your operating system (recommended) / User",
+    "anchor": "user",
+    "text": "The password you set here is required when running commands as a superuser (sudo commands). If you prefer not to enter a password for these commands, you can turn off this requirement later. For instructions, see Turn off password for superuser commands in the Configuration page."
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install using Imager / Step 3. Customise your operating system (recommended) / Wi-Fi",
+    "anchor": "wi-fi",
+    "text": "In the Wi-Fi subtab, select whether to connect to a secure network or an open network. Before this, if you’re on a Mac computer, you might be asked whether you’d like to pre-fill the Wi-Fi password from the system keychain. Confirm whether you want to do this and enter your Mac computer credentials."
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install using Imager / Step 3. Customise your operating system (recommended) / Wi-Fi",
+    "anchor": "wi-fi",
+    "text": "On first use, Imager typically pre-fills the SSID (name) and password of the Wi-Fi network you’re currently connected to. If there’s no pre-filled information, or if you want to change it, enter the SSID of the appropriate wireless network. For secure networks, enter and confirm the password for the network. If your network doesn’t broadcast an SSID publicly, enable the Hidden SSID setting so that your OS can find it. Select Next when you’re done."
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install using Imager / Step 3. Customise your operating system (recommended) / Wi-Fi",
+    "anchor": "wi-fi",
+    "text": "If you’re setting up a headless Raspberry Pi, it’s important that you set up your Wi-Fi connection now because your Raspberry Pi needs to know how to get online the moment it boots."
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install using Imager / Step 3. Customise your operating system (recommended) / Remote Access",
+    "anchor": "remote-access",
+    "text": "In the Remote Access subtab, configure your SSH settings and then select Next."
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install using Imager / Step 3. Customise your operating system (recommended) / Remote Access",
+    "anchor": "remote-access",
+    "text": "To use your Raspberry Pi remotely over your network, turn on Enable SSH using the corresponding toggle."
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install using Imager / Step 3. Customise your operating system (recommended) / Remote Access",
+    "anchor": "remote-access",
+    "text": "If you plan to run a headless Raspberry Pi (rather than using it like a desktop computer), you can either turn on SSH, or configure Raspberry Pi Connect for your device."
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install using Imager / Step 3. Customise your operating system (recommended) / Remote Access",
+    "anchor": "remote-access",
+    "text": "If you enable SSH, choose one of the following authentication methods:"
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install using Imager / Step 3. Customise your operating system (recommended) / Remote Access",
+    "anchor": "remote-access",
+    "text": "Use password authentication: To sign in to your Raspberry Pi over the network using the username and password you provided in the Customisation > User tab."
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install using Imager / Step 3. Customise your operating system (recommended) / Remote Access",
+    "anchor": "remote-access",
+    "text": "Use public key authentication: To configure your Raspberry Pi to use SSH key-based authentication. Imager reveals a field to provide a public key. If you already have a public RSA key in your SSH configuration, Imager uses that public key. If you don’t you can copy a public key into Imager or select Browse to locate a public key file on your computer."
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install using Imager / Step 3. Customise your operating system (recommended) / Raspberry Pi Connect",
+    "anchor": "raspberry-pi-connect",
+    "text": "Some operating systems also show the Raspberry Pi Connect subtab. To link your device to your Raspberry Pi Connect account, complete the following steps:"
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install using Imager / Step 3. Customise your operating system (recommended) / Raspberry Pi Connect",
+    "anchor": "raspberry-pi-connect",
+    "text": "Use the toggle to turn on Enable Raspberry Pi Connect."
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install using Imager / Step 3. Customise your operating system (recommended) / Raspberry Pi Connect",
+    "anchor": "raspberry-pi-connect",
+    "text": "Select Open Raspberry Pi Connect. This opens Raspberry Pi Connect in your default web browser."
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install using Imager / Step 3. Customise your operating system (recommended) / Raspberry Pi Connect",
+    "anchor": "raspberry-pi-connect",
+    "text": "Sign in to your Raspberry Pi ID account or, if you don’t have an account yet, sign up."
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install using Imager / Step 3. Customise your operating system (recommended) / Raspberry Pi Connect",
+    "anchor": "raspberry-pi-connect",
+    "text": "In the New auth key page, create your auth key. This is a single-use, temporary token. Personal auth keys expire six hours after creation, and organisation auth keys expire between 1 and 90 days after creation (1 day by default). To use the token, boot your Raspberry Pi and connect it to the internet before the expiry time."
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install using Imager / Step 3. Customise your operating system (recommended) / Raspberry Pi Connect",
+    "anchor": "raspberry-pi-connect",
+    "text": "If you’re a member of one or more organisations, select the organisation or account to associate the key with. Then select Create auth key and launch Raspberry Pi Imager."
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install using Imager / Step 3. Customise your operating system (recommended) / Raspberry Pi Connect",
+    "anchor": "raspberry-pi-connect",
+    "text": "If you’re a member of one or more organisations, select the organisation or account to associate the key with. Then select Create auth key and launch Raspberry Pi Imager."
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install using Imager / Step 3. Customise your operating system (recommended) / Raspberry Pi Connect",
+    "anchor": "raspberry-pi-connect",
+    "text": "Your browser might ask you whether you want to allow the site to open Raspberry Pi Imager. Confirm that you want to open Raspberry Pi Imager."
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install using Imager / Step 3. Customise your operating system (recommended) / Raspberry Pi Connect",
+    "anchor": "raspberry-pi-connect",
+    "text": "Imager opens at the Raspberry Pi Connect tab, which shows a message to confirm that Imager received the authentication token from the browser and a field containing the token."
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install using Imager / Step 3. Customise your operating system (recommended) / Raspberry Pi Connect",
+    "anchor": "raspberry-pi-connect",
+    "text": "If the token isn’t copied across, you can copy it into Imager manually. Open the Having trouble? section of the Raspberry Pi Connect web page, copy the token, and paste it into the token field in Imager."
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install using Imager / Step 3. Customise your operating system (recommended) / Raspberry Pi Connect",
+    "anchor": "raspberry-pi-connect",
+    "text": "Select Next to continue."
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install using Imager / Step 4. Set Imager options",
+    "anchor": "step-4-set-imager-options",
+    "text": "You can choose to configure the behaviour of Imager during a write. Select App Options in the bottom-left corner of Imager and then use the toggles next to each of the following options in the App Options window to turn them on or off:"
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install using Imager / Step 4. Set Imager options",
+    "anchor": "step-4-set-imager-options",
+    "text": "Play sound when finished configures Imager to play an alert sound when the write finishes."
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install using Imager / Step 4. Set Imager options",
+    "anchor": "step-4-set-imager-options",
+    "text": "Eject media when finished configures Imager to automatically unmount the storage device when the write finishes."
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install using Imager / Step 4. Set Imager options",
+    "anchor": "step-4-set-imager-options",
+    "text": "Enable anonymous statistics telemetry configures Imager to send anonymous usage statistics about your device and operating system. For more information, see Anonymous metrics (telemetry)."
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install using Imager / Step 4. Set Imager options",
+    "anchor": "step-4-set-imager-options",
+    "text": "Disable warnings configures Imager to suppress warning messages during the write process."
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install using Imager / Step 4. Set Imager options",
+    "anchor": "step-4-set-imager-options",
+    "text": "Advanced users can also set a custom Content Repository to retrieve the operating system and devices list from. For more information, see Imager repo URL."
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install using Imager / Step 4. Set Imager options",
+    "anchor": "step-4-set-imager-options",
+    "text": "Select Save in the bottom-right corner of the App Options window when you’re done."
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install using Imager / Step 5. Write the image to the storage device",
+    "anchor": "step-5-write-the-image-to-the-storage-device",
+    "text": "After you’ve gone through the tabs in Imager, you can review a Summary of your choices in the Writing tab."
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install using Imager / Step 5. Write the image to the storage device",
+    "anchor": "step-5-write-the-image-to-the-storage-device",
+    "text": "If you’re happy with your choices and want to proceed:"
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install using Imager / Step 5. Write the image to the storage device",
+    "anchor": "step-5-write-the-image-to-the-storage-device",
+    "text": "Select Write in the bottom-right corner of Imager."
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install using Imager / Step 5. Write the image to the storage device",
+    "anchor": "step-5-write-the-image-to-the-storage-device",
+    "text": "Imager shows a prompt warning you that you’re about to overwrite all data on your storage media. To continue, select I understand, erase and write. If you see an admin prompt asking for permissions to read and write to your storage medium, grant Imager the permissions to proceed."
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install using Imager / Step 5. Write the image to the storage device",
+    "anchor": "step-5-write-the-image-to-the-storage-device",
+    "text": "Imager begins writing your image to the storage device. This can take a few minutes."
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install using Imager / Step 5. Write the image to the storage device",
+    "anchor": "step-5-write-the-image-to-the-storage-device",
+    "text": "After writing the image, Imager verifies that the image is correctly written. This can also take a few minutes. We recommend that you complete the verification step. However, if you want to cancel verification, select Skip verification."
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install using Imager / Step 5. Write the image to the storage device",
+    "anchor": "step-5-write-the-image-to-the-storage-device",
+    "text": "After the image is written and verified, Imager shows the Done tab. Select Finish to exit Imager."
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install using Imager / Step 5. Write the image to the storage device",
+    "anchor": "step-5-write-the-image-to-the-storage-device",
+    "text": "You can now follow the instructions for either the Standard (desktop) setup or the Headless (remote) setup to get your Raspberry Pi started according to your needs."
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install over the network",
+    "anchor": "network-install",
+    "text": "You can install an OS onto a storage device using a version of Raspberry Pi Imager downloaded over the network. With Network Install, you don’t need a separate SD card reader or computer other than your Raspberry Pi. You can run Network Install on any compatible storage device including SD cards and USB storage."
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install over the network",
+    "anchor": "network-install",
+    "text": "If your Raspberry Pi runs an older bootloader, you might need to update the bootloader to use Network Install. For instructions, see Update the bootloader in the Configuration page."
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install over the network / Prerequisites",
+    "anchor": "prerequisites-2",
+    "text": "Network Install requires the following:"
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install over the network / Prerequisites",
+    "anchor": "prerequisites-2",
+    "text": "A compatible Raspberry Pi model running firmware that supports Network Install. Network Install only runs on flagship models since Raspberry Pi 4B and Raspberry Pi keyboard computers (400, 500, and 500+)."
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install over the network / Prerequisites",
+    "anchor": "prerequisites-2",
+    "text": "A monitor and keyboard physically connected to your Raspberry Pi device."
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install over the network / Prerequisites",
+    "anchor": "prerequisites-2",
+    "text": "A wired internet connection."
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install over the network / Prerequisites",
+    "anchor": "prerequisites-2",
+    "text": "A blank, compatible storage device, such as an SD card or USB drive, attached to your Raspberry Pi device. This is the destination that Network Install writes the OS image to. If the storage device already has an OS (or any bootable system) installed, and if you don’t hold down the Shift key, your Raspberry Pi boots normally instead of entering into Network Install."
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install over the network / Launch Network Install",
+    "anchor": "launch-network-install",
+    "text": "Connect a monitor and keyboard to your Raspberry Pi device, then either:"
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install over the network / Launch Network Install",
+    "anchor": "launch-network-install",
+    "text": "Connect a blank (non-bootable) storage device, such as an SD card or USB drive, to your Raspberry Pi device,"
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install over the network / Launch Network Install",
+    "anchor": "launch-network-install",
+    "text": "or"
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install over the network / Launch Network Install",
+    "anchor": "launch-network-install",
+    "text": "Hold down the Shift key on the keyboard connected to your Raspberry Pi whilst powering on your Raspberry Pi."
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install over the network / Launch Network Install",
+    "anchor": "launch-network-install",
+    "text": "If not already connected, connect your Raspberry Pi to the internet using an Ethernet cable. When you’re connected to the internet, Raspberry Pi downloads the Raspberry Pi installer. If the download fails, repeat the process from the previous step to try again."
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install over the network / Launch Network Install",
+    "anchor": "launch-network-install",
+    "text": "Wait for the installer to download."
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install over the network / Launch Network Install",
+    "anchor": "launch-network-install",
+    "text": "When Raspberry Pi installer finishes downloading, your Raspberry Pi automatically loads Raspberry Pi Imager. Follow the instructions in Install using Imager."
+  },
+  {
+    "heading": "Getting started / Install an OS onto boot media / Install over the network / Launch Network Install",
+    "anchor": "launch-network-install",
+    "text": "For more information about Network Install configuration, see HTTP boot."
+  },
+  {
+    "heading": "Getting started / Configuration",
+    "anchor": "configuration",
+    "text": "Most essential configuration for your Raspberry Pi is typically completed during the OS installation process in Imager."
+  },
+  {
+    "heading": "Getting started / Configuration / Configuration on first boot",
+    "anchor": "first-configuration",
+    "text": "This section covers post-installation configuration, whether you:"
+  },
+  {
+    "heading": "Getting started / Configuration / Configuration on first boot",
+    "anchor": "first-configuration",
+    "text": "Skipped the customisation steps in Imager."
+  },
+  {
+    "heading": "Getting started / Configuration / Configuration on first boot",
+    "anchor": "first-configuration",
+    "text": "Didn’t use Imager to install your OS."
+  },
+  {
+    "heading": "Getting started / Configuration / Configuration on first boot",
+    "anchor": "first-configuration",
+    "text": "Are using a Raspberry Pi with a pre-installed OS, or"
+  },
+  {
+    "heading": "Getting started / Configuration / Configuration on first boot",
+    "anchor": "first-configuration",
+    "text": "Want to change settings after installation to tailor your Raspberry Pi to your needs."
+  },
+  {
+    "heading": "Getting started / Configuration / Configuration on first boot",
+    "anchor": "first-configuration",
+    "text": "If you followed the steps to preconfigure your Raspberry Pi during OS customisation in Imager, as described in Step 3 of Install an OS onto boot media, you don’t need to configure your Raspberry Pi again unless you want to change any settings."
+  },
+  {
+    "heading": "Getting started / Configuration / Configuration on first boot",
+    "anchor": "first-configuration",
+    "text": "If you have a desktop setup and skipped OS customisation in Imager, or if you’re using a Raspberry Pi with a pre-installed OS, you’re presented with a configuration wizard on first boot."
+  },
+  {
+    "heading": "Getting started / Configuration / Configuration on first boot",
+    "anchor": "first-configuration",
+    "text": "A headless setup bypasses the configuration wizard; because you preconfigured the settings in Imager, your headless Raspberry Pi boots straight to the network. If you chose SSH for remote access, you can connect remotely to your headless Raspberry Pi by typing ssh [email protected] into the command line on your computer. For more information, see Headless (remote) setup."
+  },
+  {
+    "heading": "Getting started / Configuration / Configuration on first boot",
+    "anchor": "first-configuration",
+    "text": "You need a monitor and a keyboard to navigate through the configuration wizard. A mouse is optional; you can use the Tab key to advance through the wizard."
+  },
+  {
+    "heading": "Getting started / Configuration / Configuration on first boot",
+    "anchor": "first-configuration",
+    "text": "If you plan on pairing a USB Bluetooth mouse or keyboard as part of this configuration process, plug the USB adapter in before booting your Raspberry Pi."
+  },
+  {
+    "heading": "Getting started / Configuration / Configuration on first boot",
+    "anchor": "first-configuration",
+    "text": "The configuration wizard walks you through the following setup options. Select Next in the bottom-right corner to proceed through each of the options."
+  },
+  {
+    "heading": "Getting started / Configuration / Configuration on first boot / Welcome and Bluetooth",
+    "anchor": "welcome-and-bluetooth",
+    "text": "The following image shows the configuration wizard’s welcome window, which is also when your Raspberry Pi tries to connect to any Bluetooth peripherals it finds."
+  },
+  {
+    "heading": "Getting started / Configuration / Configuration on first boot / Welcome and Bluetooth",
+    "anchor": "welcome-and-bluetooth",
+    "text": "Note The IP address on this welcome window is only visible if your Raspberry Pi is connected to a network over Ethernet."
+  },
+  {
+    "heading": "Getting started / Configuration / Configuration on first boot / Welcome and Bluetooth",
+    "anchor": "welcome-and-bluetooth",
+    "text": "Configuration wizard welcome window"
+  },
+  {
+    "heading": "Getting started / Configuration / Configuration on first boot / Welcome and Bluetooth",
+    "anchor": "welcome-and-bluetooth",
+    "text": "If you’re using a Bluetooth keyboard or mouse, your Raspberry Pi searches for pairable devices and connects to the first device it finds for each peripheral. This process works with built-in or external USB Bluetooth adapters. If you’re using a USB adapter, plug it in before booting your Raspberry Pi."
+  },
+  {
+    "heading": "Getting started / Configuration / Configuration on first boot / Welcome and Bluetooth",
+    "anchor": "welcome-and-bluetooth",
+    "text": "Attempting to pair with a Bluetooth device Success message for Bluetooth pairing"
+  },
+  {
+    "heading": "Getting started / Configuration / Configuration on first boot / Country",
+    "anchor": "country",
+    "text": "Use the dropdown menus to set your country, language, and time zone. Optionally, you can also:"
+  },
+  {
+    "heading": "Getting started / Configuration / Configuration on first boot / Country",
+    "anchor": "country",
+    "text": "Select Use English language to ensure that the desktop interface is displayed in English, overriding local language default."
+  },
+  {
+    "heading": "Getting started / Configuration / Configuration on first boot / Country",
+    "anchor": "country",
+    "text": "Select Use US keyboard to ensure that the OS interprets input from a US-layout keyboard correctly."
+  },
+  {
+    "heading": "Getting started / Configuration / Configuration on first boot / Country",
+    "anchor": "country",
+    "text": "Setting your country window in the configuration wizard"
+  },
+  {
+    "heading": "Getting started / Configuration / Configuration on first boot / User",
+    "anchor": "user-2",
+    "text": "Configure your username and password for the default user account. Your username must start with a letter and can only contain lowercase letters, numbers, underscores, and hyphens."
+  },
+  {
+    "heading": "Getting started / Configuration / Configuration on first boot / User",
+    "anchor": "user-2",
+    "text": "Create User window in the configuration wizard"
+  },
+  {
+    "heading": "Getting started / Configuration / Configuration on first boot / Wireless network",
+    "anchor": "wireless-network",
+    "text": "Choose your preferred Wi-Fi network from the list. If your network requires a password, you’re then prompted to enter it before continuing. You can skip this step if you prefer."
+  },
+  {
+    "heading": "Getting started / Configuration / Configuration on first boot / Wireless network",
+    "anchor": "wireless-network",
+    "text": "Selecting a wireless network in the configuration wizard"
+  },
+  {
+    "heading": "Getting started / Configuration / Configuration on first boot / Default browser",
+    "anchor": "default-browser",
+    "text": "Select your default internet browser: Chromium or Firefox. Optionally, to save space on your boot media, uninstall the browser that you don’t set as default."
+  },
+  {
+    "heading": "Getting started / Configuration / Configuration on first boot / Software update",
+    "anchor": "software-update",
+    "text": "If you configured internet access for your Raspberry Pi, or if your Raspberry Pi is connected to the internet using an Ethernet cable, you can update your OS and software to the latest versions."
+  },
+  {
+    "heading": "Getting started / Configuration / Configuration on first boot / Software update",
+    "anchor": "software-update",
+    "text": "During the software update process, the configuration wizard removes the non-default browser if you opted to uninstall it in the Browser step."
+  },
+  {
+    "heading": "Getting started / Configuration / Configuration on first boot / Software update",
+    "anchor": "software-update",
+    "text": "A software update can take up to half an hour, depending on how many updates are available and the speed of your internet connection."
+  },
+  {
+    "heading": "Getting started / Configuration / Configuration on first boot / Software update",
+    "anchor": "software-update",
+    "text": "Updating your software in the configuration wizard"
+  },
+  {
+    "heading": "Getting started / Configuration / Configuration on first boot / Finish",
+    "anchor": "finish",
+    "text": "When you’ve gone through each step of the configuration wizard, a confirmation window stating that your system is set up appears. Select OK and then Launch (or, if you see Restart instead, select this to reboot your Raspberry Pi). Your configuration is applied to your Raspberry Pi, which then boots and loads the graphical desktop environment where you can use windows, icons, and menus, similar to other desktop computers."
+  },
+  {
+    "heading": "Getting started / Configuration / Configuration on first boot / Finish",
+    "anchor": "finish",
+    "text": "System update success message Setup complete success message"
+  },
+  {
+    "heading": "Getting started / Configuration / Configuration changes",
+    "anchor": "configuration-changes",
+    "text": "You can reconfigure your Raspberry Pi from the command line or the desktop."
+  },
+  {
+    "heading": "Getting started / Configuration / Configuration changes",
+    "anchor": "configuration-changes",
+    "text": "To reconfigure from the desktop, open the Raspberry Pi icon in the top-left corner, then navigate to Preferences > Control Centre."
+  },
+  {
+    "heading": "Getting started / Configuration / Configuration changes",
+    "anchor": "configuration-changes",
+    "text": "To reconfigure from the Terminal, enter sudo raspi-config to open the Control Centre."
+  },
+  {
+    "heading": "Getting started / Configuration / Configuration changes",
+    "anchor": "configuration-changes",
+    "text": "For detailed instructions, see Configuration."
+  },
+  {
+    "heading": "Getting started / Shutdown options",
+    "anchor": "shutdown",
+    "text": "Raspberry Pi OS provides options for safely shutting down, restarting, locking, and signing out of your Raspberry Pi device from the desktop and from the command line."
+  },
+  {
+    "heading": "Getting started / Shutdown options / Desktop shutdown options",
+    "anchor": "desktop-shutdown",
+    "text": "The Shutdown Options window in the desktop gives you the following options:"
+  },
+  {
+    "heading": "Getting started / Shutdown options / Desktop shutdown options",
+    "anchor": "desktop-shutdown",
+    "text": "Shutdown. Closes all running programs and powers off your Raspberry Pi. Use this option before disconnecting your Raspberry Pi from power."
+  },
+  {
+    "heading": "Getting started / Shutdown options / Desktop shutdown options",
+    "anchor": "desktop-shutdown",
+    "text": "Reboot. Restarts your system. This is useful after applying updates, changing configurations, and connecting to new hardware."
+  },
+  {
+    "heading": "Getting started / Shutdown options / Desktop shutdown options",
+    "anchor": "desktop-shutdown",
+    "text": "Lock Screen. Locks your current session to prevent unauthorised access while keeping open programs running. Enter your password to unlock the screen again."
+  },
+  {
+    "heading": "Getting started / Shutdown options / Desktop shutdown options",
+    "anchor": "desktop-shutdown",
+    "text": "Logout. Signs out of your current user account and closes all running programs without shutting down the system."
+  },
+  {
+    "heading": "Getting started / Shutdown options / Open shutdown options from the desktop",
+    "anchor": "open-shutdown-options-from-the-desktop",
+    "text": "To open the Shutdown Options window from the desktop, select the Raspberry Pi icon in the top-left corner of the system tray then select Shutdown."
+  },
+  {
+    "heading": "Getting started / Shutdown options / Open shutdown options from the desktop",
+    "anchor": "open-shutdown-options-from-the-desktop",
+    "text": "The following devices also offer shutdown shortcuts:"
+  },
+  {
+    "heading": "Getting started / Shutdown options / Open shutdown options from the desktop",
+    "anchor": "open-shutdown-options-from-the-desktop",
+    "text": "Raspberry Pi 5: Double-press the power button to shut the device down (the Shutdown Options window might display briefly)."
+  },
+  {
+    "heading": "Getting started / Shutdown options / Open shutdown options from the desktop",
+    "anchor": "open-shutdown-options-from-the-desktop",
+    "text": "Raspberry Pi 5, 500, or 500+: Single press the power button to open the Shutdown Options window."
+  },
+  {
+    "heading": "Getting started / Shutdown options / Open shutdown options from the desktop",
+    "anchor": "open-shutdown-options-from-the-desktop",
+    "text": "Raspberry Pi 400: Press Fn + F10 to open the Shutdown Options window."
+  },
+  {
+    "heading": "Getting started / Shutdown options / Open shutdown options from the desktop",
+    "anchor": "open-shutdown-options-from-the-desktop",
+    "text": "Desktop shutdown option Desktop shutdown menu"
+  },
+  {
+    "heading": "Getting started / Shutdown options / Open shutdown options from the desktop",
+    "anchor": "open-shutdown-options-from-the-desktop",
+    "text": "You can use the mouse, or your keyboard cursor keys and Enter key, to select from one of the following options: Shutdown, Reboot, Lock Screen, and Logout, described in Desktop shutdown options."
+  },
+  {
+    "heading": "Getting started / Shutdown options / Open shutdown options from the desktop",
+    "anchor": "open-shutdown-options-from-the-desktop",
+    "text": "To exit the menu without choosing any of these options, select the cross (×) icon at the top-right corner or press Esc."
+  },
+  {
+    "heading": "Getting started / Shutdown options / Shutdown options from the command line",
+    "anchor": "cmd-shutdown",
+    "text": "You can perform most shutdown options from the command line."
+  },
+  {
+    "heading": "Getting started / Shutdown options / Shutdown options from the command line",
+    "anchor": "cmd-shutdown",
+    "text": "Open a Terminal and then use one of the following commands:"
+  },
+  {
+    "heading": "Getting started / Shutdown options / Shutdown options from the command line",
+    "anchor": "cmd-shutdown",
+    "text": "Action Command"
+  },
+  {
+    "heading": "Getting started / Shutdown options / Shutdown options from the command line",
+    "anchor": "cmd-shutdown",
+    "text": "Shut down your Raspberry Pi"
+  },
+  {
+    "heading": "Getting started / Shutdown options / Shutdown options from the command line",
+    "anchor": "cmd-shutdown",
+    "text": "sudo poweroff"
+  },
+  {
+    "heading": "Getting started / Shutdown options / Shutdown options from the command line",
+    "anchor": "cmd-shutdown",
+    "text": "Reboot your Raspberry Pi"
+  },
+  {
+    "heading": "Getting started / Shutdown options / Shutdown options from the command line",
+    "anchor": "cmd-shutdown",
+    "text": "sudo reboot"
+  },
+  {
+    "heading": "Getting started / Shutdown options / Shutdown options from the command line",
+    "anchor": "cmd-shutdown",
+    "text": "When in Console mode, sign out of your Raspberry Pi without shutting down the system"
+  },
+  {
+    "heading": "Getting started / Shutdown options / Shutdown options from the command line",
+    "anchor": "cmd-shutdown",
+    "text": "logout"
+  },
+  {
+    "heading": "Getting started / Troubleshooting",
+    "anchor": "troubleshooting",
+    "text": "If your Raspberry Pi doesn’t boot within 5 minutes, check the status LED. If the status LED is flashing, check the LED warning flash codes to diagnose the problem."
+  },
+  {
+    "heading": "Getting started / Troubleshooting",
+    "anchor": "troubleshooting",
+    "text": "If your Raspberry Pi still doesn’t boot and the LED information doesn’t help you to resolve the issue, try the following:"
+  },
+  {
+    "heading": "Getting started / Troubleshooting",
+    "anchor": "troubleshooting",
+    "text": "If you used a boot device other than an SD card, try booting from an SD card."
+  },
+  {
+    "heading": "Getting started / Troubleshooting",
+    "anchor": "troubleshooting",
+    "text": "Re-image your SD card by following the instructions in Install using Imager, completing the entire Verify step."
+  },
+  {
+    "heading": "Getting started / Troubleshooting",
+    "anchor": "troubleshooting",
+    "text": "Using Imager on a host computer, reflash the bootloader on your storage device and then re-image your SD card."
+  },
+  {
+    "heading": "Getting started / Next steps",
+    "anchor": "next",
+    "text": "After installing and configuring your Raspberry Pi, you can download software, start using your new Raspberry Pi computer, and connect to the wider community for ideas and support."
+  },
+  {
+    "heading": "Getting started / Next steps / Recommended applications",
+    "anchor": "recommended-applications",
+    "text": "Raspberry Pi OS includes pre-installed applications that allow you to start using your Raspberry Pi as soon as possible."
+  },
+  {
+    "heading": "Getting started / Next steps / Recommended applications",
+    "anchor": "recommended-applications",
+    "text": "You can download other recommended applications for free: select the Raspberry Pi icon in the top-left corner of the screen, and then select Preferences > Recommended Software. From here, you can install a variety of recommended applications."
+  },
+  {
+    "heading": "Getting started / Next steps / Recommended applications",
+    "anchor": "recommended-applications",
+    "text": "For example, if you plan to use your Raspberry Pi as a home computer, you might find LibreOffice useful for writing and editing documents and spreadsheets. You can also make your Raspberry Pi more accessible with the Orca screen reader, found under Universal Access."
+  },
+  {
+    "heading": "Getting started / Next steps / Resources",
+    "anchor": "resources",
+    "text": "Explore our tutorials to discover various ways you can use your new Raspberry Pi computer."
+  },
+  {
+    "heading": "Getting started / Next steps / Resources",
+    "anchor": "resources",
+    "text": "You can learn to code, control external devices, and build new projects by following tutorials that interest you."
+  },
+  {
+    "heading": "Getting started / Next steps / Resources",
+    "anchor": "resources",
+    "text": "For support with official Raspberry Pi products, or to connect with other Raspberry Pi users, visit the Raspberry Pi forums."
+  },
+  {
+    "heading": "Getting started / Next steps / Resources",
+    "anchor": "resources",
+    "text": "For more inspiration, subscribe to Raspberry Pi Magazine, which features in-depth tutorials, step-by-step projects, coding guides, and community stories."
+  }
+]

@@ -1,0 +1,99 @@
+{
+  "personas": [
+    {
+      "id": "hobbyist",
+      "data": {
+        "icon": "🌱",
+        "name": "Robin",
+        "role": "Project maker",
+        "background": "Has an idea from gardening, making objects or a project tutorial. Comfortable following instructions, but coding and electronics confidence varies. Visits Adafruit for a practical route from inspiration to something that works.",
+        "interests": [
+          "Plant care",
+          "Interactive objects",
+          "Home projects"
+        ],
+        "goal": "Choose one board for a specific project, with a credible example to follow and a clear picture of the effort involved.",
+        "constraints": "Existing parts, space, power and willingness to solder can matter more than raw speed. Wants to understand the cost of getting started before paying for extra capability.",
+        "interactionStyle": "Describes the outcome or shares a tutorial. Compares three options by project fit and setup effort. Adds context such as battery operation or an existing display when an option misses the point.",
+        "keepEngaged": "Recognizable examples, useful guide links and honest compatibility limits build confidence. Unexplained specifications or promised simplicity that hides extra work lose trust.",
+        "exampleQuestion": "I want a small device that tells me when my plants need attention. Which Pi or Pico should I start with?"
+      }
+    },
+    {
+      "id": "student",
+      "data": {
+        "icon": "🎓",
+        "name": "Alex",
+        "role": "Hands-on learner",
+        "background": "A student or adult learning independently, new to physical computing even if familiar with a little Python. Arrives through a lesson, class exercise or beginner guide, looking for a first success that makes the concepts understandable.",
+        "interests": [
+          "Learning Python",
+          "LED experiments",
+          "Simple sensors"
+        ],
+        "goal": "Pick an approachable Pi or Pico for learning now, with a useful next experiment after the first one works.",
+        "constraints": "Has a spending limit and an existing computer, but may lack soldering tools or spare parts. Needs to know what the guide assumes and whether it matches the exact board and programming environment.",
+        "interactionStyle": "Asks which board to start with, sometimes using names from a tutorial. May skip an unfamiliar question. Compares three choices through ease of setup, cost and learning opportunities.",
+        "keepEngaged": "Plain definitions and a short path to a visible result encourage progress. Hidden prerequisites, incompatible example code and pressure to buy the fastest board create doubt.",
+        "exampleQuestion": "I know a little Python and want to blink LEDs, then read a sensor. Which Pi or Pico is a sensible first board?"
+      }
+    },
+    {
+      "id": "experienced-builder",
+      "data": {
+        "icon": "🛠️",
+        "name": "Morgan",
+        "role": "Returning technical builder",
+        "background": "Has completed several software, home-automation or maker projects and owns some equipment. Comfortable adapting code and reading documentation, but a new display, sensor or deployment setting can expose gaps in electronics knowledge.",
+        "interests": [
+          "Home automation",
+          "Useful prototypes",
+          "Reusing equipment"
+        ],
+        "goal": "Choose a board that fits the next project's software and hardware requirements, with a clear reason to reuse, replace or upgrade.",
+        "constraints": "Existing peripherals, software versions, connectivity, power and memory constrain the choice. Values time and dependable operation; extra performance matters only when it solves a stated problem.",
+        "interactionStyle": "Often supplies requirements, a current board or a guide. Skips clarification when enough context is present. Scans three options for compatibility, meaningful trade-offs and the work each change would create.",
+        "keepEngaged": "Current source links, explicit assumptions and respect for existing equipment earn trust. Unsupported compatibility claims or repeating generic beginner advice cause frustration.",
+        "exampleQuestion": "I'm adding a small home sensor dashboard. I already have a Pi and some sensors—should I reuse it, buy another Pi, or use a Pico?"
+      }
+    }
+  ],
+  "researchBasis": [
+    {
+      "title": "Board choice · Which CircuitPython Board Is Right for You?",
+      "url": "https://learn.adafruit.com/choose-your-circuitpython-board/overview"
+    },
+    {
+      "title": "Robin · First project — temp and sunlight pump controller",
+      "url": "https://forums.adafruit.com/viewtopic.php?t=224398"
+    },
+    {
+      "title": "Robin · Art project with a round display",
+      "url": "https://forums.adafruit.com/viewtopic.php?t=221855"
+    },
+    {
+      "title": "Alex · Getting Started with Raspberry Pi Pico and CircuitPython",
+      "url": "https://learn.adafruit.com/getting-started-with-raspberry-pi-pico-circuitpython?view=all"
+    },
+    {
+      "title": "Alex / Robin · Quick Start: Pico W / 2W with WipperSnapper",
+      "url": "https://learn.adafruit.com/quick-start-the-pico-w-with-wippersnapper"
+    },
+    {
+      "title": "Exact variants · Raspberry Pi — Pico microcontroller boards",
+      "url": "https://www.raspberrypi.com/documentation/microcontrollers/pico-series.html"
+    },
+    {
+      "title": "Morgan · Project Planning: Raspberry Pi, PWM, Adafruit Eyes",
+      "url": "https://forums.adafruit.com/viewtopic.php?t=210552"
+    },
+    {
+      "title": "Morgan / tutorial compatibility · Pi Hole Ad Blocker with Pi Zero W",
+      "url": "https://learn.adafruit.com/pi-hole-ad-blocker-with-pi-zero-w"
+    },
+    {
+      "title": "Secondary audience · Adafruit — Resources for Educators",
+      "url": "https://www.adafruit.com/educators"
+    }
+  ]
+}

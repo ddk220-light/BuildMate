@@ -1,0 +1,107 @@
+{
+  "journeys": [
+    {
+      "id": "idea-to-shortlist",
+      "icon": "💡",
+      "inputKind": "project_text",
+      "data": {
+        "title": "Idea to shortlist",
+        "summary": "Turn an idea into three understandable board choices.",
+        "personaIds": [
+          "hobbyist",
+          "experienced-builder"
+        ],
+        "startingPoint": "The visitor wants a result: a plant monitor, an interactive object, or a small home project. They may know a little code or own some parts, but have not chosen the right kind of board.",
+        "exampleRequest": "I want a small device that tells me when my plants need attention. Which Pi or Pico should I start with?",
+        "inputGuidance": "Start with the project in everyday language. The visitor can include existing parts, a spending limit, where it will run, and whether it needs a network. Do not require a complete specification.",
+        "decision": "Translate the desired behavior into the capabilities the board needs. Compare a focused microcontroller with a Linux computer only when both make sense for the stated project.",
+        "optionalQuestion": "Do you want to check the readings remotely, or only see them on the device?",
+        "comparisonCriteria": [
+          "Explain what each board can do for this specific project, with a relevant example.",
+          "Show setup effort, programming approach and any soldering or extra hardware the choice implies.",
+          "Compare the power, connectivity and physical constraints that matter here.",
+          "Explain a realistic next project each option could support, without assuming an upgrade is wanted.",
+          "Use the retailer's exact variant, price and dated stock information; label any required change to the user's constraints."
+        ],
+        "successCriteria": "The visitor can choose one board and explain the main trade-off. Confirm their selection briefly and finish. If they add context, provide a revised three-option comparison that respects it.",
+        "refinementExample": "I want it to run from a battery, and I don't want to maintain a Linux computer.",
+        "tutorialText": ""
+      }
+    },
+    {
+      "id": "first-learning-board",
+      "icon": "🎓",
+      "inputKind": "learning_goal",
+      "data": {
+        "title": "First learning board",
+        "summary": "Find an approachable start, with a useful next experiment.",
+        "personaIds": [
+          "student",
+          "hobbyist"
+        ],
+        "startingPoint": "The visitor wants to learn through making something work. They may be a student or an adult learning independently, following a class, a beginner guide, or their own curiosity.",
+        "exampleRequest": "I know a little Python and want to blink LEDs, then read a sensor. Which Pi or Pico is a sensible first board?",
+        "inputGuidance": "Accept a learning goal and any budget or equipment details they already know. An existing computer, coding experience and access to soldering tools can affect the choice.",
+        "decision": "Compare the learning experience as well as the board. Make the first achievable result, setup prerequisites and next experiment concrete for each option.",
+        "optionalQuestion": "Would you prefer a start that avoids soldering, or are you comfortable soldering headers?",
+        "comparisonCriteria": [
+          "Name a first exercise and a sensible next experiment supported by the board.",
+          "Explain the programming environment and link to a guide for the exact variant.",
+          "Make headers, cables, an existing computer and other setup prerequisites clear.",
+          "Distinguish the board price from the cost of the essentials the visitor does not already own.",
+          "Explain the limits of the inexpensive option and what a more capable choice adds for learning."
+        ],
+        "successCriteria": "The visitor chooses a board with an achievable first exercise and understands what is needed to begin. A skipped question still leads to three explained options with visible assumptions.",
+        "refinementExample": "I don't have soldering tools, and I want to use the computer I already own to program it.",
+        "tutorialText": ""
+      }
+    },
+    {
+      "id": "tutorial-to-board",
+      "icon": "📖",
+      "inputKind": "tutorial_text",
+      "data": {
+        "title": "Tutorial to compatible purchase",
+        "summary": "Paste a tutorial and see which board fits it—and what changes.",
+        "personaIds": [
+          "hobbyist",
+          "student",
+          "experienced-builder"
+        ],
+        "startingPoint": "The visitor found a tutorial they want to follow, but the named board may be unavailable, unfamiliar, or different from the variants in the store. They may want to reuse parts or adapt the result.",
+        "exampleRequest": "Here is the tutorial text. Which Pi or Pico can I buy for it, and what would I need to change from the tutorial?",
+        "inputGuidance": "Paste the tutorial text, especially its board or parts section, software requirements and intended result. Add any parts already owned or changes wanted. Text input is the agreed first version; fetching a tutorial from a URL comes later.",
+        "decision": "Separate the tutorial's actual requirements from its example product choices. Check three Pi/Pico options against those requirements and show what stays the same, what changes and what has not been verified.",
+        "optionalQuestion": "Do you want to follow the tutorial unchanged, or are you open to changing the board and setup?",
+        "comparisonCriteria": [
+          "Identify the named board, required capabilities, programming environment and relevant peripherals in the pasted text.",
+          "Compare the exact available board variants against those requirements using catalog and technical evidence.",
+          "For each option, explain what can stay the same and any changes to code, libraries, connections or power.",
+          "Call out extra setup or adapters implied by a substitution; keep the decision focused on one board.",
+          "Label missing or unverified compatibility clearly. A shared chip, matching connector or newer model does not by itself prove the tutorial will work."
+        ],
+        "successCriteria": "The visitor selects one board knowing the differences from the tutorial. If they reject the changes, use their added context to revise the comparison. Do not claim an unchanged path without evidence.",
+        "refinementExample": "I want to keep the same sensor and programming environment, and I don't have soldering equipment.",
+        "tutorialText": "Illustrative text for journey design — not a tested tutorial. Replace it with a real tutorial excerpt.\n\nProject: a Wi-Fi temperature monitor.\nThe example uses a Raspberry Pi Pico W, WipperSnapper, an I2C temperature sensor, USB power and Adafruit IO. An existing computer is used for initial setup. The device reports readings over Wi-Fi.\n\nMy preference: keep the same sensor and software approach. I am open to another board, but I do not have soldering equipment."
+      }
+    }
+  ],
+  "researchBasis": [
+    {
+      "title": "Adafruit: choosing between overlapping board features",
+      "url": "https://learn.adafruit.com/choose-your-circuitpython-board/overview"
+    },
+    {
+      "title": "Adafruit: a first Pico learning path",
+      "url": "https://learn.adafruit.com/getting-started-with-raspberry-pi-pico-circuitpython?view=all"
+    },
+    {
+      "title": "Adafruit: Pi-hole tutorial compatibility notice",
+      "url": "https://learn.adafruit.com/pi-hole-ad-blocker-with-pi-zero-w"
+    },
+    {
+      "title": "Customer example: a tutorial and display mismatch",
+      "url": "https://forums.adafruit.com/viewtopic.php?t=160540"
+    }
+  ]
+}

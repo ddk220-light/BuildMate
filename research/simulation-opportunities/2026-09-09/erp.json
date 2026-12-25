@@ -1,0 +1,703 @@
+{
+  "domain": "erp",
+  "summary": "Direct operational B2B opportunities for ERP/CRM/accounting selection. Recommended first candidates: ERP-02 contact-tier commitment simulation, ERP-01 role/module rollout licensing, then ERP-05 quote-to-cash workflow rehearsal. All engines are proposed, transparent arithmetic or state/event models; no measured willingness to pay, adoption, productivity or implementation-success claim. Setup times and scores are analyst estimates. Public facts and authorized customer summaries support a local-first MVP; API and catalog rights are not assumed.",
+  "sources": [
+    {
+      "id": "ERP-S01",
+      "title": "Business Central pricing",
+      "publisher": "Microsoft",
+      "url": "https://www.microsoft.com/en-us/dynamics-365/products/business-central/pricing",
+      "published_or_updated": null,
+      "accessed": "2026-09-09",
+      "claim_supported": "Current US annual-billing list prices, limited versus full access, module differences.",
+      "access_notes": "Opened and read. Public facts; not a licensed pricing feed. Customer quote controls final price."
+    },
+    {
+      "id": "ERP-S02",
+      "title": "Business Central licensing guidance",
+      "publisher": "Microsoft",
+      "url": "https://www.microsoft.com/licensing/guidance/Dynamics-365-Business-Central",
+      "published_or_updated": null,
+      "accessed": "2026-09-09",
+      "claim_supported": "Named-user and limited-use rights; licensing guidance is informational.",
+      "access_notes": "Opened. Embedded example prices differ from current pricing page; do not use those examples as current rates."
+    },
+    {
+      "id": "ERP-S03",
+      "title": "Zoho One pricing FAQ",
+      "publisher": "Zoho",
+      "url": "https://www.zoho.com/one/pricing/faq.html",
+      "published_or_updated": null,
+      "accessed": "2026-09-09",
+      "claim_supported": "Flexible user versus all-employee licensing obligation; separate application terms.",
+      "access_notes": "Opened. Dynamic price amounts not returned; customer quote needed. No bulk reuse permission established."
+    },
+    {
+      "id": "ERP-S04",
+      "title": "Odoo pricing",
+      "publisher": "Odoo",
+      "url": "https://www.odoo.com/pricing",
+      "published_or_updated": null,
+      "accessed": "2026-09-09",
+      "claim_supported": "Custom plan supports multi-company, customization and external API requirements.",
+      "access_notes": "Official search content retrieved; direct opens timed out. Do not freeze numerical rates from this session."
+    },
+    {
+      "id": "ERP-S05",
+      "title": "Understand marketing contacts billing",
+      "publisher": "HubSpot",
+      "url": "https://knowledge.hubspot.com/account/understand-marketing-contacts-billing",
+      "published_or_updated": "2026-08-14",
+      "accessed": "2026-09-09",
+      "claim_supported": "Tier crossings, update dates, automatic upgrades and renewal-bound downgrades.",
+      "access_notes": "Opened and read. Customer contract and account type must be confirmed."
+    },
+    {
+      "id": "ERP-S06",
+      "title": "Understand marketing contacts",
+      "publisher": "HubSpot",
+      "url": "https://knowledge.hubspot.com/records/marketing-contacts",
+      "published_or_updated": "2026-08-12",
+      "accessed": "2026-09-09",
+      "claim_supported": "Marketing versus non-marketing status; account-level counts and exposed status properties.",
+      "access_notes": "Opened and read; properties are documented, customer data requires permission."
+    },
+    {
+      "id": "ERP-S07",
+      "title": "Marketing software pricing",
+      "publisher": "HubSpot",
+      "url": "https://www.hubspot.com/pricing",
+      "published_or_updated": null,
+      "accessed": "2026-09-09",
+      "claim_supported": "Native price calculator, included seats/contacts and additional onboarding charges.",
+      "access_notes": "Opened and read. Dynamic promotions and billing selectors; use dated quote for rates."
+    },
+    {
+      "id": "ERP-S08",
+      "title": "Pricing plans, United States",
+      "publisher": "Xero",
+      "url": "https://www.xero.com/us/pricing-plans/",
+      "published_or_updated": null,
+      "accessed": "2026-09-09",
+      "claim_supported": "Early invoice/bill limits, plan capabilities and add-ons.",
+      "access_notes": "Opened and read. Public USD price page; no reusable bulk catalog license established."
+    },
+    {
+      "id": "ERP-S09",
+      "title": "Upcoming US price changes",
+      "publisher": "Xero",
+      "url": "https://www.xero.com/us/pricing-plans/update/",
+      "published_or_updated": "Effective 2026-10-01",
+      "accessed": "2026-09-09",
+      "claim_supported": "Early/Growing/Established increase to $27/$59/$97 monthly; multi-organization discount phased out.",
+      "access_notes": "Opened and read. Effective date matters; taxes and add-ons excluded."
+    },
+    {
+      "id": "ERP-S10",
+      "title": "Compare QuickBooks products and pricing",
+      "publisher": "Intuit",
+      "url": "https://quickbooks.intuit.com/products/",
+      "published_or_updated": null,
+      "accessed": "2026-09-09",
+      "claim_supported": "QuickBooks Online billable-user limits by tier and accountant access distinction.",
+      "access_notes": "Opened and read. Entitlements and dynamic offers should be captured per customer."
+    },
+    {
+      "id": "ERP-S11",
+      "title": "Invoicing policies, Odoo 19",
+      "publisher": "Odoo",
+      "url": "https://www.odoo.com/documentation/19.0/applications/sales/sales/invoicing/invoicing_policy.html",
+      "published_or_updated": "Odoo 19.0 documentation",
+      "accessed": "2026-09-09",
+      "claim_supported": "Ordered versus delivered quantity policies, partial deliveries and invoice eligibility.",
+      "access_notes": "Substantial official search content read; direct opens timed out. Proposed model needs trial replay."
+    },
+    {
+      "id": "ERP-S12",
+      "title": "QuickBooks Data Migration Extension",
+      "publisher": "Microsoft",
+      "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/ui-extensions-quickbooks-data-migration",
+      "published_or_updated": "2025-08-21",
+      "accessed": "2026-09-09",
+      "claim_supported": "Importable objects, omitted orders, partial-payment treatment and desktop exporter limitations.",
+      "access_notes": "Opened and read. Page mixes Online wording and a desktop heading; confirm actual source edition."
+    },
+    {
+      "id": "ERP-S13",
+      "title": "Export and import data, Odoo 19",
+      "publisher": "Odoo",
+      "url": "https://www.odoo.com/documentation/19.0/applications/essentials/export_import_data.html",
+      "published_or_updated": "Odoo 19.0 documentation",
+      "accessed": "2026-09-09",
+      "claim_supported": "External IDs and prior import of related records preserve record relationships.",
+      "access_notes": "Substantial official search content read; direct opens timed out. CSV import documented; no customer data accessed."
+    },
+    {
+      "id": "ERP-S14",
+      "title": "BILL pricing and plans",
+      "publisher": "BILL",
+      "url": "https://www.bill.com/product/pricing/",
+      "published_or_updated": null,
+      "accessed": "2026-09-09",
+      "claim_supported": "Per-user plans, approver-only distinctions, integration tiers and transaction fees.",
+      "access_notes": "Opened and read. Custom roles/rates require confirmed plan or quote. No event-log API rights established."
+    },
+    {
+      "id": "ERP-S15",
+      "title": "Payment approvals",
+      "publisher": "BILL",
+      "url": "https://www.bill.com/product/payment-approvals",
+      "published_or_updated": null,
+      "accessed": "2026-09-09",
+      "claim_supported": "Approval groups, sequential routing and configurable amount-based policies.",
+      "access_notes": "Opened and read. Vendor speed/savings marketing claims are not used as simulated assumptions."
+    },
+    {
+      "id": "ERP-S16",
+      "title": "QuickBooks payment rates",
+      "publisher": "Intuit",
+      "url": "https://quickbooks.intuit.com/payments/payment-rates/",
+      "published_or_updated": "Displayed comparison accurate as of 2026-04-30",
+      "accessed": "2026-09-09",
+      "claim_supported": "Own merchant pricing and presence of a native fee-savings calculator.",
+      "access_notes": "Opened and read. Use only Intuit's own rates; competitor columns are not independent vendor verification."
+    },
+    {
+      "id": "ERP-S17",
+      "title": "Stripe Invoicing pricing",
+      "publisher": "Stripe",
+      "url": "https://support.stripe.com/questions/stripe-invoicing-pricing",
+      "published_or_updated": null,
+      "accessed": "2026-09-09",
+      "claim_supported": "One-time invoice fees are distinct from processing and recurring Billing charges.",
+      "access_notes": "Official search content read; detailed public support explanation. Main pricing open redirected to Spain, so it is not used for US processing rates."
+    },
+    {
+      "id": "ERP-S18",
+      "title": "Manage intercompany transactions",
+      "publisher": "Microsoft",
+      "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/intercompany-manage",
+      "published_or_updated": "2026-06-17",
+      "accessed": "2026-09-09",
+      "claim_supported": "Company relationships, mapping, supported document flows and limits.",
+      "access_notes": "Opened and read. Operational workflow support, not accounting-policy advice or quantified savings."
+    },
+    {
+      "id": "ERP-S19",
+      "title": "Create or add another company file",
+      "publisher": "Intuit",
+      "url": "https://quickbooks.intuit.com/learn-support/en-us/help-article/account-management/create-add-another-company-file-quickbooks-online/L1WEnRQs1_US_en_US",
+      "published_or_updated": "2026-08-05",
+      "accessed": "2026-09-09",
+      "claim_supported": "QuickBooks Online requires a separate paid subscription per company; shared sign-in does not merge data.",
+      "access_notes": "Official support search content read. Intuit Enterprise Suite is a distinct offering and must not inherit this pricing rule."
+    },
+    {
+      "id": "ERP-S20",
+      "title": "API usage guidelines and limits",
+      "publisher": "HubSpot",
+      "url": "https://developers.hubspot.com/docs/developer-tooling/platform/usage-guidelines",
+      "published_or_updated": "2026-08-31",
+      "accessed": "2026-09-09",
+      "claim_supported": "Private/public distribution differences, account/day versus app/burst budgets, API-specific limits and monitoring.",
+      "access_notes": "Opened and read. Current guide has 625,000 Professional daily calls; older changelog says 650,000. Pin current guide and confirm account limits."
+    },
+    {
+      "id": "ERP-S21",
+      "title": "Xero Developer pricing and policies",
+      "publisher": "Xero",
+      "url": "https://developer.xero.com/pricing",
+      "published_or_updated": "New app model effective 2026-03-02",
+      "accessed": "2026-09-09",
+      "claim_supported": "Connection tiers, API egress pricing, endpoint gating and prohibition on training AI/ML with API data.",
+      "access_notes": "Opened and read. Amounts displayed in AUD; customer subscription is separate. Commercial/API terms apply."
+    },
+    {
+      "id": "ERP-S22",
+      "title": "External JSON-2 API, Odoo 19",
+      "publisher": "Odoo",
+      "url": "https://www.odoo.com/documentation/19.0/developer/reference/external_api.html",
+      "published_or_updated": "Odoo 19.0 documentation",
+      "accessed": "2026-09-09",
+      "claim_supported": "Hosted external API available on Custom plans; model and field availability is database-specific.",
+      "access_notes": "Official search content read; direct open timed out. Authentication and authorized database required."
+    },
+    {
+      "id": "ERP-S23",
+      "title": "Odoo 19 licenses",
+      "publisher": "Odoo",
+      "url": "https://www.odoo.com/documentation/19.0/legal/licenses.html",
+      "published_or_updated": "Odoo 19.0 documentation",
+      "accessed": "2026-09-09",
+      "claim_supported": "Community LGPLv3 versus Enterprise subscription license and redistribution restrictions.",
+      "access_notes": "Full official search text read; direct open timed out. No claim that Enterprise code/data is freely redistributable."
+    },
+    {
+      "id": "ERP-S24",
+      "title": "Invoice project milestones, Odoo 19",
+      "publisher": "Odoo",
+      "url": "https://www.odoo.com/documentation/19.0/applications/sales/sales/invoicing/milestone.html",
+      "published_or_updated": "Odoo 19.0 documentation",
+      "accessed": "2026-09-09",
+      "claim_supported": "Completed milestones update delivered quantity; invoice creation remains a separate step.",
+      "access_notes": "Substantial official search content read; direct opens timed out. Version-specific behavior needs trial confirmation."
+    },
+    {
+      "id": "ERP-S25",
+      "title": "Software-selection solutions",
+      "publisher": "SelectHub",
+      "url": "https://www.selecthub.com/solutions/",
+      "published_or_updated": null,
+      "accessed": "2026-09-09",
+      "claim_supported": "Existing requirements, vendor scorecard, RFP and proof-of-concept selection platform.",
+      "access_notes": "Official search text read. Direct open returned unsupported content type. No rights to reuse its requirements catalog established."
+    },
+    {
+      "id": "ERP-S26",
+      "title": "Simulating BPMN models",
+      "publisher": "SAP",
+      "url": "https://help.sap.com/docs/signavio-process-modeler/user-guide/simulating-bpmn-diagrams",
+      "published_or_updated": null,
+      "accessed": "2026-09-09",
+      "claim_supported": "Existing process simulation for costs, cycle time, resource use and bottlenecks; licensed access.",
+      "access_notes": "Substantial official search text read; direct open returned no text. Evidence of competition, not source code availability."
+    },
+    {
+      "id": "ERP-S27",
+      "title": "Vendr Pricing API",
+      "publisher": "Vendr",
+      "url": "https://developers.vendr.com/api/pricing-api",
+      "published_or_updated": null,
+      "accessed": "2026-09-09",
+      "claim_supported": "Existing scope-specific basic and advanced pricing-estimate endpoints requiring authorization.",
+      "access_notes": "Opened and read. Public documentation is not free API access; commercial availability/reuse terms unverified."
+    }
+  ],
+  "ideas": [
+    {
+      "id": "ERP-01",
+      "title": "Role, module and rollout license planner",
+      "goal": "Choose a business-suite quote and activation schedule that covers actual tasks at an understood 24-month cost.",
+      "buyer": "SMB operations lead or systems owner",
+      "payer": "CFO or founder owning software budget",
+      "budget_owner": "CFO/founder",
+      "buying_trigger": "First ERP purchase, annual renewal, or planned hiring/module rollout.",
+      "inputs": [
+        "Role counts and short descriptions of required tasks",
+        "Two dated quotes with term, currency, seat types and module eligibility",
+        "Month each role/module needs access",
+        "Implementation/support quotes and current subscription end dates"
+      ],
+      "engine": "Enumerate eligible role-to-license assignments subject to required-operation and tenant/module constraints. For month m, C_m = sum(active seats by SKU * contractual rate) + fixed modules + usage + quoted services + overlapping subscriptions. Sum 24 months; show unknown quoted items separately. Do not mix suite editions unless rules permit.",
+      "visual": "Drag role groups onto activation months; each role lights up its supported workflow actions. A stacked timeline shows which task or hiring step causes a price jump.",
+      "decision_changed": "Whether an apparently cheap quote requires more full users, an all-employee commitment, or an earlier expensive module than expected.",
+      "agent_role": "Parse role descriptions, quote prose and implementation scope into inspectable SKU assignments and activation dates; ask about ambiguous tasks rather than infer license eligibility.",
+      "uncertainty": "Prices and eligibility come from dated vendor terms/quotes. Costs do not establish equivalent usability, implementation success or staff productivity.",
+      "data_access": "Public licensing facts plus customer-owned quotes suffice; no customer-system integration required. Zoho dynamic rates were unavailable. Odoo hosted API and multi-company plan requirements are separate gates. Public pages are not a licensed bulk pricing feed.",
+      "competition": "Vendor configuration/pricing pages, SelectHub selection scorecards and Vendr pricing intelligence already serve parts of this decision. Hypothesis: task-linked phased comparison adds value beyond quote normalization.",
+      "mvp": "One 10-30-person firm's Business Central role mix plus one competing suite quote; three role groups and two rollout phases.",
+      "validation": "Have a vendor partner independently review role eligibility; reconcile every month to the same quote and ask whether a consequential configuration choice changes.",
+      "source_ids": [
+        "ERP-S01",
+        "ERP-S02",
+        "ERP-S03",
+        "ERP-S04",
+        "ERP-S25",
+        "ERP-S27"
+      ],
+      "setup_burden": "Proposed target: a 15-20-minute role/quote session; no employee identities required.",
+      "scores": {
+        "decision_value": 5,
+        "fidelity": 5,
+        "data": 4,
+        "visual": 4,
+        "scope": 4,
+        "commercial": 4,
+        "trust": 4
+      },
+      "gate": "pass",
+      "gate_reason": "Bounded quote arithmetic and explicit supported-role rules are defensible; unresolved eligibility must remain unpriced or require vendor confirmation.",
+      "confidence": "high"
+    },
+    {
+      "id": "ERP-02",
+      "title": "CRM contact-tier and commitment simulator",
+      "goal": "Buy the right HubSpot contact tier and choose when to activate contact cohorts without unexpected term-long charges.",
+      "buyer": "Revenue operations or marketing operations manager",
+      "payer": "Head of marketing with CFO/founder approval",
+      "budget_owner": "Marketing budget owner",
+      "buying_trigger": "A large contact import, campaign launch, Marketing Hub purchase or renewal.",
+      "inputs": [
+        "Current tier and contract/update/renewal dates",
+        "Aggregate contact cohorts and required activation dates",
+        "Planned changes to marketing status",
+        "Account-specific tier prices, included seats and onboarding quote"
+      ],
+      "engine": "Deterministic dated event replay. Apply marketing activations when effective and deactivations on the documented update date. When active count exceeds purchased capacity, advance to the applicable higher tier and retain the contractual billing floor until renewal. Integrate dated charges and separately show campaign-ineligible contacts when a cap is imposed.",
+      "visual": "Scrub a contract timeline and move import/activation cohorts across update dates; a stepped cost line and contact-capacity blocks explain the exact event causing a higher commitment.",
+      "decision_changed": "Whether to buy a higher tier now, phase an import, change an activation plan, or reconsider the product before signing.",
+      "agent_role": "Translate campaign notes and a pasted contract into dated contact-state events; distinguish total CRM records from marketing-active cohorts.",
+      "uncertainty": "No inferred conversion or campaign revenue. Legacy account rules and negotiated pricing must be supplied. Deferring activation can reduce campaign reach; the model must show that tradeoff.",
+      "data_access": "Public billing rules and aggregate counts are enough for an MVP. Documented contact-status properties permit later authorized export/API import; record names/emails are unnecessary.",
+      "competition": "HubSpot's native calculator and marketing-contact maximum feature are direct alternatives; Vendr can help price a quote. The proposal tests commitment timing and campaign eligibility together.",
+      "mvp": "A single North American account, one renewal term, three contact cohorts and one proposed import.",
+      "validation": "Replay HubSpot's published tier-crossing example and a consenting customer's bill history; measure correct understanding of the renewal lock and activation tradeoff versus the native calculator.",
+      "source_ids": [
+        "ERP-S05",
+        "ERP-S06",
+        "ERP-S07",
+        "ERP-S27"
+      ],
+      "setup_burden": "Proposed target: 5-10 minutes using counts and dates already visible in billing.",
+      "scores": {
+        "decision_value": 4,
+        "fidelity": 5,
+        "data": 5,
+        "visual": 4,
+        "scope": 5,
+        "commercial": 4,
+        "trust": 5
+      },
+      "gate": "pass",
+      "gate_reason": "Transparent state transitions with a near-term budget decision and low data burden.",
+      "confidence": "high"
+    },
+    {
+      "id": "ERP-03",
+      "title": "Accounting-plan workload envelope",
+      "goal": "Select an accounting tier that fits the next year's actual invoicing, bill-entry and access needs.",
+      "buyer": "Bookkeeper or startup finance lead",
+      "payer": "Founder/controller",
+      "budget_owner": "Finance software budget owner",
+      "buying_trigger": "Outgrowing entry-tier caps, adding finance users or switching accounting software.",
+      "inputs": [
+        "Three monthly invoice and bill counts",
+        "Required billable users versus accountant access",
+        "Currency, project and reporting requirements",
+        "Expected monthly workload scenarios and dated plan prices"
+      ],
+      "engine": "Evaluate each month's required features and count limits against a curated plan-rule matrix. Cost feasible month-by-month plan paths using documented upgrade/downgrade timing and effective price changes. Never compare an infeasible cheap tier as equivalent.",
+      "visual": "Move workload sliders along a calendar; monthly cells switch from eligible to blocked when a limit or feature requirement is crossed. Inspect the requirement responsible for each upgrade.",
+      "decision_changed": "Whether a low introductory price is relevant to the business, and when an upgrade or alternative suite becomes necessary.",
+      "agent_role": "Convert an invoice export summary and notes such as 'the accountant needs access' into correct plan counters rather than treating every login as a paid employee seat.",
+      "uncertainty": "Growth is user-specified. Plan fit covers documented limits, not accounting quality, bank-feed coverage or regulatory suitability.",
+      "data_access": "Counts and public plans suffice; no ledger access needed. Xero's dated October price change can be represented explicitly. Commercial reuse of vendor page content is not established.",
+      "competition": "Xero and QuickBooks native plan comparison pages already do much of this. Differentiation depends on showing a workload path and cross-vendor infeasibility, not adding a chart to prices.",
+      "mvp": "One US service business comparing Xero Early/Growing with a supplied QuickBooks quote over 12 months.",
+      "validation": "Reconcile a workload trace to documented plan gates; compare upgrade-date comprehension and decision time against native comparison pages.",
+      "source_ids": [
+        "ERP-S08",
+        "ERP-S09",
+        "ERP-S10"
+      ],
+      "setup_burden": "Proposed target: five minutes with monthly aggregate counts.",
+      "scores": {
+        "decision_value": 3,
+        "fidelity": 5,
+        "data": 5,
+        "visual": 3,
+        "scope": 5,
+        "commercial": 3,
+        "trust": 5
+      },
+      "gate": "pass",
+      "gate_reason": "Easy to model, but limited visual advantage and potentially weak willingness to pay.",
+      "confidence": "high"
+    },
+    {
+      "id": "ERP-04",
+      "title": "Migration-scope and cutover phase planner",
+      "goal": "Choose a feasible migration scope and transition schedule before buying an ERP implementation package.",
+      "buyer": "Controller and implementation project owner",
+      "payer": "CFO/founder",
+      "budget_owner": "ERP implementation budget owner",
+      "buying_trigger": "Accepting an implementation statement of work or setting a cutover date.",
+      "inputs": [
+        "Source product/version and target edition",
+        "Counts of customers, vendors, items, open documents and historical records",
+        "Supplier estimates for mapping, cleaning, import and reconciliation work",
+        "Available staff hours/week, dates and overlap fees"
+      ],
+      "engine": "Build a dependency DAG of object preparation and validation. Duration = supplied fixed setup effort + record counts * supplied handling effort, allocated against stated weekly resource calendars. Enforce source/target migration coverage rules; compare master/open-item cutover with separately priced history phases and subscription overlap.",
+      "visual": "Drag scope objects between phases on a dependency timeline; blocked imports and reconciliation checkpoints remain visible. A capacity heatmap shows weeks exceeding supplied staffing.",
+      "decision_changed": "Which historical data is worth migrating, what must be separately rebuilt, and whether a quoted deadline and budget are internally consistent.",
+      "agent_role": "Turn a statement of work and messy source inventory into object dependencies, explicit exclusions and editable effort assumptions.",
+      "uncertainty": "This is scheduling arithmetic, not a prediction of migration success. Data quality and effort rates need a sample migration or partner estimate. No automatic production import.",
+      "data_access": "Microsoft's documented importer coverage and Odoo import relationship rules inform the model. Customer aggregate counts and sample field headers suffice initially; no proprietary migration tool is redistributed.",
+      "competition": "Microsoft and Odoo native migration tooling execute parts of the job; SelectHub supports selection/POCs. The proposed product exposes scope and capacity consequences before a services commitment.",
+      "mvp": "QuickBooks-to-Business-Central master/open-item scope review with a partner quote; explicitly flag unsupported source editions instead of promising automated transfer.",
+      "validation": "Compare modeled scope against a sandbox sample and a partner-reviewed migration checklist; check scheduled hours sum to input estimates.",
+      "source_ids": [
+        "ERP-S12",
+        "ERP-S13",
+        "ERP-S25"
+      ],
+      "setup_burden": "Proposed target: 30-45 minutes with the implementation owner; higher burden than cost-only candidates.",
+      "scores": {
+        "decision_value": 5,
+        "fidelity": 3,
+        "data": 3,
+        "visual": 5,
+        "scope": 3,
+        "commercial": 4,
+        "trust": 3
+      },
+      "gate": "conditional",
+      "gate_reason": "Useful only with customer/partner effort estimates and confirmed source-version migration support.",
+      "confidence": "medium"
+    },
+    {
+      "id": "ERP-05",
+      "title": "Quote-to-cash workflow fit rehearsal",
+      "goal": "Choose an ERP/module configuration that can represent the business's real order-to-invoice sequence.",
+      "buyer": "Sales operations and finance operations lead",
+      "payer": "COO/CFO",
+      "budget_owner": "Business systems budget owner",
+      "buying_trigger": "ERP shortlist evaluation after a sales demo leaves partial fulfillment or billing questions unresolved.",
+      "inputs": [
+        "One redacted quote/order with line quantities and prices",
+        "Required invoice trigger and partial delivery pattern",
+        "Role/approval steps and handoff notes",
+        "Two candidate configurations with verified workflow rules and quotes"
+      ],
+      "engine": "A finite-state order/document model tracks ordered, delivered, invoice-eligible and already-invoiced quantities. Apply configured trigger rules and enumerate actions available to each licensed role. Costs and manual work use supplied prices and measured effort only.",
+      "visual": "Play one transaction across role lanes; change a delivery to partial and show which invoice lines unlock. Toggle suite/module configuration to expose a missing transition or manual bridge.",
+      "decision_changed": "Whether the short-listed suite supports the specific workflow without a customization, extra module or accepted process change.",
+      "agent_role": "Extract process rules from emails, sample documents and demonstration notes into a typed state machine that users can correct.",
+      "uncertainty": "A simulated capability must be anchored to documentation or a verified trial; an undocumented behavior remains unknown. Does not predict adoption or customer payment timing.",
+      "data_access": "Public Odoo ordered/delivered invoicing rules provide a bounded starting model. Customer-redacted order facts supply the trace. Community code is LGPLv3, but Enterprise code is not freely reusable; implement a small independent rules model.",
+      "competition": "Odoo's own trial is a strong direct alternative; SAP Signavio already simulates business processes and SelectHub supports POCs. A faster purchase-focused rehearsal is a hypothesis.",
+      "mvp": "One Odoo 19 order with two products and two partial deliveries; compare ordered versus delivered billing and one buyer-supplied alternative.",
+      "validation": "Execute the identical scenario in a legitimate vendor trial and compare every allowed action, quantity and invoice total; test whether the visual exposes a previously missed buying condition.",
+      "source_ids": [
+        "ERP-S11",
+        "ERP-S23",
+        "ERP-S25",
+        "ERP-S26"
+      ],
+      "setup_burden": "Proposed target: 15 minutes from one order and a short process description, followed by expert verification of candidate capabilities.",
+      "scores": {
+        "decision_value": 5,
+        "fidelity": 4,
+        "data": 4,
+        "visual": 5,
+        "scope": 3,
+        "commercial": 4,
+        "trust": 4
+      },
+      "gate": "conditional",
+      "gate_reason": "Promising visual differentiation, but version-specific capability rules require demonstrated fidelity before recommendations.",
+      "confidence": "medium"
+    },
+    {
+      "id": "ERP-06",
+      "title": "AP automation purchase and approval-capacity replay",
+      "goal": "Decide whether to buy an AP plan or change approval routing using actual workload and transparent assumptions.",
+      "buyer": "Accounts payable lead/controller",
+      "payer": "CFO",
+      "budget_owner": "Finance operations budget owner",
+      "buying_trigger": "Persistent approval backlog, a new approval policy or a BILL plan purchase.",
+      "inputs": [
+        "A small anonymized bill arrival trace with amount categories",
+        "Approver groups, sequence and weekly availability",
+        "Measured handling times or explicit low/base/high inputs",
+        "Quoted full/approver seat prices, integration tier and payment mix"
+      ],
+      "engine": "Deterministic event replay over supplied arrivals and service calendars. A bill advances after the configured approval group/sequence completes. Compare backlog, due-date exposure and labor minutes; fee model adds seats, transactions and setup. Savings are a conditional difference between supplied handling-time scenarios.",
+      "visual": "Bills move through approval lanes; drag a group or availability window and watch queues accumulate or clear. Link any software upgrade to the capability it enables.",
+      "decision_changed": "Whether paying for custom routing/approver seats addresses the bottleneck, or whether the constraint is reviewer availability.",
+      "agent_role": "Convert an approval-policy document and bill trace into amount rules, groups and exception paths without inventing faster human behavior.",
+      "uncertainty": "No vendor-advertised percentage savings assumed. Human timing and future arrivals are uncertain; fraud reduction and control quality are not simulated outcomes.",
+      "data_access": "BILL documents pricing, groups and routing. MVP takes authorized CSV/manual summaries; availability and commercial terms for extracting complete approval event history were not established.",
+      "competition": "BILL's own workflow configuration and reporting, plus SAP Signavio process simulation. Small-team setup and purchase comparison must prove value.",
+      "mvp": "One two-stage approval policy and one week of bill arrivals; compare current process to one quoted BILL configuration.",
+      "validation": "Replay an observed week against known completion timestamps; only then test scenario changes with a controller.",
+      "source_ids": [
+        "ERP-S14",
+        "ERP-S15",
+        "ERP-S26"
+      ],
+      "setup_burden": "Proposed target: 20-30 minutes if timestamps exist; defer when the customer cannot estimate handling times.",
+      "scores": {
+        "decision_value": 4,
+        "fidelity": 3,
+        "data": 3,
+        "visual": 5,
+        "scope": 4,
+        "commercial": 4,
+        "trust": 3
+      },
+      "gate": "conditional",
+      "gate_reason": "Requires observed or explicitly supplied timing, which many SMBs may lack.",
+      "confidence": "medium"
+    },
+    {
+      "id": "ERP-07",
+      "title": "Invoice and payment-stack cost replay",
+      "goal": "Choose an invoicing/payment stack based on the customer's actual transaction-size distribution and workflow.",
+      "buyer": "Controller or billing operations lead",
+      "payer": "Founder/CFO",
+      "budget_owner": "Finance systems and payment-fee budget owner",
+      "buying_trigger": "Rising processing fees, new invoicing software or a merchant renewal.",
+      "inputs": [
+        "Anonymized invoice amounts and payment-method counts",
+        "One-time versus recurring classification",
+        "Current merchant statement and competing fee schedules",
+        "Software subscription and connector quotes; supplied payout dates if relevant"
+      ],
+      "engine": "Per transaction, sum applicable percentage, fixed, capped/minimum and product-specific invoice/processing fees. Add monthly software and connector costs. Keep one-time Invoicing and recurring Billing eligibility separate; solve break-even volume only within confirmed fee regimes.",
+      "visual": "A transaction-size histogram drives fee curves; move a volume cohort between methods and inspect its fee components. A waterfall makes omitted invoice charges visible.",
+      "decision_changed": "Whether lower headline processing rates outweigh invoice-product fees and an extra connector for this business's actual payment pattern.",
+      "agent_role": "Extract fee schedules and invoice classifications from statements/quotes, presenting every applicable component for confirmation.",
+      "uncertainty": "Payment acceptance, actual settlement delays, holds, disputes and customer adoption are not predicted. Negotiated rates override public prices; no surcharge advice.",
+      "data_access": "Customer exports and fee statements enable a local MVP. Intuit rates and Stripe invoice-fee documentation are public. US Stripe processing rates need a customer quote because main-page retrieval redirected region.",
+      "competition": "QuickBooks already supplies a savings calculator; Stripe product pricing explains invoicing costs. Value requires layered stack costs and distribution-sensitive calculations.",
+      "mvp": "One US services company comparing its QuickBooks invoice payments with a quoted Stripe one-time invoicing stack.",
+      "validation": "Reconcile calculated charges to a merchant statement and verify cap/minimum breakpoints; test whether excluded fee layers change the preferred quote.",
+      "source_ids": [
+        "ERP-S16",
+        "ERP-S17"
+      ],
+      "setup_burden": "Proposed target: 10 minutes with one statement; identifiers can be removed.",
+      "scores": {
+        "decision_value": 4,
+        "fidelity": 5,
+        "data": 4,
+        "visual": 4,
+        "scope": 4,
+        "commercial": 3,
+        "trust": 4
+      },
+      "gate": "pass",
+      "gate_reason": "Straightforward auditable arithmetic, though payment calculators are strong competitors.",
+      "confidence": "high"
+    },
+    {
+      "id": "ERP-08",
+      "title": "Second-company accounting architecture planner",
+      "goal": "Choose separate accounting subscriptions versus a multi-company ERP configuration when a business adds an entity.",
+      "buyer": "Controller/fractional CFO",
+      "payer": "CFO/founder group owner",
+      "budget_owner": "Group finance systems budget owner",
+      "buying_trigger": "A second legal entity, acquisition or growing intercompany workload.",
+      "inputs": [
+        "Entity and finance-role counts",
+        "Monthly intercompany transaction pairs and document types",
+        "Reporting requirements and current subscriptions",
+        "Candidate multi-company, consolidation and implementation quotes"
+      ],
+      "engine": "Represent companies as nodes and required document exchanges as typed edges. Check documented workflow coverage; count separate subscription and setup obligations. Calculate supplied reconciliation/entry effort per edge and license cost by entity/role. Do not implement statutory consolidation rules.",
+      "visual": "Add a company node and draw intercompany relationships; the map reveals additional mappings, recurring subscriptions and unsupported flows. Toggle architectures to compare total obligation.",
+      "decision_changed": "Whether one more inexpensive subscription is still adequate, or the required intercompany workflow justifies an ERP purchase.",
+      "agent_role": "Convert an ownership/process sketch and messy invoices into an entity graph and typed exchange requirements.",
+      "uncertainty": "No tax, consolidation or entity-structure advice. Accounting policy and true labor savings need professional validation; multiple-company support is not automatically equivalent across products.",
+      "data_access": "QuickBooks separate-company pricing and Business Central intercompany documentation are public. Aggregate entity/transaction counts suffice. Odoo Custom requirements and Xero discount changes need dated quotes.",
+      "competition": "Business Central intercompany tools, QuickBooks separate files and vendor consultants already address the problem. The proposal is pre-purchase consequence mapping.",
+      "mvp": "Two domestic entities, one currency and one recurring intercompany sales/purchase flow.",
+      "validation": "Have the controller check each document edge and reconcile the cost of each architecture to vendor quotes; validate workflow in a trial.",
+      "source_ids": [
+        "ERP-S18",
+        "ERP-S19",
+        "ERP-S04",
+        "ERP-S09"
+      ],
+      "setup_burden": "Proposed target: 20 minutes with a finance owner; no full ledger needed.",
+      "scores": {
+        "decision_value": 5,
+        "fidelity": 4,
+        "data": 4,
+        "visual": 5,
+        "scope": 3,
+        "commercial": 4,
+        "trust": 3
+      },
+      "gate": "conditional",
+      "gate_reason": "Narrow operational mapping is useful; accounting/compliance questions can quickly exceed an SMB MVP.",
+      "confidence": "medium"
+    },
+    {
+      "id": "ERP-09",
+      "title": "CRM integration-capacity and upgrade planner",
+      "goal": "Choose whether a CRM plan or API add-on can support a planned business integration and sync frequency.",
+      "buyer": "Revenue systems administrator or implementation partner",
+      "payer": "Head of operations/IT with CFO approval",
+      "budget_owner": "Business applications integration budget owner",
+      "buying_trigger": "New CRM-to-accounting sync, imports or recurring API-limit incidents.",
+      "inputs": [
+        "Planned records/day and read/write operations per business event",
+        "Batch sizes, polling schedule and background API usage",
+        "App distribution/authentication type and subscription tier",
+        "Required freshness window and quoted add-on/integration costs"
+      ],
+      "engine": "Replay an explicit request schedule through endpoint-specific burst and daily budgets. Demand = polling calls + ceil(records/batch size)*calls per batch + background load. Calculate queue completion under supplied server latency and allowed request rate; distinguish theoretical rate-limit lower bound from measured service time.",
+      "visual": "A timeline shows calls filling app burst buckets and a shared daily account budget; adjust batching/frequency and see whether an add-on changes the relevant bottleneck.",
+      "decision_changed": "Whether an upgrade actually expands the applicable limit, or integration design must change to meet the required refresh window.",
+      "agent_role": "Translate integration proposals and log summaries into business-event call counts and identify missing assumptions hidden by the phrase 'real-time sync'.",
+      "uncertainty": "No guaranteed platform performance or uptime. Endpoint exceptions matter; current docs and account headers control. The tool must not imply that every add-on lifts public OAuth limits.",
+      "data_access": "HubSpot publishes rate rules and monitoring paths; a local request-count model needs no token. Xero API tiers and Odoo Custom access demonstrate separate commercial gates for extensions. No unrestricted connector rights assumed.",
+      "competition": "Native HubSpot API monitoring and Xero's developer dashboard provide actual usage; implementers tune integrations. Hypothesis: a pre-purchase scenario can prevent the wrong upgrade.",
+      "mvp": "One HubSpot private app syncing a fixed daily set of contact updates; compare two polling/batching designs and one quote.",
+      "validation": "Compare forecast call counts to an observed test trace and verify limiting budgets against current account documentation.",
+      "source_ids": [
+        "ERP-S20",
+        "ERP-S21",
+        "ERP-S22"
+      ],
+      "setup_burden": "Proposed target: 15-20 minutes with a technical owner and one log summary.",
+      "scores": {
+        "decision_value": 4,
+        "fidelity": 4,
+        "data": 4,
+        "visual": 4,
+        "scope": 4,
+        "commercial": 3,
+        "trust": 4
+      },
+      "gate": "pass",
+      "gate_reason": "Auditable quota arithmetic; narrower buyer segment and less business-owner accessibility.",
+      "confidence": "high"
+    },
+    {
+      "id": "ERP-10",
+      "title": "Project-to-invoice module fit planner",
+      "goal": "Choose a project/accounting suite that supports the business's milestone and time-based billing workflow.",
+      "buyer": "Agency operations director and project accountant",
+      "payer": "Agency owner/CFO",
+      "budget_owner": "Professional-services systems budget owner",
+      "buying_trigger": "Replacing disconnected time tracking and invoicing tools, or accepting a new milestone-based client contract.",
+      "inputs": [
+        "One redacted statement of work and fee schedule",
+        "Milestones, completion conditions and explicit dates",
+        "Role needs for time entry, approval and invoice creation",
+        "Candidate plan/module quotes and supplied payment-lag scenarios"
+      ],
+      "engine": "A contract-state model separates work completion, invoice eligibility, invoice issue and assumed cash receipt. Milestone eligible amount = agreed contract value * completed uninvoiced fraction; time-based eligible amount = approved uninvoiced hours * agreed rate. Count document handoffs and cost required modules.",
+      "visual": "Move milestone dates on a project timeline; animate the distinction between completed work, amount ready to invoice and issued invoices. Toggle configurations to reveal a missing project/accounting connection.",
+      "decision_changed": "Whether the proposed suite supports the agency's contract type without duplicate entry or another paid application.",
+      "agent_role": "Extract billing rules from statement-of-work prose into milestone percentages, approval requirements and role controls for review.",
+      "uncertainty": "Completion, collectability, cash arrival and project margin are assumptions. Invoice eligibility is not revenue recognition; no accounting-policy conclusions.",
+      "data_access": "Odoo 19 milestone documentation supplies one state transition; Xero plans document project capability. Customer-redacted contract inputs suffice; live API access is unnecessary. Full feature equivalence requires a trial.",
+      "competition": "Odoo Project/Sales and Xero project tracking already implement parts of the workflow; vendor trials are credible substitutes.",
+      "mvp": "One fixed-price agency contract with three milestones; compare one integrated suite configuration with the current two-tool workflow.",
+      "validation": "Replay milestones in a legitimate trial and verify invoice eligibility and handoff counts against a project accountant's walkthrough.",
+      "source_ids": [
+        "ERP-S24",
+        "ERP-S08",
+        "ERP-S23"
+      ],
+      "setup_burden": "Proposed target: 15 minutes with one contract and an operations owner.",
+      "scores": {
+        "decision_value": 4,
+        "fidelity": 4,
+        "data": 4,
+        "visual": 5,
+        "scope": 4,
+        "commercial": 4,
+        "trust": 4
+      },
+      "gate": "conditional",
+      "gate_reason": "Strong visual workflow value, but rule coverage must be narrow and validated against actual software.",
+      "confidence": "medium"
+    }
+  ]
+}

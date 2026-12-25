@@ -1,0 +1,1389 @@
+{
+  "probedAt": "2026-12-22T18:50:25.015Z",
+  "results": [
+    {
+      "name": "Zoci Voci",
+      "domain": "zocivoci.com",
+      "vertical": "gifts",
+      "testQuery": "photo lamp",
+      "probedAt": "2026-12-22T18:50:24.389Z",
+      "ucpWellKnown": {
+        "status": 200,
+        "ms": 216,
+        "error": null,
+        "isJson": true,
+        "keys": [
+          "ucp"
+        ],
+        "snippet": "{\"ucp\":{\"version\":\"2026-08-25\",\"supported_versions\":{\"2026-04-08\":\"https://cesnxe-hp.myshopify.com/.well-known/ucp/2026-04-08\",\"2026-01-23\":\"https://cesnxe-hp.myshopify.com/.well-known/ucp/2026-01-23\"},\"services\":{\"dev.ucp.shopping\":[{\"version\":\"2026-08-25\",\"spec\":\"https://ucp.dev/2026-08-25/specifi"
+      },
+      "storefrontMcp": {
+        "url": "https://zocivoci.com/api/mcp",
+        "status": 200,
+        "ms": 129,
+        "error": null,
+        "rpcError": null,
+        "tools": [
+          {
+            "name": "search_shop_policies_and_faqs",
+            "description": "Used to get facts about the stores policies, products, or services.\nSome examples of questions you can ask are:\n  - What"
+          }
+        ],
+        "snippet": null
+      },
+      "ucpMcp": {
+        "url": "https://zocivoci.com/api/ucp/mcp",
+        "status": 200,
+        "ms": 109,
+        "error": null,
+        "rpcError": null,
+        "tools": [
+          {
+            "name": "get_checkout",
+            "description": "Returns details about the checkout, including line items, totals, and any applicable discounts or taxes.\n\nPrices in the "
+          },
+          {
+            "name": "create_checkout",
+            "description": "Creates a checkout. Returns checkout details, including line items, totals, and any applicable discounts or taxes.\n\nPric"
+          },
+          {
+            "name": "update_checkout",
+            "description": "Updates a checkout. Returns checkout details, including line items, totals, and any applicable discounts or taxes.\n\nPric"
+          },
+          {
+            "name": "complete_checkout",
+            "description": "Completes a checkout and returns the checkout result. Returns details about the completed checkout, including order ID, "
+          },
+          {
+            "name": "cancel_checkout",
+            "description": "Cancels a checkout.\n\nPrices in the response are integers in the currency's ISO 4217 minor units, paired with\na currency "
+          },
+          {
+            "name": "get_cart",
+            "description": "Get the cart contents\n\nPrices in the response are integers in the currency's ISO 4217 minor units, paired with\na currenc"
+          },
+          {
+            "name": "create_cart",
+            "description": "Creates a new cart\n\nPrices in the response are integers in the currency's ISO 4217 minor units, paired with\na currency c"
+          },
+          {
+            "name": "update_cart",
+            "description": "Perform updates to a cart.\n\nPrices in the response are integers in the currency's ISO 4217 minor units, paired with\na cu"
+          },
+          {
+            "name": "cancel_cart",
+            "description": "Cancels a cart.\n\nPrices in the response are integers in the currency's ISO 4217 minor units, paired with\na currency code"
+          },
+          {
+            "name": "get_order",
+            "description": "Get the details of an order\n\nPrices in the response are integers in the currency's ISO 4217 minor units, paired with\na c"
+          },
+          {
+            "name": "ask_business",
+            "description": "Ask a question about this store, such as what it sells, its policies, or its services.\n"
+          },
+          {
+            "name": "search_catalog",
+            "description": "Search for products from the online store, hosted on Shopify.\n\nThis tool can be used to search for products using natura"
+          },
+          {
+            "name": "lookup_catalog",
+            "description": "Look up multiple products or variants by identifier.\nUse this tool to resolve multiple product/variant IDs in a single r"
+          },
+          {
+            "name": "get_product",
+            "description": "Retrieve complete product detail by identifier. Returns a singular product\nwith a relevant set of variants, exact pricin"
+          }
+        ],
+        "snippet": null
+      },
+      "mcpSearchTest": {
+        "toolName": "search_catalog",
+        "query": "photo lamp",
+        "status": 422,
+        "ms": 119,
+        "error": null,
+        "rpcError": {
+          "code": -32001,
+          "message": "UCP discovery failed",
+          "data": {
+            "code": "invalid_profile_url",
+            "content": "Unable to fetch agent profile: Missing profile uri",
+            "continue_url": "https://cesnxe-hp.myshopify.com/"
+          }
+        },
+        "resultCount": null,
+        "sampleTitles": null,
+        "snippet": "{\"jsonrpc\":\"2.0\",\"id\":2,\"error\":{\"code\":-32001,\"message\":\"UCP discovery failed\",\"data\":{\"code\":\"invalid_profile_url\",\"content\":\"Unable to fetch agent profile: Missing profile uri\",\"continue_url\":\"https://cesnxe-hp.myshop"
+      },
+      "productsProbe": {
+        "status": 200,
+        "ms": 146,
+        "error": null,
+        "accessible": true,
+        "sampleCount": 5,
+        "samples": [
+          {
+            "id": 9440060244123,
+            "title": "Family Photo Collage Set of 7 | 10 Inch Hexagon Acrylic Family Wall Decor | Custom Centre Caption | Family Photo Frame, Living Room Photo Frame & Photo Collage Frame",
+            "product_type": "",
+            "vendor": "Zoci Voci",
+            "price": "1999.00",
+            "variantCount": 1,
+            "options": [
+              "Title(1)"
+            ],
+            "tagsSample": [
+              "ZV-Photo Frame for family"
+            ],
+            "hasBodyHtml": true
+          },
+          {
+            "id": 9499074789531,
+            "title": "Personalized Photo Diary for Women – Gift for Colleague, Boss & Best Friend",
+            "product_type": "",
+            "vendor": "Zoci Voci",
+            "price": "899.00",
+            "variantCount": 1,
+            "options": [
+              "Title(1)"
+            ],
+            "tagsSample": [],
+            "hasBodyHtml": true
+          },
+          {
+            "id": 9499067711643,
+            "title": "Personalized Photo Diary for Women – Customized Gift for Wife & Girlfriend",
+            "product_type": "",
+            "vendor": "Zoci Voci",
+            "price": "899.00",
+            "variantCount": 1,
+            "options": [
+              "Title(1)"
+            ],
+            "tagsSample": [],
+            "hasBodyHtml": true
+          }
+        ]
+      },
+      "collectionsProbe": {
+        "status": 200,
+        "accessible": true,
+        "sampleCount": 10,
+        "sampleTitles": [
+          "Acrylic Name Plates – Zoci Voci (37)",
+          "Anniversary Gift for Friends – Zoci Voci (132)",
+          "Anniversary Gift for Husband – Zoci Voci (123)",
+          "Anniversary Gift for Parents – Zoci Voci (14)",
+          "Anniversary Gift for Wife – Zoci Voci (136)",
+          "Anniversary Gifts – Zoci Voci (126)"
+        ]
+      },
+      "sitemap": {
+        "status": 200,
+        "productSitemapCount": 1,
+        "estimatedProducts": 638
+      }
+    },
+    {
+      "name": "Zwende",
+      "domain": "zwende.com",
+      "vertical": "gifts",
+      "testQuery": "nameplate",
+      "probedAt": "2026-12-22T18:50:24.812Z",
+      "ucpWellKnown": {
+        "status": 200,
+        "ms": 182,
+        "error": null,
+        "isJson": true,
+        "keys": [
+          "ucp"
+        ],
+        "snippet": "{\"ucp\":{\"version\":\"2026-08-25\",\"supported_versions\":{\"2026-04-08\":\"https://zwende.myshopify.com/.well-known/ucp/2026-04-08\",\"2026-01-23\":\"https://zwende.myshopify.com/.well-known/ucp/2026-01-23\"},\"services\":{\"dev.ucp.shopping\":[{\"version\":\"2026-08-25\",\"spec\":\"https://ucp.dev/2026-08-25/specification"
+      },
+      "storefrontMcp": {
+        "url": "https://zwende.com/api/mcp",
+        "status": 200,
+        "ms": 122,
+        "error": null,
+        "rpcError": null,
+        "tools": [
+          {
+            "name": "search_shop_policies_and_faqs",
+            "description": "Used to get facts about the stores policies, products, or services.\nSome examples of questions you can ask are:\n  - What"
+          }
+        ],
+        "snippet": null
+      },
+      "ucpMcp": {
+        "url": "https://zwende.com/api/ucp/mcp",
+        "status": 200,
+        "ms": 104,
+        "error": null,
+        "rpcError": null,
+        "tools": [
+          {
+            "name": "get_checkout",
+            "description": "Returns details about the checkout, including line items, totals, and any applicable discounts or taxes.\n\nPrices in the "
+          },
+          {
+            "name": "create_checkout",
+            "description": "Creates a checkout. Returns checkout details, including line items, totals, and any applicable discounts or taxes.\n\nPric"
+          },
+          {
+            "name": "update_checkout",
+            "description": "Updates a checkout. Returns checkout details, including line items, totals, and any applicable discounts or taxes.\n\nPric"
+          },
+          {
+            "name": "complete_checkout",
+            "description": "Completes a checkout and returns the checkout result. Returns details about the completed checkout, including order ID, "
+          },
+          {
+            "name": "cancel_checkout",
+            "description": "Cancels a checkout.\n\nPrices in the response are integers in the currency's ISO 4217 minor units, paired with\na currency "
+          },
+          {
+            "name": "get_cart",
+            "description": "Get the cart contents\n\nPrices in the response are integers in the currency's ISO 4217 minor units, paired with\na currenc"
+          },
+          {
+            "name": "create_cart",
+            "description": "Creates a new cart\n\nPrices in the response are integers in the currency's ISO 4217 minor units, paired with\na currency c"
+          },
+          {
+            "name": "update_cart",
+            "description": "Perform updates to a cart.\n\nPrices in the response are integers in the currency's ISO 4217 minor units, paired with\na cu"
+          },
+          {
+            "name": "cancel_cart",
+            "description": "Cancels a cart.\n\nPrices in the response are integers in the currency's ISO 4217 minor units, paired with\na currency code"
+          },
+          {
+            "name": "get_order",
+            "description": "Get the details of an order\n\nPrices in the response are integers in the currency's ISO 4217 minor units, paired with\na c"
+          },
+          {
+            "name": "ask_business",
+            "description": "Ask a question about this store, such as what it sells, its policies, or its services.\n"
+          },
+          {
+            "name": "search_catalog",
+            "description": "Search for products from the online store, hosted on Shopify.\n\nThis tool can be used to search for products using natura"
+          },
+          {
+            "name": "lookup_catalog",
+            "description": "Look up multiple products or variants by identifier.\nUse this tool to resolve multiple product/variant IDs in a single r"
+          },
+          {
+            "name": "get_product",
+            "description": "Retrieve complete product detail by identifier. Returns a singular product\nwith a relevant set of variants, exact pricin"
+          },
+          {
+            "name": "search_locations",
+            "description": "Search this business's physical store locations.\n\nAn empty `location` object lists the stores. Narrow the list with a ba"
+          },
+          {
+            "name": "lookup_locations",
+            "description": "Look up this business's physical store locations by identifier.\n\nPass the canonical `id` values returned by search_locat"
+          }
+        ],
+        "snippet": null
+      },
+      "mcpSearchTest": {
+        "toolName": "search_catalog",
+        "query": "nameplate",
+        "status": 422,
+        "ms": 91,
+        "error": null,
+        "rpcError": {
+          "code": -32001,
+          "message": "UCP discovery failed",
+          "data": {
+            "code": "invalid_profile_url",
+            "content": "Unable to fetch agent profile: Missing profile uri",
+            "continue_url": "https://zwende.myshopify.com/"
+          }
+        },
+        "resultCount": null,
+        "sampleTitles": null,
+        "snippet": "{\"jsonrpc\":\"2.0\",\"id\":2,\"error\":{\"code\":-32001,\"message\":\"UCP discovery failed\",\"data\":{\"code\":\"invalid_profile_url\",\"content\":\"Unable to fetch agent profile: Missing profile uri\",\"continue_url\":\"https://zwende.myshopify"
+      },
+      "productsProbe": {
+        "status": 200,
+        "ms": 124,
+        "error": null,
+        "accessible": true,
+        "sampleCount": 5,
+        "samples": [
+          {
+            "id": 15591761707171,
+            "title": "Handcrafted Tricolour MDF Wood Desk Name Plate With Photo & Flags For Public Representatives",
+            "product_type": "Nameboards",
+            "vendor": "Sharv Wood Crafts",
+            "price": "6999.00",
+            "variantCount": 1,
+            "options": [
+              "Title(1)"
+            ],
+            "tagsSample": [
+              "artform:handcrafted",
+              "category:name boards",
+              "colour:multi colour",
+              "demographic:adults",
+              "festival:housewarming",
+              "material:mdf"
+            ],
+            "hasBodyHtml": true
+          },
+          {
+            "id": 15591761608867,
+            "title": "Handcrafted Bar Counter MDF Wood Desk Name Plate With Photo Cutout For Bartenders",
+            "product_type": "Nameboards",
+            "vendor": "Sharv Wood Crafts",
+            "price": "5999.00",
+            "variantCount": 1,
+            "options": [
+              "Title(1)"
+            ],
+            "tagsSample": [
+              "artform:handcrafted",
+              "category:name boards",
+              "colour:brown",
+              "demographic:adults",
+              "festival:housewarming",
+              "material:mdf"
+            ],
+            "hasBodyHtml": true
+          },
+          {
+            "id": 15591761412259,
+            "title": "Handcrafted Butterfly Initial MDF Wood Name Board With Photo & 3D Name For Kids",
+            "product_type": "Kids Name Plates",
+            "vendor": "Sharv Wood Crafts",
+            "price": "3899.00",
+            "variantCount": 1,
+            "options": [
+              "Title(1)"
+            ],
+            "tagsSample": [
+              "artform:handcrafted",
+              "category:name boards",
+              "colour:multi colour",
+              "festival:housewarming",
+              "material:mdf",
+              "personalisation:name"
+            ],
+            "hasBodyHtml": true
+          }
+        ]
+      },
+      "collectionsProbe": {
+        "status": 200,
+        "accessible": true,
+        "sampleCount": 10,
+        "sampleTitles": [
+          "1 Month Anniversary Gifts (3170)",
+          "1 Month Anniversary Gifts For Him (3170)",
+          "1 Month Anniversary Gifts For Husband (3170)",
+          "108 Knots (24)",
+          "10th Anniversary Gifts (3170)",
+          "10th Anniversary Gifts For Him (3170)"
+        ]
+      },
+      "sitemap": {
+        "status": 200,
+        "productSitemapCount": 26,
+        "estimatedProducts": "~26026+ (26 sitemaps)"
+      }
+    },
+    {
+      "name": "Lemonade India",
+      "domain": "lemonadeindia.com",
+      "vertical": "gifts",
+      "testQuery": "embosser",
+      "probedAt": "2026-12-22T18:50:24.404Z",
+      "ucpWellKnown": {
+        "status": 200,
+        "ms": 220,
+        "error": null,
+        "isJson": true,
+        "keys": [
+          "ucp"
+        ],
+        "snippet": "{\"ucp\":{\"version\":\"2026-08-25\",\"supported_versions\":{\"2026-04-08\":\"https://lemonadejuice.myshopify.com/.well-known/ucp/2026-04-08\",\"2026-01-23\":\"https://lemonadejuice.myshopify.com/.well-known/ucp/2026-01-23\"},\"services\":{\"dev.ucp.shopping\":[{\"version\":\"2026-08-25\",\"spec\":\"https://ucp.dev/2026-08-25"
+      },
+      "storefrontMcp": {
+        "url": "https://lemonadeindia.com/api/mcp",
+        "status": 200,
+        "ms": 159,
+        "error": null,
+        "rpcError": null,
+        "tools": [
+          {
+            "name": "search_shop_policies_and_faqs",
+            "description": "Used to get facts about the stores policies, products, or services.\nSome examples of questions you can ask are:\n  - What"
+          }
+        ],
+        "snippet": null
+      },
+      "ucpMcp": {
+        "url": "https://lemonadeindia.com/api/ucp/mcp",
+        "status": 200,
+        "ms": 119,
+        "error": null,
+        "rpcError": null,
+        "tools": [
+          {
+            "name": "get_checkout",
+            "description": "Returns details about the checkout, including line items, totals, and any applicable discounts or taxes.\n\nPrices in the "
+          },
+          {
+            "name": "create_checkout",
+            "description": "Creates a checkout. Returns checkout details, including line items, totals, and any applicable discounts or taxes.\n\nPric"
+          },
+          {
+            "name": "update_checkout",
+            "description": "Updates a checkout. Returns checkout details, including line items, totals, and any applicable discounts or taxes.\n\nPric"
+          },
+          {
+            "name": "complete_checkout",
+            "description": "Completes a checkout and returns the checkout result. Returns details about the completed checkout, including order ID, "
+          },
+          {
+            "name": "cancel_checkout",
+            "description": "Cancels a checkout.\n\nPrices in the response are integers in the currency's ISO 4217 minor units, paired with\na currency "
+          },
+          {
+            "name": "get_cart",
+            "description": "Get the cart contents\n\nPrices in the response are integers in the currency's ISO 4217 minor units, paired with\na currenc"
+          },
+          {
+            "name": "create_cart",
+            "description": "Creates a new cart\n\nPrices in the response are integers in the currency's ISO 4217 minor units, paired with\na currency c"
+          },
+          {
+            "name": "update_cart",
+            "description": "Perform updates to a cart.\n\nPrices in the response are integers in the currency's ISO 4217 minor units, paired with\na cu"
+          },
+          {
+            "name": "cancel_cart",
+            "description": "Cancels a cart.\n\nPrices in the response are integers in the currency's ISO 4217 minor units, paired with\na currency code"
+          },
+          {
+            "name": "get_order",
+            "description": "Get the details of an order\n\nPrices in the response are integers in the currency's ISO 4217 minor units, paired with\na c"
+          },
+          {
+            "name": "ask_business",
+            "description": "Ask a question about this store, such as what it sells, its policies, or its services.\n"
+          },
+          {
+            "name": "search_catalog",
+            "description": "Search for products from the online store, hosted on Shopify.\n\nThis tool can be used to search for products using natura"
+          },
+          {
+            "name": "lookup_catalog",
+            "description": "Look up multiple products or variants by identifier.\nUse this tool to resolve multiple product/variant IDs in a single r"
+          },
+          {
+            "name": "get_product",
+            "description": "Retrieve complete product detail by identifier. Returns a singular product\nwith a relevant set of variants, exact pricin"
+          }
+        ],
+        "snippet": null
+      },
+      "mcpSearchTest": {
+        "toolName": "search_catalog",
+        "query": "embosser",
+        "status": 422,
+        "ms": 96,
+        "error": null,
+        "rpcError": {
+          "code": -32001,
+          "message": "UCP discovery failed",
+          "data": {
+            "code": "invalid_profile_url",
+            "content": "Unable to fetch agent profile: Missing profile uri",
+            "continue_url": "https://lemonadejuice.myshopify.com/"
+          }
+        },
+        "resultCount": null,
+        "sampleTitles": null,
+        "snippet": "{\"jsonrpc\":\"2.0\",\"id\":2,\"error\":{\"code\":-32001,\"message\":\"UCP discovery failed\",\"data\":{\"code\":\"invalid_profile_url\",\"content\":\"Unable to fetch agent profile: Missing profile uri\",\"continue_url\":\"https://lemonadejuice.my"
+      },
+      "productsProbe": {
+        "status": 200,
+        "ms": 127,
+        "error": null,
+        "accessible": true,
+        "sampleCount": 5,
+        "samples": [
+          {
+            "id": 8276833763555,
+            "title": "Personalised Chopsticks | Pastel, Bold",
+            "product_type": "Home",
+            "vendor": "Lemonade",
+            "price": "549.00",
+            "variantCount": 1,
+            "options": [
+              "Title(1)"
+            ],
+            "tagsSample": [
+              "5days",
+              "gst12",
+              "vendor-010"
+            ],
+            "hasBodyHtml": true
+          },
+          {
+            "id": 15486984356067,
+            "title": "Personalised Game Night Set | Mini Bar Set & Gold Playing Cards",
+            "product_type": "Luxe Gifting",
+            "vendor": "Lemonade",
+            "price": "2549.00",
+            "variantCount": 8,
+            "options": [
+              "Playing Cards Style(2)",
+              "Playing Cards Colour(4)"
+            ],
+            "tagsSample": [
+              "8days",
+              "Bundle",
+              "Gifts For Him",
+              "gst18",
+              "Lifestyle Gifts",
+              "NA 1"
+            ],
+            "hasBodyHtml": true
+          },
+          {
+            "id": 15486979047651,
+            "title": "Personalised Gold Playing Cards | Matte Finish, Twin Deck Set",
+            "product_type": "Luxe Gifting",
+            "vendor": "Lemonade",
+            "price": "2499.00",
+            "variantCount": 20,
+            "options": [
+              "Style(2)",
+              "Deck Colours(10)"
+            ],
+            "tagsSample": [
+              "8days",
+              "Bundle",
+              "Gifts For Him",
+              "gst5",
+              "Lifestyle Gifts",
+              "NA 1"
+            ],
+            "hasBodyHtml": true
+          }
+        ]
+      },
+      "collectionsProbe": {
+        "status": 200,
+        "accessible": true,
+        "sampleCount": 10,
+        "sampleTitles": [
+          "[CloudSearch app] All products (1241)",
+          "Acrylic Gifts (54)",
+          "Acrylic Keychains (12)",
+          "All (1181)",
+          "All Products (853)",
+          "All Products (863)"
+        ]
+      },
+      "sitemap": {
+        "status": 200,
+        "productSitemapCount": 1,
+        "estimatedProducts": 261
+      }
+    },
+    {
+      "name": "Oye Happy",
+      "domain": "oyehappy.com",
+      "vertical": "gifts",
+      "testQuery": "anniversary",
+      "probedAt": "2026-12-22T18:50:25.015Z",
+      "ucpWellKnown": {
+        "status": 200,
+        "ms": 308,
+        "error": null,
+        "isJson": true,
+        "keys": [
+          "ucp"
+        ],
+        "snippet": "{\"ucp\":{\"version\":\"2026-08-25\",\"supported_versions\":{\"2026-04-08\":\"https://oyehappygifts.myshopify.com/.well-known/ucp/2026-04-08\",\"2026-01-23\":\"https://oyehappygifts.myshopify.com/.well-known/ucp/2026-01-23\"},\"services\":{\"dev.ucp.shopping\":[{\"version\":\"2026-08-25\",\"spec\":\"https://ucp.dev/2026-08-25"
+      },
+      "storefrontMcp": {
+        "url": "https://oyehappy.com/api/mcp",
+        "status": 200,
+        "ms": 163,
+        "error": null,
+        "rpcError": null,
+        "tools": [
+          {
+            "name": "search_shop_policies_and_faqs",
+            "description": "Used to get facts about the stores policies, products, or services.\nSome examples of questions you can ask are:\n  - What"
+          }
+        ],
+        "snippet": null
+      },
+      "ucpMcp": {
+        "url": "https://oyehappy.com/api/ucp/mcp",
+        "status": 200,
+        "ms": 121,
+        "error": null,
+        "rpcError": null,
+        "tools": [
+          {
+            "name": "get_checkout",
+            "description": "Returns details about the checkout, including line items, totals, and any applicable discounts or taxes.\n\nPrices in the "
+          },
+          {
+            "name": "create_checkout",
+            "description": "Creates a checkout. Returns checkout details, including line items, totals, and any applicable discounts or taxes.\n\nPric"
+          },
+          {
+            "name": "update_checkout",
+            "description": "Updates a checkout. Returns checkout details, including line items, totals, and any applicable discounts or taxes.\n\nPric"
+          },
+          {
+            "name": "complete_checkout",
+            "description": "Completes a checkout and returns the checkout result. Returns details about the completed checkout, including order ID, "
+          },
+          {
+            "name": "cancel_checkout",
+            "description": "Cancels a checkout.\n\nPrices in the response are integers in the currency's ISO 4217 minor units, paired with\na currency "
+          },
+          {
+            "name": "get_cart",
+            "description": "Get the cart contents\n\nPrices in the response are integers in the currency's ISO 4217 minor units, paired with\na currenc"
+          },
+          {
+            "name": "create_cart",
+            "description": "Creates a new cart\n\nPrices in the response are integers in the currency's ISO 4217 minor units, paired with\na currency c"
+          },
+          {
+            "name": "update_cart",
+            "description": "Perform updates to a cart.\n\nPrices in the response are integers in the currency's ISO 4217 minor units, paired with\na cu"
+          },
+          {
+            "name": "cancel_cart",
+            "description": "Cancels a cart.\n\nPrices in the response are integers in the currency's ISO 4217 minor units, paired with\na currency code"
+          },
+          {
+            "name": "get_order",
+            "description": "Get the details of an order\n\nPrices in the response are integers in the currency's ISO 4217 minor units, paired with\na c"
+          },
+          {
+            "name": "ask_business",
+            "description": "Ask a question about this store, such as what it sells, its policies, or its services.\n"
+          },
+          {
+            "name": "search_catalog",
+            "description": "Search for products from the online store, hosted on Shopify.\n\nThis tool can be used to search for products using natura"
+          },
+          {
+            "name": "lookup_catalog",
+            "description": "Look up multiple products or variants by identifier.\nUse this tool to resolve multiple product/variant IDs in a single r"
+          },
+          {
+            "name": "get_product",
+            "description": "Retrieve complete product detail by identifier. Returns a singular product\nwith a relevant set of variants, exact pricin"
+          }
+        ],
+        "snippet": null
+      },
+      "mcpSearchTest": {
+        "toolName": "search_catalog",
+        "query": "anniversary",
+        "status": 422,
+        "ms": 107,
+        "error": null,
+        "rpcError": {
+          "code": -32001,
+          "message": "UCP discovery failed",
+          "data": {
+            "code": "invalid_profile_url",
+            "content": "Unable to fetch agent profile: Missing profile uri",
+            "continue_url": "https://oyehappygifts.myshopify.com/"
+          }
+        },
+        "resultCount": null,
+        "sampleTitles": null,
+        "snippet": "{\"jsonrpc\":\"2.0\",\"id\":2,\"error\":{\"code\":-32001,\"message\":\"UCP discovery failed\",\"data\":{\"code\":\"invalid_profile_url\",\"content\":\"Unable to fetch agent profile: Missing profile uri\",\"continue_url\":\"https://oyehappygifts.my"
+      },
+      "productsProbe": {
+        "status": 200,
+        "ms": 155,
+        "error": null,
+        "accessible": true,
+        "sampleCount": 5,
+        "samples": [
+          {
+            "id": 8928222838946,
+            "title": "Heart Globe Lamp",
+            "product_type": "Anniversary Gift",
+            "vendor": "OyeHappy",
+            "price": "349.00",
+            "variantCount": 1,
+            "options": [
+              "Title(1)"
+            ],
+            "tagsSample": [
+              "Above 990",
+              "Anniversary Gift",
+              "Birthday Gift",
+              "Customised",
+              "Gift For Boyfriend",
+              "Gift For Fiance"
+            ],
+            "hasBodyHtml": true
+          },
+          {
+            "id": 7449429803170,
+            "title": "Ted Talks",
+            "product_type": "Anniversary Gift",
+            "vendor": "OyeHappy",
+            "price": "1490.00",
+            "variantCount": 10,
+            "options": [
+              "Style(10)"
+            ],
+            "tagsSample": [
+              "Above 990",
+              "Birthday Gift",
+              "Customised",
+              "First Valentine's",
+              "Gift For Boyfriend",
+              "Gift For Fiance"
+            ],
+            "hasBodyHtml": true
+          },
+          {
+            "id": 7211602018466,
+            "title": "The Naughty Briefcase",
+            "product_type": "Honeymoon Gift",
+            "vendor": "OyeHappy",
+            "price": "4990.00",
+            "variantCount": 3,
+            "options": [
+              "Style(3)"
+            ],
+            "tagsSample": [
+              "Above 990",
+              "Across india",
+              "anniversary",
+              "Anniversary Gift",
+              "boyfriend",
+              "Customised"
+            ],
+            "hasBodyHtml": true
+          }
+        ]
+      },
+      "collectionsProbe": {
+        "status": 200,
+        "accessible": true,
+        "sampleCount": 10,
+        "sampleTitles": [
+          "10% Discount (0)",
+          "24hrpage (94)",
+          "Ahmedabad (0)",
+          "All Gifts (26)",
+          "All India (794)",
+          "All-Gifts (133)"
+        ]
+      },
+      "sitemap": {
+        "status": 200,
+        "productSitemapCount": 2,
+        "estimatedProducts": "~2002+ (2 sitemaps)"
+      }
+    },
+    {
+      "name": "Confetti Gifts",
+      "domain": "confettigifts.in",
+      "vertical": "gifts",
+      "testQuery": "gift box",
+      "probedAt": "2026-12-22T18:50:24.351Z",
+      "ucpWellKnown": {
+        "status": 200,
+        "ms": 279,
+        "error": null,
+        "isJson": true,
+        "keys": [
+          "ucp"
+        ],
+        "snippet": "{\"ucp\":{\"version\":\"2026-08-25\",\"supported_versions\":{\"2026-04-08\":\"https://confetti-gifts-co.myshopify.com/.well-known/ucp/2026-04-08\",\"2026-01-23\":\"https://confetti-gifts-co.myshopify.com/.well-known/ucp/2026-01-23\"},\"services\":{\"dev.ucp.shopping\":[{\"version\":\"2026-08-25\",\"spec\":\"https://ucp.dev/20"
+      },
+      "storefrontMcp": {
+        "url": "https://confettigifts.in/api/mcp",
+        "status": 200,
+        "ms": 123,
+        "error": null,
+        "rpcError": null,
+        "tools": [
+          {
+            "name": "search_shop_policies_and_faqs",
+            "description": "Used to get facts about the stores policies, products, or services.\nSome examples of questions you can ask are:\n  - What"
+          }
+        ],
+        "snippet": null
+      },
+      "ucpMcp": {
+        "url": "https://confettigifts.in/api/ucp/mcp",
+        "status": 200,
+        "ms": 106,
+        "error": null,
+        "rpcError": null,
+        "tools": [
+          {
+            "name": "get_checkout",
+            "description": "Returns details about the checkout, including line items, totals, and any applicable discounts or taxes.\n\nPrices in the "
+          },
+          {
+            "name": "create_checkout",
+            "description": "Creates a checkout. Returns checkout details, including line items, totals, and any applicable discounts or taxes.\n\nPric"
+          },
+          {
+            "name": "update_checkout",
+            "description": "Updates a checkout. Returns checkout details, including line items, totals, and any applicable discounts or taxes.\n\nPric"
+          },
+          {
+            "name": "complete_checkout",
+            "description": "Completes a checkout and returns the checkout result. Returns details about the completed checkout, including order ID, "
+          },
+          {
+            "name": "cancel_checkout",
+            "description": "Cancels a checkout.\n\nPrices in the response are integers in the currency's ISO 4217 minor units, paired with\na currency "
+          },
+          {
+            "name": "get_cart",
+            "description": "Get the cart contents\n\nPrices in the response are integers in the currency's ISO 4217 minor units, paired with\na currenc"
+          },
+          {
+            "name": "create_cart",
+            "description": "Creates a new cart\n\nPrices in the response are integers in the currency's ISO 4217 minor units, paired with\na currency c"
+          },
+          {
+            "name": "update_cart",
+            "description": "Perform updates to a cart.\n\nPrices in the response are integers in the currency's ISO 4217 minor units, paired with\na cu"
+          },
+          {
+            "name": "cancel_cart",
+            "description": "Cancels a cart.\n\nPrices in the response are integers in the currency's ISO 4217 minor units, paired with\na currency code"
+          },
+          {
+            "name": "get_order",
+            "description": "Get the details of an order\n\nPrices in the response are integers in the currency's ISO 4217 minor units, paired with\na c"
+          },
+          {
+            "name": "ask_business",
+            "description": "Ask a question about this store, such as what it sells, its policies, or its services.\n"
+          },
+          {
+            "name": "search_catalog",
+            "description": "Search for products from the online store, hosted on Shopify.\n\nThis tool can be used to search for products using natura"
+          },
+          {
+            "name": "lookup_catalog",
+            "description": "Look up multiple products or variants by identifier.\nUse this tool to resolve multiple product/variant IDs in a single r"
+          },
+          {
+            "name": "get_product",
+            "description": "Retrieve complete product detail by identifier. Returns a singular product\nwith a relevant set of variants, exact pricin"
+          }
+        ],
+        "snippet": null
+      },
+      "mcpSearchTest": {
+        "toolName": "search_catalog",
+        "query": "gift box",
+        "status": 422,
+        "ms": 97,
+        "error": null,
+        "rpcError": {
+          "code": -32001,
+          "message": "UCP discovery failed",
+          "data": {
+            "code": "invalid_profile_url",
+            "content": "Unable to fetch agent profile: Missing profile uri",
+            "continue_url": "https://confetti-gifts-co.myshopify.com/"
+          }
+        },
+        "resultCount": null,
+        "sampleTitles": null,
+        "snippet": "{\"jsonrpc\":\"2.0\",\"id\":2,\"error\":{\"code\":-32001,\"message\":\"UCP discovery failed\",\"data\":{\"code\":\"invalid_profile_url\",\"content\":\"Unable to fetch agent profile: Missing profile uri\",\"continue_url\":\"https://confetti-gifts-c"
+      },
+      "productsProbe": {
+        "status": 200,
+        "ms": 105,
+        "error": null,
+        "accessible": true,
+        "sampleCount": 5,
+        "samples": [
+          {
+            "id": 15762437964000,
+            "title": "Test Order",
+            "product_type": "",
+            "vendor": "Confetti Gifts",
+            "price": "20.00",
+            "variantCount": 1,
+            "options": [
+              "Title(1)"
+            ],
+            "tagsSample": [
+              "new-in"
+            ],
+            "hasBodyHtml": false
+          },
+          {
+            "id": 15801247826144,
+            "title": "Diet Coke Paglu Socks",
+            "product_type": "",
+            "vendor": "Confetti Gifts",
+            "price": "690.00",
+            "variantCount": 3,
+            "options": [
+              "Pair(3)"
+            ],
+            "tagsSample": [
+              "all",
+              "all personalise",
+              "new-in"
+            ],
+            "hasBodyHtml": true
+          },
+          {
+            "id": 15801459769568,
+            "title": "Coffee Lover Socks",
+            "product_type": "",
+            "vendor": "Confetti Gifts",
+            "price": "690.00",
+            "variantCount": 3,
+            "options": [
+              "Pair(3)"
+            ],
+            "tagsSample": [
+              "all",
+              "All Birthday",
+              "all personalise",
+              "Birthday Gifts",
+              "Birthday Gifts Boyfriend",
+              "Birthday Gifts Brother"
+            ],
+            "hasBodyHtml": true
+          }
+        ]
+      },
+      "collectionsProbe": {
+        "status": 200,
+        "accessible": true,
+        "sampleCount": 10,
+        "sampleTitles": [
+          "1999 & Under (11)",
+          "24 Hours Delivery Gifts Bangalore (350)",
+          "24 Hours Delivery Gifts Delhi (351)",
+          "24 Hours Delivery Gifts Jaipur (350)",
+          "24 Hours Delivery Gifts Mumbai (350)",
+          "24-48 Hours Delivery Gifts (283)"
+        ]
+      },
+      "sitemap": {
+        "status": 200,
+        "productSitemapCount": 2,
+        "estimatedProducts": "~848+ (2 sitemaps)"
+      }
+    },
+    {
+      "name": "Pimoroni",
+      "domain": "shop.pimoroni.com",
+      "vertical": "electronics",
+      "testQuery": "breadboard",
+      "probedAt": "2026-12-22T18:50:25.005Z",
+      "ucpWellKnown": {
+        "status": 200,
+        "ms": 290,
+        "error": null,
+        "isJson": true,
+        "keys": [
+          "ucp"
+        ],
+        "snippet": "{\"ucp\":{\"version\":\"2026-08-25\",\"supported_versions\":{\"2026-04-08\":\"https://pimoroni-2.myshopify.com/.well-known/ucp/2026-04-08\",\"2026-01-23\":\"https://pimoroni-2.myshopify.com/.well-known/ucp/2026-01-23\"},\"services\":{\"dev.ucp.shopping\":[{\"version\":\"2026-08-25\",\"spec\":\"https://ucp.dev/2026-08-25/speci"
+      },
+      "storefrontMcp": {
+        "url": "https://shop.pimoroni.com/api/mcp",
+        "status": 200,
+        "ms": 116,
+        "error": null,
+        "rpcError": null,
+        "tools": [
+          {
+            "name": "search_shop_policies_and_faqs",
+            "description": "Used to get facts about the stores policies, products, or services.\nSome examples of questions you can ask are:\n  - What"
+          }
+        ],
+        "snippet": null
+      },
+      "ucpMcp": {
+        "url": "https://shop.pimoroni.com/api/ucp/mcp",
+        "status": 200,
+        "ms": 105,
+        "error": null,
+        "rpcError": null,
+        "tools": [
+          {
+            "name": "get_checkout",
+            "description": "Returns details about the checkout, including line items, totals, and any applicable discounts or taxes.\n\nPrices in the "
+          },
+          {
+            "name": "create_checkout",
+            "description": "Creates a checkout. Returns checkout details, including line items, totals, and any applicable discounts or taxes.\n\nPric"
+          },
+          {
+            "name": "update_checkout",
+            "description": "Updates a checkout. Returns checkout details, including line items, totals, and any applicable discounts or taxes.\n\nPric"
+          },
+          {
+            "name": "complete_checkout",
+            "description": "Completes a checkout and returns the checkout result. Returns details about the completed checkout, including order ID, "
+          },
+          {
+            "name": "cancel_checkout",
+            "description": "Cancels a checkout.\n\nPrices in the response are integers in the currency's ISO 4217 minor units, paired with\na currency "
+          },
+          {
+            "name": "get_cart",
+            "description": "Get the cart contents\n\nPrices in the response are integers in the currency's ISO 4217 minor units, paired with\na currenc"
+          },
+          {
+            "name": "create_cart",
+            "description": "Creates a new cart\n\nPrices in the response are integers in the currency's ISO 4217 minor units, paired with\na currency c"
+          },
+          {
+            "name": "update_cart",
+            "description": "Perform updates to a cart.\n\nPrices in the response are integers in the currency's ISO 4217 minor units, paired with\na cu"
+          },
+          {
+            "name": "cancel_cart",
+            "description": "Cancels a cart.\n\nPrices in the response are integers in the currency's ISO 4217 minor units, paired with\na currency code"
+          },
+          {
+            "name": "get_order",
+            "description": "Get the details of an order\n\nPrices in the response are integers in the currency's ISO 4217 minor units, paired with\na c"
+          },
+          {
+            "name": "ask_business",
+            "description": "Ask a question about this store, such as what it sells, its policies, or its services.\n"
+          },
+          {
+            "name": "search_catalog",
+            "description": "Search for products from the online store, hosted on Shopify.\n\nThis tool can be used to search for products using natura"
+          },
+          {
+            "name": "lookup_catalog",
+            "description": "Look up multiple products or variants by identifier.\nUse this tool to resolve multiple product/variant IDs in a single r"
+          },
+          {
+            "name": "get_product",
+            "description": "Retrieve complete product detail by identifier. Returns a singular product\nwith a relevant set of variants, exact pricin"
+          }
+        ],
+        "snippet": null
+      },
+      "mcpSearchTest": {
+        "toolName": "search_catalog",
+        "query": "breadboard",
+        "status": 422,
+        "ms": 93,
+        "error": null,
+        "rpcError": {
+          "code": -32001,
+          "message": "UCP discovery failed",
+          "data": {
+            "code": "invalid_profile_url",
+            "content": "Unable to fetch agent profile: Missing profile uri",
+            "continue_url": "https://pimoroni-2.myshopify.com/"
+          }
+        },
+        "resultCount": null,
+        "sampleTitles": null,
+        "snippet": "{\"jsonrpc\":\"2.0\",\"id\":2,\"error\":{\"code\":-32001,\"message\":\"UCP discovery failed\",\"data\":{\"code\":\"invalid_profile_url\",\"content\":\"Unable to fetch agent profile: Missing profile uri\",\"continue_url\":\"https://pimoroni-2.mysho"
+      },
+      "productsProbe": {
+        "status": 200,
+        "ms": 89,
+        "error": null,
+        "accessible": true,
+        "sampleCount": 5,
+        "samples": [
+          {
+            "id": 15475653476731,
+            "title": "MicroSD Card Module for Yukon",
+            "product_type": "Yukon",
+            "vendor": "Pimoroni",
+            "price": "4.00",
+            "variantCount": 1,
+            "options": [
+              "Title(1)"
+            ],
+            "tagsSample": [
+              "_new",
+              "MicroPython",
+              "microSD",
+              "Robotics",
+              "SD Cards",
+              "Yukon"
+            ],
+            "hasBodyHtml": true
+          },
+          {
+            "id": 15475651707259,
+            "title": "Potentiometer + RGB Module for Yukon",
+            "product_type": "Yukon",
+            "vendor": "Pimoroni",
+            "price": "6.25",
+            "variantCount": 1,
+            "options": [
+              "Title(1)"
+            ],
+            "tagsSample": [
+              "_new",
+              "MicroPython",
+              "Potentiometers",
+              "Robotics",
+              "Yukon",
+              "Yukon Modules"
+            ],
+            "hasBodyHtml": true
+          },
+          {
+            "id": 15475562611067,
+            "title": "Mechanical Key + RGB Module for Yukon (Pack of 3)",
+            "product_type": "Yukon",
+            "vendor": "Pimoroni",
+            "price": "10.00",
+            "variantCount": 1,
+            "options": [
+              "Title(1)"
+            ],
+            "tagsSample": [
+              "_new",
+              "Keyboards & Mice",
+              "Keypads",
+              "MicroPython",
+              "Robotics",
+              "Yukon"
+            ],
+            "hasBodyHtml": true
+          }
+        ]
+      },
+      "collectionsProbe": {
+        "status": 200,
+        "accessible": true,
+        "sampleCount": 10,
+        "sampleTitles": [
+          "8BitDo (19)",
+          "Adafruit (909)",
+          "Adafruit Feather (129)",
+          "All (3861)",
+          "Audio (178)",
+          "Badgeware (13)"
+        ]
+      },
+      "sitemap": {
+        "status": 200,
+        "productSitemapCount": 27,
+        "estimatedProducts": "~27027+ (27 sitemaps)"
+      }
+    },
+    {
+      "name": "Robocraze",
+      "domain": "robocraze.com",
+      "vertical": "electronics",
+      "testQuery": "breadboard",
+      "probedAt": "2026-12-22T18:50:24.991Z",
+      "ucpWellKnown": {
+        "status": 200,
+        "ms": 326,
+        "error": null,
+        "isJson": true,
+        "keys": [
+          "ucp"
+        ],
+        "snippet": "{\"ucp\":{\"version\":\"2026-08-25\",\"supported_versions\":{\"2026-04-08\":\"https://robocraze-com.myshopify.com/.well-known/ucp/2026-04-08\",\"2026-01-23\":\"https://robocraze-com.myshopify.com/.well-known/ucp/2026-01-23\"},\"services\":{\"dev.ucp.shopping\":[{\"version\":\"2026-08-25\",\"spec\":\"https://ucp.dev/2026-08-25"
+      },
+      "storefrontMcp": {
+        "url": "https://robocraze.com/api/mcp",
+        "status": 200,
+        "ms": 138,
+        "error": null,
+        "rpcError": null,
+        "tools": [
+          {
+            "name": "search_shop_policies_and_faqs",
+            "description": "Used to get facts about the stores policies, products, or services.\nSome examples of questions you can ask are:\n  - What"
+          }
+        ],
+        "snippet": null
+      },
+      "ucpMcp": {
+        "url": "https://robocraze.com/api/ucp/mcp",
+        "status": 200,
+        "ms": 117,
+        "error": null,
+        "rpcError": null,
+        "tools": [
+          {
+            "name": "get_checkout",
+            "description": "Returns details about the checkout, including line items, totals, and any applicable discounts or taxes.\n\nPrices in the "
+          },
+          {
+            "name": "create_checkout",
+            "description": "Creates a checkout. Returns checkout details, including line items, totals, and any applicable discounts or taxes.\n\nPric"
+          },
+          {
+            "name": "update_checkout",
+            "description": "Updates a checkout. Returns checkout details, including line items, totals, and any applicable discounts or taxes.\n\nPric"
+          },
+          {
+            "name": "complete_checkout",
+            "description": "Completes a checkout and returns the checkout result. Returns details about the completed checkout, including order ID, "
+          },
+          {
+            "name": "cancel_checkout",
+            "description": "Cancels a checkout.\n\nPrices in the response are integers in the currency's ISO 4217 minor units, paired with\na currency "
+          },
+          {
+            "name": "get_cart",
+            "description": "Get the cart contents\n\nPrices in the response are integers in the currency's ISO 4217 minor units, paired with\na currenc"
+          },
+          {
+            "name": "create_cart",
+            "description": "Creates a new cart\n\nPrices in the response are integers in the currency's ISO 4217 minor units, paired with\na currency c"
+          },
+          {
+            "name": "update_cart",
+            "description": "Perform updates to a cart.\n\nPrices in the response are integers in the currency's ISO 4217 minor units, paired with\na cu"
+          },
+          {
+            "name": "cancel_cart",
+            "description": "Cancels a cart.\n\nPrices in the response are integers in the currency's ISO 4217 minor units, paired with\na currency code"
+          },
+          {
+            "name": "get_order",
+            "description": "Get the details of an order\n\nPrices in the response are integers in the currency's ISO 4217 minor units, paired with\na c"
+          },
+          {
+            "name": "ask_business",
+            "description": "Ask a question about this store, such as what it sells, its policies, or its services.\n"
+          },
+          {
+            "name": "search_catalog",
+            "description": "Search for products from the online store, hosted on Shopify.\n\nThis tool can be used to search for products using natura"
+          },
+          {
+            "name": "lookup_catalog",
+            "description": "Look up multiple products or variants by identifier.\nUse this tool to resolve multiple product/variant IDs in a single r"
+          },
+          {
+            "name": "get_product",
+            "description": "Retrieve complete product detail by identifier. Returns a singular product\nwith a relevant set of variants, exact pricin"
+          }
+        ],
+        "snippet": null
+      },
+      "mcpSearchTest": {
+        "toolName": "search_catalog",
+        "query": "breadboard",
+        "status": 422,
+        "ms": 113,
+        "error": null,
+        "rpcError": {
+          "code": -32001,
+          "message": "UCP discovery failed",
+          "data": {
+            "code": "invalid_profile_url",
+            "content": "Unable to fetch agent profile: Missing profile uri",
+            "continue_url": "https://robocraze-com.myshopify.com/"
+          }
+        },
+        "resultCount": null,
+        "sampleTitles": null,
+        "snippet": "{\"jsonrpc\":\"2.0\",\"id\":2,\"error\":{\"code\":-32001,\"message\":\"UCP discovery failed\",\"data\":{\"code\":\"invalid_profile_url\",\"content\":\"Unable to fetch agent profile: Missing profile uri\",\"continue_url\":\"https://robocraze-com.my"
+      },
+      "productsProbe": {
+        "status": 200,
+        "ms": 139,
+        "error": null,
+        "accessible": true,
+        "sampleCount": 5,
+        "samples": [
+          {
+            "id": 6802923782297,
+            "title": "Official Makey Makey Classic Invention Kit for STEM, Coding & Creative Learning",
+            "product_type": "Science Kits",
+            "vendor": "Robocraze",
+            "price": "969.00",
+            "variantCount": 1,
+            "options": [
+              "Title(1)"
+            ],
+            "tagsSample": [
+              "Age 7+",
+              "DIY Kits",
+              "Science Kits"
+            ],
+            "hasBodyHtml": true
+          },
+          {
+            "id": 15835188625632,
+            "title": "Pludo STEM Kit Sun Tracker – DIY Wooden Sundial Educational Toy for Kids 8–11 | Grade 3–5 Solar Time Science Learning Kit",
+            "product_type": "",
+            "vendor": "Robocraze",
+            "price": "299.00",
+            "variantCount": 1,
+            "options": [
+              "Title(1)"
+            ],
+            "tagsSample": [],
+            "hasBodyHtml": false
+          },
+          {
+            "id": 15835163066592,
+            "title": "Makey Makey with Box",
+            "product_type": "",
+            "vendor": "Robocraze",
+            "price": "1485.00",
+            "variantCount": 1,
+            "options": [
+              "Title(1)"
+            ],
+            "tagsSample": [],
+            "hasBodyHtml": false
+          }
+        ]
+      },
+      "collectionsProbe": {
+        "status": 200,
+        "accessible": true,
+        "sampleCount": 10,
+        "sampleTitles": [
+          "- 3D Printers/Pens (71)",
+          "- Batteries & Power Supply (26)",
+          "- Development Boards (95)",
+          "- Displays (5)",
+          "- DIY Kits (80)",
+          "- Drones/UAV (25)"
+        ]
+      },
+      "sitemap": {
+        "status": 200,
+        "productSitemapCount": 5,
+        "estimatedProducts": "~5005+ (5 sitemaps)"
+      }
+    }
+  ]
+}

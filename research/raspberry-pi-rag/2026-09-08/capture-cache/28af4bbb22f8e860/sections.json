@@ -1,0 +1,347 @@
+[
+  {
+    "heading": "Adafruit NeoPixel Überguide",
+    "anchor": "",
+    "text": "# Adafruit NeoPixel Überguide"
+  },
+  {
+    "heading": "Powering NeoPixels",
+    "anchor": "",
+    "text": "## Powering NeoPixels"
+  },
+  {
+    "heading": "Powering NeoPixels",
+    "anchor": "",
+    "text": "Danger:"
+  },
+  {
+    "heading": "Powering NeoPixels",
+    "anchor": "",
+    "text": "Danger:"
+  },
+  {
+    "heading": "Powering NeoPixels",
+    "anchor": "",
+    "text": "Info:"
+  },
+  {
+    "heading": "Powering NeoPixels",
+    "anchor": "",
+    "text": "NeoPixels are usually described as “5 Volt devices,” but the reality is a little more nuanced than that."
+  },
+  {
+    "heading": "Powering NeoPixels",
+    "anchor": "",
+    "text": "Some (<u>not all</u>) NeoPixel products can work with slightly higher voltages. This depends on the additional support components around the chip, based on available space, cost and the most likely application. **Refer to the specific product description page for guidance on acceptable voltage limits for each type.** When in doubt, aim for 5 Volts."
+  },
+  {
+    "heading": "Powering NeoPixels",
+    "anchor": "",
+    "text": "**Lower voltages are always acceptable** , with the caveat that the LEDs may be slightly dimmer. There’s a limit below which the LED will fail to light, or will start to show the wrong color."
+  },
+  {
+    "heading": "Powering NeoPixels",
+    "anchor": "",
+    "text": "**Before connecting a NeoPixel strip to ANY source of power, a large capacitor (500–1000**  **µ**** F at 6.3 Volts or higher) across the + and – terminals&nbsp; ****provides a small power reservoir for abrupt changes in brightness that the power source might not otherwise handle — a common source of NeoPixel “glitching.”**"
+  },
+  {
+    "heading": "Powering NeoPixels",
+    "anchor": "",
+    "text": "For a polarized electrolytic capacitor as seen here, the negative (–) lead is usually indicated by a stripe and/or may be shorter than the + lead."
+  },
+  {
+    "heading": "Powering NeoPixels",
+    "anchor": "",
+    "text": "This is an item we don’t stock, but they can be found from parts distributors like [Digi-Key](https://www.digikey.com)."
+  },
+  {
+    "heading": "Powering NeoPixels",
+    "anchor": "",
+    "text": "![leds_cap.jpg](https://cdn-learn.adafruit.com/assets/assets/000/011/763/medium640/leds_cap.jpg?1382390099)"
+  },
+  {
+    "heading": "Powering NeoPixels",
+    "anchor": "",
+    "text": "For many wearable projects we recommend a [lithium-polymer battery](http://www.adafruit.com/products/328). These deliver 3.7 Volts — perfect for directly feeding low-power microcontrollers such as the Adafruit Flora, yet sufficient for a short length of NeoPixels."
+  },
+  {
+    "heading": "Powering NeoPixels",
+    "anchor": "",
+    "text": "![leds_LiPo.jpg](https://cdn-learn.adafruit.com/assets/assets/000/010/710/medium640/leds_LiPo.jpg?1377891978)"
+  },
+  {
+    "heading": "Powering NeoPixels",
+    "anchor": "",
+    "text": "Three alkaline cells (such as AA batteries) can be installed in a [battery holder](http://www.adafruit.com/products/771) to provide 4.5 Volts. Though larger and heaver than the fancy lithium-polymer pack, they’re inexpensive and readily available."
+  },
+  {
+    "heading": "Powering NeoPixels",
+    "anchor": "",
+    "text": "![leds_3xAA.jpg](https://cdn-learn.adafruit.com/assets/assets/000/010/711/medium640/leds_3xAA.jpg?1377892169)"
+  },
+  {
+    "heading": "Powering NeoPixels",
+    "anchor": "",
+    "text": "Four nickel-metal hydride (NiMH) rechargeable cells can similarly be used in a [4-cell battery holder](http://www.adafruit.com/products/830) to provide 4.8 Volts."
+  },
+  {
+    "heading": "Powering NeoPixels",
+    "anchor": "",
+    "text": "**Make sure you** <u><b>only</b></u> **use NiMH cells in this configuration.** Four alkaline cells (the disposable type) will output 6V total — that’s too high for some NeoPixels, and definitely too much for the microcontroller!"
+  },
+  {
+    "heading": "Powering NeoPixels",
+    "anchor": "",
+    "text": "![leds_4xAA.jpg](https://cdn-learn.adafruit.com/assets/assets/000/010/712/medium640/leds_4xAA.jpg?1377892326)"
+  },
+  {
+    "heading": "Powering NeoPixels",
+    "anchor": "",
+    "text": "USB power banks can sometimes be used a couple of ways…"
+  },
+  {
+    "heading": "Powering NeoPixels",
+    "anchor": "",
+    "text": "- Powering a microcontroller board through its USB port, tapping power for the NeoPixels from the board’s 5V or VIN pin.\n- Dissecting a USB cable to provide 5V directly to the pixels."
+  },
+  {
+    "heading": "Powering NeoPixels",
+    "anchor": "",
+    "text": "Many USB power banks **shut off automatically** when current draw is low (e.g. few or no pixels lit), so this requires experimentation and isn’t ideal for all situations."
+  },
+  {
+    "heading": "Powering NeoPixels",
+    "anchor": "",
+    "text": "![leds_4288-05.jpg](https://cdn-learn.adafruit.com/assets/assets/000/104/318/medium640/leds_4288-05.jpg?1630510748)"
+  },
+  {
+    "heading": "Powering NeoPixels",
+    "anchor": "",
+    "text": "A [_buck converter_](https://www.adafruit.com/product/1385) can efficiently step a higher DC voltage down to 5V for NeoPixels and microcontrollers … for example if you have a 12V power source, like a car battery."
+  },
+  {
+    "heading": "Powering NeoPixels",
+    "anchor": "",
+    "text": "Different converters have&nbsp;a specific input voltage range and output maximum current, so check specifications carefully."
+  },
+  {
+    "heading": "Powering NeoPixels",
+    "anchor": "",
+    "text": "![leds_buck-converter.jpg](https://cdn-learn.adafruit.com/assets/assets/000/104/319/medium640/leds_buck-converter.jpg?1630511494)"
+  },
+  {
+    "heading": "Powering NeoPixels",
+    "anchor": "",
+    "text": "**Battery-operated LED project planning is discussed in greater detail in** [**Battery Power for LED Pixels and Strips**](http://learn.adafruit.com/battery-power-for-led-pixels-and-strips/overview) **.** For most non-portable “desktop” projects, a [5V DC switching power supply](http://www.adafruit.com/products/276 \"Link: http://www.adafruit.com/products/276\") is ideal. This small 2 Amp supply is good for a a meter or so of NeoPixel strip. We’ll explain larger projects in a moment."
+  },
+  {
+    "heading": "Powering NeoPixels",
+    "anchor": "",
+    "text": "![leds_wallwart.jpg](https://cdn-learn.adafruit.com/assets/assets/000/010/713/medium640/leds_wallwart.jpg?1377892545)"
+  },
+  {
+    "heading": "Powering NeoPixels",
+    "anchor": "",
+    "text": "**Be extremely cautious with bench power supplies.** Some — even reputable, well-regarded brands — can produce a large voltage spike when initially switched on, instantly destroying your NeoPixels!"
+  },
+  {
+    "heading": "Powering NeoPixels",
+    "anchor": "",
+    "text": "If you use a bench supply, do not connect NeoPixels directly. Turn on the power supply first, let the voltage stabilize, _then_ connect the pixels (GND first).![leds_benchsupply.jpg](https://cdn-learn.adafruit.com/assets/assets/000/010/717/medium640/leds_benchsupply.jpg?1377914862)"
+  },
+  {
+    "heading": "Estimating Power Requirements",
+    "anchor": "",
+    "text": "# Estimating Power Requirements\nEach individual NeoPixel draws up to 60 milliamps at maximum brightness white (red + green + blue). In actual use though, it’s rare for all pixels to be turned on that way. When mixing colors and displaying animations, the current draw will be much less. It’s impossible to estimate a single number for all circumstances, but we’ve been using 1/3 this (20 mA per pixel) as a gross rule of thumb with no ill effects. But if you know for a fact that you need every pixel on at maximum brightness, use the full 60 mA figure."
+  },
+  {
+    "heading": "Estimating Power Requirements",
+    "anchor": "",
+    "text": "To estimate power supply needs, multiply the number of pixels by 20, then divide the result by 1,000 for the “rule of thumb” power supply rating in Amps. Or use 60 (instead of 20) if you want to guarantee an absolute margin of safety for all situations. For example:"
+  },
+  {
+    "heading": "Estimating Power Requirements",
+    "anchor": "",
+    "text": "60 NeoPixels × 20 mA ÷ 1,000 = 1.2 Amps minimum  \n60 NeoPixels × 60 mA ÷ 1,000 = 3.6 Amps minimum"
+  },
+  {
+    "heading": "Estimating Power Requirements",
+    "anchor": "",
+    "text": "The choice of “overhead” in your power supply is up to you. Maximum safety and reliability are achieved with a more generously-sized power supply, and this is what we recommend. Most power supplies can briefly push a little extra current <u>for short periods</u>. Many contain a thermal fuse and will simply shut down if overworked. So they may technically _work,_ but this is the electronics equivalent of abusing a rental car. **Keep in mind, 60 mA is a _worst case_ estimate! We’ve written a whole separate tutorial&nbsp;on getting things under control: [Sipping Power with NeoPixels](../../../../sipping-power-with-neopixels).**"
+  },
+  {
+    "heading": "",
+    "anchor": "",
+    "text": "###"
+  },
+  {
+    "heading": "",
+    "anchor": "",
+    "text": "As long as the output is 5 Volts DC, you’re golden. The LEDs will only draw as much current (Amperes) as they need. So extra Amps are OK — in fact, it can be a _good_ thing. The larger power supply will run cooler because it’s not being pushed to its limit."
+  },
+  {
+    "heading": "",
+    "anchor": "",
+    "text": "Excessive _voltage,_ however, will definitely kill your LEDs."
+  },
+  {
+    "heading": "",
+    "anchor": "",
+    "text": "**Extra Amps = good.**  **Extra Volts = bad.**"
+  },
+  {
+    "heading": "",
+    "anchor": "",
+    "text": "###"
+  },
+  {
+    "heading": "",
+    "anchor": "",
+    "text": "Amp-hours are current over time. A 2,600 mAh (milliamp-hour) battery can be thought of as delivering 2.6 Amps continuously for one hour, or 1.3 Amps for 2 hours, and so forth. In reality, it’s not quite linear like that; most batteries have disproportionally shorter run times with a heavy load. Also, most batteries won’t take kindly to being discharged in an hour — **this can even be dangerous!** Select a battery sufficiently large that it will take <u>at least</u> a couple hours to run down. It’s both safer for you and better for the longevity of the battery."
+  },
+  {
+    "heading": "",
+    "anchor": "",
+    "text": "###"
+  },
+  {
+    "heading": "",
+    "anchor": "",
+    "text": "**Maybe.** There are benefits to using a single supply, and large power supplies are discussed below. “Non-optimal” doesn’t necessarily mean “pessimal” though, and we wouldn’t discourage anyone from using what resources they have."
+  },
+  {
+    "heading": "",
+    "anchor": "",
+    "text": "If you go this route, the key is to have all of the ground pins among the strips connected in common, but the +5V from each power supply should be connected only to <u>one</u> length of NeoPixels — those should _not_ all be joined. Every power supply is a little different — not _precisely_ 5 Volts — and this keeps some from back-feeding into others.# Giant Power Supplies"
+  },
+  {
+    "heading": "",
+    "anchor": "",
+    "text": "Adafruit offers 5V DC power supplies up to [10 Amps](http://www.adafruit.com/products/658). This is usually sufficient for a couple hundred NeoPixels or more. For _really_ large installations, you’ll need to look elsewhere."
+  },
+  {
+    "heading": "",
+    "anchor": "",
+    "text": "One possibility is to repurpose an ATX computer power supply. The nice beefy server types often provide up to 30 Amps. Some minor modifications are needed…Google around for “ATX power supply hack.” &nbsp;Note that the ATX 5V rail can&nbsp;be very unstable if there's no load on the 12V rail!"
+  },
+  {
+    "heading": "",
+    "anchor": "",
+    "text": "Even larger (and scarier, and much more expensive) are laboratory power supplies with ratings into the _hundreds_ of Amps. Sometimes this is what’s needed for architectural scale projects and large stage productions. And occasionally we get requests for help…"
+  },
+  {
+    "heading": "",
+    "anchor": "",
+    "text": "Please note that **projects of this scale are potentially very dangerous** , and the problems of power distribution are fundamentally different than hobby-scale projects. As much as we enjoy helping our customers in the forums, they are for _product technical support_ and not full-on _engineering services._ If you’re developing a project of this scope, hire a professional electrician with experience in high-power, low-voltage systems such as photovoltaics or large RVs and boats. This is no charade."
+  },
+  {
+    "heading": "",
+    "anchor": "",
+    "text": "Power for large-scale NeoPixel installations is discussed further in [this NeoPixel curtain guide](https://learn.adafruit.com/1500-neopixel-led-curtain-with-raspberry-pi-fadecandy/power-topology)."
+  },
+  {
+    "heading": "Distributing Power",
+    "anchor": "",
+    "text": "# Distributing Power\nThe longer a wire is, the more resistance it has. The more resistance, the more voltage drops along its length. If voltage drops too far, the color of NeoPixels can be affected."
+  },
+  {
+    "heading": "Distributing Power",
+    "anchor": "",
+    "text": "Consider a full 4 meter reel of NeoPixels. With 5V applied at one end of the strip, for those pixels closest to this end, power traverses only a few inches of copper. But at the far end of the strip, power traverses _8 meters_ of copper — 4 meters out on the +5V line, 4 meters back on the ground line. Those furthest pixels will be tinted brown due to the voltage drop (blue and green LEDs require higher voltage than red). ![](https://cdn-learn.adafruit.com/assets/assets/000/010/715/medium800/leds_brownout.jpg?1377911754)"
+  },
+  {
+    "heading": "Distributing Power",
+    "anchor": "",
+    "text": "**Pro Tip:** NeoPixels don’t care what end they receive power from. Though data moves in only one direction, electricity can go _either way._ You can connect power at the **head** , the **tail** , in the **middle** , or ideally distribute it to **several points**. For best color consistency, aim for 1 meter or less distance from any pixel to a power connection. With larger NeoPixel setups, think of power distribution as **branches of a tree** rather than one continuous line."
+  },
+  {
+    "heading": "Distributing Power",
+    "anchor": "",
+    "text": "![](https://cdn-learn.adafruit.com/assets/assets/000/010/716/medium800/leds_nobrown.jpg?1377911872)"
+  },
+  {
+    "heading": "Distributing Power",
+    "anchor": "",
+    "text": "Resistance is just as much a concern on tiny projects too!"
+  },
+  {
+    "heading": "Distributing Power",
+    "anchor": "",
+    "text": "For wearable electronics we like conductive thread…it’s flexible and withstands hand washing. Downside is that it doesn’t carry much current. Here several strands of conductive thread have been grouped to provide better capacity for the + and – conductors down a pair of suspenders."
+  },
+  {
+    "heading": "Distributing Power",
+    "anchor": "",
+    "text": "(From the [Pac Man Pixel Suspenders](http://learn.adafruit.com/pac-man-pixel-suspenders \"Link: http://learn.adafruit.com/pac-man-pixel-suspenders\") guide.)"
+  },
+  {
+    "heading": "Distributing Power",
+    "anchor": "",
+    "text": "![leds_stitchy.jpg](https://cdn-learn.adafruit.com/assets/assets/000/010/718/medium640/leds_stitchy.jpg?1377917548)"
+  },
+  {
+    "heading": "Driving 5V NeoPixels from 3.3V Microcontrollers",
+    "anchor": "",
+    "text": "# Driving 5V NeoPixels from 3.3V Microcontrollers"
+  },
+  {
+    "heading": "Driving 5V NeoPixels from 3.3V Microcontrollers",
+    "anchor": "",
+    "text": "Increasingly, microcontrollers are running at 3.3 Volts instead of 5 Volts. That’s great news for efficiency, but can present a communication problem with 5V NeoPixels. The 3.3V signal from the microcontroller may not be “loud” enough to register with the higher-voltage device. The manufacturer recommends a minimum signal voltage of 70% of the NeoPixel voltage."
+  },
+  {
+    "heading": "Driving 5V NeoPixels from 3.3V Microcontrollers",
+    "anchor": "",
+    "text": "There are two ways this can be addressed:"
+  },
+  {
+    "heading": "Driving 5V NeoPixels from 3.3V Microcontrollers",
+    "anchor": "",
+    "text": "1. Lower the voltage to the NeoPixels so it’s closer (or equal) to that of the microcontroller. This is why we recommend LiPo batteries for FLORA projects: 3.7V is enough to run a short length of pixels, and the microcontroller is comfortable at that voltage as well.\n2. Use a [logic level shifter](https://www.adafruit.com/product/1787) to step up the signal from the microcontroller to the first pixel."
+  },
+  {
+    "heading": "Driving 5V NeoPixels from 3.3V Microcontrollers",
+    "anchor": "",
+    "text": "The “Logic Level Shifting” page explains why some projects can work even without thispart."
+  },
+  {
+    "heading": "Driving 5V NeoPixels from 3.3V Microcontrollers",
+    "anchor": "",
+    "text": "For more info on using a level shifter with your NeoPixels, [have a look at this guide.](https://learn.adafruit.com/neopixel-levelshifter)"
+  },
+  {
+    "heading": "Driving 5V NeoPixels from 3.3V Microcontrollers",
+    "anchor": "",
+    "text": "- [Previous Page](https://learn.adafruit.com/adafruit-neopixel-uberguide/best-practices.md)\n- [Next Page](https://learn.adafruit.com/adafruit-neopixel-uberguide/logic-level.md)"
+  },
+  {
+    "heading": "Guide Products",
+    "anchor": "",
+    "text": "## Guide Products"
+  },
+  {
+    "heading": "Adafruit NeoPixel Pebble / Seed LED Strand - 300 LEDs - 2\" Pitch",
+    "anchor": "",
+    "text": "### Adafruit NeoPixel Pebble / Seed LED Strand - 300 LEDs - 2\" Pitch"
+  },
+  {
+    "heading": "Adafruit NeoPixel Pebble / Seed LED Strand - 300 LEDs - 2\" Pitch",
+    "anchor": "",
+    "text": "[Adafruit NeoPixel Pebble / Seed LED Strand - 300 LEDs - 2\" Pitch](https://www.adafruit.com/product/6023)\nWe have all&nbsp;sorts of LED strips for a wide range of needs.&nbsp;[_Chonky_](https://www.adafruit.com/product/3869)&nbsp;strips? We got those!&nbsp;[Strips with alligator...](https://www.adafruit.com/?q=neopixel%20alligator%20clips%20stripping%20wires)"
+  },
+  {
+    "heading": "Adafruit NeoPixel Pebble / Seed LED Strand - 300 LEDs - 2\" Pitch",
+    "anchor": "",
+    "text": "In Stock\n[Buy Now](https://www.adafruit.com/product/6023)\n[Related Guides to the Product](https://learn.adafruit.com/products/6023/guides)"
+  },
+  {
+    "heading": "Related Guides",
+    "anchor": "",
+    "text": "## Related Guides"
+  },
+  {
+    "heading": "Related Guides",
+    "anchor": "",
+    "text": "- [LED Festival Coat with Mapping and WLED ](https://learn.adafruit.com/led-festival-coat-with-mapping-and-wled.md)\n- [Jellyfish Umbrella with easy WLED WiFi Control](https://learn.adafruit.com/jellyfish-umbrella-with-easy-wled-wifi-control.md)\n- [Polka Dot Electro-Swing Dress with NeoPixels](https://learn.adafruit.com/polka-dot-dress-with-neopixels.md)\n- [Sparkle Motion Skirt with 2D Mapping](https://learn.adafruit.com/sparkle-motion-skirt-with-2d-mapping.md)\n- [Dragon Kite Poi with Animated Lights and WLED](https://learn.adafruit.com/dragon-kite-poi-with-animated-lights-and-wled.md)\n- [3D Printed Daft Punk Helmet with Bluetooth ](https://learn.adafruit.com/3d-printed-daft-punk-helmet-with-bluetooth.md)\n- [Traffic Light Conference Badge](https://learn.adafruit.com/traffic-light-conference-badge.md)\n- [3D Printed Battery Tester](https://learn.adafruit.com/3d-printed-battery-tester.md)\n- [Tent Lantern](https://learn.adafruit.com/tent-lantern.md)\n- [LED Noodle Holiday Tree](https://learn.adafruit.com/led-noodle-tree.md)\n- [Zelda LED UltraHand](https://learn.adafruit.com/ultrahand.md)\n- [Bo-Katan LED Headband](https://learn.adafruit.com/led-headband.md)\n- [UV Brush Cleaner](https://learn.adafruit.com/uv-brush-cleaner.md)\n- [Glowing Birthday Number Crown](https://learn.adafruit.com/glowing-birthday-number-crown.md)\n- [Creating Custom LED Animations](https://learn.adafruit.com/creating-custom-led-animations.md)"
+  }
+]

@@ -1,0 +1,178 @@
+{
+  "created_on": "2026-09-08",
+  "jobs": "../../../review-studio/jobs.seed.json",
+  "scope": "Nine opener groups; two alternative histories per opener, not two rounds of questioning.",
+  "questions": [
+    {
+      "id": "JT01",
+      "job_id": "robin-resolve-choice",
+      "persona_id": "hobbyist",
+      "opener": "I'm shopping for a Pi or Pico and the names are confusing. What should I buy?",
+      "clarification": {
+        "needed": true,
+        "reason": "The opener leaves a buying constraint unknown that can materially change the option comparison.",
+        "question": "Do you want to run computer apps on the board itself, or mainly connect buttons and sensors? You can skip this and compare the options with assumptions.",
+        "answered": "Mostly buttons and sensors; I already have a laptop.",
+        "skipped": "Skip for now—show me the options."
+      },
+      "research": "Pico firmware vs Linux; exact variants; setup and Wi-Fi differences.",
+      "branches": [
+        "answered",
+        "skipped"
+      ],
+      "status": "planned_reference_draft"
+    },
+    {
+      "id": "JT02",
+      "job_id": "robin-avoid-setup-surprises",
+      "persona_id": "hobbyist",
+      "opener": "I want a Pi or Pico I can use with my laptop without a lot of setup surprises.",
+      "clarification": {
+        "needed": true,
+        "reason": "The opener leaves a buying constraint unknown that can materially change the option comparison.",
+        "question": "Are you comfortable soldering headers, or would you prefer a board with them already fitted? You can skip this and compare the options with assumptions.",
+        "answered": "I don't want to solder anything.",
+        "skipped": "Skip for now—show me the options."
+      },
+      "research": "Presoldered versus loose headers; Linux prerequisites; board-only versus included equipment.",
+      "branches": [
+        "answered",
+        "skipped"
+      ],
+      "status": "planned_reference_draft"
+    },
+    {
+      "id": "JT03",
+      "job_id": "robin-follow-trusted-instructions",
+      "persona_id": "hobbyist",
+      "opener": "I found a Pico W tutorial. Can you help me buy the right board for it?",
+      "clarification": {
+        "needed": true,
+        "reason": "The opener leaves a buying constraint unknown that can materially change the option comparison.",
+        "question": "Do you want to keep the tutorial's WipperSnapper software, or are you open to another programming approach? You can skip this and compare the options with assumptions.",
+        "answered": "Keep WipperSnapper and the Wi-Fi approach.",
+        "skipped": "Skip for now—show me the options."
+      },
+      "research": "Pasted relevant tutorial requirements; Pico W/2W support; no-code cloud dependence; exact variants.",
+      "branches": [
+        "answered",
+        "skipped"
+      ],
+      "status": "planned_reference_draft"
+    },
+    {
+      "id": "JT04",
+      "job_id": "alex-approachable-first-purchase",
+      "persona_id": "student",
+      "opener": "I know a little Python and want to buy my first board to learn with.",
+      "clarification": {
+        "needed": true,
+        "reason": "The opener leaves a buying constraint unknown that can materially change the option comparison.",
+        "question": "Would you rather program circuits from your existing computer, or learn to use Linux on the Pi itself? You can skip this and compare the options with assumptions.",
+        "answered": "I'd like to program circuits from my laptop first.",
+        "skipped": "Skip for now—show me the options."
+      },
+      "research": "MicroPython/CircuitPython first learning path versus Linux; equipment and growth without upselling.",
+      "branches": [
+        "answered",
+        "skipped"
+      ],
+      "status": "planned_reference_draft"
+    },
+    {
+      "id": "JT05",
+      "job_id": "alex-meet-learning-requirements",
+      "persona_id": "student",
+      "opener": "I need to buy a board for some learning material and don't want the wrong version.",
+      "clarification": {
+        "needed": true,
+        "reason": "The opener leaves a buying constraint unknown that can materially change the option comparison.",
+        "question": "What exact board or required features do the materials name? You can skip this and compare the options with assumptions.",
+        "answered": "They say a Pico H with MicroPython and fitted headers. The instructor allows a Pico 2 with its matching MicroPython firmware; Wi-Fi isn't needed.",
+        "skipped": "Skip for now—show me the options."
+      },
+      "research": "Course constraints supplied by fictional user; H headers; RP2040 vs RP2350; matching firmware; stock conditions.",
+      "branches": [
+        "answered",
+        "skipped"
+      ],
+      "status": "planned_reference_draft"
+    },
+    {
+      "id": "JT06",
+      "job_id": "alex-affordable-complete-start",
+      "persona_id": "student",
+      "opener": "I have $15 to get started with a Pi or Pico. Which one should I buy?",
+      "clarification": {
+        "needed": true,
+        "reason": "The opener leaves a buying constraint unknown that can materially change the option comparison.",
+        "question": "What equipment do you already have that you can use with the board? You can skip this and compare the options with assumptions.",
+        "answered": "A laptop, a USB data cable, a breadboard and jumper wires, but no soldering tools.",
+        "skipped": "Skip for now—show me the options."
+      },
+      "research": "Board price vs essential setup and checkout charges; headers; electronics budget constraints.",
+      "branches": [
+        "answered",
+        "skipped"
+      ],
+      "status": "planned_reference_draft"
+    },
+    {
+      "id": "JT07",
+      "job_id": "morgan-verify-technical-fit",
+      "persona_id": "experienced-builder",
+      "opener": "I'm buying another board for a small Linux service. Which Pi should I compare?",
+      "clarification": {
+        "needed": true,
+        "reason": "The opener leaves a buying constraint unknown that can materially change the option comparison.",
+        "question": "Do you require built-in wired Ethernet? You can skip this and compare the options with assumptions.",
+        "answered": "Yes. I need wired Ethernet, and USB ports for existing devices.",
+        "skipped": "Skip for now—show me the options."
+      },
+      "research": "Pico exclusion for Linux host; Pi 3B/B+/4 ports; power/storage prerequisites; no throughput guarantees.",
+      "branches": [
+        "answered",
+        "skipped"
+      ],
+      "status": "planned_reference_draft"
+    },
+    {
+      "id": "JT08",
+      "job_id": "morgan-compatible-replacement",
+      "persona_id": "experienced-builder",
+      "opener": "I need another board for an existing Pico setup. What can I buy without starting over?",
+      "clarification": {
+        "needed": true,
+        "reason": "The opener leaves a buying constraint unknown that can materially change the option comparison.",
+        "question": "Which exact Pico variant and firmware are you using now? You can skip this and compare the options with assumptions.",
+        "answered": "Pico W with MicroPython. I want to retain Wi-Fi and the existing external GPIO connections.",
+        "skipped": "Skip for now—show me the options."
+      },
+      "research": "Exact old board; match or substitute; W vs 2W firmware; headers and software differences; no drop-in guarantee.",
+      "branches": [
+        "answered",
+        "skipped"
+      ],
+      "status": "planned_reference_draft"
+    },
+    {
+      "id": "JT09",
+      "job_id": "morgan-justify-capability",
+      "persona_id": "experienced-builder",
+      "opener": "I'm buying another Pi. How do I tell whether paying for more memory is worth it?",
+      "clarification": {
+        "needed": true,
+        "reason": "The opener leaves a buying constraint unknown that can materially change the option comparison.",
+        "question": "What workload or observed memory use are you sizing it for? You can skip this and compare the options with assumptions.",
+        "answered": "The same Linux service on a Pi 4. I've measured roughly 3 GB peak total system memory, and expect some growth.",
+        "skipped": "Skip for now—show me the options."
+      },
+      "research": "User-supplied measurement vs published requirement; 4/8GB trade-off; Pi5 power/platform changes; no RAM performance guarantee.",
+      "branches": [
+        "answered",
+        "skipped"
+      ],
+      "status": "planned_reference_draft"
+    }
+  ]
+}

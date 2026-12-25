@@ -1,0 +1,209 @@
+## The C/C++ SDK / SDK Setup
+To get going with the C/C++ SDK, read our getting started documentation, which describes how to set up VS Code with the Raspberry Pi Pico extension and create a simple project. The supported operating systems can be found in the extension readme.
+
+## The C/C++ SDK / SDK Setup
+However, if you intend to develop for Pico on a 32-bit Raspberry Pi OS or Raspberry Pi OS Lite, our VS Code extension is not supported on these operating systems. Instead, you can set up the C/C++ toolchain quickly by running our setup script from the command line.
+
+## The C/C++ SDK / SDK Setup
+Make sure the Raspberry Pi OS on your Raspberry Pi is up to date before running the setup script.
+
+## The C/C++ SDK / SDK Setup
+Download and run the setup script by running the following commands:
+
+## The C/C++ SDK / SDK Setup
+Copy to Clipboard
+
+## The C/C++ SDK / SDK Setup
+wget https://raw.githubusercontent.com/raspberrypi/pico-setup/master/pico_setup.sh chmod +x pico_setup.sh ./pico_setup.sh
+
+## The C/C++ SDK / SDK Setup
+For more information and instructions for testing your set up, see the pico-setup README.
+
+## The C/C++ SDK / Raspberry Pi Pico C/C++ SDK
+Our official C SDK can be used from the command line, or from popular integrated development environments like Visual Studio Code and CLion. To get started, download our C/C++ SDK and examples, and take a look at our getting started documentation. Or for a quick setup see the next section.
+
+## The C/C++ SDK / Raspberry Pi Pico C/C++ SDK
+You can find documentation around the C/C++ SDK at:
+
+## The C/C++ SDK / Raspberry Pi Pico C/C++ SDK
+Raspberry Pi Pico C/C++ SDK API documentation
+
+## The C/C++ SDK / Raspberry Pi Pico C/C++ SDK
+Getting started with Raspberry Pi Pico-series
+
+## The C/C++ SDK / Raspberry Pi Pico C/C++ SDK
+Wi-Fi and Bluetooth connectivity on Pico W-series devices
+
+## The C/C++ SDK / Raspberry Pi Pico C/C++ SDK
+Raspberry Pi Pico-series C/C++ SDK
+
+## The C/C++ SDK / Raspberry Pi Pico C/C++ SDK
+The pico-examples repository
+
+## The C/C++ SDK / Raspberry Pi Pico C/C++ SDK
+SDK source code is open source and available in the pico-sdk Github repository.
+
+## The C/C++ SDK / Raspberry Pi Pico C/C++ SDK
+Note
+
+## The C/C++ SDK / Raspberry Pi Pico C/C++ SDK
+To build applications with the C/C++ SDK for a board other than the Raspberry Pi Pico, pass -DPICO_BOARD=boardname to CMake, where boardname is the name of your board. For example:
+
+## The C/C++ SDK / Raspberry Pi Pico C/C++ SDK
+To build an application for the Adafruit Feather RP2040, pass -DPICO_BOARD=adafruit_feather_rp2040.
+
+## The C/C++ SDK / Raspberry Pi Pico C/C++ SDK
+To build an application for Pico W, pass -DPICO_BOARD=pico_w (in addition to -DWIFI_SSID="Your Network" -DWIFI_PASSWORD="Your Password", if you want to connect to a wireless network).
+
+## The C/C++ SDK / Raspberry Pi Pico C/C++ SDK
+For more information, see the boards/ directory in the Raspberry Pi Pico SDK and the forums.
+
+## The C/C++ SDK / Your First Binaries / Blink an LED
+The first program anyone writes when using a new microcontroller is to blink an LED on and off. The Raspberry Pi Pico boards come with a single LED on-board. The LED is connected to GP25 on the board’s microcontroller for Pico and Pico 2, and WL_GPIO0 on the Infineon 43439 wireless chip for Pico W and Pico 2 W.
+
+## The C/C++ SDK / Your First Binaries / Blink an LED
+Your browser does not support the video tag.
+
+## The C/C++ SDK / Your First Binaries / Blink an LED
+You can blink this on and off by,
+
+## The C/C++ SDK / Your First Binaries / Blink an LED
+Download the Blink UF2 file. This file supports all Pico variants.
+
+## The C/C++ SDK / Your First Binaries / Blink an LED
+Push and hold the BOOTSEL button and plug your Pico into the USB port of your Raspberry Pi or other computer.
+
+## The C/C++ SDK / Your First Binaries / Blink an LED
+It mounts as a Mass Storage Device called RPI-RP2 (Pico) or RP2350 (Pico 2).
+
+## The C/C++ SDK / Your First Binaries / Blink an LED
+Drag and drop the Blink UF2 binary onto the RPI-RP2 volume. Pico reboots.
+
+## The C/C++ SDK / Your First Binaries / Blink an LED
+If it works, the on-board LED blinks.
+
+## The C/C++ SDK / Your First Binaries / Blink an LED
+You can see the code for writing your own blink program on Github.
+
+## The C/C++ SDK / Your First Binaries / Say "Hello World"
+The next program anyone writes is to say 'Hello World' over a USB serial connection.
+
+## The C/C++ SDK / Your First Binaries / Say "Hello World"
+Your browser does not support the video tag.
+
+## The C/C++ SDK / Your First Binaries / Say "Hello World"
+Download the 'Hello World' UF2.
+
+## The C/C++ SDK / Your First Binaries / Say "Hello World"
+Push and hold the BOOTSEL button and plug your Pico into the USB port of your Raspberry Pi or other computer.
+
+## The C/C++ SDK / Your First Binaries / Say "Hello World"
+It mounts as a Mass Storage Device called RPI-RP2 (Pico) or RP2350 (Pico 2).
+
+## The C/C++ SDK / Your First Binaries / Say "Hello World"
+Drag and drop the 'Hello World' UF2 binary onto the mounted volume. Pico reboots.
+
+## The C/C++ SDK / Your First Binaries / Say "Hello World"
+Open a Terminal window and type:
+
+## The C/C++ SDK / Your First Binaries / Say "Hello World"
+Copy to Clipboard
+
+## The C/C++ SDK / Your First Binaries / Say "Hello World"
+$ sudo apt install minicom $ minicom -b 115200 -o -D /dev/ttyACM0
+
+## The C/C++ SDK / Your First Binaries / Say "Hello World"
+'Hello, world!' is printed to the Terminal.
+
+## The C/C++ SDK / Your First Binaries / Say "Hello World"
+You can see the code for writing your own hello_world program on Github
+
+## The C/C++ SDK / Quick-start your own project
+Note The following instructions are terse, and Linux-based only. For detailed steps, instructions for other platforms, and just in general, we recommend you see the Getting started with Raspberry Pi Pico and Raspberry Pi Pico C/C++ SDK books.
+
+## The C/C++ SDK / Quick-start your own project
+Install CMake (at least version 3.13), and GCC cross compiler
+
+## The C/C++ SDK / Quick-start your own project
+Copy to Clipboard
+
+## The C/C++ SDK / Quick-start your own project
+$ sudo apt install cmake gcc-arm-none-eabi libnewlib-arm-none-eabi libstdc++-arm-none-eabi-newlib
+
+## The C/C++ SDK / Quick-start your own project
+Set up your project to point to use the Raspberry Pi Pico SDK by cloning the SDK locally:
+
+## The C/C++ SDK / Quick-start your own project
+Copy to Clipboard
+
+## The C/C++ SDK / Quick-start your own project
+$ git clone https://github.com/raspberrypi/pico-sdk.git
+
+## The C/C++ SDK / Quick-start your own project
+Copy external/pico_sdk_import.cmake from the SDK into your project directory
+
+## The C/C++ SDK / Quick-start your own project
+Set PICO_SDK_PATH to the SDK location in your environment, or pass it (-DPICO_SDK_PATH=) to cmake later.
+
+## The C/C++ SDK / Quick-start your own project
+Setup a CMakeLists.txt like:
+
+## The C/C++ SDK / Quick-start your own project
+Copy to Clipboard
+
+## The C/C++ SDK / Quick-start your own project
+cmake_minimum_required(VERSION 3.13) # initialise the SDK based on PICO_SDK_PATH # note: this must happen before project() include(pico_sdk_import.cmake) project(my_project) # initialise the Raspberry Pi Pico SDK pico_sdk_init() # rest of your project
+
+## The C/C++ SDK / Quick-start your own project
+Go ahead and write your code, see pico-examples or the Raspberry Pi Pico C/C++ SDK book for more information on how to go about that.
+
+## The C/C++ SDK / Quick-start your own project
+About the simplest you can do is a single source file (for example, hello_world.c)
+
+## The C/C++ SDK / Quick-start your own project
+Copy to Clipboard
+
+## The C/C++ SDK / Quick-start your own project
+#include <stdio.h> #include "pico/stdlib.h" int main() { setup_default_uart(); printf("Hello, world!\n"); return 0; }
+
+## The C/C++ SDK / Quick-start your own project
+and add the following to your CMakeLists.txt:
+
+## The C/C++ SDK / Quick-start your own project
+Copy to Clipboard
+
+## The C/C++ SDK / Quick-start your own project
+add_executable(hello_world hello_world.c ) # Add pico_stdlib library which aggregates commonly used features target_link_libraries(hello_world pico_stdlib) # create map/bin/hex/uf2 file in addition to ELF. pico_add_extra_outputs(hello_world)
+
+## The C/C++ SDK / Quick-start your own project
+Note This example uses the default UART for stdout; if you want to use the default USB see the hello-usb example.
+
+## The C/C++ SDK / Quick-start your own project
+Setup a CMake build directory. For example, if not using an IDE:
+
+## The C/C++ SDK / Quick-start your own project
+Copy to Clipboard
+
+## The C/C++ SDK / Quick-start your own project
+$ mkdir build $ cd build $ cmake ..
+
+## The C/C++ SDK / Quick-start your own project
+When building for a board other than the Raspberry Pi Pico, pass -DPICO_BOARD=board_name to the cmake command above, for example, cmake -DPICO_BOARD=pico_w .. to configure the SDK and build options accordingly for that particular board.
+
+## The C/C++ SDK / Quick-start your own project
+Doing so sets up various compiler defines (for example, default pin numbers for UART and other hardware) and in certain cases also enables the use of additional libraries (for example, wireless support when building for PICO_BOARD=pico_w) which cannot be built without a board which provides the requisite functionality.
+
+## The C/C++ SDK / Quick-start your own project
+For a list of boards defined in the SDK itself, look in this directory which has a header for each named board.
+
+## The C/C++ SDK / Quick-start your own project
+Make your target from the build directory you created.
+
+## The C/C++ SDK / Quick-start your own project
+Copy to Clipboard
+
+## The C/C++ SDK / Quick-start your own project
+$ make hello_world
+
+## The C/C++ SDK / Quick-start your own project
+You now have hello_world.elf to load by using a debugger, or hello_world.uf2 that can be installed and run on your Raspberry Pi Pico through drag and drop.

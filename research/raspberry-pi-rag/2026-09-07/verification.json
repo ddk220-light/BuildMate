@@ -1,0 +1,188 @@
+{
+  "checked_at": "2026-09-07T19:39:10.807689+00:00",
+  "cards": 43,
+  "categories": {
+    "board_facts": 13,
+    "tradeoffs": 6,
+    "reference_projects": 8,
+    "software_compatibility": 5,
+    "extras_total_cost": 6,
+    "constraints": 5
+  },
+  "sources": 27,
+  "captures": {
+    "partial_web_research": 10,
+    "direct_page_text": 17
+  },
+  "offer_mappings": 47,
+  "families": 17,
+  "tentative_offer_mappings": [
+    "2733"
+  ],
+  "demo_questions": 16,
+  "source_evidence": [
+    {
+      "source_id": "rpi-pi3aplus",
+      "local_evidence": "web-evidence/rpi-pi3aplus.txt",
+      "capture": "partial_web_research",
+      "direct_http_status": null
+    },
+    {
+      "source_id": "rpi-pi5",
+      "local_evidence": "source-snapshots/rpi-pi5.txt",
+      "capture": "direct_page_text",
+      "direct_http_status": 200
+    },
+    {
+      "source_id": "rpi-pi4",
+      "local_evidence": "source-snapshots/rpi-pi4.txt",
+      "capture": "direct_page_text",
+      "direct_http_status": 200
+    },
+    {
+      "source_id": "rpi-pi3bplus",
+      "local_evidence": "web-evidence/rpi-pi3bplus.txt",
+      "capture": "partial_web_research",
+      "direct_http_status": 403
+    },
+    {
+      "source_id": "rpi-pi3b",
+      "local_evidence": "web-evidence/rpi-pi3b.txt",
+      "capture": "partial_web_research",
+      "direct_http_status": 403
+    },
+    {
+      "source_id": "rpi-pi1bplus",
+      "local_evidence": "source-snapshots/rpi-pi1bplus.txt",
+      "capture": "direct_page_text",
+      "direct_http_status": 200
+    },
+    {
+      "source_id": "rpi-zero",
+      "local_evidence": "web-evidence/rpi-zero.txt",
+      "capture": "partial_web_research",
+      "direct_http_status": 403
+    },
+    {
+      "source_id": "rpi-zerow",
+      "local_evidence": "source-snapshots/rpi-zerow.txt",
+      "capture": "direct_page_text",
+      "direct_http_status": 200
+    },
+    {
+      "source_id": "rpi-zero2",
+      "local_evidence": "source-snapshots/rpi-zero2.txt",
+      "capture": "direct_page_text",
+      "direct_http_status": 200
+    },
+    {
+      "source_id": "rpi-keyboards",
+      "local_evidence": "web-evidence/rpi-keyboards.txt",
+      "capture": "partial_web_research",
+      "direct_http_status": 403
+    },
+    {
+      "source_id": "rpi-cm4",
+      "local_evidence": "source-snapshots/rpi-cm4.txt",
+      "capture": "direct_page_text",
+      "direct_http_status": 200
+    },
+    {
+      "source_id": "rpi-cm",
+      "local_evidence": "source-snapshots/rpi-cm.txt",
+      "capture": "direct_page_text",
+      "direct_http_status": 200
+    },
+    {
+      "source_id": "rpi-pico",
+      "local_evidence": "source-snapshots/rpi-pico.txt",
+      "capture": "direct_page_text",
+      "direct_http_status": 200
+    },
+    {
+      "source_id": "rpi-pico2",
+      "local_evidence": "source-snapshots/rpi-pico2.txt",
+      "capture": "direct_page_text",
+      "direct_http_status": 200
+    },
+    {
+      "source_id": "rpi-pico-series",
+      "local_evidence": "source-snapshots/rpi-pico-series.txt",
+      "capture": "direct_page_text",
+      "direct_http_status": 200
+    },
+    {
+      "source_id": "rpi-micropython",
+      "local_evidence": "web-evidence/rpi-micropython.txt",
+      "capture": "partial_web_research",
+      "direct_http_status": 403
+    },
+    {
+      "source_id": "rpi-csdk",
+      "local_evidence": "source-snapshots/rpi-csdk.txt",
+      "capture": "direct_page_text",
+      "direct_http_status": 200
+    },
+    {
+      "source_id": "rpi-start",
+      "local_evidence": "source-snapshots/rpi-start.txt",
+      "capture": "direct_page_text",
+      "direct_http_status": 200
+    },
+    {
+      "source_id": "rpi-os",
+      "local_evidence": "web-evidence/rpi-os.txt",
+      "capture": "partial_web_research",
+      "direct_http_status": 403
+    },
+    {
+      "source_id": "rpi-power",
+      "local_evidence": "web-evidence/rpi-power.txt",
+      "capture": "partial_web_research",
+      "direct_http_status": 403
+    },
+    {
+      "source_id": "rpi-cooler",
+      "local_evidence": "source-snapshots/rpi-cooler.txt",
+      "capture": "direct_page_text",
+      "direct_http_status": 200
+    },
+    {
+      "source_id": "rpi-camera",
+      "local_evidence": "web-evidence/rpi-camera.txt",
+      "capture": "partial_web_research",
+      "direct_http_status": 403
+    },
+    {
+      "source_id": "rpi-nas",
+      "local_evidence": "web-evidence/rpi-nas.txt",
+      "capture": "partial_web_research",
+      "direct_http_status": 403
+    },
+    {
+      "source_id": "rpi-pico-projects",
+      "local_evidence": "source-snapshots/rpi-pico-projects.txt",
+      "capture": "direct_page_text",
+      "direct_http_status": 200
+    },
+    {
+      "source_id": "home-assistant",
+      "local_evidence": "source-snapshots/home-assistant.txt",
+      "capture": "direct_page_text",
+      "direct_http_status": 200
+    },
+    {
+      "source_id": "pihole",
+      "local_evidence": "source-snapshots/pihole.txt",
+      "capture": "direct_page_text",
+      "direct_http_status": 200
+    },
+    {
+      "source_id": "libreelec",
+      "local_evidence": "source-snapshots/libreelec.txt",
+      "capture": "direct_page_text",
+      "direct_http_status": 200
+    }
+  ],
+  "scope": "Structural/provenance smoke checks; not independent factual review or model answer evaluation."
+}
