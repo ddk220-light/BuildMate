@@ -9,6 +9,15 @@ import { loadSkill } from "../src/registry.ts";
 import { createSession } from "../src/session.ts";
 import { loadLocale, loadStore, PKG_ROOT, REPO_ROOT } from "../src/store.ts";
 
+function touchHeartbeat(note: string) {
+  const hbPath = process.env.HEARTBEAT_FILE;
+  if (!hbPath) return;
+  try {
+    const cur = JSON.parse(readFileSync(hbPath, "utf-8"));
+    writeFileSync(hbPath, JSON.stringify({ ...cur, last_activity_ms: Date.now(), last_note: note }, null, 2));
+  } catch {}
+}
+
 interface HeldoutScenario {
   id: string;
   axis: string;
@@ -44,45 +53,57 @@ function checkBleed(sc: HeldoutScenario, localeCode: string, response: any): str
   return hits;
 }
 
-const results: any[] = [];
+const CONCURRENCY = Math.max(1, Number(process.env.EVAL_CONCURRENCY || "1"));
+const results: any[] = new Array(scenarios.length);
 const t0 = Date.now();
-for (const [i, sc] of scenarios.entries()) {
-  const store = loadStore(sc.store);
-  const skillNames = [...new Set([...store.manifest.skills, ...(sc.extra_skills || [])])];
-  const skills = await Promise.all(skillNames.map((s) => loadSkill(s)));
-  const localeCode = sc.locale_override || store.manifest.locale;
-  const locale = loadLocale(localeCode);
-  let session = createSession(localeCode);
-  const turns: any[] = [];
-  const bleedHits: string[] = [];
+let nextIdx = 0;
+let doneCount = 0;
 
-  for (const t of sc.turns) {
-    const img = t.image ? `data:image/jpeg;base64,${readFileSync(join(REPO_ROOT, t.image)).toString("base64")}` : null;
-    try {
-      const out = await runTurn({ llm, store, skills, locale, session, userText: t.text, imageDataUrl: img });
-      session = out.session;
-      bleedHits.push(...checkBleed(sc, localeCode, out.response));
-      turns.push({ user: t.text, image: t.image || null, response: out.response, trace: out.trace, slots: session.slots, constraints: session.constraints });
-    } catch (e) {
-      turns.push({ user: t.text, error: String(e).slice(0, 300) });
-      break;
+const worker = async () => {
+  while (true) {
+    const i = nextIdx++;
+    if (i >= scenarios.length) break;
+    const sc = scenarios[i];
+    const store = loadStore(sc.store);
+    const skillNames = [...new Set([...store.manifest.skills, ...(sc.extra_skills || [])])];
+    const skills = await Promise.all(skillNames.map((s) => loadSkill(s)));
+    const localeCode = sc.locale_override || store.manifest.locale;
+    const locale = loadLocale(localeCode);
+    let session = createSession(localeCode);
+    const turns: any[] = [];
+    const bleedHits: string[] = [];
+
+    for (const t of sc.turns) {
+      const img = t.image ? `data:image/jpeg;base64,${readFileSync(join(REPO_ROOT, t.image)).toString("base64")}` : null;
+      try {
+        const out = await runTurn({ llm, store, skills, locale, session, userText: t.text, imageDataUrl: img });
+        session = out.session;
+        bleedHits.push(...checkBleed(sc, localeCode, out.response));
+        turns.push({ user: t.text, image: t.image || null, response: out.response, trace: out.trace, slots: session.slots, constraints: session.constraints });
+      } catch (e) {
+        turns.push({ user: t.text, error: String(e).slice(0, 300) });
+        break;
+      }
     }
+    const tr = turns.filter((x) => x.trace).map((x) => x.trace);
+    const m = {
+      turns: turns.length,
+      first_try_pass: tr.filter((x) => x.attempts[0].issues.every((y: any) => y.severity !== "error")).length,
+      repaired_model: tr.filter((x) => x.repaired === "model").length,
+      repaired_deterministic: tr.filter((x) => x.repaired === "deterministic").length,
+      tool_calls: tr.reduce((a, x) => a + x.tool_calls.length, 0),
+      invalid_tool_calls: tr.reduce((a, x) => a + x.invalid_tool_calls, 0),
+      bleed_hits: bleedHits,
+      latency_s: Math.round(tr.reduce((a, x) => a + x.latency_ms, 0) / 100) / 10,
+    };
+    results[i] = { ...sc, skill: sc.axis, metrics: m, turns };
+    doneCount++;
+    touchHeartbeat(`heldout:${label}:${doneCount}/${scenarios.length}:${sc.id}`);
+    console.log(`[${doneCount}/${scenarios.length}] ${sc.id} (${sc.axis}) | first_try=${m.first_try_pass}/${m.turns} tools=${m.tool_calls} det=${m.repaired_deterministic} bleed=${bleedHits.length} ${m.latency_s}s`);
+    writeFileSync(outPath, JSON.stringify({ label, ran_at: new Date().toISOString(), results: results.filter(Boolean) }, null, 2));
   }
-  const tr = turns.filter((x) => x.trace).map((x) => x.trace);
-  const m = {
-    turns: turns.length,
-    first_try_pass: tr.filter((x) => x.attempts[0].issues.every((y: any) => y.severity !== "error")).length,
-    repaired_model: tr.filter((x) => x.repaired === "model").length,
-    repaired_deterministic: tr.filter((x) => x.repaired === "deterministic").length,
-    tool_calls: tr.reduce((a, x) => a + x.tool_calls.length, 0),
-    invalid_tool_calls: tr.reduce((a, x) => a + x.invalid_tool_calls, 0),
-    bleed_hits: bleedHits,
-    latency_s: Math.round(tr.reduce((a, x) => a + x.latency_ms, 0) / 100) / 10,
-  };
-  results.push({ ...sc, skill: sc.axis, metrics: m, turns });
-  console.log(`[${i + 1}/${scenarios.length}] ${sc.id} (${sc.axis}) | first_try=${m.first_try_pass}/${m.turns} tools=${m.tool_calls} det=${m.repaired_deterministic} bleed=${bleedHits.length} ${m.latency_s}s`);
-  writeFileSync(outPath, JSON.stringify({ label, ran_at: new Date().toISOString(), results }, null, 2));
-}
+};
+await Promise.all(Array.from({ length: Math.min(CONCURRENCY, scenarios.length) }, () => worker()));
 
 const all = results.flatMap((r) => r.turns.filter((t: any) => t.trace));
 const summary = {

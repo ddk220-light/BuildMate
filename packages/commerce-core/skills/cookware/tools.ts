@@ -1,6 +1,8 @@
 // Cookware skill pack: deterministic cooktop/oven/care fit checks.
 import type { Json, Tool, ToolResult, ToolWarning, Verifier, VerifierIssue } from "../../src/contracts.ts";
 import { referencedIds } from "../../src/protocol.ts";
+import { resolveOffer } from "../../src/tools/universal.ts";
+import { describeFixes } from "../../src/verifiers/universal.ts";
 
 type Spec = Record<string, any>;
 
@@ -37,12 +39,13 @@ const checkFit: Tool = {
         })
         .slice(0, 3)
         .map((o) => o.product_id);
-    for (const id of ids) {
-      const o = ctx.store.offersById.get(id);
+    for (const rawId of ids) {
+      const o = resolveOffer(ctx.store, rawId);
       if (!o) {
-        warnings.push({ severity: "critical", code: "UNKNOWN_ID", message: `Unknown product ${id}.`, about: [id] });
+        warnings.push({ severity: "critical", code: "UNKNOWN_ID", message: `Unknown product ${rawId}.`, about: [rawId] });
         continue;
       }
+      const id = o.product_id;
       const s = (ctx.store.specs[id] || {}) as Spec;
       const issues: string[] = [];
       if (cooktop === "induction" && s.induction_compatible === false) {
@@ -75,7 +78,8 @@ const cooktopFit: Verifier = {
     for (const r of referencedIds(resp)) {
       const s = (ctx.store.specs[r.id] || {}) as Spec;
       if (s.induction_compatible === false && r.item) {
-        issues.push({ code: "NOT_INDUCTION", severity: "error", message: `${ctx.store.offersById.get(r.id)?.title} won't work on the shopper's induction cooktop.`, path: r.path });
+        const fixes = ctx.store.offers.filter((o) => o.available && ((ctx.store.specs[o.product_id] || {}) as Spec).induction_compatible === true).slice(0, 3).map((o) => o.product_id);
+        issues.push({ code: "NOT_INDUCTION", severity: "error", message: `${ctx.store.offersById.get(r.id)?.title} won't work on the shopper's induction cooktop.${fixes.length ? ` Swap for: ${describeFixes(ctx.store, fixes, 3)}.` : ""}`, path: r.path, fix_ids: fixes });
       }
     }
     return issues;

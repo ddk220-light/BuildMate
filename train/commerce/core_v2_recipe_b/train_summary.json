@@ -1,0 +1,15 @@
+{
+  "base_model": "train/commerce/core_v2_recipe_a/merged",
+  "lora_r": 16,
+  "sft_rows": 0,
+  "sft_loss": null,
+  "sft_secs": 0,
+  "sft_peak_vram_gb": null,
+  "dpo_pairs": 227,
+  "dpo_loss": 0.6942,
+  "dpo_secs": 1310.1,
+  "merged_dir": "train\\commerce\\core_v2_recipe_b\\merged",
+  "dpo_peak_vram_gb": 28.72,
+  "merge_secs": 23.8,
+  "trained_at": "2026-12-25T08:57:42Z"
+}

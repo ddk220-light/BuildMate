@@ -1,6 +1,8 @@
 // Audio gear skill pack: deterministic impedance/amp, leakage, latency and connector checks.
 import type { Json, Tool, ToolResult, ToolWarning, Verifier, VerifierIssue } from "../../src/contracts.ts";
 import { referencedIds } from "../../src/protocol.ts";
+import { resolveOffer } from "../../src/tools/universal.ts";
+import { describeFixes } from "../../src/verifiers/universal.ts";
 
 type Spec = Record<string, any>;
 
@@ -31,7 +33,11 @@ const checkAudio: Tool = {
 
     const warnings: ToolWarning[] = [];
     const results: Json[] = [];
-    const byId = ids.map((id) => ({ id, o: ctx.store.offersById.get(id), s: (ctx.store.specs[id] || {}) as Spec }));
+    const byId = ids.map((raw) => {
+      const o = resolveOffer(ctx.store, raw) ?? undefined;
+      const id = o ? o.product_id : raw;
+      return { id, o, s: (ctx.store.specs[id] || {}) as Spec };
+    });
     const hasAmp = byId.some((x) => x.s.product_type === "dac_amp");
     const hasMic = byId.some((x) => x.s.product_type === "microphone" || x.s.has_mic === true);
 
@@ -137,7 +143,7 @@ const audioCompat: Verifier = {
         issues.push({
           code: "NEEDS_HEADPHONE_AMP",
           severity: "error",
-          message: `${o?.title} (${s.impedance_ohm}Ω) needs a DAC/amp with a ${source}. Add a DAC/amp or recommend a lower-impedance model.`,
+          message: `${o?.title} (${s.impedance_ohm}Ω) needs a DAC/amp with a ${source}. Add a DAC/amp (${describeFixes(ctx.store, ampIds, 2)}) or recommend a lower-impedance model.`,
           path: r.path,
           fix_ids: ampIds,
         });

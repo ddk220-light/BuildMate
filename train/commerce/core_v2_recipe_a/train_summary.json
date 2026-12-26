@@ -1,0 +1,17 @@
+{
+  "model": "unsloth/gemma-4-E4B-it",
+  "lora_r": 32,
+  "epochs": 1.5,
+  "lr": 0.00012,
+  "train_rows": 1359,
+  "val_rows": 71,
+  "train_loss": 0.457,
+  "val_loss": 0.4132,
+  "val_mean_token_entropy": 0.0,
+  "secs": 2406.9,
+  "peak_vram_gb": 30.42,
+  "lora_dir": "train\\commerce\\core_v2_recipe_a\\lora_sft",
+  "merged_dir": "train\\commerce\\core_v2_recipe_a\\merged",
+  "trained_at": "2026-12-25T08:33:56Z",
+  "merge_secs": 27.6
+}

@@ -1,11 +1,16 @@
 // C2 response protocol: spec text for the model + tolerant parser/normalizer. Vertical-agnostic.
-import type { AgentResponse, Constraint, ProductItem, StatePatch, UiBlock, VerifierIssue } from "./contracts.ts";
+import type { AgentResponse, Constraint, ProductItem, StatePatch, TurnCheck, UiBlock, VerifierIssue } from "./contracts.ts";
 import { BLOCK_TYPES } from "./contracts.ts";
 import { safeJsonParse } from "./text.ts";
 
 export const PROTOCOL_SPEC = `RESPONSE FORMAT
 When you are not calling tools, reply with ONLY one compact JSON object (no markdown):
-{"blocks":[...],"state_patch":{...}}
+{"check":{"asked":"briefly what shopper requested","matched":"verified in-stock matches","missing":"sold-out, unlisted or unmet parts or none","path":1},"blocks":[...],"state_patch":{...}}
+
+Internal "check" (hidden from the shopper — fill it FIRST to verify truth before writing blocks):
+- path 1 = verified in-stock match exists (close & complete)
+- path 2 = exact item/spec isn't showing online right now, verified alternative exists (acknowledge gap gently & pivot)
+- path 3 = no online option fits or a manager/custom exception may be possible (follow the store's Unmet-request policy)
 
 Blocks — use only what helps this turn, in display order, at most ONE "ask":
 - {"type":"say","text":"1-3 short sentences"}
@@ -15,6 +20,7 @@ Blocks — use only what helps this turn, in display order, at most ONE "ask":
 - {"type":"compare","ids":["<id>","<id>"],"rows":[{"attribute":"...","values":{"<id>":"..."}}],"verdict":"which suits them and why"}
 - {"type":"kit","required":[items],"optional":[items],"notes":["..."]}   — when several parts must work together
 - {"type":"answer","text":"...","cites":["<policy passage id>"]}   — policy / spec questions
+- {"type":"handoff","mode":"human_chat|followup_log|direct_contact","summary":"1-line summary of request","ask_contact":true|false,"contact":"store contact if direct_contact"}   — ONLY on path 3 when the store's Unmet-request policy allows it
 
 state_patch (optional, only what you learned this turn):
 {"goal":"short goal","slots":{"<slot>":<value>},"add_constraints":[{"type":"budget|exclude|require|deadline|compat|destination","value":{...}}],"owned":["things they already have"],"reply_language":"the shopper's language"}
@@ -89,8 +95,28 @@ export function parseResponse(raw: string): { resp: AgentResponse | null; issues
       case "answer":
         blocks.push({ type: "answer", text: str(b.text), cites: (Array.isArray(b.cites) ? b.cites : []).map(str).filter(Boolean) });
         break;
+      case "handoff": {
+        const mode = str(b.mode);
+        const normMode = mode === "human_chat" || mode === "followup_log" || mode === "direct_contact" ? mode : "followup_log";
+        const hb: Extract<UiBlock, { type: "handoff" }> = { type: "handoff", mode: normMode, summary: str(b.summary) };
+        if (typeof b.ask_contact === "boolean") hb.ask_contact = b.ask_contact;
+        if (str(b.contact)) hb.contact = str(b.contact);
+        blocks.push(hb);
+        break;
+      }
     }
   });
+  let check: TurnCheck | undefined;
+  if (obj.check && typeof obj.check === "object" && !Array.isArray(obj.check)) {
+    const p = Number(obj.check.path);
+    const pathVal: 1 | 2 | 3 = p === 2 ? 2 : p === 3 ? 3 : 1;
+    check = {
+      asked: str(obj.check.asked),
+      matched: str(obj.check.matched),
+      missing: str(obj.check.missing),
+      path: pathVal,
+    };
+  }
   let state_patch: StatePatch | undefined;
   if (obj.state_patch && typeof obj.state_patch === "object") {
     const sp = obj.state_patch;
@@ -105,7 +131,7 @@ export function parseResponse(raw: string): { resp: AgentResponse | null; issues
     if (Array.isArray(sp.owned)) state_patch.owned = sp.owned.map(str).filter(Boolean);
     if (typeof sp.reply_language === "string") state_patch.reply_language = sp.reply_language;
   }
-  return { resp: { blocks, state_patch }, issues };
+  return { resp: { ...(check ? { check } : {}), blocks, state_patch }, issues };
 }
 
 /** Every product id referenced by a response. */

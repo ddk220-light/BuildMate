@@ -1,0 +1,64 @@
+{
+  "return_window_days": 7,
+  "return_notes": "Monogrammed and debossed items cannot be returned or exchanged for change of mind, while manufacturing defects or wrong monograms are replaced free within 7 days of delivery.",
+  "faulty_item_instructions": "Manufacturing defects or wrong monograms are replaced free within 7 days of delivery.",
+  "warranty_tiers": [
+    {
+      "id": "six_month_stitching_hardware",
+      "label": "6-Month Stitching & Hardware Warranty",
+      "match_keywords": [
+        "passport",
+        "wallet",
+        "journal",
+        "tray",
+        "case",
+        "kit",
+        "sleeve",
+        "roll",
+        "mat",
+        "tag",
+        "pouch",
+        "organizer",
+        "set",
+        "duo",
+        "combo"
+      ],
+      "duration_days": 180,
+      "coverage_label": "6-month stitching and hardware warranty",
+      "covers_defects": true,
+      "covers_wear_and_tear": false
+    }
+  ],
+  "dependency_rules": [],
+  "search_synonyms": {
+    "wallet": [
+      "cardholder"
+    ],
+    "notebook": [
+      "journal"
+    ],
+    "diary": [
+      "journal"
+    ],
+    "keychain": [
+      "keyring",
+      "airtag"
+    ],
+    "toiletry bag": [
+      "dopp kit"
+    ],
+    "cable organizer": [
+      "cord taco",
+      "tech roll"
+    ]
+  },
+  "accessory_title_keywords": [
+    "bookmark",
+    "clip",
+    "charm",
+    "dust bag",
+    "envelope",
+    "keyring",
+    "pen sleeve"
+  ]
+}

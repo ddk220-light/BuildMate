@@ -34,5 +34,18 @@
     "specs": "research/commerce-data/stores/chai_and_craft/specs.json",
     "policies": "research/commerce-data/stores/chai_and_craft/policy_chunks.json"
   },
-  "adapter": null
+  "adapter": null,
+  "voice_profile": {
+    "persona": "warm_consultant",
+    "warmth": "high",
+    "conciseness": "balanced",
+    "upsell_posture": "proactive"
+  },
+  "unmet_request_policy": {
+    "mode": "capture_followup_log",
+    "contact": {
+      "channel": "festive_desk",
+      "note": "team checks custom hamper availability"
+    }
+  }
 }

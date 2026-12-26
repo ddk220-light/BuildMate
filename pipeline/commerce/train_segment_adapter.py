@@ -62,7 +62,9 @@ def main():
     ap.add_argument("--max-seq-len", type=int, default=8192)
     ap.add_argument("--dpo-max-len", type=int, default=6144)
     ap.add_argument("--max-steps", type=int, default=0)
+    ap.add_argument("--skip-sft", action="store_true")
     ap.add_argument("--skip-dpo", action="store_true")
+    ap.add_argument("--merge", action="store_true")
     ap.add_argument("--seed", type=int, default=42)
     args = ap.parse_args()
 
@@ -74,29 +76,12 @@ def main():
     final_dir = out_dir / "lora_final"
     ckpt_dir = out_dir / "checkpoints"
 
-    sft_raw = [json.loads(l) for l in Path(args.sft_data).read_text(encoding="utf-8").splitlines() if l.strip()]
+    sft_raw = [] if args.skip_sft else [json.loads(l) for l in Path(args.sft_data).read_text(encoding="utf-8").splitlines() if l.strip()]
     dpo_raw = [json.loads(l) for l in Path(args.dpo_data).read_text(encoding="utf-8").splitlines() if l.strip()]
-    print(f"Loaded SFT={len(sft_raw)} DPO={len(dpo_raw)}", flush=True)
+    print(f"Loaded SFT={len(sft_raw)} (skip={args.skip_sft}) DPO={len(dpo_raw)}", flush=True)
 
     print(f"=== Loading merged core base: {args.base_model} (4bit=True) ===", flush=True)
     model, processor = FastVisionModel.from_pretrained(args.base_model, load_in_4bit=True, max_seq_length=args.max_seq_len)
-    collator = GemmaToolVisionCollator(processor, root, args.max_seq_len)
-
-    # Pre-filter SFT rows <= max_seq_len (100% untruncated)
-    sft_rows = []
-    for r in sft_raw:
-        conv, imgs = to_gemma_conv(r, root)
-        tools = to_openai_tools(r.get("tools") or [])
-        kw = {"tokenize": False, "add_generation_prompt": False, "enable_thinking": False}
-        if tools:
-            kw["tools"] = tools
-        n_tok = len(processor.tokenizer.encode(processor.apply_chat_template(conv, **kw), add_special_tokens=False)) + (300 if imgs else 0)
-        if n_tok <= args.max_seq_len:
-            sft_rows.append(r)
-    random.shuffle(sft_rows)
-    if args.max_steps > 0:
-        sft_rows = sft_rows[: max(8, args.max_steps * 2)]
-    print(f"Untruncated SFT rows (<={args.max_seq_len}): {len(sft_rows)}/{len(sft_raw)}", flush=True)
 
     FastVisionModel.for_training(model)
     model = FastVisionModel.get_peft_model(
@@ -113,65 +98,90 @@ def main():
         random_state=args.seed,
     )
 
-    # ---------------- STAGE 1: ADAPTER SFT ----------------
-    sft_cfg = SFTConfig(
-        output_dir=str(ckpt_dir / "sft"),
-        per_device_train_batch_size=1,
-        gradient_accumulation_steps=8 if args.max_steps == 0 else 2,
-        num_train_epochs=args.sft_epochs,
-        max_steps=args.max_steps if args.max_steps > 0 else -1,
-        learning_rate=args.lr_sft,
-        warmup_ratio=0.08,
-        lr_scheduler_type="cosine",
-        bf16=True,
-        fp16=False,
-        optim="adamw_8bit",
-        weight_decay=0.01,
-        logging_steps=5 if args.max_steps == 0 else 1,
-        save_strategy="no",
-        dataloader_num_workers=0,
-        remove_unused_columns=False,
-        dataset_text_field="",
-        dataset_kwargs={"skip_prepare_dataset": True},
-        max_length=args.max_seq_len,
-        report_to="none",
-        seed=args.seed,
-    )
-    t0 = time.time()
-    sft_trainer = SFTTrainer(
-        model=model,
-        processing_class=processor,
-        data_collator=collator,
-        train_dataset=sft_rows,
-        callbacks=[EmptyCacheCallback()],
-        args=sft_cfg,
-    )
-    sft_stats = sft_trainer.train()
-    sft_loss = float(sft_stats.training_loss)
-    sft_secs = round(time.time() - t0, 1)
-    sft_vram = round(torch.cuda.max_memory_reserved() / 1e9, 2)
-    print(f"ADAPTER SFT DONE: loss={sft_loss:.4f} | secs={sft_secs} | peak_vram={sft_vram} GB", flush=True)
-    if not torch.isfinite(torch.tensor(sft_loss)) or sft_loss <= 0:
-        raise RuntimeError(f"Invalid SFT loss: {sft_loss}")
-
-    sft_dir.mkdir(parents=True, exist_ok=True)
-    model.save_pretrained(str(sft_dir))
-    processor.save_pretrained(str(sft_dir))
-    del sft_trainer, collator
-    gc.collect()
-    torch.cuda.empty_cache()
-
     summary = {
         "base_model": args.base_model,
         "lora_r": args.lora_r,
-        "sft_rows": len(sft_rows),
-        "sft_loss": round(sft_loss, 4),
-        "sft_secs": sft_secs,
-        "sft_peak_vram_gb": sft_vram,
+        "sft_rows": 0,
+        "sft_loss": None,
+        "sft_secs": 0,
+        "sft_peak_vram_gb": None,
         "dpo_pairs": 0,
         "dpo_loss": None,
         "dpo_secs": 0,
+        "merged_dir": None,
     }
+
+    # ---------------- STAGE 1: ADAPTER SFT ----------------
+    if not args.skip_sft and sft_raw:
+        collator = GemmaToolVisionCollator(processor, root, args.max_seq_len)
+        sft_rows = []
+        for r in sft_raw:
+            conv, imgs = to_gemma_conv(r, root)
+            tools = to_openai_tools(r.get("tools") or [])
+            kw = {"tokenize": False, "add_generation_prompt": False, "enable_thinking": False}
+            if tools:
+                kw["tools"] = tools
+            n_tok = len(processor.tokenizer.encode(processor.apply_chat_template(conv, **kw), add_special_tokens=False)) + (300 if imgs else 0)
+            if n_tok <= args.max_seq_len:
+                sft_rows.append(r)
+        random.shuffle(sft_rows)
+        if args.max_steps > 0:
+            sft_rows = sft_rows[: max(8, args.max_steps * 2)]
+        print(f"Untruncated SFT rows (<={args.max_seq_len}): {len(sft_rows)}/{len(sft_raw)}", flush=True)
+
+        sft_cfg = SFTConfig(
+            output_dir=str(ckpt_dir / "sft"),
+            per_device_train_batch_size=1,
+            gradient_accumulation_steps=8 if args.max_steps == 0 else 2,
+            num_train_epochs=args.sft_epochs,
+            max_steps=args.max_steps if args.max_steps > 0 else -1,
+            learning_rate=args.lr_sft,
+            warmup_ratio=0.08,
+            lr_scheduler_type="cosine",
+            bf16=True,
+            fp16=False,
+            optim="adamw_8bit",
+            weight_decay=0.01,
+            logging_steps=5 if args.max_steps == 0 else 1,
+            save_strategy="no",
+            dataloader_num_workers=0,
+            remove_unused_columns=False,
+            dataset_text_field="",
+            dataset_kwargs={"skip_prepare_dataset": True},
+            max_length=args.max_seq_len,
+            report_to="none",
+            seed=args.seed,
+        )
+        t0 = time.time()
+        sft_trainer = SFTTrainer(
+            model=model,
+            processing_class=processor,
+            data_collator=collator,
+            train_dataset=sft_rows,
+            callbacks=[EmptyCacheCallback()],
+            args=sft_cfg,
+        )
+        sft_stats = sft_trainer.train()
+        sft_loss = float(sft_stats.training_loss)
+        sft_secs = round(time.time() - t0, 1)
+        sft_vram = round(torch.cuda.max_memory_reserved() / 1e9, 2)
+        print(f"ADAPTER SFT DONE: loss={sft_loss:.4f} | secs={sft_secs} | peak_vram={sft_vram} GB", flush=True)
+        if not torch.isfinite(torch.tensor(sft_loss)) or sft_loss <= 0:
+            raise RuntimeError(f"Invalid SFT loss: {sft_loss}")
+
+        sft_dir.mkdir(parents=True, exist_ok=True)
+        model.save_pretrained(str(sft_dir))
+        processor.save_pretrained(str(sft_dir))
+        del sft_trainer, collator
+        gc.collect()
+        torch.cuda.empty_cache()
+
+        summary.update({
+            "sft_rows": len(sft_rows),
+            "sft_loss": round(sft_loss, 4),
+            "sft_secs": sft_secs,
+            "sft_peak_vram_gb": sft_vram,
+        })
 
     # ---------------- STAGE 2: ADAPTER DPO (in adapter only!) ----------------
     if not args.skip_dpo and dpo_raw:
@@ -247,6 +257,15 @@ def main():
     final_dir.mkdir(parents=True, exist_ok=True)
     model.save_pretrained(str(final_dir))
     processor.save_pretrained(str(final_dir))
+    if args.merge:
+        merged_dir = out_dir / "merged"
+        merged_dir.mkdir(parents=True, exist_ok=True)
+        print(f"Merging adapter into standalone 16-bit weights -> {merged_dir} ...", flush=True)
+        tm = time.time()
+        model.save_pretrained_merged(str(merged_dir), processor, save_method="merged_16bit")
+        summary["merged_dir"] = str(merged_dir)
+        summary["merge_secs"] = round(time.time() - tm, 1)
+        print(f"MERGED DONE in {summary['merge_secs']}s -> {merged_dir}", flush=True)
     summary["trained_at"] = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
     (out_dir / "train_summary.json").write_text(json.dumps(summary, indent=2), encoding="utf-8")
     print(f"SAVED FINAL ADAPTER -> {final_dir}\nSUMMARY: {json.dumps(summary)}", flush=True)

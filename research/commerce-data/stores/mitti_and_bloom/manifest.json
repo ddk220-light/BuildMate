@@ -34,5 +34,19 @@
     "specs": "research/commerce-data/stores/mitti_and_bloom/specs.json",
     "policies": "research/commerce-data/stores/mitti_and_bloom/policy_chunks.json"
   },
-  "adapter": null
+  "adapter": null,
+  "voice_profile": {
+    "persona": "quiet_luxury",
+    "warmth": "balanced",
+    "conciseness": "brief",
+    "upsell_posture": "helpful_only"
+  },
+  "unmet_request_policy": {
+    "mode": "direct_contact_exception",
+    "contact": {
+      "channel": "email",
+      "address": "hello@mittiandbloom.example",
+      "note": "for custom studio ceramic runs"
+    }
+  }
 }

@@ -1,0 +1,129 @@
+{
+  "return_window_days": 100,
+  "return_notes": "Returns and exchanges are accepted within 100 days of shipment with an original order number; each item must be shipped back in its own box with its own return label, and original shipping fees are non-refundable. Grills and grill carts must be unused in original packaging, and final sale items or gift cards are not eligible.",
+  "faulty_item_instructions": "Items within 100 days of purchase are eligible for a return or exchange online; outside 100 days, submit a warranty claim form for Customer Experience follow-up.",
+  "warranty_tiers": [
+    {
+      "id": "titanium_lifetime",
+      "label": "Titanium Products Limited Lifetime Warranty",
+      "match_keywords": [
+        "titanium"
+      ],
+      "duration_days": 36500,
+      "coverage_label": "limited lifetime warranty",
+      "covers_defects": true,
+      "covers_wear_and_tear": false
+    },
+    {
+      "id": "cast_iron_lifetime",
+      "label": "Cast Iron Products Limited Lifetime Warranty",
+      "match_keywords": [
+        "cast iron"
+      ],
+      "duration_days": 36500,
+      "coverage_label": "limited lifetime warranty",
+      "covers_defects": true,
+      "covers_wear_and_tear": false
+    },
+    {
+      "id": "steel_lifetime",
+      "label": "Steel Products Limited Lifetime Warranty",
+      "match_keywords": [
+        "steel"
+      ],
+      "duration_days": 36500,
+      "coverage_label": "limited lifetime warranty",
+      "covers_defects": true,
+      "covers_wear_and_tear": false
+    },
+    {
+      "id": "nonstick_cast_aluminum_3yr",
+      "label": "Non-Stick Cast Aluminum Limited Warranty",
+      "match_keywords": [
+        "ceramic nonstick",
+        "always pan",
+        "perfect pot"
+      ],
+      "duration_days": 1095,
+      "coverage_label": "3-year limited warranty",
+      "covers_defects": true,
+      "covers_wear_and_tear": false
+    },
+    {
+      "id": "essentials_cookware_2yr",
+      "label": "Essentials Cookware Limited Warranty",
+      "match_keywords": [
+        "essentials"
+      ],
+      "duration_days": 730,
+      "coverage_label": "2-year limited warranty",
+      "covers_defects": true,
+      "covers_wear_and_tear": false
+    },
+    {
+      "id": "electric_grill_2yr",
+      "label": "Electric Grill Limited Warranty",
+      "match_keywords": [
+        "electric grill"
+      ],
+      "duration_days": 730,
+      "coverage_label": "2-year limited warranty",
+      "covers_defects": true,
+      "covers_wear_and_tear": false
+    },
+    {
+      "id": "appliances_1yr",
+      "label": "Appliances Limited Warranty",
+      "match_keywords": [
+        "wonder oven",
+        "splendor blender",
+        "dream cooker",
+        "perfect power pot",
+        "rice cooker",
+        "grill cart"
+      ],
+      "duration_days": 365,
+      "coverage_label": "1-year limited warranty",
+      "covers_defects": true,
+      "covers_wear_and_tear": false
+    }
+  ],
+  "dependency_rules": [],
+  "search_synonyms": {
+    "pan": [
+      "frying pan",
+      "always pan"
+    ],
+    "pot": [
+      "perfect pot",
+      "stockpot"
+    ],
+    "air fryer": [
+      "wonder oven",
+      "wonder oven pro"
+    ],
+    "grill": [
+      "electric grill",
+      "cast iron hot grill"
+    ],
+    "nonstick": [
+      "ceramic nonstick"
+    ],
+    "set": [
+      "cookware set",
+      "duo",
+      "trio"
+    ]
+  },
+  "accessory_title_keywords": [
+    "lid",
+    "cover",
+    "liner",
+    "liners",
+    "utensil",
+    "utensils",
+    "storage",
+    "grips",
+    "block"
+  ]
+}

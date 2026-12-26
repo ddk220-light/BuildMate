@@ -34,5 +34,18 @@
     "specs": "research/commerce-data/stores/lemonade/specs.json",
     "policies": "research/commerce-data/stores/lemonade/policy_chunks.json"
   },
-  "adapter": null
+  "adapter": null,
+  "voice_profile": {
+    "persona": "quiet_luxury",
+    "warmth": "balanced",
+    "conciseness": "brief",
+    "upsell_posture": "helpful_only"
+  },
+  "unmet_request_policy": {
+    "mode": "capture_followup_log",
+    "contact": {
+      "channel": "concierge",
+      "note": "bespoke team checks studio availability and follows up"
+    }
+  }
 }

@@ -19,6 +19,66 @@ const fail = (error: string): ToolResult => ({ ok: false, data: {}, warnings: []
 
 const HIDDEN_SPEC_KEYS = new Set(["summary", "export_flags"]);
 
+/** Exported helper: resolve exact ID, case-insensitive ID, or fuzzy product title (>=0.6 stemmed token recall). */
+export function resolveOffer(store: LoadedStore, idOrQuery: string): Offer | null {
+  const raw = String(idOrQuery || "").trim();
+  if (!raw) return null;
+  const exact = store.offersById.get(raw);
+  if (exact) return exact;
+  const low = raw.toLowerCase();
+  for (const o of store.offers) {
+    if (o.product_id.toLowerCase() === low) return o;
+  }
+  const qtoks = tokenize(raw).map(stem);
+  if (!qtoks.length) return null;
+  let best: { o: Offer; recall: number; score: number } | null = null;
+  for (const o of store.offers) {
+    const tset = stemSet(o.title);
+    const matched = qtoks.filter((t) => tset.has(t)).length;
+    const recall = matched / qtoks.length;
+    if (recall < 0.6) continue;
+    const score = textScore(store, o, qtoks);
+    if (!best || recall > best.recall || (recall === best.recall && score > best.score)) {
+      best = { o, recall, score };
+    }
+  }
+  return best ? best.o : null;
+}
+
+function matchingDependency(store: LoadedStore, o: Offer): string | null {
+  const rules = store.rules?.dependency_rules || [];
+  if (!rules.length) return null;
+  const sp = specOf(store, o.product_id);
+  const titleLow = o.title.toLowerCase();
+  for (const r of rules) {
+    let hit = false;
+    if (r.when_spec && Object.keys(r.when_spec).length > 0) {
+      hit = Object.entries(r.when_spec).every(([k, v]) => sp[k] === v);
+    } else if (r.when_title_keywords && r.when_title_keywords.length > 0) {
+      hit = r.when_title_keywords.some((kw) => titleLow.includes(kw.toLowerCase()));
+    }
+    if (hit) return r.requires_label;
+  }
+  return null;
+}
+
+function isUnrequestedAccessory(store: LoadedStore, o: Offer, queryLow: string): boolean {
+  const sp = specOf(store, o.product_id);
+  if (sp.role === "accessory" || sp.role === "addon" || sp.role === "consumable") {
+    const titleLow = o.title.toLowerCase();
+    const accWords = store.rules?.accessory_title_keywords || [];
+    const askedAcc = accWords.some((kw) => queryLow.includes(kw.toLowerCase()) && titleLow.includes(kw.toLowerCase()));
+    return !askedAcc;
+  }
+  const accWords = store.rules?.accessory_title_keywords || [];
+  if (!accWords.length) return false;
+  const titleLow = o.title.toLowerCase();
+  return accWords.some((kw) => {
+    const k = kw.toLowerCase();
+    return titleLow.includes(k) && !queryLow.includes(k);
+  });
+}
+
 function specOf(store: LoadedStore, id: string): ProductSpecs {
   return store.specs[id] || {};
 }
@@ -86,6 +146,8 @@ function compactItem(store: LoadedStore, o: Offer): Json {
   if (Object.keys(ks).length) item.specs = ks;
   const opts = optionSummary(o);
   if (opts.length) item.options = opts;
+  const reqBase = matchingDependency(store, o);
+  if (reqBase) item.requires_base = reqBase;
   return item;
 }
 
@@ -150,10 +212,10 @@ function textScore(store: LoadedStore, o: Offer, qtoks: string[]): number {
 export const searchCatalog: Tool = {
   declaration: {
     name: "search_catalog",
-    version: "1.0",
+    version: "1.1",
     skill_tags: ["universal"],
     description:
-      "Search this store's in-stock catalog. Returns compact items with id, title, price, key specs and options. Use filters on spec attributes (e.g. 'color=blue', 'size<=10') and exclude keywords the shopper rejected. Use group_by to get distinct directions grouped by a spec attribute.",
+      "WHEN TO CALL: Always search before naming or pitching products. Returns in-stock items (primary items ranked ahead of unrequested accessories), query_coverage showing matched vs. missing terms, and sold_out_matches when an asked variant is unavailable. Use filters on spec attributes (e.g. 'color=blue', 'size<=10') and exclude rejected keywords.",
     parameters: {
       type: "object",
       properties: {
@@ -171,7 +233,20 @@ export const searchCatalog: Tool = {
   run(args: Json, ctx: ToolContext): ToolResult {
     const { store, session } = ctx;
     const query = String(args.query || "");
-    const qtoks = tokenize(query).map(stem);
+    const queryLow = query.toLowerCase();
+    const rawQtoks = tokenize(query).map(stem);
+    const qtoks = [...new Set(rawQtoks)];
+    const synMap = store.rules?.search_synonyms || {};
+    const synToks: string[] = [];
+    for (const [k, vals] of Object.entries(synMap)) {
+      if (qtoks.includes(stem(k))) {
+        for (const v of vals || []) {
+          for (const st of tokenize(String(v)).map(stem)) {
+            if (!qtoks.includes(st) && !synToks.includes(st)) synToks.push(st);
+          }
+        }
+      }
+    }
     const maxP = typeof args.max_price === "number" && args.max_price > 0 ? args.max_price : null;
     const minP = typeof args.min_price === "number" && args.min_price > 0 ? args.min_price : null;
     const filters = asStrArray(args.filters).map(parseFilter).filter((f): f is Filter => !!f);
@@ -182,19 +257,17 @@ export const searchCatalog: Tool = {
     const liked = new Set(session.liked);
 
     let exportExcluded = 0;
-    const scored: { o: Offer; sc: number; over: boolean }[] = [];
+    const scored: { o: Offer; sc: number; cov: number; acc: boolean; over: boolean }[] = [];
+    const soldOutScored: { o: Offer; sc: number; matched: Set<string> }[] = [];
+    const matchedInStock = new Set<string>();
+    const offerTokenSet = (o: Offer) => {
+      const s = specOf(store, o.product_id);
+      return stemSet(`${o.title} ${o.tags.join(" ")} ${Object.entries(s).filter(([k]) => !HIDDEN_SPEC_KEYS.has(k)).map(([k, v]) => `${k.replace(/_/g, " ")} ${specToText(v)}`).join(" ")}`);
+    };
+    const offerTitleTokenSet = (o: Offer) => stemSet(o.title);
+
     for (const o of store.offers) {
-      if (!o.available || rejected.has(o.product_id)) continue;
-      if (exportBlocked(store, o.product_id, dest.country)) {
-        exportExcluded++;
-        continue;
-      }
-      if (minP !== null && o.price_min < minP) continue;
-      let over = false;
-      if (maxP !== null && o.price_min > maxP) {
-        if (o.price_min > maxP * 1.25) continue;
-        over = true;
-      }
+      if (rejected.has(o.product_id)) continue;
       if (exclude.some((kw) => matchesKeyword(store, o, kw))) continue;
       const spec = specOf(store, o.product_id);
       let fScore = 0;
@@ -208,23 +281,77 @@ export const searchCatalog: Tool = {
         fScore += r > 0 ? 1.5 : -0.4;
       }
       if (contradicted) continue;
-      let sc = textScore(store, o, qtoks) + fScore;
+      const baseSc = textScore(store, o, qtoks);
+      const synSc = synToks.length ? textScore(store, o, synToks) * 0.45 : 0;
+      const relSc = baseSc + synSc + fScore;
+      const tset = qtoks.length ? offerTokenSet(o) : null;
+      const titleSet = qtoks.length ? offerTitleTokenSet(o) : null;
+      const hitToks = qtoks.filter((t) => tset && tset.has(t));
+      const titleHitToks = qtoks.filter((t) => titleSet && titleSet.has(t));
+      const cov = qtoks.length ? hitToks.length / qtoks.length : 1;
+
+      if (!o.available) {
+        if (qtoks.length > 0 && relSc >= 1.2) soldOutScored.push({ o, sc: relSc, matched: new Set(titleHitToks.length ? titleHitToks : hitToks) });
+        continue;
+      }
+      if (exportBlocked(store, o.product_id, dest.country)) {
+        exportExcluded++;
+        continue;
+      }
+      if (minP !== null && o.price_min < minP) continue;
+      let over = false;
+      if (maxP !== null && o.price_min > maxP) {
+        if (o.price_min > maxP * 1.25) continue;
+        over = true;
+      }
+      let sc = relSc;
       if (liked.has(o.product_id)) sc += 1;
       if (qtoks.length > 0 && sc <= 0.05 && filters.length === 0) continue;
-      scored.push({ o, sc, over });
+      if (!over) {
+        if (qtoks.length <= 1 || titleHitToks.length >= 2) {
+          for (const ht of titleHitToks) matchedInStock.add(ht);
+        }
+      }
+      scored.push({ o, sc, cov, acc: isUnrequestedAccessory(store, o, queryLow), over });
     }
-    const target = maxP !== null ? maxP * 0.75 : null;
+
+    // Sort: (1) relevance + coverage, (2) primary ahead of unrequested accessory when within 0.6, (3) fair lower price
     scored.sort((a, b) => {
-      if (Math.abs(b.sc - a.sc) > 0.05) return b.sc - a.sc;
-      if (target !== null) return Math.abs(a.o.price_min - target) - Math.abs(b.o.price_min - target);
+      const sDiff = b.sc + b.cov * 0.5 - (a.sc + a.cov * 0.5);
+      if (Math.abs(sDiff) > 0.6) return sDiff;
+      if (a.acc !== b.acc) return a.acc ? 1 : -1;
+      if (Math.abs(b.sc - a.sc) > 0.08) return b.sc - a.sc;
       return a.o.price_min - b.o.price_min;
     });
+
     const inBudget = scored.filter((x) => !x.over);
     const near = scored.filter((x) => x.over).slice(0, 3);
     const items = inBudget.slice(0, limit).map((x) => compactItem(store, x.o));
 
+    // Query coverage diff: matched vs. missing terms
+    const matchedTerms = qtoks.filter((t) => matchedInStock.has(t));
+    const missingTerms = qtoks.filter((t) => !matchedInStock.has(t) && t.length >= 3);
+
+    // Suppress noisy SOLD_OUT_MATCHES when exact in-stock items already satisfy the query
+    const bestInStockSc = inBudget.length ? Math.max(...inBudget.map((x) => x.sc)) : 0;
+    const filteredSoldOut = soldOutScored.filter((x) => {
+      if (inBudget.length === 0) return true;
+      if (missingTerms.some((mt) => x.matched.has(mt))) return true;
+      if (x.sc > bestInStockSc + 0.35) return true;
+      return false;
+    });
+    filteredSoldOut.sort((a, b) => b.sc - a.sc);
+    const soldOutTop = filteredSoldOut.slice(0, 5);
+
     const data: Json = { items, total_matches: inBudget.length };
+    if (missingTerms.length > 0 && qtoks.length > 0) {
+      data.query_coverage = { matched_terms: matchedTerms, missing_terms: missingTerms };
+    }
     if (near.length) data.near_budget = near.map((x) => ({ ...compactItem(store, x.o), over_budget_by: Math.round((x.o.price_min - (maxP || 0)) * 100) / 100 }));
+    if (soldOutTop.length) {
+      // Intentionally omit product id so sold-out items are NEVER added to known_ids whitelist.
+      data.sold_out_matches = soldOutTop.map(({ o }) => ({ title: trimText(o.title, 80), price: o.price_min }));
+    }
 
     const groupBy = typeof args.group_by === "string" && args.group_by.trim() ? args.group_by.trim() : null;
     if (groupBy) {
@@ -245,8 +372,16 @@ export const searchCatalog: Tool = {
     }
 
     const warnings: ToolWarning[] = [];
+    if (soldOutTop.length > 0) {
+      const names = soldOutTop.slice(0, 4).map(({ o }) => trimText(o.title, 55)).join("; ");
+      warnings.push({
+        severity: "advisory",
+        code: "SOLD_OUT_MATCHES",
+        message: `Matching items currently sold out online: ${names}. Do NOT claim another in-stock item is one of these exact variants; acknowledge EVERY missing variant explicitly and offer an honest alternative naming its real color/attribute, or follow the store's unmet-request policy.`,
+      });
+    }
     if (items.length === 0) {
-      warnings.push({ severity: "advisory", code: "NO_MATCH", message: "No in-stock items matched. Try fewer filters/keywords, or tell the shopper honestly and offer the closest option.", fix_candidates: near.map((x) => x.o.product_id) });
+      warnings.push({ severity: "advisory", code: "NO_MATCH", message: "No in-stock items matched. Try fewer filters/keywords, or acknowledge it isn't showing in the online catalog right now and pivot/follow the store's unmet-request policy.", fix_candidates: near.map((x) => x.o.product_id) });
     }
     if (exportExcluded > 0) {
       warnings.push({ severity: "advisory", code: "EXPORT_FILTERED", message: `${exportExcluded} items were hidden because they cannot ship to ${dest.country}.` });
@@ -258,9 +393,9 @@ export const searchCatalog: Tool = {
 export const getProductDetails: Tool = {
   declaration: {
     name: "get_product_details",
-    version: "1.0",
+    version: "1.1",
     skill_tags: ["universal"],
-    description: "Get full details for up to 5 products: all options/variants with exact values, all normalized specs, description excerpt.",
+    description: "WHEN TO CALL: Use before stating exact dimensions, weights, materials, options, or specs not already shown in search results. Accepts up to 5 product ids (or exact titles) and returns all options/variants, normalized specs, and description excerpt.",
     parameters: {
       type: "object",
       properties: { ids: { type: "array", items: { type: "string" }, description: "Product ids from search results." } },
@@ -272,12 +407,13 @@ export const getProductDetails: Tool = {
     if (!ids.length) return fail("ids is required");
     const warnings: ToolWarning[] = [];
     const products: Json[] = [];
-    for (const id of ids) {
-      const o = ctx.store.offersById.get(id);
+    for (const rawId of ids) {
+      const o = resolveOffer(ctx.store, rawId);
       if (!o) {
-        warnings.push({ severity: "critical", code: "UNKNOWN_ID", message: `Product ${id} does not exist in this store — use real ids from search_catalog.`, about: [id] });
+        warnings.push({ severity: "critical", code: "UNKNOWN_ID", message: `Product ${rawId} does not exist in this store — use real ids from search_catalog.`, about: [rawId] });
         continue;
       }
+      const id = o.product_id;
       if (!o.available) warnings.push({ severity: "critical", code: "OUT_OF_STOCK", message: `${trimText(o.title, 60)} is out of stock.`, about: [id] });
       const s = specOf(ctx.store, id);
       products.push({
@@ -462,17 +598,61 @@ const POLICY_SYNONYMS: Record<string, string[]> = {
   cancel: ["cancellation", "modify"],
 };
 
+function basePolicyTopic(topic: string): string {
+  return String(topic || "").replace(/\s*\(part\s+\d+\)\s*$/i, "").trim().toLowerCase();
+}
+
+function buildStorePolicySummary(store: LoadedStore): Json {
+  const f = store.manifest.fulfillment;
+  const r = store.rules;
+  const summary: Json = {
+    domestic_standard_days: f.domestic.standard_days,
+    domestic_express_days: f.domestic.express_days ?? null,
+    domestic_express_fee: f.domestic.express_fee ?? null,
+    domestic_shipping_fee: f.domestic.shipping_fee ?? null,
+    free_shipping_over: f.domestic.free_shipping_over ?? null,
+    cod_enabled: f.cod?.enabled ?? null,
+    cod_fee: f.cod?.fee ?? null,
+    cod_max_cart: f.cod?.max_cart ?? null,
+    cod_excluded_keywords: (f.cod?.excluded_keywords || []) as JsonValue,
+    international_allowed: f.international?.allowed ?? null,
+    international_blocked_flags: (f.international?.blocked_flags || []) as JsonValue,
+  };
+  if (r) {
+    if (r.return_window_days !== undefined) summary.return_window_days = r.return_window_days;
+    if (r.return_notes) summary.return_notes = r.return_notes;
+    if (r.faulty_item_instructions) summary.faulty_item_instructions = r.faulty_item_instructions;
+    if (r.warranty_tiers?.length) {
+      summary.warranty_tiers = r.warranty_tiers.map((t) => ({
+        label: t.label,
+        coverage: t.coverage_label,
+        duration_days: t.duration_days,
+        covers_defects: t.covers_defects,
+        covers_wear_and_tear: t.covers_wear_and_tear ?? false,
+      }));
+    }
+  }
+  return summary;
+}
+
 export function rankPolicies(store: LoadedStore, question: string, limit = 3): { id: string; topic: string; text: string; score: number }[] {
   const base = tokenize(question).map(stem);
   const toks = new Set(base);
   for (const t of base) for (const s of POLICY_SYNONYMS[t] || []) toks.add(stem(s));
+  const asksLimitOrWindow = /\b(window|time|timeframe|how long|days|limit|max|cap|eligib|threshold|fee|charge|cost|cod|cash|return|refund|fault|damage|broken|warranty|shipping|deliver)\b/i.test(question);
   const scored = store.policies.map((p) => {
     const topic = stemSet(p.topic);
     const text = stemSet(p.text);
     let sc = 0;
     for (const t of toks) {
-      if (topic.has(t)) sc += base.includes(t) ? 3 : 1.5;
-      else if (text.has(t)) sc += base.includes(t) ? 1 : 0.5;
+      if (topic.has(t)) sc += base.includes(t) ? 3.2 : 1.5;
+      else if (text.has(t)) sc += base.includes(t) ? 1.0 : 0.5;
+    }
+    if (asksLimitOrWindow && /\b(\d+\s*(day|days|week|weeks|month|months|year|years|hour|hours)|₹\s*[\d,]+|\$\s*[\d,]+|£\s*[\d,]+|€\s*[\d,]+)\b/i.test(`${p.topic} ${p.text}`)) {
+      sc += 1.4;
+    }
+    if (asksLimitOrWindow && /\b(window|limit|maximum|above|not available|free replacement|contact|photos?)\b/i.test(`${p.topic} ${p.text}`)) {
+      sc += 0.8;
     }
     return { id: p.id, topic: p.topic, text: p.text, score: sc };
   });
@@ -483,9 +663,10 @@ export function rankPolicies(store: LoadedStore, question: string, limit = 3): {
 export const lookupPolicy: Tool = {
   declaration: {
     name: "lookup_policy",
-    version: "1.0",
+    version: "1.1",
     skill_tags: ["universal"],
-    description: "Look up this store's official policies (shipping, returns, payment, warranty, customization, international, invoices). Returns the most relevant short policy passages with ids to cite.",
+    description:
+      "WHEN TO CALL: ALWAYS call BEFORE answering any shipping, delivery, payment, COD, return, refund, cancellation, warranty, invoice, or faulty-item question — ESPECIALLY when the shopper pushes you to confirm an exception or limit. Automatically returns complete multi-part policy rules plus store_policy_summary with exact structured limits.",
     parameters: {
       type: "object",
       properties: { question: { type: "string", description: "The policy question in plain English." } },
@@ -495,21 +676,39 @@ export const lookupPolicy: Tool = {
   run(args: Json, ctx: ToolContext): ToolResult {
     const q = String(args.question || "");
     if (!q.trim()) return fail("question is required");
-    const hits = rankPolicies(ctx.store, q, 4).filter((h) => h.score > 0);
-    const warnings: ToolWarning[] = [];
-    if (!hits.length || hits[0].score < 2) {
-      warnings.push({ severity: "advisory", code: "NO_POLICY_FOUND", message: "No clearly matching policy found. Do not guess; say you're not certain and suggest contacting the store." });
+    const topHits = rankPolicies(ctx.store, q, 4).filter((h) => h.score > 0);
+    // Expand sibling (part N) chunks for top matches so split rules are never truncated!
+    const picked = new Map<string, { id: string; topic: string; text: string }>();
+    const expandedBases = new Set<string>();
+    for (const h of topHits) {
+      if (picked.size >= 6) break;
+      const bKey = basePolicyTopic(h.topic);
+      if (/\(part\s+\d+\)\s*$/i.test(h.topic) && !expandedBases.has(bKey) && expandedBases.size < 2) {
+        expandedBases.add(bKey);
+        const siblings = ctx.store.policies.filter((p) => basePolicyTopic(p.topic) === bKey);
+        for (const s of siblings) {
+          if (picked.size >= 6) break;
+          picked.set(s.id, { id: s.id, topic: s.topic, text: s.text });
+        }
+      } else {
+        picked.set(h.id, { id: h.id, topic: h.topic, text: h.text });
+      }
     }
-    return ok({ passages: hits.map((h) => ({ id: h.id, topic: h.topic, text: h.text })) }, warnings);
+    const passages = [...picked.values()];
+    const warnings: ToolWarning[] = [];
+    if (!topHits.length || topHits[0].score < 2) {
+      warnings.push({ severity: "advisory", code: "NO_POLICY_FOUND", message: "No clearly matching policy found. Do not guess; say you're not certain and suggest contacting the store or follow the store's unmet-request policy." });
+    }
+    return ok({ passages, store_policy_summary: buildStorePolicySummary(ctx.store) }, warnings);
   },
 };
 
 export const compareProducts: Tool = {
   declaration: {
     name: "compare_products",
-    version: "1.0",
+    version: "1.1",
     skill_tags: ["universal"],
-    description: "Compare 2–4 products side by side on price and normalized spec attributes; highlights the attributes that differ.",
+    description: "WHEN TO CALL: Use when comparing 2–4 candidate products side by side on price and normalized spec attributes; highlights attributes that differ.",
     parameters: {
       type: "object",
       properties: {
@@ -520,7 +719,7 @@ export const compareProducts: Tool = {
     },
   },
   run(args: Json, ctx: ToolContext): ToolResult {
-    const ids = asStrArray(args.ids).slice(0, 4).filter((id) => ctx.store.offersById.has(id));
+    const ids = [...new Set(asStrArray(args.ids).slice(0, 4).map((x) => resolveOffer(ctx.store, x)?.product_id).filter((x): x is string => !!x))];
     if (ids.length < 2) return fail("need at least 2 valid product ids");
     const want = asStrArray(args.attributes);
     const keys = new Set<string>(want);

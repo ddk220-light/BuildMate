@@ -34,5 +34,18 @@
     "specs": "research/commerce-data/stores/robocraze/specs.json",
     "policies": "research/commerce-data/stores/robocraze/policy_chunks.json"
   },
-  "adapter": null
+  "adapter": null,
+  "voice_profile": {
+    "persona": "crisp_technical",
+    "warmth": "balanced",
+    "conciseness": "brief",
+    "upsell_posture": "helpful_only"
+  },
+  "unmet_request_policy": {
+    "mode": "capture_followup_log",
+    "contact": {
+      "channel": "sales_log",
+      "note": "for out-of-stock parts or college lab bulk quotes"
+    }
+  }
 }

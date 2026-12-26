@@ -74,3 +74,9 @@ train/commerce/data/*.jsonl
 research/raspberry-pi-rag/**/chroma/
 research/raspberry-pi-rag/**/embedding-cache.json
 
+# Python bytecode and local Modal watchdog/heartbeat state
+**/__pycache__/
+*.pyc
+train/commerce/.modal_heartbeat.json
+train/commerce/.modal_watchdog.pid
+

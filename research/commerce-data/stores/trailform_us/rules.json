@@ -1,0 +1,83 @@
+{
+  "return_window_days": 60,
+  "return_notes": "Free returns and size exchanges within 60 days of delivery on unworn items with tags attached; final-sale clearance items cannot be returned.",
+  "faulty_item_instructions": "",
+  "warranty_tiers": [
+    {
+      "id": "three_year_repair_guarantee",
+      "label": "3-year repair guarantee",
+      "match_keywords": [
+        "shell",
+        "coat",
+        "anorak",
+        "parka",
+        "jacket",
+        "pullover",
+        "boot",
+        "runner",
+        "pack",
+        "duffel",
+        "pants",
+        "vest",
+        "hoodie"
+      ],
+      "duration_days": 1095,
+      "coverage_label": "3-year warranty for manufacturing seam and zipper defects",
+      "covers_defects": true,
+      "covers_wear_and_tear": false
+    }
+  ],
+  "dependency_rules": [
+    {
+      "id": "pack_rain_cover_needs_pack",
+      "when_title_keywords": [
+        "pack rain cover"
+      ],
+      "requires_any_keywords": [
+        "pack",
+        "backpacking"
+      ],
+      "requires_label": "a backpack (30-50L)"
+    }
+  ],
+  "search_synonyms": {
+    "rain jacket": [
+      "rain shell",
+      "rain coat",
+      "anorak"
+    ],
+    "winter coat": [
+      "parka",
+      "down parka",
+      "insulated jacket"
+    ],
+    "backpack": [
+      "pack",
+      "backpacking pack",
+      "daypack"
+    ],
+    "hiking shoe": [
+      "trail shoe",
+      "mesh runner",
+      "boot"
+    ],
+    "midlayer": [
+      "fleece",
+      "pullover",
+      "vest"
+    ],
+    "waterproofing": [
+      "dwr",
+      "reproofer"
+    ]
+  },
+  "accessory_title_keywords": [
+    "beanie",
+    "gloves",
+    "socks",
+    "rain cover",
+    "reproofer",
+    "umbrella",
+    "gaiters"
+  ]
+}

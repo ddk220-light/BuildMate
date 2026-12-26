@@ -114,6 +114,13 @@ export interface ProductItem {
   variant?: { option: string; value: string } | null;
 }
 
+export interface TurnCheck {
+  asked: string;
+  matched: string;
+  missing: string;
+  path: 1 | 2 | 3;
+}
+
 export type UiBlock =
   | { type: "say"; text: string }
   | { type: "ask"; question: string; chips: string[] }
@@ -121,9 +128,10 @@ export type UiBlock =
   | { type: "explore"; groups: { title: string; why: string; ids: string[] }[] }
   | { type: "compare"; ids: string[]; rows: { attribute: string; values: { [id: string]: string } }[]; verdict: string }
   | { type: "kit"; required: ProductItem[]; optional: ProductItem[]; notes: string[] }
-  | { type: "answer"; text: string; cites: string[] };
+  | { type: "answer"; text: string; cites: string[] }
+  | { type: "handoff"; mode: "human_chat" | "followup_log" | "direct_contact"; summary: string; ask_contact?: boolean; contact?: string };
 
-export const BLOCK_TYPES = ["say", "ask", "products", "explore", "compare", "kit", "answer"] as const;
+export const BLOCK_TYPES = ["say", "ask", "products", "explore", "compare", "kit", "answer", "handoff"] as const;
 
 export interface StatePatch {
   goal?: string | null;
@@ -135,6 +143,7 @@ export interface StatePatch {
 }
 
 export interface AgentResponse {
+  check?: TurnCheck;
   blocks: UiBlock[];
   state_patch?: StatePatch;
 }
@@ -226,6 +235,49 @@ export interface FulfillmentConfig {
   same_day?: { cities: string[]; fee?: number | null; cutoff?: string | null; label?: string | null } | null;
 }
 
+export interface VoiceProfile {
+  persona: string;
+  warmth: "high" | "balanced" | "minimal";
+  conciseness: "brief" | "balanced";
+  upsell_posture: "none" | "helpful_only" | "proactive";
+}
+
+export type UnmetPolicyMode = "escalate_human" | "capture_followup_log" | "direct_contact_exception" | "polite_online_only";
+
+export interface UnmetRequestPolicy {
+  mode: UnmetPolicyMode;
+  contact?: { channel?: string; address?: string; note?: string } | null;
+}
+
+export interface WarrantyTierRule {
+  id: string;
+  label: string;
+  match_keywords: string[];
+  duration_days: number;
+  coverage_label: string;
+  covers_defects: boolean;
+  covers_wear_and_tear?: boolean;
+}
+
+export interface DependencyRule {
+  id: string;
+  when_spec?: { [k: string]: string | number | boolean };
+  when_title_keywords?: string[];
+  requires_any_keywords: string[];
+  requires_label: string;
+}
+
+/** Layer 3 declarative per-store rules (compiled at onboarding, zero core edits). */
+export interface StoreRules {
+  return_window_days?: number | null;
+  return_notes?: string;
+  faulty_item_instructions?: string;
+  warranty_tiers?: WarrantyTierRule[];
+  dependency_rules?: DependencyRule[];
+  search_synonyms?: { [term: string]: string[] };
+  accessory_title_keywords?: string[];
+}
+
 export interface StoreManifest {
   slug: string;
   name: string;
@@ -235,10 +287,12 @@ export interface StoreManifest {
   currency_symbol: string;
   tagline: string;
   brand_voice: string;
+  voice_profile?: VoiceProfile | null;
+  unmet_request_policy?: UnmetRequestPolicy | null;
   owner_notes?: string;
   skills: string[];
   mode_weights: { taste: number; tradeoff: number; compatibility: number };
-  data: { offers: string; specs: string; policies: string };
+  data: { offers: string; specs: string; policies: string; rules?: string };
   fulfillment: FulfillmentConfig;
   adapter?: string | null;
 }
@@ -250,6 +304,7 @@ export interface LoadedStore {
   specs: { [product_id: string]: ProductSpecs };
   policies: PolicyChunk[];
   postalTable: { [code: string]: [number | null, number | null, number | null] } | null;
+  rules?: StoreRules | null;
 }
 
 export interface LocalePack {

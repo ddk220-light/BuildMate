@@ -36,5 +36,18 @@
     "specs": "research/commerce-data/stores/trailform_us/specs.json",
     "policies": "research/commerce-data/stores/trailform_us/policy_chunks.json"
   },
-  "adapter": null
+  "adapter": null,
+  "voice_profile": {
+    "persona": "warm_consultant",
+    "warmth": "balanced",
+    "conciseness": "balanced",
+    "upsell_posture": "helpful_only"
+  },
+  "unmet_request_policy": {
+    "mode": "capture_followup_log",
+    "contact": {
+      "channel": "gear_log",
+      "note": "team checks warehouse restocks and sizing exceptions"
+    }
+  }
 }

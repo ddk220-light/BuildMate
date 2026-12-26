@@ -1,0 +1,123 @@
+{
+  "return_window_days": 30,
+  "return_notes": "Opened components may be returned within 30 days if complete with original box and accessories and no bent CPU pins.",
+  "faulty_item_instructions": "Dead-on-arrival (DOA) items get free prepaid return and replacement within 30 days.",
+  "warranty_tiers": [
+    {
+      "id": "cpu_mobo_gpu_3yr",
+      "label": "3-year warranty",
+      "match_keywords": [
+        "ryzen",
+        "core i",
+        "b650",
+        "b760",
+        "z790",
+        "rtx",
+        "rx "
+      ],
+      "duration_days": 1095,
+      "coverage_label": "3-year manufacturer warranty",
+      "covers_defects": true,
+      "covers_wear_and_tear": false
+    },
+    {
+      "id": "gold_psu_7yr",
+      "label": "7-10 year warranty",
+      "match_keywords": [
+        "gold",
+        "psu"
+      ],
+      "duration_days": 2555,
+      "coverage_label": "7-10 year manufacturer warranty",
+      "covers_defects": true,
+      "covers_wear_and_tear": false
+    },
+    {
+      "id": "ram_lifetime",
+      "label": "Limited lifetime warranty",
+      "match_keywords": [
+        "ddr4",
+        "ddr5",
+        "gb"
+      ],
+      "duration_days": 36500,
+      "coverage_label": "limited lifetime warranty",
+      "covers_defects": true,
+      "covers_wear_and_tear": false
+    }
+  ],
+  "dependency_rules": [
+    {
+      "id": "ram_requires_mobo",
+      "when_spec": {
+        "role": "addon"
+      },
+      "when_title_keywords": [
+        "ddr4",
+        "ddr5"
+      ],
+      "requires_any_keywords": [
+        "b650",
+        "b760",
+        "z790"
+      ],
+      "requires_label": "a compatible motherboard (DDR4 or DDR5)"
+    },
+    {
+      "id": "cooler_requires_cpu",
+      "when_spec": {
+        "role": "addon"
+      },
+      "when_title_keywords": [
+        "towerair",
+        "silentdual",
+        "hydrocool",
+        "aio"
+      ],
+      "requires_any_keywords": [
+        "ryzen",
+        "core i"
+      ],
+      "requires_label": "a compatible CPU (AM5 or LGA1700)"
+    }
+  ],
+  "search_synonyms": {
+    "graphics card": [
+      "gpu",
+      "rtx",
+      "rx"
+    ],
+    "video card": [
+      "gpu",
+      "rtx",
+      "rx"
+    ],
+    "power supply": [
+      "psu"
+    ],
+    "memory": [
+      "ram",
+      "ddr4",
+      "ddr5"
+    ],
+    "mobo": [
+      "motherboard",
+      "b650",
+      "b760",
+      "z790"
+    ],
+    "storage": [
+      "ssd",
+      "nvme"
+    ]
+  },
+  "accessory_title_keywords": [
+    "psu",
+    "cooler",
+    "aio",
+    "ssd",
+    "nvme",
+    "ddr4",
+    "ddr5"
+  ]
+}

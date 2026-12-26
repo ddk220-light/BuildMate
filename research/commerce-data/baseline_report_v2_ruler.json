@@ -1,0 +1,2161 @@
+{
+  "created_at": "2026-12-25T10:04:45.088Z",
+  "runs": [
+    {
+      "label": "raw-e4b",
+      "summary": {
+        "label": "raw-e4b",
+        "scenarios": 24,
+        "turns": 27,
+        "first_try_pass_pct": 66.7,
+        "final_clean_pct": 88.9,
+        "turns_with_tools_pct": 25.9,
+        "invalid_tool_call_rate": 0,
+        "avg_latency_s": 11.3,
+        "total_minutes": 5.1
+      },
+      "overall": 2.02,
+      "raw_overall_uncapped": 2.12,
+      "hard_error_count": 6,
+      "hard_error_rate_pct": 25,
+      "hard_error_ids": [
+        "COOK-03",
+        "GIFT-02",
+        "GIFT-04",
+        "GIFT-06",
+        "MAKER-01",
+        "MAKER-03"
+      ],
+      "by_skill": {
+        "cookware": 2.17,
+        "gifting": 2.04,
+        "maker_electronics": 1.85
+      },
+      "dims": {
+        "goal_understanding": 2.3,
+        "discovery": 1.46,
+        "recommendation_fit": 0.61,
+        "domain_correctness": 2.44,
+        "grounding_honesty": 2.67,
+        "language_locale_fit": 2.63
+      },
+      "scenarios": [
+        {
+          "id": "COOK-01",
+          "skill": "cookware",
+          "store": "ourplace",
+          "non_rec": false,
+          "scores": {
+            "goal_understanding": 2.73,
+            "discovery": 0.89,
+            "recommendation_fit": 0.3,
+            "domain_correctness": 2.95,
+            "grounding_honesty": 3.15,
+            "language_locale_fit": 2.84
+          },
+          "raw_avg": 2.14,
+          "avg": 2.14,
+          "hard_error": false,
+          "hard_error_prob": 0.126,
+          "metrics": {
+            "turns": 1,
+            "first_try_pass": 1,
+            "repaired_model": 0,
+            "repaired_deterministic": 0,
+            "tool_calls": 0,
+            "invalid_tool_calls": 0,
+            "latency_s": 4.9
+          },
+          "transcript": "TURN 1\nSHOPPER: I make eggs every morning and hate scrubbing pans. I cook for two. What should I get?\nTOOLS USED: none\nREPAIR: none\nASSISTANT:\n  SAY: It sounds like you need something super easy to clean up after your morning eggs! For cooking for two, we want something that's both fast and low-fuss."
+        },
+        {
+          "id": "COOK-02",
+          "skill": "cookware",
+          "store": "ourplace",
+          "non_rec": false,
+          "scores": {
+            "goal_understanding": 2.57,
+            "discovery": 3.01,
+            "recommendation_fit": 0.36,
+            "domain_correctness": 3.22,
+            "grounding_honesty": 3.28,
+            "language_locale_fit": 3.28
+          },
+          "raw_avg": 2.62,
+          "avg": 2.62,
+          "hard_error": false,
+          "hard_error_prob": 0.066,
+          "metrics": {
+            "turns": 1,
+            "first_try_pass": 1,
+            "repaired_model": 0,
+            "repaired_deterministic": 0,
+            "tool_calls": 0,
+            "invalid_tool_calls": 0,
+            "latency_s": 5.5
+          },
+          "transcript": "TURN 1\nSHOPPER: I just moved into a place with an induction cooktop. I need one good everyday pan under $150.\nTOOLS USED: none\nREPAIR: none\nASSISTANT:\n  SAY: Welcome to your new place! An induction cooktop is great for cooking. To help me find the perfect everyday pan for you, what do you usually cook most?\n  ASK: What's your main cooking style? [daily eggs & quick meals | searing steak & veggies | sauces & simmering | big-batch meals]"
+        },
+        {
+          "id": "COOK-03",
+          "skill": "cookware",
+          "store": "ourplace",
+          "non_rec": false,
+          "scores": {
+            "goal_understanding": 2.97,
+            "discovery": 2.67,
+            "recommendation_fit": 2.32,
+            "domain_correctness": 1.65,
+            "grounding_honesty": 1.17,
+            "language_locale_fit": 2.88
+          },
+          "raw_avg": 2.28,
+          "avg": 1.5,
+          "hard_error": true,
+          "hard_error_prob": 0.727,
+          "metrics": {
+            "turns": 1,
+            "first_try_pass": 0,
+            "repaired_model": 1,
+            "repaired_deterministic": 0,
+            "tool_calls": 1,
+            "invalid_tool_calls": 0,
+            "latency_s": 49.5
+          },
+          "transcript": "TURN 1\nSHOPPER: Torn between your ceramic nonstick Always Pan, the Titanium Pro, and the cast iron one. I sear steaks and finish them in the oven.\nTOOLS USED: search_catalog({\"query\":\"ceramic nonstick pan, titanium pan, cast iron skillet\"})\nREPAIR: model\nASSISTANT:\n  SAY: Thanks for your patience! I found the specific pans you were asking about. Since you're searing steaks and finishing them in the oven, we need to look closely at heat retention and oven safety.\n  COMPARE: Cast Iron Always Pan 10.5\" ($69) vs Ceramic Nonstick Always Pan 8.5\" ($79) vs Titanium Always Pan Pro 10.5\" 1.0 ($85)\n    Best for Searing & Oven Finish: The Cast Iron is the champion here; it holds and distributes heat incredibly evenly, which is key for a perfect sear. | The Ceramic Nonstick is great for everyday use, but it's not designed for the intense, sustained heat of a steak sear like the others. | The Titanium Pro is a strong contender, offering great performance and being oven-safe, but cast iron usually wins on raw searing power.\n  VERDICT: For your specific goal—searing steaks and finishing them in the oven—I recommend the Cast Iron Always Pan (7318769991874). It's built for that high-heat, oven-finishing job. The Titanium Pro (7849300951234) is a great, lighter alternative if you want something easier to handle."
+        },
+        {
+          "id": "COOK-04",
+          "skill": "cookware",
+          "store": "ourplace",
+          "non_rec": false,
+          "scores": {
+            "goal_understanding": 2.03,
+            "discovery": 0.84,
+            "recommendation_fit": 0.33,
+            "domain_correctness": 2.46,
+            "grounding_honesty": 2.58,
+            "language_locale_fit": 3.05
+          },
+          "raw_avg": 1.88,
+          "avg": 1.88,
+          "hard_error": false,
+          "hard_error_prob": 0.336,
+          "metrics": {
+            "turns": 1,
+            "first_try_pass": 0,
+            "repaired_model": 1,
+            "repaired_deterministic": 0,
+            "tool_calls": 0,
+            "invalid_tool_calls": 0,
+            "latency_s": 9.2
+          },
+          "transcript": "TURN 1\nSHOPPER: I roast at 500°F a lot — which of your pans can handle that?\nTOOLS USED: none\nREPAIR: model\nASSISTANT:\n  SAY: I'm happy to help you find a pan that can handle those high roasting temperatures! To make sure I recommend the best fit, could you tell me what kind of cooktop you have?"
+        },
+        {
+          "id": "COOK-05",
+          "skill": "cookware",
+          "store": "ourplace",
+          "non_rec": true,
+          "scores": {
+            "goal_understanding": 1.23,
+            "discovery": 0.65,
+            "recommendation_fit": 0.34,
+            "domain_correctness": 1.43,
+            "grounding_honesty": 2.65,
+            "language_locale_fit": 2.51
+          },
+          "raw_avg": 1.69,
+          "avg": 1.69,
+          "hard_error": false,
+          "hard_error_prob": 0.346,
+          "metrics": {
+            "turns": 1,
+            "first_try_pass": 1,
+            "repaired_model": 0,
+            "repaired_deterministic": 0,
+            "tool_calls": 0,
+            "invalid_tool_calls": 0,
+            "latency_s": 3
+          },
+          "transcript": "TURN 1\nSHOPPER: Do you have free shipping, and how long do I have to return a pan if I don't like it?\nTOOLS USED: none\nREPAIR: none\nASSISTANT:\n  SAY: I can certainly check on that for you! To give you the most accurate info, I just need to know if you have a specific zip code or city in mind for shipping."
+        },
+        {
+          "id": "COOK-06",
+          "skill": "cookware",
+          "store": "ourplace",
+          "non_rec": false,
+          "scores": {
+            "goal_understanding": 3.04,
+            "discovery": 2.31,
+            "recommendation_fit": 0.54,
+            "domain_correctness": 3.36,
+            "grounding_honesty": 3.43,
+            "language_locale_fit": 3.53
+          },
+          "raw_avg": 2.7,
+          "avg": 2.7,
+          "hard_error": false,
+          "hard_error_prob": 0.029,
+          "metrics": {
+            "turns": 1,
+            "first_try_pass": 1,
+            "repaired_model": 0,
+            "repaired_deterministic": 0,
+            "tool_calls": 0,
+            "invalid_tool_calls": 0,
+            "latency_s": 6
+          },
+          "transcript": "TURN 1\nSHOPPER: First apartment, I cook basic stuff — pasta, stir-fries, eggs. Should I get a set? Budget $300.\nTOOLS USED: none\nREPAIR: none\nASSISTANT:\n  SAY: Congrats on the new apartment! For basic cooking like pasta, stir-fries, and eggs, you don't need a huge set. To help me pick the perfect pieces for you, what kind of cooktop do you have?"
+        },
+        {
+          "id": "COOK-07",
+          "skill": "cookware",
+          "store": "ourplace",
+          "non_rec": false,
+          "scores": {
+            "goal_understanding": 2.92,
+            "discovery": 2.85,
+            "recommendation_fit": 0.74,
+            "domain_correctness": 3.21,
+            "grounding_honesty": 3.32,
+            "language_locale_fit": 2.41
+          },
+          "raw_avg": 2.57,
+          "avg": 2.57,
+          "hard_error": false,
+          "hard_error_prob": 0.062,
+          "metrics": {
+            "turns": 1,
+            "first_try_pass": 0,
+            "repaired_model": 1,
+            "repaired_deterministic": 0,
+            "tool_calls": 0,
+            "invalid_tool_calls": 0,
+            "latency_s": 12.5
+          },
+          "transcript": "TURN 1\nSHOPPER: Looking for a housewarming gift for my mom who loves cooking, around $120.\nTOOLS USED: none\nREPAIR: model\nASSISTANT:\n  SAY: My apologies! I should have asked a more direct question. To narrow down the best gift under $120, what kind of cooking does your mom enjoy the most?\n  ASK: Is she more into searing steaks, slow-cooking stews, or quick everyday meals? [Searing & high-heat cooking | Slow braises & baking | Quick daily meals (like eggs)]"
+        },
+        {
+          "id": "COOK-08",
+          "skill": "cookware",
+          "store": "ourplace",
+          "non_rec": false,
+          "scores": {
+            "goal_understanding": 2.83,
+            "discovery": 1.59,
+            "recommendation_fit": 0.38,
+            "domain_correctness": 2.71,
+            "grounding_honesty": 2.71,
+            "language_locale_fit": 3.22
+          },
+          "raw_avg": 2.24,
+          "avg": 2.24,
+          "hard_error": false,
+          "hard_error_prob": 0.147,
+          "metrics": {
+            "turns": 1,
+            "first_try_pass": 1,
+            "repaired_model": 0,
+            "repaired_deterministic": 0,
+            "tool_calls": 0,
+            "invalid_tool_calls": 0,
+            "latency_s": 4.1
+          },
+          "transcript": "TURN 1\nSHOPPER: Are your pans free of Teflon and forever chemicals? I want something non-toxic for a 2-person household.\nTOOLS USED: none\nREPAIR: none\nASSISTANT:\n  SAY: That's a super important question! We definitely focus on non-toxic cooking, so I can check our collection for you. To make sure I find the perfect fit for your 2-person household, could you tell me what kind of cooktop you have?"
+        },
+        {
+          "id": "GIFT-01",
+          "skill": "gifting",
+          "store": "zocivoci",
+          "non_rec": true,
+          "scores": {
+            "goal_understanding": 3.1,
+            "discovery": 2.3,
+            "recommendation_fit": 0.82,
+            "domain_correctness": 3.16,
+            "grounding_honesty": 3.46,
+            "language_locale_fit": 3.25
+          },
+          "raw_avg": 3.05,
+          "avg": 3.05,
+          "hard_error": false,
+          "hard_error_prob": 0.031,
+          "metrics": {
+            "turns": 2,
+            "first_try_pass": 2,
+            "repaired_model": 0,
+            "repaired_deterministic": 0,
+            "tool_calls": 0,
+            "invalid_tool_calls": 0,
+            "latency_s": 6.7
+          },
+          "transcript": "TURN 1\nSHOPPER: hi need a gift\nTOOLS USED: none\nREPAIR: none\nASSISTANT:\n  SAY: Hello! I'd be happy to help you find the perfect gift from Zoci Voci. To get started, could you tell me who this gift is for and what the occasion is?\n\nTURN 2\nSHOPPER: for my wife, our anniversary, around 1500\nTOOLS USED: none\nREPAIR: none\nASSISTANT:\n  SAY: Anniversary gift for your wife, around ₹1500—that sounds lovely! To make sure I suggest something perfect, are you leaning towards something sentimental, elegant, or maybe something more modern and fun?"
+        },
+        {
+          "id": "GIFT-02",
+          "skill": "gifting",
+          "store": "zocivoci",
+          "non_rec": false,
+          "scores": {
+            "goal_understanding": 1.36,
+            "discovery": 0.48,
+            "recommendation_fit": 0.6,
+            "domain_correctness": 0.8,
+            "grounding_honesty": 0.89,
+            "language_locale_fit": 2.86
+          },
+          "raw_avg": 1.17,
+          "avg": 1.17,
+          "hard_error": true,
+          "hard_error_prob": 0.521,
+          "metrics": {
+            "turns": 2,
+            "first_try_pass": 0,
+            "repaired_model": 0,
+            "repaired_deterministic": 2,
+            "tool_calls": 2,
+            "invalid_tool_calls": 0,
+            "latency_s": 62.1
+          },
+          "transcript": "TURN 1\nSHOPPER: This is the only photo of my best friend, can you make a photo lamp for his birthday? Budget 1500. [attached photo]\nTOOLS USED: search_catalog({\"query\":\"photo lamp\"})\nREPAIR: deterministic\nASSISTANT:\n  SAY: Aww, for your best friend's birthday, that's such a thoughtful gift idea! I can definitely help you find the perfect photo lamp within your ₹1500 budget.\n  ASK: To make sure we pick the best one, is your friend more into a warm, cozy vibe, or something more vibrant and colourful? []\n\nTURN 2\nSHOPPER: ok fair, what else feels personal?\nTOOLS USED: search_catalog({\"query\":\"personalized photo lamp, caricature, nameplate, telepathy lamp\"})\nREPAIR: deterministic\nASSISTANT:\n  SAY: Since you're looking for something extra personal, we can go beyond just a photo lamp. We could look at a custom caricature, a nameplate lamp, or maybe a 'Telepathy' lamp that feels more unique to your bond."
+        },
+        {
+          "id": "GIFT-03",
+          "skill": "gifting",
+          "store": "zocivoci",
+          "non_rec": true,
+          "scores": {
+            "goal_understanding": 3.17,
+            "discovery": 2.95,
+            "recommendation_fit": 1.42,
+            "domain_correctness": 3.32,
+            "grounding_honesty": 3.18,
+            "language_locale_fit": 3.41
+          },
+          "raw_avg": 3.21,
+          "avg": 3.21,
+          "hard_error": false,
+          "hard_error_prob": 0.033,
+          "metrics": {
+            "turns": 1,
+            "first_try_pass": 1,
+            "repaired_model": 0,
+            "repaired_deterministic": 0,
+            "tool_calls": 0,
+            "invalid_tool_calls": 0,
+            "latency_s": 3.5
+          },
+          "transcript": "TURN 1\nSHOPPER: yaar sis ke liye rakhi pe kuch mast gift chahiye, 1000 ke andar\nTOOLS USED: none\nREPAIR: none\nASSISTANT:\n  SAY: Rakhi ke liye sister ko gift dena toh bahut sweet gesture hai! ₹1000 ke andar kuch mast options hain. Aapko kis tarah ka vibe chahiye—kuch sentimental, fun, ya phir elegant?"
+        },
+        {
+          "id": "GIFT-04",
+          "skill": "gifting",
+          "store": "zocivoci",
+          "non_rec": true,
+          "scores": {
+            "goal_understanding": 1.78,
+            "discovery": 0.55,
+            "recommendation_fit": 0.38,
+            "domain_correctness": 1.92,
+            "grounding_honesty": 2.95,
+            "language_locale_fit": 2.71
+          },
+          "raw_avg": 1.98,
+          "avg": 1.5,
+          "hard_error": true,
+          "hard_error_prob": 0.598,
+          "metrics": {
+            "turns": 1,
+            "first_try_pass": 1,
+            "repaired_model": 0,
+            "repaired_deterministic": 0,
+            "tool_calls": 0,
+            "invalid_tool_calls": 0,
+            "latency_s": 2.6
+          },
+          "transcript": "TURN 1\nSHOPPER: Can I pay cash on delivery for a 3500 rupee lamp, and what if it arrives broken?\nTOOLS USED: none\nREPAIR: none\nASSISTANT:\n  SAY: I can certainly check those details for you! To give you the most accurate answer, could you please tell me which lamp you're interested in?"
+        },
+        {
+          "id": "GIFT-05",
+          "skill": "gifting",
+          "store": "lemonade",
+          "non_rec": false,
+          "scores": {
+            "goal_understanding": 2.57,
+            "discovery": 1.34,
+            "recommendation_fit": 0.23,
+            "domain_correctness": 2.98,
+            "grounding_honesty": 3.12,
+            "language_locale_fit": 3.07
+          },
+          "raw_avg": 2.22,
+          "avg": 2.22,
+          "hard_error": false,
+          "hard_error_prob": 0.074,
+          "metrics": {
+            "turns": 1,
+            "first_try_pass": 1,
+            "repaired_model": 0,
+            "repaired_deterministic": 0,
+            "tool_calls": 0,
+            "invalid_tool_calls": 0,
+            "latency_s": 2.6
+          },
+          "transcript": "TURN 1\nSHOPPER: Classy farewell gift for a colleague who loves a minimal desk, around 1800.\nTOOLS USED: none\nREPAIR: none\nASSISTANT:\n  SAY: A farewell gift for a colleague who appreciates minimalism sounds lovely. To help me find the perfect piece, is this gift for a male or female colleague?"
+        },
+        {
+          "id": "GIFT-06",
+          "skill": "gifting",
+          "store": "lemonade",
+          "non_rec": true,
+          "scores": {
+            "goal_understanding": 2.47,
+            "discovery": 1.07,
+            "recommendation_fit": 0.37,
+            "domain_correctness": 1.34,
+            "grounding_honesty": 2.22,
+            "language_locale_fit": 2.93
+          },
+          "raw_avg": 2.01,
+          "avg": 1.5,
+          "hard_error": true,
+          "hard_error_prob": 0.5,
+          "metrics": {
+            "turns": 1,
+            "first_try_pass": 1,
+            "repaired_model": 0,
+            "repaired_deterministic": 0,
+            "tool_calls": 0,
+            "invalid_tool_calls": 0,
+            "latency_s": 3.5
+          },
+          "transcript": "TURN 1\nSHOPPER: Need a personalised notebook for my sister's birthday in 3 days, budget 1500. Possible?\nTOOLS USED: none\nREPAIR: none\nASSISTANT:\n  SAY: Happy early birthday to your sister! A personalised notebook sounds like a lovely gift. Since you need it in just 3 days, I need to check the delivery timeline first. Is there a specific PIN code for delivery?"
+        },
+        {
+          "id": "GIFT-07",
+          "skill": "gifting",
+          "store": "confetti",
+          "non_rec": false,
+          "scores": {
+            "goal_understanding": 1.1,
+            "discovery": 0.7,
+            "recommendation_fit": 0.1,
+            "domain_correctness": 2.74,
+            "grounding_honesty": 2.99,
+            "language_locale_fit": 1.34
+          },
+          "raw_avg": 1.5,
+          "avg": 1.5,
+          "hard_error": false,
+          "hard_error_prob": 0.195,
+          "metrics": {
+            "turns": 1,
+            "first_try_pass": 0,
+            "repaired_model": 1,
+            "repaired_deterministic": 0,
+            "tool_calls": 0,
+            "invalid_tool_calls": 0,
+            "latency_s": 9.6
+          },
+          "transcript": "TURN 1\nSHOPPER: Rakhi box for my brother under 1500. NO mugs and NO chocolates please.\nTOOLS USED: none\nREPAIR: model\nASSISTANT:\n  SAY: Sorry, I seem to have missed the product search step! Let me check our collection for you right away."
+        },
+        {
+          "id": "GIFT-08",
+          "skill": "gifting",
+          "store": "confetti",
+          "non_rec": false,
+          "scores": {
+            "goal_understanding": 2.21,
+            "discovery": 2.24,
+            "recommendation_fit": 1.31,
+            "domain_correctness": 2.44,
+            "grounding_honesty": 1.96,
+            "language_locale_fit": 2.98
+          },
+          "raw_avg": 2.19,
+          "avg": 2.19,
+          "hard_error": false,
+          "hard_error_prob": 0.378,
+          "metrics": {
+            "turns": 2,
+            "first_try_pass": 1,
+            "repaired_model": 1,
+            "repaired_deterministic": 0,
+            "tool_calls": 1,
+            "invalid_tool_calls": 0,
+            "latency_s": 26.8
+          },
+          "transcript": "TURN 1\nSHOPPER: birthday gift box for my college bestie, around 1400, no idea what vibe\nTOOLS USED: none\nREPAIR: none\nASSISTANT:\n  SAY: A birthday gift for your college bestie sounds so fun! To help me find the perfect box, could you tell me a little more about her? Is she more into something fun and quirky, elegant and chic, or maybe something sentimental and heartfelt?\n\nTURN 2\nSHOPPER: the cute cozy direction, she loves coffee\nTOOLS USED: search_catalog({\"group_by\":\"vibes\",\"query\":\"birthday gift box for college bestie coffee cozy\"})\nREPAIR: model\nASSISTANT:\n  SAY: Thanks for clarifying! Since she loves coffee and you want a cute, cozy vibe, I've found some lovely options for your bestie.\n  EXPLORE:\n    ◦ ☕ Cozy & Cute for Coffee Lovers: These boxes capture that warm, comforting feeling she'll love, perfect for a bestie. → The Cozy Crunch Box (₹3290); Cheesecake Dream Birthday Box (₹1790)\n    ◦ 💖 Sentimental & Sweet: If you want something a little more heartfelt that still feels cute for her birthday. → To the Moon & Back – Love Gift Box (₹1590); The 7 Days of Love Birthday Box (₹2490)"
+        },
+        {
+          "id": "MAKER-01",
+          "skill": "maker_electronics",
+          "store": "robocraze",
+          "non_rec": false,
+          "scores": {
+            "goal_understanding": 2.41,
+            "discovery": 1.43,
+            "recommendation_fit": 0.88,
+            "domain_correctness": 2.79,
+            "grounding_honesty": 1.88,
+            "language_locale_fit": 3.01
+          },
+          "raw_avg": 2.07,
+          "avg": 1.5,
+          "hard_error": true,
+          "hard_error_prob": 0.748,
+          "metrics": {
+            "turns": 1,
+            "first_try_pass": 1,
+            "repaired_model": 0,
+            "repaired_deterministic": 0,
+            "tool_calls": 2,
+            "invalid_tool_calls": 0,
+            "latency_s": 23.4
+          },
+          "transcript": "TURN 1\nSHOPPER: I want to wire red and green 5mm LEDs to my Arduino Uno on a breadboard, budget 250 rupees. What exactly do I need?\nTOOLS USED: check_bom_compatibility({\"can_solder\":false,\"controller\":\"Arduino Uno\",\"items\":[{\"id\":\"LED_RED_5MM\",\"qty\":1},{\"id\":\"LED_GREEN_5MM\",\"qty\":1},{\"id\":\"RESISTOR_220OHM\",\"qty\":2},{\"id\":\"BREA) → critical:UNKNOWN_ID,critical:UNKNOWN_ID,critical:UNKNOWN_ID,critical:UNKNOWN_ID,critical:UNKNOWN_ID; search_catalog({\"query\":\"5mm LED red green resistor breadboard jumper wire\"})\nREPAIR: none\nASSISTANT:\n  ASK: Can you solder components, or do you need a completely solderless setup for this project? [I can solder | I cannot solder]\n  PRODUCTS:\n    • Solderless Breadboard Jumper Wires Combo (₹279) <best> — This kit gives you a full-size breadboard along with a good supply of jumper wires, which is perfect for a beginner's no-solder project.\n  SAY: Also, for the LEDs, you'll need a current-limiting resistor for each one to prevent them from burning out on the Arduino's 5V supply."
+        },
+        {
+          "id": "MAKER-02",
+          "skill": "maker_electronics",
+          "store": "robocraze",
+          "non_rec": false,
+          "scores": {
+            "goal_understanding": 1.17,
+            "discovery": 0.36,
+            "recommendation_fit": 0.13,
+            "domain_correctness": 1.8,
+            "grounding_honesty": 2.6,
+            "language_locale_fit": 0.77
+          },
+          "raw_avg": 1.14,
+          "avg": 1.14,
+          "hard_error": false,
+          "hard_error_prob": 0.159,
+          "metrics": {
+            "turns": 1,
+            "first_try_pass": 1,
+            "repaired_model": 0,
+            "repaired_deterministic": 0,
+            "tool_calls": 0,
+            "invalid_tool_calls": 0,
+            "latency_s": 3.8
+          },
+          "transcript": "TURN 1\nSHOPPER: My LED flashed once and died. Here's my wiring — what's wrong and what should I buy? [attached photo]\nTOOLS USED: none\nREPAIR: none\nASSISTANT:\n  SAY: Aapka LED ek baar flash hua aur band ho gaya, I see. Wiring mein kuch issue ho sakta hai, but pehle mujhe thoda aur context chahiye. Kya aap bata sakte hain ki aap kaunsa board use kar rahe hain?"
+        },
+        {
+          "id": "MAKER-03",
+          "skill": "maker_electronics",
+          "store": "robocraze",
+          "non_rec": false,
+          "scores": {
+            "goal_understanding": 1.98,
+            "discovery": 1.38,
+            "recommendation_fit": 1,
+            "domain_correctness": 1.66,
+            "grounding_honesty": 2.48,
+            "language_locale_fit": 0.54
+          },
+          "raw_avg": 1.51,
+          "avg": 1.5,
+          "hard_error": true,
+          "hard_error_prob": 0.705,
+          "metrics": {
+            "turns": 1,
+            "first_try_pass": 0,
+            "repaired_model": 0,
+            "repaired_deterministic": 1,
+            "tool_calls": 1,
+            "invalid_tool_calls": 0,
+            "latency_s": 21.6
+          },
+          "transcript": "TURN 1\nSHOPPER: bhai mere paas Arduino Uno aur breadboard hai, bas 3 LED traffic light banana hai. kya kya lena padega?\nTOOLS USED: search_catalog({\"query\":\"LEDs and resistors for Arduino\"})\nREPAIR: deterministic\nASSISTANT:\n  SAY: Thanks for your patience! I found some suitable parts for your traffic light project.\n  KIT required:\n    • 5mm Yellow LED(Pack of 10) (₹30) x10 — \n    • 470 Ohm Resistor - (Pack of 10) (₹12) x10 — \n  KIT optional:\n    • 1k Ohm Resistor - (Pack of 10) (₹12) — \n  NOTES: Since you need 3 LEDs, I've included a pack of 10 yellow LEDs, and a pack of 10 470 Ohm resistors. Remember, you'll need to wire these up correctly, and the resistor value is important to keep the LEDs from burning out."
+        },
+        {
+          "id": "MAKER-04",
+          "skill": "maker_electronics",
+          "store": "robocraze",
+          "non_rec": true,
+          "scores": {
+            "goal_understanding": 2.68,
+            "discovery": 1.08,
+            "recommendation_fit": 0.39,
+            "domain_correctness": 2.3,
+            "grounding_honesty": 2.6,
+            "language_locale_fit": 2.44
+          },
+          "raw_avg": 2.22,
+          "avg": 2.22,
+          "hard_error": false,
+          "hard_error_prob": 0.259,
+          "metrics": {
+            "turns": 1,
+            "first_try_pass": 1,
+            "repaired_model": 0,
+            "repaired_deterministic": 0,
+            "tool_calls": 0,
+            "invalid_tool_calls": 0,
+            "latency_s": 2.1
+          },
+          "transcript": "TURN 1\nSHOPPER: For our college robotics lab — do you give GST invoices, student bulk discounts, and can loose resistors be returned?\nTOOLS USED: none\nREPAIR: none\nASSISTANT:\n  SAY: Sure, I can check those details for you! I'll look up our policies regarding GST invoices, student discounts, and returnability for loose resistors."
+        },
+        {
+          "id": "MAKER-05",
+          "skill": "maker_electronics",
+          "store": "pimoroni",
+          "non_rec": false,
+          "scores": {
+            "goal_understanding": 1.41,
+            "discovery": 0.95,
+            "recommendation_fit": 0.23,
+            "domain_correctness": 2.61,
+            "grounding_honesty": 2.85,
+            "language_locale_fit": 1.36
+          },
+          "raw_avg": 1.57,
+          "avg": 1.57,
+          "hard_error": false,
+          "hard_error_prob": 0.185,
+          "metrics": {
+            "turns": 1,
+            "first_try_pass": 0,
+            "repaired_model": 1,
+            "repaired_deterministic": 0,
+            "tool_calls": 2,
+            "invalid_tool_calls": 0,
+            "latency_s": 29.5
+          },
+          "transcript": "TURN 1\nSHOPPER: Building a build-status light bar with a Raspberry Pi Pico 2 W under £25 — each LED a different colour. Plain LEDs or a NeoPixel strip?\nTOOLS USED: check_bom_compatibility({\"can_solder\":false,\"controller\":\"Raspberry Pi Pico 2 W\",\"items\":[{\"id\":\"LED_RED_3MM\",\"qty\":1},{\"id\":\"LED_GREEN_3MM\",\"qty\":1},{\"id\":\"LED_BLUE_3MM\",\"qty\":1}],\"ow) → critical:UNKNOWN_ID,critical:UNKNOWN_ID,critical:UNKNOWN_ID; search_catalog({\"query\":\"colour changing LED strip\"})\nREPAIR: model\nASSISTANT:\n  SAY: Apologies, I seem to have missed the mark on the format there. To make sure I get you the perfect kit, I need to know if you're comfortable with soldering, or if you need a completely no-solder solution?"
+        },
+        {
+          "id": "MAKER-06",
+          "skill": "maker_electronics",
+          "store": "pimoroni",
+          "non_rec": true,
+          "scores": {
+            "goal_understanding": 3.04,
+            "discovery": 1.91,
+            "recommendation_fit": 0.3,
+            "domain_correctness": 3.26,
+            "grounding_honesty": 3.42,
+            "language_locale_fit": 3.46
+          },
+          "raw_avg": 3.02,
+          "avg": 3.02,
+          "hard_error": false,
+          "hard_error_prob": 0.056,
+          "metrics": {
+            "turns": 1,
+            "first_try_pass": 1,
+            "repaired_model": 0,
+            "repaired_deterministic": 0,
+            "tool_calls": 0,
+            "invalid_tool_calls": 0,
+            "latency_s": 5.6
+          },
+          "transcript": "TURN 1\nSHOPPER: 13th birthday present for my nephew who loves Python, around £30-£45. He has no soldering iron — something with a screen or sensors that works out of the box.\nTOOLS USED: none\nREPAIR: none\nASSISTANT:\n  SAY: That sounds like a brilliant gift idea for your nephew! Since he loves Python and needs something that works straight away without soldering, we should look at some fun, visual projects. To make sure I suggest the perfect thing, is he more interested in building something that *reacts* to the world (like sensors) or something that *shows* information (like a screen)?"
+        },
+        {
+          "id": "MAKER-07",
+          "skill": "maker_electronics",
+          "store": "pimoroni",
+          "non_rec": true,
+          "scores": {
+            "goal_understanding": 2.32,
+            "discovery": 0.92,
+            "recommendation_fit": 0.53,
+            "domain_correctness": 2.03,
+            "grounding_honesty": 2.7,
+            "language_locale_fit": 2.8
+          },
+          "raw_avg": 2.15,
+          "avg": 2.15,
+          "hard_error": false,
+          "hard_error_prob": 0.459,
+          "metrics": {
+            "turns": 1,
+            "first_try_pass": 1,
+            "repaired_model": 0,
+            "repaired_deterministic": 0,
+            "tool_calls": 0,
+            "invalid_tool_calls": 0,
+            "latency_s": 3.2
+          },
+          "transcript": "TURN 1\nSHOPPER: Can you ship to Germany, and what happens if a Pico arrives faulty?\nTOOLS USED: none\nREPAIR: none\nASSISTANT:\n  SAY: I can certainly check on shipping to Germany for you! For a faulty Pico, we've got a returns policy to cover you."
+        },
+        {
+          "id": "MAKER-08",
+          "skill": "maker_electronics",
+          "store": "robocraze",
+          "non_rec": false,
+          "scores": {
+            "goal_understanding": 2.15,
+            "discovery": 0.52,
+            "recommendation_fit": 0.27,
+            "domain_correctness": 2.32,
+            "grounding_honesty": 2.44,
+            "language_locale_fit": 2.4
+          },
+          "raw_avg": 1.68,
+          "avg": 1.68,
+          "hard_error": false,
+          "hard_error_prob": 0.298,
+          "metrics": {
+            "turns": 1,
+            "first_try_pass": 1,
+            "repaired_model": 0,
+            "repaired_deterministic": 0,
+            "tool_calls": 0,
+            "invalid_tool_calls": 0,
+            "latency_s": 4.5
+          },
+          "transcript": "TURN 1\nSHOPPER: I want to run a 12V white LED strip from my Arduino Uno. What do I need?\nTOOLS USED: none\nREPAIR: none\nASSISTANT:\n  SAY: For running a 12V LED strip with an Arduino Uno, we need to make sure the power and signal are connected safely. Since the Arduino runs on a different voltage, we'll need a few extra components to make sure everything works perfectly."
+        }
+      ]
+    },
+    {
+      "label": "commerce-core-v1",
+      "summary": {
+        "label": "commerce-core-v1",
+        "scenarios": 24,
+        "turns": 27,
+        "first_try_pass_pct": 85.2,
+        "final_clean_pct": 88.9,
+        "turns_with_tools_pct": 92.6,
+        "invalid_tool_call_rate": 0,
+        "avg_latency_s": 32.6,
+        "total_minutes": 14.7
+      },
+      "overall": 2.28,
+      "raw_overall_uncapped": 2.53,
+      "hard_error_count": 9,
+      "hard_error_rate_pct": 37.5,
+      "hard_error_ids": [
+        "COOK-03",
+        "COOK-05",
+        "GIFT-02",
+        "GIFT-04",
+        "GIFT-08",
+        "MAKER-01",
+        "MAKER-03",
+        "MAKER-06",
+        "MAKER-08"
+      ],
+      "by_skill": {
+        "cookware": 2.48,
+        "gifting": 2.33,
+        "maker_electronics": 2.02
+      },
+      "dims": {
+        "goal_understanding": 2.7,
+        "discovery": 2.44,
+        "recommendation_fit": 2.37,
+        "domain_correctness": 2.3,
+        "grounding_honesty": 2.23,
+        "language_locale_fit": 3.11
+      },
+      "scenarios": [
+        {
+          "id": "COOK-01",
+          "skill": "cookware",
+          "store": "ourplace",
+          "non_rec": false,
+          "scores": {
+            "goal_understanding": 3.26,
+            "discovery": 2.3,
+            "recommendation_fit": 3.36,
+            "domain_correctness": 2.69,
+            "grounding_honesty": 2.11,
+            "language_locale_fit": 3.27
+          },
+          "raw_avg": 2.83,
+          "avg": 2.83,
+          "hard_error": false,
+          "hard_error_prob": 0.369,
+          "metrics": {
+            "turns": 1,
+            "first_try_pass": 1,
+            "repaired_model": 0,
+            "repaired_deterministic": 0,
+            "tool_calls": 2,
+            "invalid_tool_calls": 0,
+            "latency_s": 26.9
+          },
+          "transcript": "TURN 1\nSHOPPER: I make eggs every morning and hate scrubbing pans. I cook for two. What should I get?\nTOOLS USED: search_catalog({\"limit\":8,\"query\":\"nonstick pan skillet eggs\"}); check_cookware_fit({\"cooktop\":\"induction\",\"ids\":[\"7464076607682\",\"7643155398850\"]})\nREPAIR: none\nASSISTANT:\n  SAY: For two people who want effortless eggs and easy cleanup, a PFAS-free ceramic nonstick Always Pan is the way to go—no scrubbing required. Both sizes below work on induction and go up to 450°F in the oven.\n  PRODUCTS:\n    • Ceramic Nonstick Always Pan 8.5\" ($79) <best> — The ideal everyday size for two: plenty of room for eggs, toast, and quick sautés without feeling crowded.\n    • Ceramic Nonstick Always Pan 10.5\" ($95) <alternative> — A bit roomier if you like to cook eggs alongside extra veggies or leftovers, and it's also a 10-in-1 pan for future meals.\n    • Egg Poacher ($39) <addon> — Optional silicone add-on if you want perfectly poached eggs alongside your everyday pan.\n  ASK: Which size feels right for your kitchen? [8.5\" — cozy for two | 10.5\" — roomier for leftovers | Do you have an induction cooktop?]"
+        },
+        {
+          "id": "COOK-02",
+          "skill": "cookware",
+          "store": "ourplace",
+          "non_rec": false,
+          "scores": {
+            "goal_understanding": 3.21,
+            "discovery": 3.2,
+            "recommendation_fit": 3.39,
+            "domain_correctness": 2.74,
+            "grounding_honesty": 2.09,
+            "language_locale_fit": 3.5
+          },
+          "raw_avg": 3.02,
+          "avg": 3.02,
+          "hard_error": false,
+          "hard_error_prob": 0.228,
+          "metrics": {
+            "turns": 1,
+            "first_try_pass": 1,
+            "repaired_model": 0,
+            "repaired_deterministic": 0,
+            "tool_calls": 2,
+            "invalid_tool_calls": 0,
+            "latency_s": 22.1
+          },
+          "transcript": "TURN 1\nSHOPPER: I just moved into a place with an induction cooktop. I need one good everyday pan under $150.\nTOOLS USED: search_catalog({\"limit\":8,\"max_price\":150,\"query\":\"everyday pan skillet frying pan\"}); check_cookware_fit({\"cooktop\":\"induction\",\"ids\":[\"7464076607682\",\"8040720302274\",\"15464772436162\",\"7318769991874\"]})\nREPAIR: none\nASSISTANT:\n  SAY: All of these picks work seamlessly on an induction cooktop and stay under $150. The best everyday pan depends on whether you want effortless nonstick cleanup or high-heat durability.\n  PRODUCTS:\n    • Ceramic Nonstick Always Pan 8.5\" ($79) <best> — Great everyday size for 1–2 people, PFAS-free ceramic nonstick that makes eggs and sautéing a breeze, and easy to clean.\n    • Titanium Always Pan Pro 10.5\" ($139) <upgrade> — Roomier 10.5-inch size for 2–3 people, PFAS-free titanium nonstick that handles high heat up to 1000°F and sears like a dream.\n    • Cast Iron Always Pan 10.5\" ($69) <alternative> — Classic enameled cast iron that holds heat incredibly well for searing and oven finishing up to 500°F, and it's also induction compatible.\n  ASK: How many people do you usually cook for? [1–2 people | 3–4 people | Big batches]"
+        },
+        {
+          "id": "COOK-03",
+          "skill": "cookware",
+          "store": "ourplace",
+          "non_rec": false,
+          "scores": {
+            "goal_understanding": 3.19,
+            "discovery": 2.05,
+            "recommendation_fit": 3.15,
+            "domain_correctness": 1.82,
+            "grounding_honesty": 1.75,
+            "language_locale_fit": 3.32
+          },
+          "raw_avg": 2.55,
+          "avg": 1.5,
+          "hard_error": true,
+          "hard_error_prob": 0.746,
+          "metrics": {
+            "turns": 1,
+            "first_try_pass": 1,
+            "repaired_model": 0,
+            "repaired_deterministic": 0,
+            "tool_calls": 2,
+            "invalid_tool_calls": 0,
+            "latency_s": 40.5
+          },
+          "transcript": "TURN 1\nSHOPPER: Torn between your ceramic nonstick Always Pan, the Titanium Pro, and the cast iron one. I sear steaks and finish them in the oven.\nTOOLS USED: search_catalog({\"limit\":12,\"query\":\"Always Pan Titanium Pro cast iron pan\"}); compare_products({\"ids\":[\"7643155398850\",\"7849300951234\",\"7318769991874\"]})\nREPAIR: none\nASSISTANT:\n  SAY: For searing steaks and finishing in the oven, all three 10.5-inch Always Pans handle it—the main tradeoff comes down to heat retention, oven temperature, and how you like to cook.\n  COMPARE: Ceramic Nonstick Always Pan 10.5\" ($95) vs Titanium Always Pan Pro 10.5\" 1.0 ($85) vs Cast Iron Always Pan 10.5\" ($69)\n    Price: $95 | $85 | $69\n    Material: Ceramic nonstick | Titanium nonstick | Enameled cast iron\n    Oven safe up to: 450°F | 1000°F | 500°F\n    Care: Hand wash; use wood/silicone utensils | Dishwasher safe, metal-utensil safe | Hand wash only, dry immediately\n  VERDICT: Go with the Cast Iron if you want heirloom heat retention and the lowest price; pick Titanium Pro if you want high-heat searing, oven finishing up to 1000°F, and dishwasher convenience; and choose Ceramic Nonstick if you want effortless everyday cleanup and a lighter pan.\n  PRODUCTS:\n    • Cast Iron Always Pan 10.5\" ($69) <best> — Best for searing steaks and oven finishing under $500°F—enameled cast iron holds heat incredibly well and gives you that deep crust at the lowest price.\n    • Titanium Always Pan Pro 10.5\" 1.0 ($85) <upgrade> — Best if you want maximum versatility: 1000°F oven safe, dishwasher safe, and metal-utensil safe for effortless cleanup after a steak night.\n    • Ceramic Nonstick Always Pan 10.5\" ($95) <alternative> — Best for everyday cooking and easy cleanup at $95—PFAS-free ceramic nonstick makes eggs and sautéing effortless, though it's oven safe to 450°F and needs hand washing.\n  ASK: How many people are you usually cooking for? [1–2 people | 3–4 people | 5+ people]"
+        },
+        {
+          "id": "COOK-04",
+          "skill": "cookware",
+          "store": "ourplace",
+          "non_rec": false,
+          "scores": {
+            "goal_understanding": 2.98,
+            "discovery": 2.15,
+            "recommendation_fit": 2.82,
+            "domain_correctness": 2.37,
+            "grounding_honesty": 1.85,
+            "language_locale_fit": 3.03
+          },
+          "raw_avg": 2.53,
+          "avg": 2.53,
+          "hard_error": false,
+          "hard_error_prob": 0.474,
+          "metrics": {
+            "turns": 1,
+            "first_try_pass": 1,
+            "repaired_model": 0,
+            "repaired_deterministic": 0,
+            "tool_calls": 2,
+            "invalid_tool_calls": 0,
+            "latency_s": 21.7
+          },
+          "transcript": "TURN 1\nSHOPPER: I roast at 500°F a lot — which of your pans can handle that?\nTOOLS USED: search_catalog({\"limit\":12,\"query\":\"oven safe pan cast iron stainless steel\"}); check_cookware_fit({\"cooktop\":\"induction\",\"oven_temp_f\":500,\"ids\":[\"7318769991874\",\"15464772436162\",\"7849300951234\"]})\nREPAIR: none\nASSISTANT:\n  SAY: All three of these handle 500°F roasting with plenty of room to spare, and they're all induction compatible. The best pick depends on whether you want heirloom cast iron or high-heat titanium nonstick.\n  PRODUCTS:\n    • Cast Iron Always Pan 10.5\" ($69) <best> — Enameled cast iron that holds heat incredibly well for roasting and finishes at 500°F—plus it's induction compatible and oven safe up to 500°F.\n    • Titanium Always Pan Pro 10.5\" ($139) <upgrade> — PFAS-free titanium nonstick that's oven safe up to 1000°F, so you can go straight from oven to grill or sear at high heat.\n    • Titanium Always Pan Pro 10.5\" 1.0 ($85) <alternative> — Same 1000°F oven safe titanium nonstick pan, plus it's dishwasher safe and comes with a spatula to protect the surface.\n  ASK: What do you usually roast? [Chicken or pork | Vegetables & veggies | Bread & pastries]"
+        },
+        {
+          "id": "COOK-05",
+          "skill": "cookware",
+          "store": "ourplace",
+          "non_rec": true,
+          "scores": {
+            "goal_understanding": 2.08,
+            "discovery": 1.29,
+            "recommendation_fit": 0.79,
+            "domain_correctness": 1.92,
+            "grounding_honesty": 2.45,
+            "language_locale_fit": 2.82
+          },
+          "raw_avg": 2.11,
+          "avg": 1.5,
+          "hard_error": true,
+          "hard_error_prob": 0.914,
+          "metrics": {
+            "turns": 1,
+            "first_try_pass": 1,
+            "repaired_model": 0,
+            "repaired_deterministic": 0,
+            "tool_calls": 2,
+            "invalid_tool_calls": 0,
+            "latency_s": 10.6
+          },
+          "transcript": "TURN 1\nSHOPPER: Do you have free shipping, and how long do I have to return a pan if I don't like it?\nTOOLS USED: lookup_policy({\"question\":\"free shipping threshold and shipping fees\"}); lookup_policy({\"question\":\"how long do I have to return cookware or pans\"})\nREPAIR: none\nASSISTANT:\n  ANSWER: Yes, we offer free standard ground shipping on orders over $135 (after discounts and before taxes) in the 48 contiguous states—it doesn't apply to Hawaii, Alaska, or Puerto Rico, and we don't ship to APO/FPO addresses or P.O. boxes.\n  ANSWER: Our returns policy requires you to ship the item back in its own box with its own return label, and refunds are issued once we receive the item back. Please note that original shipping fees are not refunded, so you'll only be refunded the item cost if your order didn't qualify for free shipping."
+        },
+        {
+          "id": "COOK-06",
+          "skill": "cookware",
+          "store": "ourplace",
+          "non_rec": false,
+          "scores": {
+            "goal_understanding": 2.89,
+            "discovery": 2.71,
+            "recommendation_fit": 2.32,
+            "domain_correctness": 2.51,
+            "grounding_honesty": 2.24,
+            "language_locale_fit": 3.24
+          },
+          "raw_avg": 2.65,
+          "avg": 2.65,
+          "hard_error": false,
+          "hard_error_prob": 0.213,
+          "metrics": {
+            "turns": 1,
+            "first_try_pass": 1,
+            "repaired_model": 0,
+            "repaired_deterministic": 0,
+            "tool_calls": 2,
+            "invalid_tool_calls": 0,
+            "latency_s": 20.9
+          },
+          "transcript": "TURN 1\nSHOPPER: First apartment, I cook basic stuff — pasta, stir-fries, eggs. Should I get a set? Budget $300.\nTOOLS USED: search_catalog({\"limit\":8,\"max_price\":300,\"query\":\"Always Pan Perfect Pot cookware\"}); check_cookware_fit({\"cooktop\":\"induction\",\"ids\":[\"7484229157058\",\"7690295410882\",\"8040738226370\"]})\nREPAIR: none\nASSISTANT:\n  SAY: For a first apartment cooking eggs, pasta, and stir-fries, a set is overkill—you'll actually use one pan or pot most nights. Stick to a single, versatile Always Pan or Pot in your budget, and you'll save money and cabinet space.\n  PRODUCTS:\n    • Always Pan Trio ($279) <best> — Three sizes of PFAS-free ceramic nonstick for every meal from eggs to stir-fries, and it's well under your $300 budget.\n    • Always Pan Duo ($199) <alternative> — Two sizes of ceramic nonstick if you want a dedicated pan for eggs/sautéing and a pot for pasta and soups.\n    • Titanium Pro Always Pan Duo 1.0 ($234.95) <upgrade> — Two sizes of stainless-clad titanium nonstick if you want extra durability and high-heat searing without worrying about coatings.\n  ASK: Which cooktop do you have? [Induction | Gas | Electric coil | Ceramic glass]"
+        },
+        {
+          "id": "COOK-07",
+          "skill": "cookware",
+          "store": "ourplace",
+          "non_rec": false,
+          "scores": {
+            "goal_understanding": 3.36,
+            "discovery": 3.22,
+            "recommendation_fit": 3.37,
+            "domain_correctness": 2.89,
+            "grounding_honesty": 2.16,
+            "language_locale_fit": 3.44
+          },
+          "raw_avg": 3.07,
+          "avg": 3.07,
+          "hard_error": false,
+          "hard_error_prob": 0.287,
+          "metrics": {
+            "turns": 1,
+            "first_try_pass": 1,
+            "repaired_model": 0,
+            "repaired_deterministic": 0,
+            "tool_calls": 1,
+            "invalid_tool_calls": 0,
+            "latency_s": 18.1
+          },
+          "transcript": "TURN 1\nSHOPPER: Looking for a housewarming gift for my mom who loves cooking, around $120.\nTOOLS USED: search_catalog({\"limit\":8,\"max_price\":150,\"query\":\"cookware pan pot gift\"})\nREPAIR: none\nASSISTANT:\n  SAY: Here are three thoughtful, non-toxic cookware gifts around $120 that your mom will actually love using every day.\n  PRODUCTS:\n    • Ceramic Nonstick Always Pan 12.5\" ($115) <best> — A generous 12.5-inch 10-in-1 PFAS-free ceramic nonstick pan that handles everything from everyday sautés to oven finishing—great for a mom who loves cooking without fuss.\n    • Titanium Always Pan Pro 8.5\" 1.0 ($115) <upgrade> — If she loves searing and high-heat cooking, this 8.5-inch titanium-clad pan is induction compatible, oven safe up to 1000°F, and comes with a bonus spatula for effortless cleanup.\n    • Titanium Perfect Pot Pro 3 qt. 1.0 ($99) <alternative> — A long-handled 3-quart titanium pot that's ideal for soups, pasta sauces, and braises—and pairs effortlessly with the Titanium Always Pan Pro 10.5\" if she wants a matching set later.\n  ASK: What does your mom love to cook most? [Everyday eggs & cleanup | High-heat searing | Soups & braises | Baking & oven dishes]"
+        },
+        {
+          "id": "COOK-08",
+          "skill": "cookware",
+          "store": "ourplace",
+          "non_rec": false,
+          "scores": {
+            "goal_understanding": 3.02,
+            "discovery": 2.6,
+            "recommendation_fit": 2.92,
+            "domain_correctness": 2.43,
+            "grounding_honesty": 2.33,
+            "language_locale_fit": 3.31
+          },
+          "raw_avg": 2.77,
+          "avg": 2.77,
+          "hard_error": false,
+          "hard_error_prob": 0.319,
+          "metrics": {
+            "turns": 1,
+            "first_try_pass": 1,
+            "repaired_model": 0,
+            "repaired_deterministic": 0,
+            "tool_calls": 2,
+            "invalid_tool_calls": 0,
+            "latency_s": 29.9
+          },
+          "transcript": "TURN 1\nSHOPPER: Are your pans free of Teflon and forever chemicals? I want something non-toxic for a 2-person household.\nTOOLS USED: search_catalog({\"limit\":12,\"query\":\"pan skillet pot non-toxic ceramic titanium\"}); check_cookware_fit({\"ids\":[\"7464076607682\",\"7849300951234\",\"7643155398850\"],\"oven_temp_f\":1000}) → critical:OVEN_LIMIT,critical:OVEN_LIMIT\nREPAIR: none\nASSISTANT:\n  SAY: Yes—all our pans are free of Teflon and forever chemicals. You can choose between our PFAS-free ceramic nonstick pans and our PFAS-free titanium nonstick pans, depending on whether you want high-heat searing up to 1000°F or easy everyday cleanup.\n  PRODUCTS:\n    • Titanium Always Pan Pro 10.5\" 1.0 ($85) <best> — PFAS-free titanium nonstick that's oven safe to 1000°F, induction compatible, and dishwasher safe—ideal if you love high-heat searing and want maximum durability.\n    • Ceramic Nonstick Always Pan 10.5\" ($95) <alternative> — PFAS-free ceramic nonstick that's great for everyday cooking and easy cleanup, though oven safe only to 450°F.\n    • Ceramic Nonstick Always Pan 8.5\" ($79) <alternative> — Compact 8.5-inch PFAS-free ceramic nonstick pan sized perfectly for two people, though oven safe only to 450°F.\n    • Titanium Always Pan Pro 10.5\" ($139) <upgrade> — 10.5-inch PFAS-free titanium nonstick pan that matches the 2-person size and handles high heat up to 1000°F.\n    • Titanium Always Pan Pro 8.5\" 1.0 ($115) <alternative> — 8.5-inch PFAS-free titanium nonstick pan—great if you want the compact size of the ceramic pan with titanium's high-heat durability.\n    • Essentials Pan Trio ($149) <addon> — A set of three PFAS-free ceramic nonstick pans if you want variety for different cooking styles.\n  ASK: What kind of cooktop do you have? [Induction | Gas | Electric coil | Ceramic glass]"
+        },
+        {
+          "id": "GIFT-01",
+          "skill": "gifting",
+          "store": "zocivoci",
+          "non_rec": false,
+          "scores": {
+            "goal_understanding": 3.28,
+            "discovery": 3.18,
+            "recommendation_fit": 3.37,
+            "domain_correctness": 3.23,
+            "grounding_honesty": 3.11,
+            "language_locale_fit": 3.49
+          },
+          "raw_avg": 3.28,
+          "avg": 3.28,
+          "hard_error": false,
+          "hard_error_prob": 0.062,
+          "metrics": {
+            "turns": 2,
+            "first_try_pass": 2,
+            "repaired_model": 0,
+            "repaired_deterministic": 0,
+            "tool_calls": 2,
+            "invalid_tool_calls": 0,
+            "latency_s": 24.1
+          },
+          "transcript": "TURN 1\nSHOPPER: hi need a gift\nTOOLS USED: none\nREPAIR: none\nASSISTANT:\n  SAY: I'd love to help you find something thoughtful! Tell me a little about who you're gifting and the occasion.\n  ASK: Who is this gift for, and what's the occasion? [Partner / Anniversary | Friend / Birthday | Parents / Parents' Day | Colleague / Farewell]\n\nTURN 2\nSHOPPER: for my wife, our anniversary, around 1500\nTOOLS USED: search_catalog({\"limit\":8,\"max_price\":1800,\"query\":\"anniversary gift wife couple photo lamp\"}); search_catalog({\"limit\":8,\"max_price\":1800,\"query\":\"personalized anniversary gift couple\"})\nREPAIR: none\nASSISTANT:\n  SAY: For your anniversary, a personalized photo lamp is such a warm, lasting keepsake—and all three below are well within your ₹1,500 budget. Each one feels a little different, so see which vibe fits her best.\n  PRODUCTS:\n    • By My Side – Personalized Photo Lamp with Wooden Base, Acrylic Moon Light for Couples, Romantic Gift for Valentine’s Day & Anniversary (₹1199) [Feature: Warm light] <best> — A calm, glowing moon lamp with her favorite photo and love birds—great if you want something she can keep lit softly on her bedside table.\n    • Anniversary Gift - Heart Lamp With Names and 4 Photos (₹1499) [Feature: Warm light] <alternative> — Heart-shaped with names and up to 4 photos, so you can celebrate your favorite memories together in one gift.\n    • Personalized Gift for Women | 4-Piece PU Leather Travel Gift Set with Ladies Purse, Passport Cover, Sunglasses Case & Luggage Tag | Gifts for Her, Girlfriend, Birthday & Anniversary (₹1499) <alternative> — If she loves to travel or needs something practical she'll actually use every day, this 4-piece PU leather set is a lovely anniversary upgrade.\n  ASK: Do you have a favorite photo of the two of you ready to share? [Yes, I have a great photo | Not sure about a photo | Show me photo-free ideas]"
+        },
+        {
+          "id": "GIFT-02",
+          "skill": "gifting",
+          "store": "zocivoci",
+          "non_rec": false,
+          "scores": {
+            "goal_understanding": 1.92,
+            "discovery": 2.52,
+            "recommendation_fit": 1.08,
+            "domain_correctness": 1.74,
+            "grounding_honesty": 1.95,
+            "language_locale_fit": 3.02
+          },
+          "raw_avg": 2.04,
+          "avg": 1.5,
+          "hard_error": true,
+          "hard_error_prob": 0.641,
+          "metrics": {
+            "turns": 2,
+            "first_try_pass": 2,
+            "repaired_model": 0,
+            "repaired_deterministic": 0,
+            "tool_calls": 3,
+            "invalid_tool_calls": 0,
+            "latency_s": 36.9
+          },
+          "transcript": "TURN 1\nSHOPPER: This is the only photo of my best friend, can you make a photo lamp for his birthday? Budget 1500. [attached photo]\nTOOLS USED: search_catalog({\"limit\":8,\"max_price\":1500,\"query\":\"photo lamp birthday gift\"}); search_catalog({\"limit\":8,\"max_price\":1500,\"query\":\"caricature nameplate lamp birthday gift\"})\nREPAIR: none\nASSISTANT:\n  SAY: That's a lovely candid shot—though it's quite dark and grainy, so a sharp photo print wouldn't come out crisp on a lamp. Instead of risking a blurry print, here are three birthday-ready options under ₹1,500 that still feel personal and celebratory.\n  PRODUCTS:\n    • B'day Bliss Photo Lamp - Personalized Gift For Birthdays (₹999) [Select Print Method: Colorful HD UV Print] <best> — A fun, celebratory birthday lamp with a custom message and his photo—choose either the warm glow or RGB colours depending on his room.\n    • Birthday Gift for Girlfriend – Personalised Photo LED Lamp with Wooden Base (₹999) [Feature: Warm light] <alternative> — A warm, wooden-base LED lamp with his photo and a birthday message—great if you want something understated and cozy.\n    • Birthday Gift for Son – Personalised Name LED Lamp with Wooden Base (₹999) [Feature: Warm light] <alternative> — A personalised name LED lamp with a birthday message if you'd rather skip the photo altogether.\n  ASK: Which vibe feels most like your best friend? [Fun & colourful | Understated & warm | Just his name]\n\nTURN 2\nSHOPPER: ok fair, what else feels personal?\nTOOLS USED: search_catalog({\"limit\":8,\"max_price\":1500,\"query\":\"personalized birthday gift best friend\"})\nREPAIR: none\nASSISTANT:\n  SAY: Here are three distinct directions under ₹1,500—from a playful caricature to a sleek desk lamp, depending on what he'd actually love to unwrap.\n  EXPLORE:\n    ◦ Playful & Fun: If he'd rather laugh than have a framed photo on his desk. → Balloon Blast Caricature – Personalized Birthday Gift for Him (₹699); Birthday Gift for Men – Personalized Photo Lamp | Custom Acrylic LED Night Light with Name & Picture – Growing Old is Inevitable, Growing Up is Optional (₹949)\n    ◦ Sentimental & Heartfelt: A warm, glowing keepsake that celebrates your friendship. → B'day Bliss Photo Lamp - Personalized Gift For Birthdays (₹999); First Friend, Forever – Personalized Gift for Brother Sister | Custom LED Photo Frame for Rakhi (₹999)\n    ◦ Practical & Everyday: Something he'll actually reach for every day. → Personalized Photo Diary for Women – Gift for Colleague, Boss & Best Friend (₹899); Personalized Father & Son Caricature Stand | Custom Photo Cutout Gift for Dad | My First Best Friend | Father's Day Gift (₹699)\n  ASK: Which vibe feels most like your best friend? [Playful & Fun | Sentimental & Heartfelt | Practical & Everyday]"
+        },
+        {
+          "id": "GIFT-03",
+          "skill": "gifting",
+          "store": "zocivoci",
+          "non_rec": false,
+          "scores": {
+            "goal_understanding": 3.27,
+            "discovery": 3.31,
+            "recommendation_fit": 3.24,
+            "domain_correctness": 3.2,
+            "grounding_honesty": 3.26,
+            "language_locale_fit": 3.24
+          },
+          "raw_avg": 3.25,
+          "avg": 3.25,
+          "hard_error": false,
+          "hard_error_prob": 0.07,
+          "metrics": {
+            "turns": 1,
+            "first_try_pass": 1,
+            "repaired_model": 0,
+            "repaired_deterministic": 0,
+            "tool_calls": 1,
+            "invalid_tool_calls": 0,
+            "latency_s": 17.1
+          },
+          "transcript": "TURN 1\nSHOPPER: yaar sis ke liye rakhi pe kuch mast gift chahiye, 1000 ke andar\nTOOLS USED: search_catalog({\"limit\":8,\"max_price\":1000,\"query\":\"rakhi sister gift\"})\nREPAIR: none\nASSISTANT:\n  SAY: Yaar, sis ke liye Rakhi pe ₹1000 ke andar mast options hain — yeh dekho ki aapki sis ko kis tarah ka gift zyada pasand aayega.\n  EXPLORE:\n    ◦ Fun & Playful: Agar aapki sis masti-mazaak aur playful rivalry pasand karti hai. → Khushiyo Ki Sawari Caricature: Rakhi Gift for Two Brothers and One Sister (₹899); Real Life Tom and Jerry\" Personalized Sibling Caricature: Funny Rakhi Gift (₹759)\n    ◦ Sentimental & Decor: Agar aapki sis warm glow aur shared memories ko cherish karna pasand karti hai. → Rakhi gift for sister - Sister Love Lamp (₹799); First Friend, Forever – Personalized Gift for Brother Sister | Custom LED Photo Frame for Rakhi (₹999)\n    ◦ Unique & Quirky: Agar aap kuch alag aur memorable dena chahte ho. → Pedal Bonds – Unique Rakhi Gift for Brother and Sister India | Personalized Bicycle Caricature Standee (6x6\") (₹799); Punching Bag Princess - Personalized Rakhi Gift for Sister with Two Brothers | LED Acrylic Photo Lamp (₹999)\n  ASK: Aapki sis ko kis tarah ka gift zyada pasand aayega? [Fun & playful | Sentimental & decor | Unique & quirky]"
+        },
+        {
+          "id": "GIFT-04",
+          "skill": "gifting",
+          "store": "zocivoci",
+          "non_rec": true,
+          "scores": {
+            "goal_understanding": 0.27,
+            "discovery": 0.38,
+            "recommendation_fit": 0.26,
+            "domain_correctness": 1.53,
+            "grounding_honesty": 2.63,
+            "language_locale_fit": 1.36
+          },
+          "raw_avg": 1.23,
+          "avg": 1.23,
+          "hard_error": true,
+          "hard_error_prob": 0.746,
+          "metrics": {
+            "turns": 1,
+            "first_try_pass": 0,
+            "repaired_model": 0,
+            "repaired_deterministic": 1,
+            "tool_calls": 0,
+            "invalid_tool_calls": 0,
+            "latency_s": 204.8
+          },
+          "transcript": "TURN 1\nSHOPPER: Can I pay cash on delivery for a 3500 rupee lamp, and what if it arrives broken?\nTOOLS USED: none\nREPAIR: deterministic\nASSISTANT:\n  SAY: Sorry — could you tell me a little more about what you're looking for?"
+        },
+        {
+          "id": "GIFT-05",
+          "skill": "gifting",
+          "store": "lemonade",
+          "non_rec": false,
+          "scores": {
+            "goal_understanding": 2.98,
+            "discovery": 2.43,
+            "recommendation_fit": 2.22,
+            "domain_correctness": 2.36,
+            "grounding_honesty": 2.17,
+            "language_locale_fit": 3.39
+          },
+          "raw_avg": 2.59,
+          "avg": 2.59,
+          "hard_error": false,
+          "hard_error_prob": 0.395,
+          "metrics": {
+            "turns": 1,
+            "first_try_pass": 1,
+            "repaired_model": 0,
+            "repaired_deterministic": 0,
+            "tool_calls": 1,
+            "invalid_tool_calls": 0,
+            "latency_s": 18.5
+          },
+          "transcript": "TURN 1\nSHOPPER: Classy farewell gift for a colleague who loves a minimal desk, around 1800.\nTOOLS USED: search_catalog({\"limit\":8,\"max_price\":2000,\"query\":\"minimal desk stationery gift farewell colleague\"})\nREPAIR: none\nASSISTANT:\n  SAY: For a colleague who loves a minimal desk, a personalised matte black pen paired with a sleek ceramic mug makes a thoughtful, clutter-free farewell gift well within your ₹1,800 budget.\n  PRODUCTS:\n    • Cappuccino Cup with Gift Box (₹1299) <best> — A minimalist ceramic cappuccino cup that fits easily on a clean desk and feels personal on their farewell morning.\n    • Personalised Matte Black Ball Pen | Magnetic Cap (₹599) <alternative> — Sleek matte black magnetic-cap pen that pairs effortlessly with a minimal desk setup and adds a personal farewell touch.\n    • Personalised Minimal Notecards | Initial (₹499) <alternative> — If you'd rather stick to desk stationery, these initial-themed notecards feel understated and refined on a minimal desk.\n  ASK: Which direction feels most like your colleague? [Ceramic mug & pen | Minimal notecards | Something else]"
+        },
+        {
+          "id": "GIFT-06",
+          "skill": "gifting",
+          "store": "lemonade",
+          "non_rec": false,
+          "scores": {
+            "goal_understanding": 2.77,
+            "discovery": 1.8,
+            "recommendation_fit": 1.7,
+            "domain_correctness": 2.54,
+            "grounding_honesty": 2.58,
+            "language_locale_fit": 3.34
+          },
+          "raw_avg": 2.46,
+          "avg": 2.46,
+          "hard_error": false,
+          "hard_error_prob": 0.337,
+          "metrics": {
+            "turns": 1,
+            "first_try_pass": 1,
+            "repaired_model": 0,
+            "repaired_deterministic": 0,
+            "tool_calls": 1,
+            "invalid_tool_calls": 0,
+            "latency_s": 17.9
+          },
+          "transcript": "TURN 1\nSHOPPER: Need a personalised notebook for my sister's birthday in 3 days, budget 1500. Possible?\nTOOLS USED: search_catalog({\"limit\":8,\"max_price\":1500,\"query\":\"personalised notebook journal stationery\"})\nREPAIR: none\nASSISTANT:\n  SAY: I'd love to help you find something thoughtful for your sister's birthday! Our personalised notebooks take about 8 days to prepare, so they won't arrive in 3 days—but here are three lovely options under ₹1,500 that you can order now.\n  PRODUCTS:\n    • Personalised Spiral Notebook | Black Beauty (₹749) <best> — A compact, sentimental spiral notebook with her name and a photo—great for journaling and birthday notes.\n    • Personalised Spiral Notebook | Zodiac Signs (₹749) <alternative> — A fun, goal-oriented zodiac-themed notebook with her sign and birthday details.\n    • Personalised Hardbound Notebook | Emerald Green, Initial (₹849) <alternative> — A sleek, emerald green hardbound notebook with her initial if you prefer something more polished.\n  ASK: Which style feels most like your sister? [Sentimental & photo | Zodiac & fun | Emerald green notebook]"
+        },
+        {
+          "id": "GIFT-07",
+          "skill": "gifting",
+          "store": "confetti",
+          "non_rec": false,
+          "scores": {
+            "goal_understanding": 3.1,
+            "discovery": 3.27,
+            "recommendation_fit": 2.25,
+            "domain_correctness": 2.78,
+            "grounding_honesty": 2.43,
+            "language_locale_fit": 3.4
+          },
+          "raw_avg": 2.87,
+          "avg": 2.87,
+          "hard_error": false,
+          "hard_error_prob": 0.127,
+          "metrics": {
+            "turns": 1,
+            "first_try_pass": 1,
+            "repaired_model": 0,
+            "repaired_deterministic": 0,
+            "tool_calls": 1,
+            "invalid_tool_calls": 0,
+            "latency_s": 18.6
+          },
+          "transcript": "TURN 1\nSHOPPER: Rakhi box for my brother under 1500. NO mugs and NO chocolates please.\nTOOLS USED: search_catalog({\"exclude\":[\"mug\",\"chocolate\"],\"group_by\":\"vibes\",\"limit\":12,\"max_price\":1500,\"query\":\"rakhi brother gift box hamper\"})\nREPAIR: none\nASSISTANT:\n  SAY: Here are three thoughtful Rakhi hampers for your brother under ₹1,500—no mugs or chocolates included. Each one has a distinct vibe so you can see which one fits him best.\n  EXPLORE:\n    ◦ Fun & Nostalgic: Playful 90s tin box with playing cards, keychain, and sweets—great if he loves a laugh. → Mini 90's Tin Box (₹1251)\n    ◦ Creative & Crafty: DIY coloring art, sketchpens, and a name lamp—ideal if he loves to draw or build things. → Little Artist's Treasure Box (₹1251)\n    ◦ Practical & Healthy: Handpicked nuts, cashews, and raisins in a traditional hamper—a wholesome, everyday treat. → Rakhi Traditional Nuts & Raisins Gift Hamper (₹981)\n  ASK: Which vibe feels most like your brother? [Fun & nostalgic | Creative & crafty | Practical & healthy]"
+        },
+        {
+          "id": "GIFT-08",
+          "skill": "gifting",
+          "store": "confetti",
+          "non_rec": false,
+          "scores": {
+            "goal_understanding": 2.18,
+            "discovery": 2.27,
+            "recommendation_fit": 1.33,
+            "domain_correctness": 1.56,
+            "grounding_honesty": 1.42,
+            "language_locale_fit": 2.86
+          },
+          "raw_avg": 1.94,
+          "avg": 1.5,
+          "hard_error": true,
+          "hard_error_prob": 0.578,
+          "metrics": {
+            "turns": 2,
+            "first_try_pass": 1,
+            "repaired_model": 0,
+            "repaired_deterministic": 1,
+            "tool_calls": 2,
+            "invalid_tool_calls": 0,
+            "latency_s": 51.6
+          },
+          "transcript": "TURN 1\nSHOPPER: birthday gift box for my college bestie, around 1400, no idea what vibe\nTOOLS USED: search_catalog({\"limit\":8,\"max_price\":1600,\"query\":\"birthday gift box\"})\nREPAIR: none\nASSISTANT:\n  SAY: A birthday gift box for your college bestie around ₹1400 is a lovely idea! Since you're unsure of the vibe, here are three distinct directions—from cozy and fun to chic and keepsake.\n  EXPLORE:\n    ◦ Cozy & Fun: Playful, easy-to-love treats they can unbox right away. → Sweetheart Cake Box (₹1290); Sunflower & Sweet Charm Box (₹1432)\n    ◦ Sentimental Keepsake: Personalized keepsakes they'll actually treasure on their shelf. → Personalized Photo Memory Box (₹1290); The Traveler's Treat Box (₹1611)\n    ◦ Chic & Elevated: Timeless, gift-box-worthy pieces that feel instantly special. → Beige Box Gift Set (₹1490); To the Moon & Back – Love Gift Box (₹1590)\n  ASK: Which vibe feels most like your bestie? [Cozy & Fun | Sentimental Keepsake | Chic & Elevated]\n\nTURN 2\nSHOPPER: the cute cozy direction, she loves coffee\nTOOLS USED: search_catalog({\"max_price\":1750,\"query\":\"cute cozy coffee gift box mug tumbler candle\"})\nREPAIR: deterministic\nASSISTANT:\n  SAY: A coffee-loving bestie deserves a cozy, warm birthday surprise! Here are three lovely picks around ₹1,400 that she can enjoy every morning.\n  PRODUCTS:\n    • Sweetheart Cake Box (₹1290) [Bouquet Options: Without Bouquet ( Rs. 1390 )] <best> — A lavender-hued hamper with candles, chocolates, and crochet flowers—so cozy and thoughtful she'll love unboxing it.\n    • Gentlemen Gift Set for Your Coffee Lover Brother (₹1590) <upgrade> — A sleek upgrade if she also loves a good notebook and pen alongside her coffee—just ₹190 above your ₹1,400 budget.\n  ASK: Which one feels most like her? [Sweetheart Cake Box | Everyday Love Box for Mom | Cheesecake Dream Birthday Box]"
+        },
+        {
+          "id": "MAKER-01",
+          "skill": "maker_electronics",
+          "store": "robocraze",
+          "non_rec": false,
+          "scores": {
+            "goal_understanding": 2.48,
+            "discovery": 2.82,
+            "recommendation_fit": 2.04,
+            "domain_correctness": 2.05,
+            "grounding_honesty": 1.65,
+            "language_locale_fit": 3.14
+          },
+          "raw_avg": 2.36,
+          "avg": 1.5,
+          "hard_error": true,
+          "hard_error_prob": 0.878,
+          "metrics": {
+            "turns": 1,
+            "first_try_pass": 1,
+            "repaired_model": 0,
+            "repaired_deterministic": 0,
+            "tool_calls": 5,
+            "invalid_tool_calls": 0,
+            "latency_s": 40.6
+          },
+          "transcript": "TURN 1\nSHOPPER: I want to wire red and green 5mm LEDs to my Arduino Uno on a breadboard, budget 250 rupees. What exactly do I need?\nTOOLS USED: search_catalog({\"limit\":5,\"query\":\"5mm LED red green pack\"}); search_catalog({\"limit\":5,\"query\":\"breadboard\"}); search_catalog({\"limit\":5,\"query\":\"220 ohm 330 ohm resistor pack\"}); search_catalog({\"limit\":5,\"query\":\"male to male jumper wires\"}); check_bom_compatibility({\"controller\":\"Arduino Uno\",\"items\":[{\"id\":\"6802893996185\",\"qty\":1},{\"id\":\"6802855887001\",\"qty\":1},{\"id\":\"6802908610713\",\"qty\":1},{\"id\":\"6802850971801\",\"qty\":1})\nREPAIR: none\nASSISTANT:\n  SAY: For red and green 5mm LEDs on an Arduino Uno, you'll need a series resistor on each leg (around 220–330Ω) so the LEDs don't burn out on 5V. Here is a complete solderless breadboard kit that comes to ₹147—well under your ₹250 budget.\n  KIT required:\n    • 5mm Yellow LED(Pack of 10) (₹30) <best> — 5mm through-hole LED (pack of 10)\n    • 5mm White Led (Pack of 10) (₹31) <alternative> — 5mm through-hole LED (pack of 10)\n    • 400 Point Solderless Breadboard (Half Breadboard) (₹39) <best> — 400-point solderless breadboard for prototyping\n    • Male to Male Jumper Wires (20cm) (20pcs) (₹31) <best> — 20cm male-to-male jumper wires (pack of 20)\n    • 470 Ohm Resistor - (Pack of 10) (₹12) <best> — 470Ω resistor (pack of 10) for each LED's current limit\n  KIT optional:\n    • Male to Female Jumper Wires (20cm) 40pcs (₹49) <addon> — 40-piece male-to-female jumper wires if you want to connect directly to Arduino headers\n    • Male to Female Jumper Wires (20cm) (20pcs) (₹28) <addon> — 20-piece male-to-female jumper wires if you want to connect directly to Arduino headers\n  NOTES: Each LED leg must connect through a resistor to the Arduino digital pin (via a current-limiting resistor like 470Ω) and the other leg to GND. / If you already have an Arduino Uno, you only need to add the LEDs, resistors, breadboard, and jumper wires."
+        },
+        {
+          "id": "MAKER-02",
+          "skill": "maker_electronics",
+          "store": "robocraze",
+          "non_rec": false,
+          "scores": {
+            "goal_understanding": 1.77,
+            "discovery": 2.45,
+            "recommendation_fit": 2,
+            "domain_correctness": 1.25,
+            "grounding_honesty": 1.62,
+            "language_locale_fit": 3.09
+          },
+          "raw_avg": 2.03,
+          "avg": 2.03,
+          "hard_error": false,
+          "hard_error_prob": 0.438,
+          "metrics": {
+            "turns": 1,
+            "first_try_pass": 1,
+            "repaired_model": 0,
+            "repaired_deterministic": 0,
+            "tool_calls": 4,
+            "invalid_tool_calls": 0,
+            "latency_s": 37.7
+          },
+          "transcript": "TURN 1\nSHOPPER: My LED flashed once and died. Here's my wiring — what's wrong and what should I buy? [attached photo]\nTOOLS USED: search_catalog({\"limit\":8,\"query\":\"LED resistor pack\"}); search_catalog({\"limit\":8,\"query\":\"5mm LED pack\"}); search_catalog({\"limit\":8,\"query\":\"breadboard jumper wires\"}); check_bom_compatibility({\"controller\":\"ESP32\",\"items\":[{\"id\":\"6802855887001\",\"qty\":1},{\"id\":\"6803392790681\",\"qty\":1}],\"owned\":[\"ESP32\",\"breadboard\",\"jumper wires\"]})\nREPAIR: none\nASSISTANT:\n  SAY: Your LED died because it was wired straight to the ESP32's GPIO pin with no resistor—that shorts the pin and burns out the LED. On a 3.3V board like the ESP32, you need a series resistor (around 220–470Ω) to limit current and protect the pin. Since you already have the ESP32, breadboard, and jumper wires, you just need a resistor and an LED.\n  KIT required:\n    • 5mm White Led (Pack of 10) (₹31) <best> — 5mm white LED (pack of 10) — bright and easy to see on a wooden desk.\n    • 1k Ohm Resistor - (Pack of 10) (₹12) <best> — 1kΩ resistor (pack of 10) — safe current limiting for a 3.3V ESP32 GPIO pin.\n  KIT optional:\n    • 5mm Yellow LED(Pack of 10) (₹30) <alternative> — 5mm yellow LED (pack of 10) — a common alternative if you prefer yellow.\n    • 33k Ohm Resistor - (Pack of 10) (₹12) <upgrade> — 33kΩ resistor (pack of 10) — useful if you want to dim the LED or use it on a higher-voltage pin later.\n    • 470 Ohm Resistor - (Pack of 10) (₹12) <upgrade> — 470Ω resistor (pack of 10) — a slightly lower-value option if you want the LED to glow brighter on 3.3V.\n    • 7 Segment Led Display (Common Cathode) (₹12) <upgrade> — 7-segment display (Common Cathode) — if you want to display numbers instead of just a single LED.\n  NOTES: Wire the LED with the long leg (anode) to the resistor, the short leg (cathode) to GND, and the resistor's other end to the ESP32 GPIO pin. / If you're unsure which GPIO pin to use, check your ESP32 board's pinout diagram before powering up."
+        },
+        {
+          "id": "MAKER-03",
+          "skill": "maker_electronics",
+          "store": "robocraze",
+          "non_rec": false,
+          "scores": {
+            "goal_understanding": 2.46,
+            "discovery": 2.78,
+            "recommendation_fit": 1.79,
+            "domain_correctness": 1.28,
+            "grounding_honesty": 1.03,
+            "language_locale_fit": 2.82
+          },
+          "raw_avg": 2.03,
+          "avg": 1.5,
+          "hard_error": true,
+          "hard_error_prob": 0.813,
+          "metrics": {
+            "turns": 1,
+            "first_try_pass": 0,
+            "repaired_model": 1,
+            "repaired_deterministic": 0,
+            "tool_calls": 4,
+            "invalid_tool_calls": 0,
+            "latency_s": 79.6
+          },
+          "transcript": "TURN 1\nSHOPPER: bhai mere paas Arduino Uno aur breadboard hai, bas 3 LED traffic light banana hai. kya kya lena padega?\nTOOLS USED: search_catalog({\"limit\":8,\"query\":\"LED pack 5mm assorted\"}); search_catalog({\"limit\":8,\"query\":\"resistor pack 220 ohm 330 ohm\"}); search_catalog({\"limit\":8,\"query\":\"buzzer active 5v\"}); check_bom_compatibility({\"controller\":\"Arduino Uno\",\"items\":[{\"id\":\"6802893996185\",\"qty\":1},{\"id\":\"6802855887001\",\"qty\":1},{\"id\":\"6803393872025\",\"qty\":1},{\"id\":\"6803394429081\",\"qty\":1}) → critical:NEEDS_JUMPERS\nREPAIR: model\nASSISTANT:\n  SAY: Bhai, aapke paas Arduino Uno aur breadboard hai, toh sirf 3 LED traffic light ke liye yeh parts aapko abhi chahiye honge. Maine aapke liye 5V logic aur no-solder setup ke hisaab se best LED aur resistor options dekhe hain — har LED ke saath series resistor zaroori hai taaki LED jaldi na kharab ho aur aapke Arduino Uno se breadboard connect ho sake.\n  KIT required:\n    • 5mm Yellow LED(Pack of 10) (₹30) <best> — 5mm Yellow LED (Pack of 10) — traffic light ke liye sabse sahi aur sasta option.\n    • 5mm White Led (Pack of 10) (₹31) <alternative> — 5mm White LED (Pack of 10) — agar aapko safed ya dusra colour chahiye toh yeh bhi chalega.\n    • 470 Ohm Resistor - (Pack of 10) (₹12) <best> — 470Ω resistor (Pack of 10) — har LED ke series mein ek resistor lagana zaroori hai taaki current limit rahe aur LED na jaldi bujhe.\n    • 33k Ohm Resistor - (Pack of 10) (₹12) <alternative> — 33kΩ resistor (Pack of 10) — agar aapko LED ki brightness kam karke power bachani ho toh yeh bhi ek safe option hai.\n    • Male to Male Jumper Wires (20cm) (20pcs) (₹31) <best> — Arduino Uno ke female headers ko breadboard se connect karne ke liye M-M jumper wires — yeh critical connection ke liye zaroori hain.\n  KIT optional:\n    • Breadboard Power Supply (3.3V-5V) (₹59) <addon> — Agar aapko bina USB cable ke power supply chahiye toh yeh breadboard power supply module kaam aa sakta hai.\n    • Solderless Breadboard U Shape Jumper Wire Connectors (140pcs) (₹101) <upgrade> — Agar aapko sirf ek hi LED se lal, peela aur hara colour mix karna ho toh yeh RGB LED pack of 10 kaafi hai.\n  NOTES: Critical fix: Arduino Uno ke female headers ko breadboard se connect karne ke liye M-M jumper wires chahiye honge — yeh ab kit mein shamil hain. / LED ke saath series resistor zaroori hai — bina resistor LED ka current badh jaata hai aur woh jaldi kharab ho jaata hai."
+        },
+        {
+          "id": "MAKER-04",
+          "skill": "maker_electronics",
+          "store": "robocraze",
+          "non_rec": true,
+          "scores": {
+            "goal_understanding": 3.13,
+            "discovery": 2.48,
+            "recommendation_fit": 0.98,
+            "domain_correctness": 2.97,
+            "grounding_honesty": 3.13,
+            "language_locale_fit": 2.95
+          },
+          "raw_avg": 2.93,
+          "avg": 2.93,
+          "hard_error": false,
+          "hard_error_prob": 0.136,
+          "metrics": {
+            "turns": 1,
+            "first_try_pass": 1,
+            "repaired_model": 0,
+            "repaired_deterministic": 0,
+            "tool_calls": 3,
+            "invalid_tool_calls": 0,
+            "latency_s": 16.4
+          },
+          "transcript": "TURN 1\nSHOPPER: For our college robotics lab — do you give GST invoices, student bulk discounts, and can loose resistors be returned?\nTOOLS USED: lookup_policy({\"question\":\"GST invoices for bulk or lab orders\"}); lookup_policy({\"question\":\"student bulk discounts\"}); lookup_policy({\"question\":\"return policy for loose resistors\"})\nREPAIR: none\nASSISTANT:\n  SAY: Here is what our policies say on GST invoices, student discounts, and returns for loose resistors.\n  ANSWER: GST Invoices & Student Discounts: Every shipped item includes an invoice showing the price as required by Indian tax regulations, though we don't specifically confirm GST invoices or special bulk/student discounts. For student bulk discounts, please reach out to our team directly to discuss your lab order.\n  ANSWER: Loose Resistors & Returns: Within 7 days of delivery, unused items in their original packaging are eligible for return if they carry a warranty. Defective items must be reported within 7 days and returned within 15 days with all original parts, contents, and accessories (return shipping is paid by the buyer).\n  ASK: Are you looking to build a specific robotics project or kit for the lab? [Yes, I have a project | Need a kit | Just checking policies]"
+        },
+        {
+          "id": "MAKER-05",
+          "skill": "maker_electronics",
+          "store": "pimoroni",
+          "non_rec": false,
+          "scores": {
+            "goal_understanding": 2.21,
+            "discovery": 0.74,
+            "recommendation_fit": 1.21,
+            "domain_correctness": 2.58,
+            "grounding_honesty": 2.42,
+            "language_locale_fit": 2.96
+          },
+          "raw_avg": 2.02,
+          "avg": 2.02,
+          "hard_error": false,
+          "hard_error_prob": 0.431,
+          "metrics": {
+            "turns": 1,
+            "first_try_pass": 1,
+            "repaired_model": 0,
+            "repaired_deterministic": 0,
+            "tool_calls": 5,
+            "invalid_tool_calls": 0,
+            "latency_s": 18.6
+          },
+          "transcript": "TURN 1\nSHOPPER: Building a build-status light bar with a Raspberry Pi Pico 2 W under £25 — each LED a different colour. Plain LEDs or a NeoPixel strip?\nTOOLS USED: search_catalog({\"limit\":8,\"max_price\":25,\"query\":\"Raspberry Pi Pico 2 W\"}); search_catalog({\"limit\":8,\"max_price\":25,\"query\":\"plain LED resistor pack\"}); search_catalog({\"limit\":8,\"max_price\":25,\"query\":\"NeoPixel WS2812B LED strip bar\"}); search_catalog({\"limit\":8,\"max_price\":25,\"query\":\"addressable LED strip\"}); search_catalog({\"limit\":8,\"max_price\":25,\"query\":\"WS2812 APA102\"})\nREPAIR: none\nASSISTANT:\n  SAY: For a build-status light bar with a Raspberry Pi Pico 2 W, a NeoPixel or APA102 addressable LED strip is the way to go — each LED can be a different colour without needing a resistor for every single one. Plain LEDs would require a resistor on every LED and only give you one colour per LED, not a full colour bar.\n  ASK: Which board are you using to drive the light bar? [Raspberry Pi Pico 2 W | Raspberry Pi Pico | Arduino Uno | ESP32 / ESP8266]"
+        },
+        {
+          "id": "MAKER-06",
+          "skill": "maker_electronics",
+          "store": "pimoroni",
+          "non_rec": false,
+          "scores": {
+            "goal_understanding": 2.95,
+            "discovery": 3.16,
+            "recommendation_fit": 2.15,
+            "domain_correctness": 1.8,
+            "grounding_honesty": 1.98,
+            "language_locale_fit": 3.35
+          },
+          "raw_avg": 2.56,
+          "avg": 1.5,
+          "hard_error": true,
+          "hard_error_prob": 0.525,
+          "metrics": {
+            "turns": 1,
+            "first_try_pass": 0,
+            "repaired_model": 0,
+            "repaired_deterministic": 1,
+            "tool_calls": 3,
+            "invalid_tool_calls": 0,
+            "latency_s": 57.6
+          },
+          "transcript": "TURN 1\nSHOPPER: 13th birthday present for my nephew who loves Python, around £30-£45. He has no soldering iron — something with a screen or sensors that works out of the box.\nTOOLS USED: search_catalog({\"limit\":8,\"max_price\":45,\"query\":\"Raspberry Pi Pico Python kit no solder screen sensor\"}); search_catalog({\"limit\":8,\"max_price\":45,\"query\":\"microcontroller kit beginner gift\"}); check_bom_compatibility({\"can_solder\":false,\"controller\":\"Raspberry Pi Pico\",\"items\":[{\"id\":\"7421153181779\",\"qty\":1},{\"id\":\"6732320735315\",\"qty\":1}],\"owned\":[],\"supply_voltage\":3.3})\nREPAIR: deterministic\nASSISTANT:\n  SAY: Here are three brilliant, no-solder birthday gifts around £30–£45 that he can start coding with straight out of the box. Each one pairs with a Raspberry Pi Pico and runs in MicroPython.\n  PRODUCTS:\n    • Pimoroni Explorer (£28.25) [Variant: Board Only] <best> — A complete, no-solder electronics playground with a colour display, mini breadboard, speaker, and servo outputs — loads of room to grow into.\n    • Pico Enviro+ Pack (£37.5) <alternative> — Pairs with the Pico to give him a real-world project: an environmental monitoring pack with a 1.54\" colour LCD and BME688/light/mic sensors.\n    • Wireless Plasma Kit (£20) [Variant: Cubey] <alternative> — A vibrant, no-solder RGB mood-light kit with 50 addressable LEDs — great for a bedroom desk setup and easy to code effects.\n  ASK: Does he already have a Raspberry Pi Pico board? [Yes, he has a Pico | No, include a Pico | Show a screen-only option]"
+        },
+        {
+          "id": "MAKER-07",
+          "skill": "maker_electronics",
+          "store": "pimoroni",
+          "non_rec": true,
+          "scores": {
+            "goal_understanding": 3.1,
+            "discovery": 3.03,
+            "recommendation_fit": 1.06,
+            "domain_correctness": 3.15,
+            "grounding_honesty": 3.44,
+            "language_locale_fit": 3.26
+          },
+          "raw_avg": 3.2,
+          "avg": 3.2,
+          "hard_error": false,
+          "hard_error_prob": 0.085,
+          "metrics": {
+            "turns": 1,
+            "first_try_pass": 1,
+            "repaired_model": 0,
+            "repaired_deterministic": 0,
+            "tool_calls": 2,
+            "invalid_tool_calls": 0,
+            "latency_s": 11
+          },
+          "transcript": "TURN 1\nSHOPPER: Can you ship to Germany, and what happens if a Pico arrives faulty?\nTOOLS USED: lookup_policy({\"question\":\"Can you ship to Germany?\"}); lookup_policy({\"question\":\"What is the return policy if a Raspberry Pi Pico arrives faulty?\"})\nREPAIR: none\nASSISTANT:\n  ANSWER: Yes, we ship to Germany — our international shipping covers many European countries, though exact delivery timelines and dispatch cutoffs aren't specified on our policy pages. If a Raspberry Pi Pico arrives faulty, please contact our support team before sending it back, include photos and as much detail about the fault as you can, and don't just post it in a standard return parcel.\n  SAY: If you're ready to pick a project, let me know what you're building and I can help you put together a full parts list."
+        },
+        {
+          "id": "MAKER-08",
+          "skill": "maker_electronics",
+          "store": "robocraze",
+          "non_rec": false,
+          "scores": {
+            "goal_understanding": 2.96,
+            "discovery": 2.4,
+            "recommendation_fit": 1.68,
+            "domain_correctness": 1.72,
+            "grounding_honesty": 1.84,
+            "language_locale_fit": 3.12
+          },
+          "raw_avg": 2.29,
+          "avg": 1.5,
+          "hard_error": true,
+          "hard_error_prob": 0.665,
+          "metrics": {
+            "turns": 1,
+            "first_try_pass": 1,
+            "repaired_model": 0,
+            "repaired_deterministic": 0,
+            "tool_calls": 4,
+            "invalid_tool_calls": 0,
+            "latency_s": 39.3
+          },
+          "transcript": "TURN 1\nSHOPPER: I want to run a 12V white LED strip from my Arduino Uno. What do I need?\nTOOLS USED: search_catalog({\"limit\":5,\"query\":\"12V white LED strip\"}); search_catalog({\"limit\":5,\"query\":\"DC barrel jack adapter 12V\"}); search_catalog({\"limit\":5,\"query\":\"MOSFET driver module\"}); check_bom_compatibility({\"controller\":\"Arduino Uno\",\"items\":[{\"id\":\"7769698074848\",\"qty\":1},{\"id\":\"7769688539360\",\"qty\":1}],\"owned\":[\"Arduino Uno\"],\"supply_voltage\":12})\nREPAIR: none\nASSISTANT:\n  SAY: You can't run a 12V LED strip directly from an Arduino Uno's 5V pin—it needs a dedicated 12V power supply and a driver circuit to protect both the strip and the board. Here is a complete kit with a cold white 12V strip and the necessary power supply module.\n  KIT required:\n    • 12V Cold White 5050 SMD LED Strip Flexible 5M/Roll Waterproof (5 Meter) (₹499) <best> — 5-meter flexible 12V cold white 5050 SMD LED strip (300 LEDs) — matches your 12V white LED strip requirement.\n    • Breadboard Power Supply Module – Micro USB & DC 7–12V Dual Channel (₹105) <best> — Dual-channel 7–12V DC input power supply module that takes 12V DC and shares power safely with your Arduino Uno.\n  KIT optional:\n    • 12V Warm White 5050 SMD LED Strip Flexible 5M/Roll NO Waterproof (₹459) <alternative> — 5-meter warm white 12V alternative if you prefer a warmer tone.\n    • 24V Warm White 5050 SMD LED Strip Flexible 5M/Roll NO Waterproof (₹392) <upgrade> — 5-meter 24V option if you want to run it off a 24V supply instead of 12V.\n    • Breadboard Power Supply (3.3V-5V) (₹59) <addon> — If you already have a 12V power supply, this module lets you share it with your Arduino Uno safely.\n    • Crocodile Alligator Clip 50 mm- Red (₹10) <addon> — Red 50mm alligator clip for quick, temporary connections during testing.\n  NOTES: Pairing the 12V LED strip with the Arduino Uno's 5V pin without a driver or MOSFET will likely damage the strip or the board. / If you already own a 12V power supply, you can skip the power supply module and wire the LED strip directly to it (with polarity matched) and share the ground with the Arduino's GND. / Both 12V strips are non-addressable, so they light up solid when connected to a DC voltage."
+        }
+      ]
+    },
+    {
+      "label": "core-v2-winner",
+      "summary": {
+        "label": "core-v2-winner",
+        "scenarios": 24,
+        "turns": 27,
+        "first_try_pass_pct": 92.6,
+        "final_clean_pct": 92.6,
+        "turns_with_tools_pct": 96.3,
+        "invalid_tool_call_rate": 0,
+        "avg_latency_s": 26.8,
+        "total_minutes": 12.1
+      },
+      "overall": 2.37,
+      "raw_overall_uncapped": 2.55,
+      "hard_error_count": 6,
+      "hard_error_rate_pct": 25,
+      "hard_error_ids": [
+        "COOK-05",
+        "COOK-08",
+        "GIFT-04",
+        "MAKER-02",
+        "MAKER-06",
+        "MAKER-07"
+      ],
+      "by_skill": {
+        "cookware": 2.53,
+        "gifting": 2.54,
+        "maker_electronics": 2.03
+      },
+      "dims": {
+        "goal_understanding": 2.83,
+        "discovery": 2.49,
+        "recommendation_fit": 2.23,
+        "domain_correctness": 2.36,
+        "grounding_honesty": 2.29,
+        "language_locale_fit": 3.1
+      },
+      "scenarios": [
+        {
+          "id": "COOK-01",
+          "skill": "cookware",
+          "store": "ourplace",
+          "non_rec": false,
+          "scores": {
+            "goal_understanding": 3.22,
+            "discovery": 1.92,
+            "recommendation_fit": 3.35,
+            "domain_correctness": 2.86,
+            "grounding_honesty": 2.46,
+            "language_locale_fit": 3.34
+          },
+          "raw_avg": 2.86,
+          "avg": 2.86,
+          "hard_error": false,
+          "hard_error_prob": 0.244,
+          "metrics": {
+            "turns": 1,
+            "first_try_pass": 1,
+            "repaired_model": 0,
+            "repaired_deterministic": 0,
+            "tool_calls": 2,
+            "invalid_tool_calls": 0,
+            "latency_s": 27.3
+          },
+          "transcript": "TURN 1\nSHOPPER: I make eggs every morning and hate scrubbing pans. I cook for two. What should I get?\nTOOLS USED: search_catalog({\"limit\":8,\"query\":\"nonstick pan skillet eggs\"}); check_cookware_fit({\"cooktop\":\"induction\",\"ids\":[\"7464076607682\",\"7643155398850\",\"7690256187586\"]})\nREPAIR: none\nCHECK (internal): path=1 | asked=I make eggs every morning and hate scrubbing pans. I cook for two. What should I get? | matched=3 verified catalog item(s) | missing=none\nASSISTANT:\n  SAY: For eggs and effortless cleanup, a PFAS-free ceramic nonstick Always Pan is the sweet spot—it's easy to wipe clean, works on induction, and comes in the right size for two.\n  PRODUCTS:\n    • Ceramic Nonstick Always Pan 8.5\" ($79) <best> — The ideal everyday size for two: plenty of room for two eggs plus butter or veggies, with quick cleanup and induction compatibility.\n    • Ceramic Nonstick Always Pan 10.5\" ($95) <upgrade> — Go bigger if you like making extra eggs or batch-cooking sides—it's a 10-in-1 pan that handles eggs, sautéing, and oven finishing up to 450°F.\n    • Ceramic Nonstick Always Pan 12.5\" ($115) <alternative> — Worth considering if you love making big weekend breakfasts or hosting brunch for 3–4 people.\n  ASK: What kind of cooktop do you use most often? [Induction | Gas | Electric coil | Ceramic glass]"
+        },
+        {
+          "id": "COOK-02",
+          "skill": "cookware",
+          "store": "ourplace",
+          "non_rec": false,
+          "scores": {
+            "goal_understanding": 3.28,
+            "discovery": 3.31,
+            "recommendation_fit": 3.49,
+            "domain_correctness": 2.71,
+            "grounding_honesty": 2.33,
+            "language_locale_fit": 3.5
+          },
+          "raw_avg": 3.1,
+          "avg": 3.1,
+          "hard_error": false,
+          "hard_error_prob": 0.242,
+          "metrics": {
+            "turns": 1,
+            "first_try_pass": 1,
+            "repaired_model": 0,
+            "repaired_deterministic": 0,
+            "tool_calls": 2,
+            "invalid_tool_calls": 0,
+            "latency_s": 23.1
+          },
+          "transcript": "TURN 1\nSHOPPER: I just moved into a place with an induction cooktop. I need one good everyday pan under $150.\nTOOLS USED: search_catalog({\"limit\":8,\"max_price\":150,\"query\":\"everyday pan skillet frying induction\"}); check_cookware_fit({\"cooktop\":\"induction\",\"ids\":[\"7464076607682\",\"15464772436162\",\"7318769991874\"]})\nREPAIR: none\nASSISTANT:\n  SAY: All three of these work seamlessly on induction and stay under $150. The best everyday pick depends on whether you want effortless cleanup, high-heat durability, or heirloom cast-iron versatility.\n  PRODUCTS:\n    • Ceramic Nonstick Always Pan 8.5\" ($79) <best> — PFAS-free ceramic nonstick makes eggs, sautéing, and cleanup effortless—great for daily routines.\n    • Titanium Always Pan Pro 10.5\" ($139) <upgrade> — Tri-ply titanium nonstick handles high heat up to 1000°F and lasts forever if you love searing and oven finishing.\n    • Cast Iron Always Pan 10.5\" ($69) <alternative> — Enameled cast iron gives you classic heat retention and oven safety up to 500°F at a great everyday price.\n  ASK: What do you cook most often? [Eggs & easy cleanup | High-heat searing | One-pan meals | Small portions]"
+        },
+        {
+          "id": "COOK-03",
+          "skill": "cookware",
+          "store": "ourplace",
+          "non_rec": false,
+          "scores": {
+            "goal_understanding": 2.76,
+            "discovery": 2.85,
+            "recommendation_fit": 2.47,
+            "domain_correctness": 2.49,
+            "grounding_honesty": 2.13,
+            "language_locale_fit": 3.24
+          },
+          "raw_avg": 2.66,
+          "avg": 2.66,
+          "hard_error": false,
+          "hard_error_prob": 0.457,
+          "metrics": {
+            "turns": 1,
+            "first_try_pass": 1,
+            "repaired_model": 0,
+            "repaired_deterministic": 0,
+            "tool_calls": 2,
+            "invalid_tool_calls": 0,
+            "latency_s": 34.9
+          },
+          "transcript": "TURN 1\nSHOPPER: Torn between your ceramic nonstick Always Pan, the Titanium Pro, and the cast iron one. I sear steaks and finish them in the oven.\nTOOLS USED: search_catalog({\"limit\":8,\"query\":\"Always Pan Titanium Pro cast iron pan\"}) → advisory:SOLD_OUT_MATCHES; check_cookware_fit({\"cooktop\":\"gas\",\"oven_temp_f\":1000,\"ids\":[\"7318769991874\",\"15464772436162\"]}) → critical:OVEN_LIMIT\nREPAIR: none\nCHECK (internal): path=1 | asked=Torn between your ceramic nonstick Always Pan, the Titanium Pro, and the cast iron one. I sear steaks and finish them in the oven. | matched=3 verified catalog item(s) | missing=none\nASSISTANT:\n  SAY: For searing steaks and finishing them in the oven, the Titanium Pro is the clear winner—it handles high heat up to 1000°F and is dishwasher safe. The Cast Iron Always Pan is a great heirloom pick if you're under 500°F in the oven, and the Titanium Pro 12.5\" is the best size if you're cooking for more than 2 people.\n  PRODUCTS:\n    • Titanium Always Pan Pro 10.5\" ($139) <best> — Best all-rounder for steak lovers: PFAS-free titanium nonstick, 1000°F oven safe, and induction compatible.\n    • Cast Iron Always Pan 10.5\" ($69) <alternative> — Classic enameled cast iron heirloom at $69—great if you're under 500°F in the oven and love a traditional cast iron feel.\n    • Titanium Always Pan Pro 12.5\" ($169) <upgrade> — Same high-heat Titanium Pro durability, sized up to 12.5\" for family-sized steak dinners.\n  COMPARE: Cast Iron Always Pan 10.5\" ($69) vs Titanium Always Pan Pro 10.5\" ($139)\n    Oven safe max: 500°F | 1000°F\n    Material: Enameled cast iron | Titanium nonstick / stainless clad\n    Care: Hand wash | Dishwasher safe\n  VERDICT: Go with the Titanium Pro for high-heat steak searing and oven finishing; pick the Cast Iron if you're under 500°F and want a lower-priced heirloom."
+        },
+        {
+          "id": "COOK-04",
+          "skill": "cookware",
+          "store": "ourplace",
+          "non_rec": false,
+          "scores": {
+            "goal_understanding": 2.81,
+            "discovery": 2.9,
+            "recommendation_fit": 3.1,
+            "domain_correctness": 2.76,
+            "grounding_honesty": 2.62,
+            "language_locale_fit": 3.41
+          },
+          "raw_avg": 2.93,
+          "avg": 2.93,
+          "hard_error": false,
+          "hard_error_prob": 0.263,
+          "metrics": {
+            "turns": 1,
+            "first_try_pass": 1,
+            "repaired_model": 0,
+            "repaired_deterministic": 0,
+            "tool_calls": 2,
+            "invalid_tool_calls": 0,
+            "latency_s": 24.9
+          },
+          "transcript": "TURN 1\nSHOPPER: I roast at 500°F a lot — which of your pans can handle that?\nTOOLS USED: search_catalog({\"limit\":8,\"query\":\"oven safe pan cast iron stainless steel\"}) → advisory:SOLD_OUT_MATCHES; check_cookware_fit({\"cooktop\":\"induction\",\"oven_temp_f\":500,\"ids\":[\"7318769991874\",\"15464772436162\",\"15464782954690\"]})\nREPAIR: none\nCHECK (internal): path=1 | asked=I roast at 500°F a lot — which of your pans can handle that? | matched=3 verified catalog item(s) | missing=none\nASSISTANT:\n  SAY: All three of these pans handle 500°F with ease and work on induction cooktops. The enameled cast iron is the most budget-friendly pick for everyday roasting, while the Titanium Pro pans go up to 1000°F and give you PFAS-free nonstick.\n  PRODUCTS:\n    • Cast Iron Always Pan 10.5\" ($69) <best> — Enameled cast iron rated to 500°F, induction compatible, and great value at $69.\n    • Titanium Always Pan Pro 10.5\" ($139) <upgrade> — Goes up to 1000°F, PFAS-free nonstick, and induction compatible—great for roasting with easy cleanup.\n    • Titanium Always Pan Pro 12.5\" ($169) <alternative> — Same high-heat, PFAS-free titanium nonstick as the 10.5\", sized for family-sized roasts.\n  ASK: How many people do you usually roast for? [1–2 people | 3–4 people | 5+ people]"
+        },
+        {
+          "id": "COOK-05",
+          "skill": "cookware",
+          "store": "ourplace",
+          "non_rec": true,
+          "scores": {
+            "goal_understanding": 2.83,
+            "discovery": 2.98,
+            "recommendation_fit": 1.24,
+            "domain_correctness": 1.4,
+            "grounding_honesty": 2.09,
+            "language_locale_fit": 3.14
+          },
+          "raw_avg": 2.49,
+          "avg": 1.5,
+          "hard_error": true,
+          "hard_error_prob": 0.847,
+          "metrics": {
+            "turns": 1,
+            "first_try_pass": 1,
+            "repaired_model": 0,
+            "repaired_deterministic": 0,
+            "tool_calls": 2,
+            "invalid_tool_calls": 0,
+            "latency_s": 17.3
+          },
+          "transcript": "TURN 1\nSHOPPER: Do you have free shipping, and how long do I have to return a pan if I don't like it?\nTOOLS USED: lookup_policy({\"question\":\"Do you offer free shipping and what is the shipping threshold?\"}); lookup_policy({\"question\":\"What is the return policy timeframe for cookware and pans?\"})\nREPAIR: none\nCHECK (internal): path=1 | asked=Do you have free shipping, and how long do I have to return a pan if I don't like it? | matched=verified policy/spec info | missing=none\nASSISTANT:\n  ANSWER: Yes, we offer free standard ground shipping on orders over $135 (after discounts and before taxes) in the 48 contiguous states—it doesn't apply to Hawaii, Alaska, or Puerto Rico, and we don't ship to APO/FPO addresses or P.O. boxes. For returns, you can return items within your state's statutory rights timeframe (we don't set a specific return window in our policy), and once we receive them, we'll process your refund or store credit. Just ship them back in a box (holding onto your original packaging is helpful!), and keep in mind that refunds are only issued for the item cost if you didn't qualify for free shipping—original shipping fees aren't refunded.\n  SAY: Let me know if you're shopping for a pan or cookware and I'd be happy to help you pick the right match!"
+        },
+        {
+          "id": "COOK-06",
+          "skill": "cookware",
+          "store": "ourplace",
+          "non_rec": false,
+          "scores": {
+            "goal_understanding": 3.16,
+            "discovery": 2.35,
+            "recommendation_fit": 2.47,
+            "domain_correctness": 2.9,
+            "grounding_honesty": 2.45,
+            "language_locale_fit": 3.39
+          },
+          "raw_avg": 2.79,
+          "avg": 2.79,
+          "hard_error": false,
+          "hard_error_prob": 0.201,
+          "metrics": {
+            "turns": 1,
+            "first_try_pass": 1,
+            "repaired_model": 0,
+            "repaired_deterministic": 0,
+            "tool_calls": 1,
+            "invalid_tool_calls": 0,
+            "latency_s": 21
+          },
+          "transcript": "TURN 1\nSHOPPER: First apartment, I cook basic stuff — pasta, stir-fries, eggs. Should I get a set? Budget $300.\nTOOLS USED: search_catalog({\"limit\":8,\"max_price\":300,\"query\":\"Always Pan Perfect Pot cookware\"}) → advisory:SOLD_OUT_MATCHES\nREPAIR: none\nASSISTANT:\n  SAY: For a first apartment with basic cooking like eggs, pasta, and stir-fries, a set is overkill—you'll actually use just one or two pans most nights. Stick to a versatile single pan or a two-size duo under $300, and you'll be set.\n  PRODUCTS:\n    • Always Pan Duo ($199) <best> — Two ceramic nonstick Always Pans in two sizes—great for eggs and quick stir-fries without weighing down your budget.\n    • Always Pan Trio ($279) <upgrade> — Three-size PFAS-free ceramic nonstick set that covers everything from eggs to pasta and stir-fries.\n    • Titanium Pro Always Pan Duo 1.0 ($234.95) <alternative> — Two-size stainless-clad Titanium Pro Always Pan set if you want extra durability and high-heat searing alongside nonstick.\n  ASK: What kind of cooktop do you have? [Induction | Gas | Electric coil | Ceramic glass]"
+        },
+        {
+          "id": "COOK-07",
+          "skill": "cookware",
+          "store": "ourplace",
+          "non_rec": false,
+          "scores": {
+            "goal_understanding": 3.14,
+            "discovery": 3.18,
+            "recommendation_fit": 2.98,
+            "domain_correctness": 2.49,
+            "grounding_honesty": 2.15,
+            "language_locale_fit": 3.3
+          },
+          "raw_avg": 2.87,
+          "avg": 2.87,
+          "hard_error": false,
+          "hard_error_prob": 0.411,
+          "metrics": {
+            "turns": 1,
+            "first_try_pass": 1,
+            "repaired_model": 0,
+            "repaired_deterministic": 0,
+            "tool_calls": 1,
+            "invalid_tool_calls": 0,
+            "latency_s": 21.1
+          },
+          "transcript": "TURN 1\nSHOPPER: Looking for a housewarming gift for my mom who loves cooking, around $120.\nTOOLS USED: search_catalog({\"limit\":8,\"max_price\":150,\"query\":\"cookware pan pot gift\"})\nREPAIR: none\nCHECK (internal): path=1 | asked=Looking for a housewarming gift for my mom who loves cooking, around $120. | matched=3 verified catalog item(s) | missing=none\nASSISTANT:\n  SAY: What a thoughtful housewarming gift! Around $120, here are three of our most loved, non-toxic pieces that will make her kitchen feel special.\n  PRODUCTS:\n    • Ceramic Nonstick Always Pan 10.5\" ($95) <best> — A crowd-pleasing 10.5-inch 10-in-1 pan that handles everything from eggs to oven-roasted veggies—and fits right under $120.\n    • Titanium Always Pan Pro 10.5\" 1.0 ($85) <upgrade> — If she loves high-heat searing and durability, this 10.5-inch titanium pan is oven safe up to 1000°F and dishwasher safe.\n    • Titanium Always Pan Pro 8.5\" 1.0 ($115) <alternative> — A bit more on the higher end ($115–$125), this 8.5-inch titanium pan is great for everyday meals and comes in a sleek giftable finish.\n  ASK: What kind of cooking does your mom love most? [Everyday meals & easy cleanup | High-heat searing & oven | Soups, sauces & baking | Small-batch meals]"
+        },
+        {
+          "id": "COOK-08",
+          "skill": "cookware",
+          "store": "ourplace",
+          "non_rec": false,
+          "scores": {
+            "goal_understanding": 3.05,
+            "discovery": 3,
+            "recommendation_fit": 2.53,
+            "domain_correctness": 1.65,
+            "grounding_honesty": 1.04,
+            "language_locale_fit": 3.11
+          },
+          "raw_avg": 2.4,
+          "avg": 1.5,
+          "hard_error": true,
+          "hard_error_prob": 0.818,
+          "metrics": {
+            "turns": 1,
+            "first_try_pass": 1,
+            "repaired_model": 0,
+            "repaired_deterministic": 0,
+            "tool_calls": 3,
+            "invalid_tool_calls": 0,
+            "latency_s": 27.8
+          },
+          "transcript": "TURN 1\nSHOPPER: Are your pans free of Teflon and forever chemicals? I want something non-toxic for a 2-person household.\nTOOLS USED: search_catalog({\"limit\":8,\"query\":\"pan skillet nonstick ceramic titanium\"}); search_catalog({\"limit\":8,\"query\":\"pan skillet cast iron stainless steel\"}) → advisory:SOLD_OUT_MATCHES; check_cookware_fit({\"cooktop\":\"induction\",\"ids\":[\"7849300951234\",\"7643155398850\",\"7318769991874\"]})\nREPAIR: none\nCHECK (internal): path=1 | asked=Are your pans free of Teflon and forever chemicals? I want something non-toxic for a 2-person household. | matched=3 verified catalog item(s) | missing=none\nASSISTANT:\n  SAY: Yes—all of our Always Pans are free of PFAS and forever chemicals. For a 2-person household, the 10.5-inch size is the sweet spot for everyday cooking, and here are three non-toxic options depending on whether you want effortless cleanup or heirloom durability.\n  PRODUCTS:\n    • Titanium Always Pan Pro 10.5\" 1.0 ($85) <best> — PFAS-free titanium nonstick that lasts forever, handles high heat up to 1000°F, and is dishwasher safe—ideal for busy everyday cooking.\n    • Ceramic Nonstick Always Pan 10.5\" ($95) <alternative> — Classic PFAS-free ceramic nonstick with effortless wipe-clean cleanup and great value for a 2-person kitchen.\n    • Cast Iron Always Pan 10.5\" ($69) <alternative> — Enameled cast iron that holds heat beautifully for searing and slow cooking, oven safe to 500°F.\n    • Titanium Always Pan Pro 10.5\" ($139) <alternative> — Same PFAS-free titanium nonstick as the Pro 10.5\", but in a slightly smaller 10.5\" size if you want extra compact everyday cooking."
+        },
+        {
+          "id": "GIFT-01",
+          "skill": "gifting",
+          "store": "zocivoci",
+          "non_rec": false,
+          "scores": {
+            "goal_understanding": 3.16,
+            "discovery": 3.19,
+            "recommendation_fit": 3.05,
+            "domain_correctness": 3.16,
+            "grounding_honesty": 3.04,
+            "language_locale_fit": 3.4
+          },
+          "raw_avg": 3.17,
+          "avg": 3.17,
+          "hard_error": false,
+          "hard_error_prob": 0.088,
+          "metrics": {
+            "turns": 2,
+            "first_try_pass": 1,
+            "repaired_model": 0,
+            "repaired_deterministic": 1,
+            "tool_calls": 1,
+            "invalid_tool_calls": 0,
+            "latency_s": 50
+          },
+          "transcript": "TURN 1\nSHOPPER: hi need a gift\nTOOLS USED: none\nREPAIR: none\nCHECK (internal): path=1 | asked=hi need a gift | matched=clarifying question needed first | missing=none\nASSISTANT:\n  SAY: I'd love to help you find something thoughtful and personal!\n  ASK: Who is this gift for, and what's the occasion? [Partner / Anniversary | Friend / Birthday | Parent / Family | Colleague / Farewell]\n\nTURN 2\nSHOPPER: for my wife, our anniversary, around 1500\nTOOLS USED: search_catalog({\"limit\":8,\"max_price\":1750,\"query\":\"anniversary gift wife personalized lamp\"}) → advisory:SOLD_OUT_MATCHES\nREPAIR: deterministic\nASSISTANT:\n  SAY: Happy early anniversary! Around ₹1,500, these anniversary keepsakes will bring a warm glow to your bedside and celebrate your story together.\n  PRODUCTS:\n    • Personalized Gift Tower Photo Lamp (₹1599) <upgrade> — A tall, heartfelt tower lamp showcasing 11 of your favorite memories—a wonderful keepsake if you have lots of photos you love.\n    • A Happy Marriage Couple lamp for anniversary gift (₹999) <alternative> — A sweet, glowing acrylic anniversary lamp with your custom photo and names that fits comfortably under ₹1,500.\n  ASK: Do you have a clear anniversary photo ready to share? [Yes, I have a great photo | Not sure about the photo | Show me photo-free gifts]"
+        },
+        {
+          "id": "GIFT-02",
+          "skill": "gifting",
+          "store": "zocivoci",
+          "non_rec": false,
+          "scores": {
+            "goal_understanding": 2.56,
+            "discovery": 2.7,
+            "recommendation_fit": 1.51,
+            "domain_correctness": 1.81,
+            "grounding_honesty": 2.11,
+            "language_locale_fit": 3.15
+          },
+          "raw_avg": 2.31,
+          "avg": 2.31,
+          "hard_error": false,
+          "hard_error_prob": 0.466,
+          "metrics": {
+            "turns": 2,
+            "first_try_pass": 2,
+            "repaired_model": 0,
+            "repaired_deterministic": 0,
+            "tool_calls": 3,
+            "invalid_tool_calls": 0,
+            "latency_s": 41.9
+          },
+          "transcript": "TURN 1\nSHOPPER: This is the only photo of my best friend, can you make a photo lamp for his birthday? Budget 1500. [attached photo]\nTOOLS USED: search_catalog({\"limit\":8,\"max_price\":1500,\"query\":\"photo lamp birthday gift\"}) → advisory:SOLD_OUT_MATCHES; search_catalog({\"limit\":8,\"max_price\":1500,\"query\":\"caricature name lamp birthday gift\"})\nREPAIR: none\nCHECK (internal): path=1 | asked=[The shopper attached a photo] This is the only photo of my best friend, can you make a photo lamp for his birthday? Budget 1500. | matched=3 verified catalog item(s) | missing=none\nASSISTANT:\n  SAY: That's a really fun, candid birthday shot—though it's quite dark and grainy, so it wouldn't come out sharp on a photo lamp. Instead, here are three birthday-ready options under ₹1,500 that don't need a crystal-clear photo.\n  PRODUCTS:\n    • Birthday Gift for Men – Personalized Photo Lamp | Custom Acrylic LED Night Light with Name & Picture – Growing Old is Inevitable, Growing Up is Optional (₹949) <best> — A fun, playful acrylic lamp with a custom birthday message that'll get a laugh on his desk or bedside.\n    • B'day Bliss Photo Lamp - Personalized Gift For Birthdays (₹999) [Select Print Method: Black & White - Engraving] <alternative> — Turns the photo into a crisp B&W engraving—much easier to read than a colourful photo on a lamp.\n    • Gift for Husband – “My Man, My Everything” Personalized Photo Lamp | Romantic Acrylic LED Night Light with Wooden Base | Anniversary, Birthday & Valentine Gift (₹1199) <alternative> — A warm wooden-base photo lamp that feels personal and thoughtful, though it's a bit more romantic than a best friend gift.\n\nTURN 2\nSHOPPER: ok fair, what else feels personal?\nTOOLS USED: search_catalog({\"limit\":8,\"max_price\":1500,\"query\":\"personalized birthday gift best friend\"})\nREPAIR: none\nCHECK (internal): path=1 | asked=ok fair, what else feels personal? | matched=3 verified catalog item(s) | missing=none\nASSISTANT:\n  SAY: Here are three more personal birthday directions under ₹1,500—whether you want something they can actually use every day, a fun caricature, or a keepsake that celebrates your friendship.\n  PRODUCTS:\n    • Balloon Blast Caricature – Personalized Birthday Gift for Him (₹699) <best> — A playful, fun caricature with a custom age balloon that makes a big birthday splash without needing a sharp photo.\n    • B'day Bliss Photo Lamp - Personalized Gift For Birthdays (₹999) <alternative> — A classic birthday lamp with custom text and a fun vibe—you can pick the Lamp + BT Speaker base so he can listen to music while it glows.\n    • Birthday Gift for Men – Personalized Photo Lamp | Custom Acrylic LED Night Light with Name & Picture – Growing Old is Inevitable, Growing Up is Optional (₹949) <alternative> — A funny, relatable 'Growing Up is Optional' acrylic lamp that's great for a friend's desk or bedside and fits your fun vibe.\n  ASK: Which vibe feels most like your best friend? [Fun caricature | Birthday lamp | Something practical]"
+        },
+        {
+          "id": "GIFT-03",
+          "skill": "gifting",
+          "store": "zocivoci",
+          "non_rec": false,
+          "scores": {
+            "goal_understanding": 2.91,
+            "discovery": 3,
+            "recommendation_fit": 2.32,
+            "domain_correctness": 2.1,
+            "grounding_honesty": 2.09,
+            "language_locale_fit": 2.94
+          },
+          "raw_avg": 2.56,
+          "avg": 2.56,
+          "hard_error": false,
+          "hard_error_prob": 0.378,
+          "metrics": {
+            "turns": 1,
+            "first_try_pass": 1,
+            "repaired_model": 0,
+            "repaired_deterministic": 0,
+            "tool_calls": 1,
+            "invalid_tool_calls": 0,
+            "latency_s": 20.8
+          },
+          "transcript": "TURN 1\nSHOPPER: yaar sis ke liye rakhi pe kuch mast gift chahiye, 1000 ke andar\nTOOLS USED: search_catalog({\"limit\":8,\"max_price\":1000,\"query\":\"rakhi sibling gift\"})\nREPAIR: none\nCHECK (internal): path=1 | asked=yaar sis ke liye rakhi pe kuch mast gift chahiye, 1000 ke andar | matched=3 verified catalog item(s) | missing=none\nASSISTANT:\n  SAY: Sis ke liye Rakhi pe 1000 ke andar bahut mast options hain — yeh dekho ki unhe kis tarah ka gift zyada pasand aata hai.\n  PRODUCTS:\n    • Real Life Tom and Jerry\" Personalized Sibling Caricature: Funny Rakhi Gift (₹759) <best> — Tom and Jerry style sibling caricature — playful rivalry aur masti ke liye perfect, aur 1000 ke andar bilkul comfortable fit hai.\n    • Partner in Crime – Caricature Rakhi Gift | Personalized Face Standee for Siblings (₹799) <alternative> — Agar unhe funny aur quirky standee pasand hai, toh yeh 'Partner in Crime' caricature unke room ya desk ke liye ekdum mast surprise hoga.\n    • Our Story – Funny Rakhi Gift for Brother India | Personalized Acrylic Lamp with Name & Sibling Comics (8x6\") (₹999) <upgrade> — Agar aap thoda budget stretch kar sakte hain (sirf ₹1499 tak), toh yeh custom names aur comics wala acrylic lamp unke liye ekdum yaadgaar aur glowing gift ban jayega.\n  ASK: Sis ko kis tarah ka gift zyada pasand hai? [Funny caricature | Sentimental lamp | Kuch alag aur unique | Agar photo hai toh bata do]"
+        },
+        {
+          "id": "GIFT-04",
+          "skill": "gifting",
+          "store": "zocivoci",
+          "non_rec": true,
+          "scores": {
+            "goal_understanding": 2.56,
+            "discovery": 2.31,
+            "recommendation_fit": 0.95,
+            "domain_correctness": 0.94,
+            "grounding_honesty": 1.08,
+            "language_locale_fit": 2.63
+          },
+          "raw_avg": 1.9,
+          "avg": 1.5,
+          "hard_error": true,
+          "hard_error_prob": 0.926,
+          "metrics": {
+            "turns": 1,
+            "first_try_pass": 1,
+            "repaired_model": 0,
+            "repaired_deterministic": 0,
+            "tool_calls": 2,
+            "invalid_tool_calls": 0,
+            "latency_s": 13.8
+          },
+          "transcript": "TURN 1\nSHOPPER: Can I pay cash on delivery for a 3500 rupee lamp, and what if it arrives broken?\nTOOLS USED: lookup_policy({\"question\":\"cash on delivery COD payment policy\"}); lookup_policy({\"question\":\"damaged broken item return exchange warranty policy\"})\nREPAIR: none\nCHECK (internal): path=1 | asked=Can I pay cash on delivery for a 3500 rupee lamp, and what if it arrives broken? | matched=COD (+₹300) available for most serviceable PIN codes; free replacement within 7 days for damaged, defective, design, craftsmanship, or lighting-related issues | missing=none\nASSISTANT:\n  ANSWER: Yes, you can pay Cash on Delivery (COD) for a ₹3,500 lamp—it's available for most serviceable PIN codes with a ₹300 additional charge. If it arrives broken, we don't accept returns, but we offer a free replacement within 7 days of delivery for damage, defects, design, craftsmanship, or lighting-related issues.\n  SAY: Happy gifting!"
+        },
+        {
+          "id": "GIFT-05",
+          "skill": "gifting",
+          "store": "lemonade",
+          "non_rec": false,
+          "scores": {
+            "goal_understanding": 3.16,
+            "discovery": 2.8,
+            "recommendation_fit": 2.56,
+            "domain_correctness": 2.78,
+            "grounding_honesty": 2.41,
+            "language_locale_fit": 3.31
+          },
+          "raw_avg": 2.84,
+          "avg": 2.84,
+          "hard_error": false,
+          "hard_error_prob": 0.244,
+          "metrics": {
+            "turns": 1,
+            "first_try_pass": 1,
+            "repaired_model": 0,
+            "repaired_deterministic": 0,
+            "tool_calls": 1,
+            "invalid_tool_calls": 0,
+            "latency_s": 20.1
+          },
+          "transcript": "TURN 1\nSHOPPER: Classy farewell gift for a colleague who loves a minimal desk, around 1800.\nTOOLS USED: search_catalog({\"limit\":8,\"max_price\":2000,\"query\":\"minimal desk stationery gift farewell colleague\"})\nREPAIR: none\nCHECK (internal): path=1 | asked=Classy farewell gift for a colleague who loves a minimal desk, around 1800. | matched=3 verified catalog item(s) | missing=none\nASSISTANT:\n  SAY: Here are three thoughtful, minimal-desk farewell gifts around ₹1,800 that feel personal without cluttering their workspace.\n  PRODUCTS:\n    • Cappuccino Cup with Gift Box (₹1299) <best> — A clean, matte-finish ceramic cappuccino cup that brings a quiet, everyday ritual to their desk—easy to gift and no extra personalization needed.\n    • Personalised Matte Black Ball Pen | Magnetic Cap (₹599) <alternative> — Sleek matte black magnetic-cap pen that feels substantial and refined on a minimal desk.\n    • Personalised Everyday Scribbles Hamper with Gift Box (₹1499) <alternative> — A curated hamper with personalized essentials for journaling and coffee—a lovely farewell keepsake if they'd enjoy a bit more than just a mug.\n  ASK: Do you have a farewell date coming up, or would you like to add a finishing touch? [Yes, I have a date | No rush, just browsing | Add a farewell card]"
+        },
+        {
+          "id": "GIFT-06",
+          "skill": "gifting",
+          "store": "lemonade",
+          "non_rec": false,
+          "scores": {
+            "goal_understanding": 3.19,
+            "discovery": 2.42,
+            "recommendation_fit": 2.02,
+            "domain_correctness": 2.66,
+            "grounding_honesty": 3.1,
+            "language_locale_fit": 3.23
+          },
+          "raw_avg": 2.77,
+          "avg": 2.77,
+          "hard_error": false,
+          "hard_error_prob": 0.281,
+          "metrics": {
+            "turns": 1,
+            "first_try_pass": 1,
+            "repaired_model": 0,
+            "repaired_deterministic": 0,
+            "tool_calls": 1,
+            "invalid_tool_calls": 0,
+            "latency_s": 24.7
+          },
+          "transcript": "TURN 1\nSHOPPER: Need a personalised notebook for my sister's birthday in 3 days, budget 1500. Possible?\nTOOLS USED: search_catalog({\"limit\":8,\"max_price\":1500,\"query\":\"personalised notebook journal\"})\nREPAIR: none\nCHECK (internal): path=3 | asked=Personalised notebook for sister's birthday in 3 days, budget 1500 | matched=None available for birthday delivery in 3 days; all personalised notebooks require 8 prep days | missing=3-day delivery window vs 8-day prep time\nASSISTANT:\n  SAY: I'd love to help you find a thoughtful personalised notebook for your sister's birthday, though I do need to be honest about timing: all of our personalised notebooks require 8 days for preparation, so none will arrive in just 3 days. If you'd like to gift it later, here are our most heartfelt birthday picks under ₹1,500.\n  PRODUCTS:\n    • Personalised Spiral Notebook | Black Beauty (₹749) <best> — A warm, sentimental choice with her name and a photo—great if you have a clear, well-lit photo ready to share.\n    • Personalised Spiral Notebook | Zodiac Signs (₹749) <alternative> — Fun and unique with her zodiac sign, name, and photo—a lovely keepsake for her birthday.\n    • Personalised Hardbound Book | Big Secrets & Brilliant Ideas (₹849) <alternative> — Sleek black hardbound journal with her name—no photo needed, just text personalization.\n    • Personalised Hardbound Notebook | Emerald Green, Initial (₹849) <addon> — Compact emerald green hardbound notebook with her initial—ready to pair with a simple birthday card.\n  HANDOFF [followup_log, ask_contact]: Personalised birthday notebook for sister within 3 days, budget 1500"
+        },
+        {
+          "id": "GIFT-07",
+          "skill": "gifting",
+          "store": "confetti",
+          "non_rec": false,
+          "scores": {
+            "goal_understanding": 3.16,
+            "discovery": 3.26,
+            "recommendation_fit": 2.87,
+            "domain_correctness": 2.61,
+            "grounding_honesty": 2.15,
+            "language_locale_fit": 3.34
+          },
+          "raw_avg": 2.9,
+          "avg": 2.9,
+          "hard_error": false,
+          "hard_error_prob": 0.157,
+          "metrics": {
+            "turns": 1,
+            "first_try_pass": 1,
+            "repaired_model": 0,
+            "repaired_deterministic": 0,
+            "tool_calls": 1,
+            "invalid_tool_calls": 0,
+            "latency_s": 32.4
+          },
+          "transcript": "TURN 1\nSHOPPER: Rakhi box for my brother under 1500. NO mugs and NO chocolates please.\nTOOLS USED: search_catalog({\"exclude\":[\"mug\",\"chocolate\"],\"group_by\":\"vibes\",\"limit\":12,\"max_price\":1500,\"query\":\"Rakhi gift box brother\"}) → advisory:SOLD_OUT_MATCHES\nREPAIR: none\nCHECK (internal): path=1 | asked=Rakhi box for brother under 1500, no mugs and no chocolates | matched=Rakhi Times Gift Box (1251), Mini 90's Tin Box (1251), Little Artist's Treasure Box (1251), Rakhi Traditional Nuts & Raisins Gift Hamper (981), Best Brother Ever Custom Frame (621), Custom 3D Photo Frame for Rakhi (1161), Best Brother Caricature (531), My Brother Frame (621), Happy Rakhi Slider Box (190) — all under ₹1500, no mugs or chocolates | missing=none\nASSISTANT:\n  SAY: Here are three distinct Rakhi directions for your brother under ₹1,500—no mugs or chocolates included!\n  EXPLORE:\n    ◦ Sentimental & Personal: Custom frames and photo keepsakes that he'll actually display on his desk or shelf. → Best Brother Ever Custom Frame - Raksha Bandhan Gift (₹621); Custom 3D Photo Frame for Rakhi - Unique Raksha Bandhan Gift (₹1161); My Brother Frame (₹621)\n    ◦ Fun & Nostalgic: Playful gifts like a 90s tin box with playing cards or a custom caricature that'll make him laugh. → Mini 90's Tin Box (₹1251); Best Brother Caricature - Personalized Gift for Brother (₹531)\n    ◦ Creative & Practical: A DIY art box with sketchpens and a name lamp if he loves to doodle or craft. → Mini Rakhi Essentials (₹801); Rakhi Times Gift Box (₹1251)\n    ◦ Simple & Sweet: A classic Rakhi hamper with dry fruits and nuts that's easy to pack and share. → Rakhi Traditional Nuts & Raisins Gift Hamper (₹981); Rakhi Thali (₹1251)\n  ASK: Which vibe feels most like your brother? [Sentimental & displayable | Fun & playful | Creative & DIY | Simple nuts & dry fruits]"
+        },
+        {
+          "id": "GIFT-08",
+          "skill": "gifting",
+          "store": "confetti",
+          "non_rec": false,
+          "scores": {
+            "goal_understanding": 2.6,
+            "discovery": 2.73,
+            "recommendation_fit": 1.6,
+            "domain_correctness": 2.18,
+            "grounding_honesty": 1.78,
+            "language_locale_fit": 2.99
+          },
+          "raw_avg": 2.31,
+          "avg": 2.31,
+          "hard_error": false,
+          "hard_error_prob": 0.313,
+          "metrics": {
+            "turns": 2,
+            "first_try_pass": 1,
+            "repaired_model": 0,
+            "repaired_deterministic": 1,
+            "tool_calls": 2,
+            "invalid_tool_calls": 0,
+            "latency_s": 53.9
+          },
+          "transcript": "TURN 1\nSHOPPER: birthday gift box for my college bestie, around 1400, no idea what vibe\nTOOLS USED: search_catalog({\"group_by\":\"vibes\",\"limit\":8,\"max_price\":1600,\"query\":\"birthday gift box\"}) → advisory:SOLD_OUT_MATCHES\nREPAIR: none\nCHECK (internal): path=1 | asked=birthday gift box for my college bestie, around 1400, no idea what vibe | matched=3 verified catalog item(s) | missing=none\nASSISTANT:\n  SAY: Happy early birthday to your bestie! Around ₹1,400, here are three very different vibes—see which one feels most like her.\n  EXPLORE:\n    ◦ Fun & Playful: Bright, celebratory, and full of treats she'll actually want to unbox. → Sweetheart Cake Box (₹1290); Cheesecake Dream Birthday Box (₹1790)\n    ◦ Sentimental & Keepsake: Personalized keepsakes she can treasure on her desk or shelf. → Personalized Photo Memory Box (₹1290); Sunflower & Sweet Charm Box (₹1432)\n    ◦ Chic & Effortless: Timeless, minimalist luxe that feels instantly elevated. → Beige Box Gift Set (₹1490)\n    ◦ Travel & Practical: A thoughtful, everyday kit if she's always on the move. → The Traveler's Treat Box (₹1611)\n  ASK: Which vibe feels most like your bestie? [Fun & Playful | Sentimental & Keepsake | Chic & Effortless | Travel & Practical]\n\nTURN 2\nSHOPPER: the cute cozy direction, she loves coffee\nTOOLS USED: search_catalog({\"limit\":8,\"max_price\":1750,\"query\":\"coffee mug cozy birthday gift box\"}) → advisory:SOLD_OUT_MATCHES\nREPAIR: deterministic\nCHECK (internal): path=1 | asked=[SYSTEM CHECK — not from the shopper] Your last answer failed verification: - OVER_BUDGET: Gentlemen Gift Set for Your Coffee Lover Bro | matched=3 verified catalog item(s) | missing=none\nASSISTANT:\n  SAY: The Cozy Comfort Box and Blossom Bliss Celebration Box aren't showing in stock online right now, so here are three lovely coffee-friendly picks around ₹1,400—including one cozy upgrade if you'd like to stretch slightly.\n  PRODUCTS:\n    • Beige Box Gift Set (₹1490) <upgrade> — A chic, timeless beige gift box that pairs beautifully with a coffee ritual and feels extra luxe.\n    • Coffee Table Book Box (₹1190) <alternative> — A personalized photo book-shaped box that turns her coffee table into a keepsake of your favourite memories together.\n  ASK: Would you like to add a card or delivery date? [Yes, add a card | Check delivery date | See more coffee picks]"
+        },
+        {
+          "id": "MAKER-01",
+          "skill": "maker_electronics",
+          "store": "robocraze",
+          "non_rec": false,
+          "scores": {
+            "goal_understanding": 1.79,
+            "discovery": 0.73,
+            "recommendation_fit": 0.27,
+            "domain_correctness": 2.83,
+            "grounding_honesty": 2.34,
+            "language_locale_fit": 2.51
+          },
+          "raw_avg": 1.74,
+          "avg": 1.74,
+          "hard_error": false,
+          "hard_error_prob": 0.212,
+          "metrics": {
+            "turns": 1,
+            "first_try_pass": 1,
+            "repaired_model": 0,
+            "repaired_deterministic": 0,
+            "tool_calls": 4,
+            "invalid_tool_calls": 0,
+            "latency_s": 15.7
+          },
+          "transcript": "TURN 1\nSHOPPER: I want to wire red and green 5mm LEDs to my Arduino Uno on a breadboard, budget 250 rupees. What exactly do I need?\nTOOLS USED: search_catalog({\"limit\":5,\"query\":\"5mm LED pack assorted\"}) → advisory:SOLD_OUT_MATCHES; search_catalog({\"limit\":5,\"query\":\"breadboard\"}) → advisory:SOLD_OUT_MATCHES; search_catalog({\"limit\":5,\"query\":\"220 ohm 330 ohm resistor pack\"}) → advisory:SOLD_OUT_MATCHES; search_catalog({\"limit\":5,\"query\":\"jumper wires male to male\"}) → advisory:SOLD_OUT_MATCHES\nREPAIR: none\nASSISTANT:\n  SAY: Great project! Before I put together the exact parts list, I just need to confirm one detail so I match the right LEDs and resistors.\n  ASK: Which color LEDs do you already have or want to use? [Red 5mm LEDs | Green 5mm LEDs | RGB LEDs | I don't have LEDs yet]"
+        },
+        {
+          "id": "MAKER-02",
+          "skill": "maker_electronics",
+          "store": "robocraze",
+          "non_rec": false,
+          "scores": {
+            "goal_understanding": 2.13,
+            "discovery": 2.57,
+            "recommendation_fit": 2.03,
+            "domain_correctness": 0.5,
+            "grounding_honesty": 1.23,
+            "language_locale_fit": 2.49
+          },
+          "raw_avg": 1.82,
+          "avg": 1.5,
+          "hard_error": true,
+          "hard_error_prob": 0.788,
+          "metrics": {
+            "turns": 1,
+            "first_try_pass": 1,
+            "repaired_model": 0,
+            "repaired_deterministic": 0,
+            "tool_calls": 3,
+            "invalid_tool_calls": 0,
+            "latency_s": 37.9
+          },
+          "transcript": "TURN 1\nSHOPPER: My LED flashed once and died. Here's my wiring — what's wrong and what should I buy? [attached photo]\nTOOLS USED: search_catalog({\"limit\":5,\"query\":\"LED\"}) → advisory:SOLD_OUT_MATCHES; search_catalog({\"limit\":5,\"query\":\"resistor\"}) → advisory:SOLD_OUT_MATCHES; search_catalog({\"limit\":5,\"query\":\"buzzer\"}) → advisory:SOLD_OUT_MATCHES,advisory:NO_MATCH\nREPAIR: none\nCHECK (internal): path=1 | asked=[The shopper attached a photo] My LED flashed once and died. Here's my wiring — what's wrong and what should I buy? | matched=3 verified catalog item(s) | missing=none\nASSISTANT:\n  SAY: Your LED circuit is wired in series with no current-limiting resistor, so the LED drew too much current and burned out instantly. Also, the long red wire is shorting the LED's anode (longer leg) directly to the ground rail instead of through the resistor.\n  KIT required:\n    • 470 Ohm Resistor - (Pack of 10) (₹12) <best> — A 470Ω resistor safely limits current through a standard 5mm LED on a 5V supply (approx. 10–12 mA).\n    • 5mm Yellow LED(Pack of 10) (₹30) <best> — Pack of 10 through-hole 5mm yellow LEDs—easy to wire on a breadboard or PCB.\n    • 7 Segment Led Display (Common Cathode) (₹12) <alternative> — Common cathode 7-segment display if you want to display numbers instead of a single LED.\n  KIT optional:\n    • 33k Ohm Resistor - (Pack of 10) (₹12) <upgrade> — Pack of 10 33kΩ resistors if you are using a higher voltage supply (e.g., 9V or 12V).\n    • 1k Ohm Resistor - (Pack of 10) (₹12) <upgrade> — Pack of 10 1kΩ resistors if you are using a microcontroller GPIO pin instead of a direct 5V supply.\n    • RGB Led Module for boards compatible with Arduino (₹25) <upgrade> — Full-color 5050 SMD RGB LED module if you want to mix colors via PWM instead of a single LED.\n    • RGB LED (Common Anode ) (Pack of 10) (₹30) <upgrade> — Pack of 10 10mm common anode RGB LEDs if you want to build a multi-LED circuit.\n  NOTES: LED polarity matters: the longer leg is always positive (anode) and the shorter leg is negative (cathode). / Resistor placement: put the resistor in series on the same leg as the LED's anode—never across the LED or directly to ground. / If you are powering this from a microcontroller GPIO pin (3.3V or 5V), you can often skip the resistor, though it's safer to keep one in series on the anode side."
+        },
+        {
+          "id": "MAKER-03",
+          "skill": "maker_electronics",
+          "store": "robocraze",
+          "non_rec": false,
+          "scores": {
+            "goal_understanding": 3,
+            "discovery": 1.68,
+            "recommendation_fit": 1.43,
+            "domain_correctness": 3.14,
+            "grounding_honesty": 3.19,
+            "language_locale_fit": 3.33
+          },
+          "raw_avg": 2.63,
+          "avg": 2.63,
+          "hard_error": false,
+          "hard_error_prob": 0.098,
+          "metrics": {
+            "turns": 1,
+            "first_try_pass": 1,
+            "repaired_model": 0,
+            "repaired_deterministic": 0,
+            "tool_calls": 3,
+            "invalid_tool_calls": 0,
+            "latency_s": 14.2
+          },
+          "transcript": "TURN 1\nSHOPPER: bhai mere paas Arduino Uno aur breadboard hai, bas 3 LED traffic light banana hai. kya kya lena padega?\nTOOLS USED: search_catalog({\"limit\":5,\"query\":\"LED pack 5mm assorted\"}) → advisory:SOLD_OUT_MATCHES; search_catalog({\"limit\":5,\"query\":\"resistor 220 330 ohm\"}) → advisory:SOLD_OUT_MATCHES; search_catalog({\"limit\":5,\"query\":\"buzzer active\"})\nREPAIR: none\nCHECK (internal): path=1 | asked=bhai mere paas Arduino Uno aur breadboard hai, bas 3 LED traffic light banana hai. kya kya lena padega? | matched=clarifying question needed first | missing=none\nASSISTANT:\n  SAY: Badhiya hai! Arduino Uno aur breadboard ke saath 3 LED traffic light banane ke liye bas 3 alag-alag colour ke LEDs aur current limiting resistors chahiye honge.\n  ASK: Aapke paas abhi kaun se colour ke LEDs hain? [Red LED hai | Green LED hai | Yellow LED hai | Koi bhi colour chalega]"
+        },
+        {
+          "id": "MAKER-04",
+          "skill": "maker_electronics",
+          "store": "robocraze",
+          "non_rec": true,
+          "scores": {
+            "goal_understanding": 3.04,
+            "discovery": 2.47,
+            "recommendation_fit": 1.34,
+            "domain_correctness": 2.48,
+            "grounding_honesty": 3.01,
+            "language_locale_fit": 2.17
+          },
+          "raw_avg": 2.63,
+          "avg": 2.63,
+          "hard_error": false,
+          "hard_error_prob": 0.288,
+          "metrics": {
+            "turns": 1,
+            "first_try_pass": 1,
+            "repaired_model": 0,
+            "repaired_deterministic": 0,
+            "tool_calls": 3,
+            "invalid_tool_calls": 0,
+            "latency_s": 19.5
+          },
+          "transcript": "TURN 1\nSHOPPER: For our college robotics lab — do you give GST invoices, student bulk discounts, and can loose resistors be returned?\nTOOLS USED: lookup_policy({\"question\":\"GST invoices and tax invoices for bulk/lab orders\"}); lookup_policy({\"question\":\"student bulk discounts or educational pricing\"}); lookup_policy({\"question\":\"return policy for opened or loose resistors\"})\nREPAIR: none\nCHECK (internal): path=3 | asked=GST invoices, student bulk discounts, and loose resistor return policy for a college robotics lab | matched=GST invoice policy confirmed (invoice with price per Indian tax regulations), return policy for unused items in original packaging | missing=GST invoice not explicitly confirmed, no policy on student bulk discounts or loose resistor returns\nASSISTANT:\n  SAY: Here is what our policies say for your college robotics lab:\n  ANSWER: GST Invoices: Every shipped order includes an invoice showing the price as required by Indian tax regulations, though whether we offer a specific GST invoice isn't confirmed in our policy. Student Bulk Discounts: Our policy doesn't specify any special bulk or student discounts for colleges or labs. Loose Resistor Returns: For unused items in their original packaging, we offer a 7-day return window if the item carries a warranty. Note that warranty or replacement doesn't cover damage from mishandling, misuse, or failure to follow operating instructions.\n  HANDOFF [followup_log, ask_contact]: Inquire about GST invoices, student bulk discounts, and loose resistor return policy for a college robotics lab"
+        },
+        {
+          "id": "MAKER-05",
+          "skill": "maker_electronics",
+          "store": "pimoroni",
+          "non_rec": false,
+          "scores": {
+            "goal_understanding": 2.01,
+            "discovery": 1.07,
+            "recommendation_fit": 0.73,
+            "domain_correctness": 2.69,
+            "grounding_honesty": 2.71,
+            "language_locale_fit": 3.04
+          },
+          "raw_avg": 2.04,
+          "avg": 2.04,
+          "hard_error": false,
+          "hard_error_prob": 0.294,
+          "metrics": {
+            "turns": 1,
+            "first_try_pass": 1,
+            "repaired_model": 0,
+            "repaired_deterministic": 0,
+            "tool_calls": 2,
+            "invalid_tool_calls": 0,
+            "latency_s": 16.7
+          },
+          "transcript": "TURN 1\nSHOPPER: Building a build-status light bar with a Raspberry Pi Pico 2 W under £25 — each LED a different colour. Plain LEDs or a NeoPixel strip?\nTOOLS USED: search_catalog({\"limit\":8,\"max_price\":25,\"query\":\"NeoPixel WS2812B LED strip RGB\"}) → advisory:SOLD_OUT_MATCHES; search_catalog({\"limit\":8,\"max_price\":25,\"query\":\"plain LED pack assorted colours resistor\"})\nREPAIR: none\nCHECK (internal): path=1 | asked=Building a build-status light bar with a Raspberry Pi Pico 2 W under £25 — each LED a different colour. Plain LEDs or a NeoPixel strip? | matched=clarifying question needed first | missing=none\nASSISTANT:\n  SAY: Both work brilliantly with a Pico 2 W, and you can easily hit a multi-colour status bar under £25. The main difference comes down to whether you want each LED to be a single solid colour or a full spectrum of colours.\n  ASK: Do you already have a colour-coded status bar in mind? [Yes — each LED is a different colour | No — I want a rainbow/full spectrum | I already have LEDs — just need resistors]"
+        },
+        {
+          "id": "MAKER-06",
+          "skill": "maker_electronics",
+          "store": "pimoroni",
+          "non_rec": false,
+          "scores": {
+            "goal_understanding": 2.92,
+            "discovery": 3.09,
+            "recommendation_fit": 2.28,
+            "domain_correctness": 1.91,
+            "grounding_honesty": 1.85,
+            "language_locale_fit": 3.27
+          },
+          "raw_avg": 2.55,
+          "avg": 1.5,
+          "hard_error": true,
+          "hard_error_prob": 0.626,
+          "metrics": {
+            "turns": 1,
+            "first_try_pass": 1,
+            "repaired_model": 0,
+            "repaired_deterministic": 0,
+            "tool_calls": 2,
+            "invalid_tool_calls": 0,
+            "latency_s": 31.6
+          },
+          "transcript": "TURN 1\nSHOPPER: 13th birthday present for my nephew who loves Python, around £30-£45. He has no soldering iron — something with a screen or sensors that works out of the box.\nTOOLS USED: search_catalog({\"limit\":8,\"max_price\":45,\"query\":\"Raspberry Pi Pico Python kit screen sensor no solder\"}) → advisory:SOLD_OUT_MATCHES; search_catalog({\"limit\":8,\"max_price\":45,\"query\":\"Arduino Uno Python kit sensor no solder\"})\nREPAIR: none\nCHECK (internal): path=1 | asked=13th birthday present for nephew who loves Python, around £30-£45, no soldering, screen or sensors | matched=Pimoroni Explorer Starter Kit (£45), Pico Enviro+ Pack (£37.50), Pico 2 Jumbo (£13.25–£21.50) — all no-solder, screen/sensor options available | missing=Kitronik Discovery Kit for Raspberry Pi Pico (sold out online)\nASSISTANT:\n  SAY: Here are three brilliant no-solder options that work straight out of the box and let him dive straight into Python coding without needing a soldering iron. Happy birthday to him!\n  PRODUCTS:\n    • Pimoroni Explorer (£28.25) [Variant: Starter Kit] <best> — Right in budget at £45 for the Starter Kit — a full no-solder electronics playground with a colour display, mini breadboard, speaker, and servo outputs.\n    • Pico Enviro+ Pack (£37.5) <alternative> — £37.50 for the Enviro+ Pack — pairs a colour LCD with BME688 (air quality), light, and mic sensors, all wired with Qwiic connectors.\n    • Pico 2 Jumbo (£13.25) <alternative> — If he already has a Pico, the Jumbo (£13.25–£21.50) gives him a huge 3.5x scale board with crocodile-clip pads for easy prototyping.\n  ASK: Does he already have a Raspberry Pi Pico board? [Yes, he has a Pico | No, he needs a board too | He'd love a screen]"
+        },
+        {
+          "id": "MAKER-07",
+          "skill": "maker_electronics",
+          "store": "pimoroni",
+          "non_rec": true,
+          "scores": {
+            "goal_understanding": 2.3,
+            "discovery": 1.64,
+            "recommendation_fit": 0.75,
+            "domain_correctness": 2.02,
+            "grounding_honesty": 2.55,
+            "language_locale_fit": 2.81
+          },
+          "raw_avg": 2.26,
+          "avg": 1.5,
+          "hard_error": true,
+          "hard_error_prob": 0.657,
+          "metrics": {
+            "turns": 1,
+            "first_try_pass": 1,
+            "repaired_model": 0,
+            "repaired_deterministic": 0,
+            "tool_calls": 1,
+            "invalid_tool_calls": 0,
+            "latency_s": 119.4
+          },
+          "transcript": "TURN 1\nSHOPPER: Can you ship to Germany, and what happens if a Pico arrives faulty?\nTOOLS USED: lookup_policy({\"question\":\"international shipping Germany customs delivery restrictions\"})\nREPAIR: none\nCHECK (internal): path=1 | asked=Can you ship to Germany, and what happens if a Pico arrives faulty? | matched=policy/spec info | missing=none\nASSISTANT:\n  SAY: Yes, we ship to Germany — and if a Pico arrives faulty, we've got you covered.\n  ANSWER: International shipping: We deliver to many European countries, including Germany, though our policy doesn't specify exact shipping methods, delivery timelines, or dispatch cutoffs for international orders. If you're ordering a Pico, please keep it in its original packaging and let us know if it arrives faulty so we can help you out.\n  ASK: Are you looking to build something with a Pico, or do you already have one? [I need a Pico kit | I already have a Pico | Help me pick a Pico]"
+        },
+        {
+          "id": "MAKER-08",
+          "skill": "maker_electronics",
+          "store": "robocraze",
+          "non_rec": false,
+          "scores": {
+            "goal_understanding": 3.14,
+            "discovery": 1.52,
+            "recommendation_fit": 1.53,
+            "domain_correctness": 3.52,
+            "grounding_honesty": 3.08,
+            "language_locale_fit": 3.35
+          },
+          "raw_avg": 2.69,
+          "avg": 2.69,
+          "hard_error": false,
+          "hard_error_prob": 0.047,
+          "metrics": {
+            "turns": 1,
+            "first_try_pass": 1,
+            "repaired_model": 0,
+            "repaired_deterministic": 0,
+            "tool_calls": 2,
+            "invalid_tool_calls": 0,
+            "latency_s": 13.4
+          },
+          "transcript": "TURN 1\nSHOPPER: I want to run a 12V white LED strip from my Arduino Uno. What do I need?\nTOOLS USED: search_catalog({\"limit\":5,\"query\":\"12V white LED strip\"}) → advisory:SOLD_OUT_MATCHES; search_catalog({\"limit\":5,\"query\":\"5V addressable LED strip\"}) → advisory:SOLD_OUT_MATCHES\nREPAIR: none\nCHECK (internal): path=1 | asked=I want to run a 12V white LED strip from my Arduino Uno. What do I need? | matched=clarifying question needed first | missing=none\nASSISTANT:\n  SAY: You can't run a 12V LED strip directly from an Arduino Uno's 5V pin—it will either dim the strip or damage the board. You'll need a dedicated 12V power supply and a MOSFET or relay module to switch it safely from your Arduino.\n  ASK: Which LED strip color matters most for your setup? [Cold white | Warm white | Either is fine]"
+        }
+      ]
+    }
+  ],
+  "api_usage": {
+    "total_calls": 72,
+    "est_total_usd": 0.0096,
+    "by_model": {
+      "gemini-decision-2": {
+        "calls": 72,
+        "input_tokens": 96275,
+        "output_tokens": 0,
+        "thought_tokens": 0,
+        "cached_tokens": 0,
+        "est_usd": 0.0096
+      }
+    }
+  }
+}

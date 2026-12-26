@@ -201,10 +201,13 @@ export async function runTurn(input: TurnInput): Promise<TurnOutput> {
   let errors = v.issues.filter((i) => i.severity === "error");
 
   if (errors.length > 0) {
+    const needsToolHint = errors.some((e) => e.code === "INVALID_JSON") && trace.tool_calls.length === 0
+      ? "\nTip: If you need store policy or catalog facts first, call lookup_policy or search_catalog now, then reply with ONLY one valid compact JSON object."
+      : "";
     messages.push({ role: "assistant", content: reply.content || "(no answer)" });
     messages.push({
       role: "user",
-      content: `[SYSTEM CHECK — not from the shopper] Your last answer failed verification:\n${errors.map((e) => `- ${e.code}: ${e.message}`).join("\n")}\nFix it. If you need real product ids, call search_catalog (one tool round allowed), then return the corrected JSON response only (same format). Use only product ids returned by tools.`,
+      content: `[SYSTEM CHECK — not from the shopper] Your last answer failed verification:\n${errors.map((e) => `- ${e.code}: ${e.message}`).join("\n")}${needsToolHint}\nFix it. If you need real product ids, call search_catalog (one tool round allowed), then return the corrected JSON response only (same format). Use only product ids returned by tools.`,
     });
     let fix = await call("auto");
     if (fix.tool_calls.length > 0) {

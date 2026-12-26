@@ -47,5 +47,15 @@
     "specs": "research/commerce-data/stores/pimoroni/specs.json",
     "policies": "research/commerce-data/stores/pimoroni/policy_chunks.json"
   },
-  "adapter": null
+  "adapter": null,
+  "voice_profile": {
+    "persona": "playful_witty",
+    "warmth": "balanced",
+    "conciseness": "balanced",
+    "upsell_posture": "helpful_only"
+  },
+  "unmet_request_policy": {
+    "mode": "polite_online_only",
+    "contact": null
+  }
 }

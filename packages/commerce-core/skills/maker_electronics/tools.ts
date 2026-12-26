@@ -1,6 +1,8 @@
 // Maker-electronics skill pack: deterministic BOM / compatibility engine (no AI).
 import type { Json, LoadedStore, SessionState, Tool, ToolResult, ToolWarning, Verifier, VerifierIssue } from "../../src/contracts.ts";
 import { referencedIds } from "../../src/protocol.ts";
+import { resolveOffer } from "../../src/tools/universal.ts";
+import { describeFixes } from "../../src/verifiers/universal.ts";
 
 type Spec = Record<string, any>;
 interface Comp {
@@ -47,12 +49,13 @@ export function runBomCheck(store: LoadedStore, session: SessionState, args: Jso
   const items: Comp[] = [];
   const warnings: ToolWarning[] = [];
   for (const it of rawItems) {
-    const id = String(typeof it === "string" ? it : it?.id || "");
-    const o = store.offersById.get(id);
+    const rawId = String(typeof it === "string" ? it : it?.id || "");
+    const o = resolveOffer(store, rawId);
     if (!o) {
-      warnings.push({ severity: "critical", code: "UNKNOWN_ID", message: `Unknown product ${id} — use real ids from search_catalog.`, about: [id] });
+      warnings.push({ severity: "critical", code: "UNKNOWN_ID", message: `Unknown product ${rawId} — use real ids from search_catalog.`, about: [rawId] });
       continue;
     }
+    const id = o.product_id;
     items.push({ id, label: o.title, owned: false, spec: (store.specs[id] || {}) as Spec, qty: Math.max(1, Number(it?.qty) || 1) });
   }
   const ownedList = [...new Set([...(Array.isArray(args.owned) ? (args.owned as any[]).map(String) : []), ...session.owned])];
@@ -179,7 +182,7 @@ const bomCriticals: Verifier = {
       if (w.severity !== "critical") continue;
       const fixes = w.fix_candidates || [];
       if (fixes.length && !fixes.some((f) => ids.includes(f))) {
-        issues.push({ code: `BOM_${w.code}`, severity: "error", message: `${w.message} Add one of: ${fixes.slice(0, 3).join(", ")} (use a kit block), or note the shopper already owns it via state_patch.owned.`, fix_ids: fixes });
+        issues.push({ code: `BOM_${w.code}`, severity: "error", message: `${w.message} Add one of: ${describeFixes(ctx.store, fixes, 3)} (use a kit block), or note the shopper already owns it via state_patch.owned.`, fix_ids: fixes });
       }
     }
     return issues;

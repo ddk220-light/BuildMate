@@ -34,5 +34,19 @@
     "specs": "research/commerce-data/stores/atelier_nomad/specs.json",
     "policies": "research/commerce-data/stores/atelier_nomad/policy_chunks.json"
   },
-  "adapter": null
+  "adapter": null,
+  "voice_profile": {
+    "persona": "quiet_luxury",
+    "warmth": "balanced",
+    "conciseness": "brief",
+    "upsell_posture": "helpful_only"
+  },
+  "unmet_request_policy": {
+    "mode": "direct_contact_exception",
+    "contact": {
+      "channel": "email",
+      "address": "studio@ateliernomad.example",
+      "note": "for bespoke engraving or bulk orders"
+    }
+  }
 }

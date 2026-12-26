@@ -1,0 +1,51 @@
+{
+  "return_window_days": 7,
+  "return_notes": "Returns are accepted within 7 days of delivery for unused items in original packaging that carry a warranty.",
+  "faulty_item_instructions": "Defective items must be reported within 7 days and returned within 15 days with all original parts, components, and accessories; return shipping is paid by the buyer.",
+  "warranty_tiers": [],
+  "dependency_rules": [
+    {
+      "id": "arduino_uno_shield",
+      "when_spec": {
+        "role": "addon"
+      },
+      "when_title_keywords": [
+        "arduino uno prototyping shield",
+        "shield"
+      ],
+      "requires_any_keywords": [
+        "arduino uno"
+      ],
+      "requires_label": "Arduino Uno board"
+    }
+  ],
+  "search_synonyms": {
+    "jumper": [
+      "dupont",
+      "m-m",
+      "m-f",
+      "f-f",
+      "f2f"
+    ],
+    "ws2812": [
+      "neopixel",
+      "addressable rgb"
+    ],
+    "alligator": [
+      "crocodile"
+    ],
+    "resistor": [
+      "ohm"
+    ]
+  },
+  "accessory_title_keywords": [
+    "jumper",
+    "cable",
+    "wire",
+    "clip",
+    "power supply",
+    "shield",
+    "extension",
+    "module"
+  ]
+}

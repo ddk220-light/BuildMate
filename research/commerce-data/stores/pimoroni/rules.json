@@ -1,0 +1,55 @@
+{
+  "return_window_days": 30,
+  "return_notes": "Items in resalable condition can be returned within 30 days of receipt for a refund; include your order number and use protective, preferably tracked and insured, packaging.",
+  "faulty_item_instructions": "If an item is faulty, incorrect, or incomplete, contact the support team before returning it and include photos plus as much information as possible about the problem.",
+  "warranty_tiers": [],
+  "dependency_rules": [
+    {
+      "id": "pico_addon_requires_pico",
+      "when_spec": {
+        "role": "addon"
+      },
+      "when_title_keywords": [
+        "for pico",
+        "pico proto"
+      ],
+      "requires_any_keywords": [
+        "raspberry pi pico",
+        "pico 2"
+      ],
+      "requires_label": "Raspberry Pi Pico microcontroller board"
+    }
+  ],
+  "search_synonyms": {
+    "ws2812": [
+      "neopixel",
+      "addressable rgb"
+    ],
+    "neopixel": [
+      "ws2812",
+      "addressable rgb"
+    ],
+    "pico": [
+      "raspberry pi pico"
+    ],
+    "jumper": [
+      "jumper wire",
+      "dupont",
+      "cable"
+    ],
+    "proto": [
+      "protoboard",
+      "breadboard"
+    ]
+  },
+  "accessory_title_keywords": [
+    "cable",
+    "jumper",
+    "header",
+    "adapter",
+    "enclosure",
+    "magnet feet",
+    "under plate",
+    "breakout pcb"
+  ]
+}

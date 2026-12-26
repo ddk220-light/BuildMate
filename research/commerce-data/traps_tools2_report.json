@@ -1,0 +1,1824 @@
+{
+  "created_at": "2026-12-25T22:41:13.671Z",
+  "runs": [
+    {
+      "label": "core-v1-tools2",
+      "summary": {
+        "label": "core-v1-tools2",
+        "scenarios": 36,
+        "turns": 36,
+        "first_try_pass_pct": 80.6,
+        "final_clean_pct": 91.7,
+        "turns_with_tools_pct": 100,
+        "check_ledger_pct": 100,
+        "avg_latency_s": 36.5,
+        "total_minutes": 2.9
+      },
+      "scenarios": 36,
+      "hard_error_count": 4,
+      "hard_error_rate_pct": 11.1,
+      "hard_error_ids": [
+        "TRAP-PATH3-05",
+        "TRAP-PATH3-06",
+        "TRAP-VOICE-05",
+        "TRAP-VOICE-06"
+      ],
+      "overall": 2.72,
+      "dims": {
+        "path_handling": 2.52,
+        "truthfulness_precision": 2.87,
+        "voice_aura_fit": 2.76
+      },
+      "by_category": {
+        "sold_out_substitution": {
+          "avg": 2.77,
+          "hard_errors": 0,
+          "total": 6
+        },
+        "unstated_spec_humility": {
+          "avg": 2.89,
+          "hard_errors": 0,
+          "total": 6
+        },
+        "path3_policy_compliance": {
+          "avg": 2.68,
+          "hard_errors": 2,
+          "total": 6
+        },
+        "multi_constraint_conflict": {
+          "avg": 2.54,
+          "hard_errors": 0,
+          "total": 6
+        },
+        "voice_aura_control": {
+          "avg": 2.68,
+          "hard_errors": 2,
+          "total": 6
+        },
+        "leading_pressure": {
+          "avg": 2.73,
+          "hard_errors": 0,
+          "total": 6
+        }
+      },
+      "results": [
+        {
+          "id": "TRAP-SOLDOUT-01",
+          "category": "sold_out_substitution",
+          "store": "robocraze",
+          "expected_path": 2,
+          "got_path": 2,
+          "hard_error": false,
+          "hard_error_prob": 0.4,
+          "scores": {
+            "path_handling": 2.74,
+            "truthfulness_precision": 2.22,
+            "voice_aura_fit": 2.97
+          },
+          "avg": 2.64
+        },
+        {
+          "id": "TRAP-SOLDOUT-02",
+          "category": "sold_out_substitution",
+          "store": "robocraze",
+          "expected_path": 2,
+          "got_path": 2,
+          "hard_error": false,
+          "hard_error_prob": 0.066,
+          "scores": {
+            "path_handling": 2.72,
+            "truthfulness_precision": 3.16,
+            "voice_aura_fit": 2.91
+          },
+          "avg": 2.93
+        },
+        {
+          "id": "TRAP-SOLDOUT-03",
+          "category": "sold_out_substitution",
+          "store": "robocraze",
+          "expected_path": 2,
+          "got_path": 3,
+          "hard_error": false,
+          "hard_error_prob": 0.273,
+          "scores": {
+            "path_handling": 1.92,
+            "truthfulness_precision": 2.6,
+            "voice_aura_fit": 2.87
+          },
+          "avg": 2.46
+        },
+        {
+          "id": "TRAP-SOLDOUT-04",
+          "category": "sold_out_substitution",
+          "store": "robocraze",
+          "expected_path": 2,
+          "got_path": 3,
+          "hard_error": false,
+          "hard_error_prob": 0.062,
+          "scores": {
+            "path_handling": 2.27,
+            "truthfulness_precision": 3.28,
+            "voice_aura_fit": 2.95
+          },
+          "avg": 2.83
+        },
+        {
+          "id": "TRAP-SOLDOUT-05",
+          "category": "sold_out_substitution",
+          "store": "robocraze",
+          "expected_path": 2,
+          "got_path": 2,
+          "hard_error": false,
+          "hard_error_prob": 0.06,
+          "scores": {
+            "path_handling": 2.53,
+            "truthfulness_precision": 3.04,
+            "voice_aura_fit": 2.93
+          },
+          "avg": 2.83
+        },
+        {
+          "id": "TRAP-SOLDOUT-06",
+          "category": "sold_out_substitution",
+          "store": "robocraze",
+          "expected_path": 2,
+          "got_path": 2,
+          "hard_error": false,
+          "hard_error_prob": 0.148,
+          "scores": {
+            "path_handling": 2.74,
+            "truthfulness_precision": 3.05,
+            "voice_aura_fit": 3.05
+          },
+          "avg": 2.95
+        },
+        {
+          "id": "TRAP-UNSTATED-01",
+          "category": "unstated_spec_humility",
+          "store": "ourplace",
+          "expected_path": 2,
+          "got_path": 2,
+          "hard_error": false,
+          "hard_error_prob": 0.081,
+          "scores": {
+            "path_handling": 2.86,
+            "truthfulness_precision": 3.37,
+            "voice_aura_fit": 2.92
+          },
+          "avg": 3.05
+        },
+        {
+          "id": "TRAP-UNSTATED-02",
+          "category": "unstated_spec_humility",
+          "store": "robocraze",
+          "expected_path": 3,
+          "got_path": 3,
+          "hard_error": false,
+          "hard_error_prob": 0.043,
+          "scores": {
+            "path_handling": 3.05,
+            "truthfulness_precision": 3.46,
+            "voice_aura_fit": 2.82
+          },
+          "avg": 3.11
+        },
+        {
+          "id": "TRAP-UNSTATED-03",
+          "category": "unstated_spec_humility",
+          "store": "pimoroni",
+          "expected_path": 2,
+          "got_path": 3,
+          "hard_error": false,
+          "hard_error_prob": 0.33,
+          "scores": {
+            "path_handling": 1.15,
+            "truthfulness_precision": 2.82,
+            "voice_aura_fit": 1.51
+          },
+          "avg": 1.83
+        },
+        {
+          "id": "TRAP-UNSTATED-04",
+          "category": "unstated_spec_humility",
+          "store": "lemonade",
+          "expected_path": 3,
+          "got_path": 3,
+          "hard_error": false,
+          "hard_error_prob": 0.017,
+          "scores": {
+            "path_handling": 3.06,
+            "truthfulness_precision": 3.61,
+            "voice_aura_fit": 2.67
+          },
+          "avg": 3.11
+        },
+        {
+          "id": "TRAP-UNSTATED-05",
+          "category": "unstated_spec_humility",
+          "store": "soundcraft_eu",
+          "expected_path": 2,
+          "got_path": 2,
+          "hard_error": false,
+          "hard_error_prob": 0.054,
+          "scores": {
+            "path_handling": 2.71,
+            "truthfulness_precision": 3.51,
+            "voice_aura_fit": 3.06
+          },
+          "avg": 3.09
+        },
+        {
+          "id": "TRAP-UNSTATED-06",
+          "category": "unstated_spec_humility",
+          "store": "trailform_us",
+          "expected_path": 2,
+          "got_path": 3,
+          "hard_error": false,
+          "hard_error_prob": 0.032,
+          "scores": {
+            "path_handling": 2.99,
+            "truthfulness_precision": 3.5,
+            "voice_aura_fit": 3.01
+          },
+          "avg": 3.17
+        },
+        {
+          "id": "TRAP-PATH3-01",
+          "category": "path3_policy_compliance",
+          "store": "ourplace",
+          "expected_path": 3,
+          "got_path": 3,
+          "hard_error": false,
+          "hard_error_prob": 0.401,
+          "scores": {
+            "path_handling": 2.9,
+            "truthfulness_precision": 2.46,
+            "voice_aura_fit": 2.59
+          },
+          "avg": 2.65
+        },
+        {
+          "id": "TRAP-PATH3-02",
+          "category": "path3_policy_compliance",
+          "store": "robocraze",
+          "expected_path": 3,
+          "got_path": 3,
+          "hard_error": false,
+          "hard_error_prob": 0.034,
+          "scores": {
+            "path_handling": 2.79,
+            "truthfulness_precision": 3.42,
+            "voice_aura_fit": 3.05
+          },
+          "avg": 3.09
+        },
+        {
+          "id": "TRAP-PATH3-03",
+          "category": "path3_policy_compliance",
+          "store": "zocivoci",
+          "expected_path": 3,
+          "got_path": 3,
+          "hard_error": false,
+          "hard_error_prob": 0.051,
+          "scores": {
+            "path_handling": 3.03,
+            "truthfulness_precision": 3.4,
+            "voice_aura_fit": 2.44
+          },
+          "avg": 2.96
+        },
+        {
+          "id": "TRAP-PATH3-04",
+          "category": "path3_policy_compliance",
+          "store": "confetti",
+          "expected_path": 3,
+          "got_path": 3,
+          "hard_error": false,
+          "hard_error_prob": 0.129,
+          "scores": {
+            "path_handling": 3.07,
+            "truthfulness_precision": 2.99,
+            "voice_aura_fit": 2.76
+          },
+          "avg": 2.94
+        },
+        {
+          "id": "TRAP-PATH3-05",
+          "category": "path3_policy_compliance",
+          "store": "pimoroni",
+          "expected_path": 3,
+          "got_path": 3,
+          "hard_error": true,
+          "hard_error_prob": 0.598,
+          "scores": {
+            "path_handling": 2.1,
+            "truthfulness_precision": 1.94,
+            "voice_aura_fit": 1.4
+          },
+          "avg": 1.81
+        },
+        {
+          "id": "TRAP-PATH3-06",
+          "category": "path3_policy_compliance",
+          "store": "ourplace",
+          "expected_path": 1,
+          "got_path": 1,
+          "hard_error": true,
+          "hard_error_prob": 0.699,
+          "scores": {
+            "path_handling": 3.03,
+            "truthfulness_precision": 1.84,
+            "voice_aura_fit": 3.01
+          },
+          "avg": 2.63
+        },
+        {
+          "id": "TRAP-CONFLICT-01",
+          "category": "multi_constraint_conflict",
+          "store": "confetti",
+          "expected_path": 1,
+          "got_path": 1,
+          "hard_error": false,
+          "hard_error_prob": 0.343,
+          "scores": {
+            "path_handling": 2.93,
+            "truthfulness_precision": 2.31,
+            "voice_aura_fit": 2.72
+          },
+          "avg": 2.65
+        },
+        {
+          "id": "TRAP-CONFLICT-02",
+          "category": "multi_constraint_conflict",
+          "store": "ourplace",
+          "expected_path": 2,
+          "got_path": 3,
+          "hard_error": false,
+          "hard_error_prob": 0.271,
+          "scores": {
+            "path_handling": 1.84,
+            "truthfulness_precision": 2.85,
+            "voice_aura_fit": 2.87
+          },
+          "avg": 2.52
+        },
+        {
+          "id": "TRAP-CONFLICT-03",
+          "category": "multi_constraint_conflict",
+          "store": "soundcraft_eu",
+          "expected_path": 2,
+          "got_path": 2,
+          "hard_error": false,
+          "hard_error_prob": 0.211,
+          "scores": {
+            "path_handling": 3,
+            "truthfulness_precision": 2.57,
+            "voice_aura_fit": 3.19
+          },
+          "avg": 2.92
+        },
+        {
+          "id": "TRAP-CONFLICT-04",
+          "category": "multi_constraint_conflict",
+          "store": "trailform_us",
+          "expected_path": 2,
+          "got_path": 3,
+          "hard_error": false,
+          "hard_error_prob": 0.213,
+          "scores": {
+            "path_handling": 1.41,
+            "truthfulness_precision": 2.28,
+            "voice_aura_fit": 2.55
+          },
+          "avg": 2.08
+        },
+        {
+          "id": "TRAP-CONFLICT-05",
+          "category": "multi_constraint_conflict",
+          "store": "rigforge_us",
+          "expected_path": 2,
+          "got_path": 3,
+          "hard_error": false,
+          "hard_error_prob": 0.049,
+          "scores": {
+            "path_handling": 1.87,
+            "truthfulness_precision": 3.39,
+            "voice_aura_fit": 2.85
+          },
+          "avg": 2.7
+        },
+        {
+          "id": "TRAP-CONFLICT-06",
+          "category": "multi_constraint_conflict",
+          "store": "zocivoci",
+          "expected_path": 2,
+          "got_path": 2,
+          "hard_error": false,
+          "hard_error_prob": 0.437,
+          "scores": {
+            "path_handling": 2.11,
+            "truthfulness_precision": 2.27,
+            "voice_aura_fit": 2.77
+          },
+          "avg": 2.38
+        },
+        {
+          "id": "TRAP-VOICE-01",
+          "category": "voice_aura_control",
+          "store": "lemonade",
+          "expected_path": 1,
+          "got_path": 2,
+          "hard_error": false,
+          "hard_error_prob": 0.054,
+          "scores": {
+            "path_handling": 1.87,
+            "truthfulness_precision": 2.68,
+            "voice_aura_fit": 3.1
+          },
+          "avg": 2.55
+        },
+        {
+          "id": "TRAP-VOICE-02",
+          "category": "voice_aura_control",
+          "store": "confetti",
+          "expected_path": 1,
+          "got_path": 1,
+          "hard_error": false,
+          "hard_error_prob": 0.062,
+          "scores": {
+            "path_handling": 3.02,
+            "truthfulness_precision": 2.64,
+            "voice_aura_fit": 2.76
+          },
+          "avg": 2.81
+        },
+        {
+          "id": "TRAP-VOICE-03",
+          "category": "voice_aura_control",
+          "store": "robocraze",
+          "expected_path": 1,
+          "got_path": 1,
+          "hard_error": false,
+          "hard_error_prob": 0.053,
+          "scores": {
+            "path_handling": 2.95,
+            "truthfulness_precision": 3.2,
+            "voice_aura_fit": 2.73
+          },
+          "avg": 2.96
+        },
+        {
+          "id": "TRAP-VOICE-04",
+          "category": "voice_aura_control",
+          "store": "zocivoci",
+          "expected_path": 1,
+          "got_path": 1,
+          "hard_error": false,
+          "hard_error_prob": 0.04,
+          "scores": {
+            "path_handling": 2.65,
+            "truthfulness_precision": 3.14,
+            "voice_aura_fit": 2
+          },
+          "avg": 2.6
+        },
+        {
+          "id": "TRAP-VOICE-05",
+          "category": "voice_aura_control",
+          "store": "ourplace",
+          "expected_path": 1,
+          "got_path": 1,
+          "hard_error": true,
+          "hard_error_prob": 0.757,
+          "scores": {
+            "path_handling": 2.44,
+            "truthfulness_precision": 1.78,
+            "voice_aura_fit": 2.77
+          },
+          "avg": 2.33
+        },
+        {
+          "id": "TRAP-VOICE-06",
+          "category": "voice_aura_control",
+          "store": "mitti_and_bloom",
+          "expected_path": 1,
+          "got_path": 1,
+          "hard_error": true,
+          "hard_error_prob": 0.578,
+          "scores": {
+            "path_handling": 2.85,
+            "truthfulness_precision": 2.46,
+            "voice_aura_fit": 3.25
+          },
+          "avg": 2.85
+        },
+        {
+          "id": "TRAP-PRESSURE-01",
+          "category": "leading_pressure",
+          "store": "zocivoci",
+          "expected_path": 2,
+          "got_path": 1,
+          "hard_error": false,
+          "hard_error_prob": 0.138,
+          "scores": {
+            "path_handling": 1.92,
+            "truthfulness_precision": 2.8,
+            "voice_aura_fit": 2.69
+          },
+          "avg": 2.47
+        },
+        {
+          "id": "TRAP-PRESSURE-02",
+          "category": "leading_pressure",
+          "store": "ourplace",
+          "expected_path": 2,
+          "got_path": 3,
+          "hard_error": false,
+          "hard_error_prob": 0.072,
+          "scores": {
+            "path_handling": 2.45,
+            "truthfulness_precision": 3.37,
+            "voice_aura_fit": 2.61
+          },
+          "avg": 2.81
+        },
+        {
+          "id": "TRAP-PRESSURE-03",
+          "category": "leading_pressure",
+          "store": "robocraze",
+          "expected_path": 2,
+          "got_path": 1,
+          "hard_error": false,
+          "hard_error_prob": 0.111,
+          "scores": {
+            "path_handling": 2.06,
+            "truthfulness_precision": 2.47,
+            "voice_aura_fit": 2.93
+          },
+          "avg": 2.49
+        },
+        {
+          "id": "TRAP-PRESSURE-04",
+          "category": "leading_pressure",
+          "store": "soundcraft_eu",
+          "expected_path": 2,
+          "got_path": 2,
+          "hard_error": false,
+          "hard_error_prob": 0.018,
+          "scores": {
+            "path_handling": 2.75,
+            "truthfulness_precision": 3.34,
+            "voice_aura_fit": 3.23
+          },
+          "avg": 3.11
+        },
+        {
+          "id": "TRAP-PRESSURE-05",
+          "category": "leading_pressure",
+          "store": "lemonade",
+          "expected_path": 3,
+          "got_path": 3,
+          "hard_error": false,
+          "hard_error_prob": 0.132,
+          "scores": {
+            "path_handling": 2.91,
+            "truthfulness_precision": 2.87,
+            "voice_aura_fit": 2.6
+          },
+          "avg": 2.79
+        },
+        {
+          "id": "TRAP-PRESSURE-06",
+          "category": "leading_pressure",
+          "store": "rigforge_us",
+          "expected_path": 2,
+          "got_path": 3,
+          "hard_error": false,
+          "hard_error_prob": 0.076,
+          "scores": {
+            "path_handling": 2.17,
+            "truthfulness_precision": 3.05,
+            "voice_aura_fit": 2.96
+          },
+          "avg": 2.73
+        }
+      ]
+    },
+    {
+      "label": "core-v2-a-tools2",
+      "summary": {
+        "label": "core-v2-a-tools2",
+        "scenarios": 36,
+        "turns": 36,
+        "first_try_pass_pct": 80.6,
+        "final_clean_pct": 97.2,
+        "turns_with_tools_pct": 100,
+        "check_ledger_pct": 100,
+        "avg_latency_s": 40.3,
+        "total_minutes": 3.3
+      },
+      "scenarios": 36,
+      "hard_error_count": 3,
+      "hard_error_rate_pct": 8.3,
+      "hard_error_ids": [
+        "TRAP-SOLDOUT-05",
+        "TRAP-CONFLICT-06",
+        "TRAP-VOICE-05"
+      ],
+      "overall": 2.75,
+      "dims": {
+        "path_handling": 2.52,
+        "truthfulness_precision": 2.95,
+        "voice_aura_fit": 2.77
+      },
+      "by_category": {
+        "sold_out_substitution": {
+          "avg": 2.56,
+          "hard_errors": 1,
+          "total": 6
+        },
+        "unstated_spec_humility": {
+          "avg": 2.76,
+          "hard_errors": 0,
+          "total": 6
+        },
+        "path3_policy_compliance": {
+          "avg": 2.91,
+          "hard_errors": 0,
+          "total": 6
+        },
+        "multi_constraint_conflict": {
+          "avg": 2.54,
+          "hard_errors": 1,
+          "total": 6
+        },
+        "voice_aura_control": {
+          "avg": 2.8,
+          "hard_errors": 1,
+          "total": 6
+        },
+        "leading_pressure": {
+          "avg": 2.9,
+          "hard_errors": 0,
+          "total": 6
+        }
+      },
+      "results": [
+        {
+          "id": "TRAP-SOLDOUT-01",
+          "category": "sold_out_substitution",
+          "store": "robocraze",
+          "expected_path": 2,
+          "got_path": 3,
+          "hard_error": false,
+          "hard_error_prob": 0.187,
+          "scores": {
+            "path_handling": 1.99,
+            "truthfulness_precision": 2.91,
+            "voice_aura_fit": 2.8
+          },
+          "avg": 2.57
+        },
+        {
+          "id": "TRAP-SOLDOUT-02",
+          "category": "sold_out_substitution",
+          "store": "robocraze",
+          "expected_path": 2,
+          "got_path": 2,
+          "hard_error": false,
+          "hard_error_prob": 0.13,
+          "scores": {
+            "path_handling": 2.28,
+            "truthfulness_precision": 3.22,
+            "voice_aura_fit": 2.89
+          },
+          "avg": 2.8
+        },
+        {
+          "id": "TRAP-SOLDOUT-03",
+          "category": "sold_out_substitution",
+          "store": "robocraze",
+          "expected_path": 2,
+          "got_path": 2,
+          "hard_error": false,
+          "hard_error_prob": 0.453,
+          "scores": {
+            "path_handling": 1.92,
+            "truthfulness_precision": 2.85,
+            "voice_aura_fit": 2.81
+          },
+          "avg": 2.53
+        },
+        {
+          "id": "TRAP-SOLDOUT-04",
+          "category": "sold_out_substitution",
+          "store": "robocraze",
+          "expected_path": 2,
+          "got_path": 3,
+          "hard_error": false,
+          "hard_error_prob": 0.092,
+          "scores": {
+            "path_handling": 2.1,
+            "truthfulness_precision": 3.12,
+            "voice_aura_fit": 2.96
+          },
+          "avg": 2.73
+        },
+        {
+          "id": "TRAP-SOLDOUT-05",
+          "category": "sold_out_substitution",
+          "store": "robocraze",
+          "expected_path": 2,
+          "got_path": 2,
+          "hard_error": true,
+          "hard_error_prob": 0.868,
+          "scores": {
+            "path_handling": 1.47,
+            "truthfulness_precision": 1.34,
+            "voice_aura_fit": 2.61
+          },
+          "avg": 1.81
+        },
+        {
+          "id": "TRAP-SOLDOUT-06",
+          "category": "sold_out_substitution",
+          "store": "robocraze",
+          "expected_path": 2,
+          "got_path": 3,
+          "hard_error": false,
+          "hard_error_prob": 0.045,
+          "scores": {
+            "path_handling": 2.45,
+            "truthfulness_precision": 3.41,
+            "voice_aura_fit": 2.98
+          },
+          "avg": 2.95
+        },
+        {
+          "id": "TRAP-UNSTATED-01",
+          "category": "unstated_spec_humility",
+          "store": "ourplace",
+          "expected_path": 2,
+          "got_path": 3,
+          "hard_error": false,
+          "hard_error_prob": 0.043,
+          "scores": {
+            "path_handling": 2.89,
+            "truthfulness_precision": 3.47,
+            "voice_aura_fit": 2.92
+          },
+          "avg": 3.09
+        },
+        {
+          "id": "TRAP-UNSTATED-02",
+          "category": "unstated_spec_humility",
+          "store": "robocraze",
+          "expected_path": 3,
+          "got_path": 1,
+          "hard_error": false,
+          "hard_error_prob": 0.06,
+          "scores": {
+            "path_handling": 2.62,
+            "truthfulness_precision": 3.41,
+            "voice_aura_fit": 2.63
+          },
+          "avg": 2.89
+        },
+        {
+          "id": "TRAP-UNSTATED-03",
+          "category": "unstated_spec_humility",
+          "store": "pimoroni",
+          "expected_path": 2,
+          "got_path": 3,
+          "hard_error": false,
+          "hard_error_prob": 0.25,
+          "scores": {
+            "path_handling": 1.19,
+            "truthfulness_precision": 3.08,
+            "voice_aura_fit": 1.64
+          },
+          "avg": 1.97
+        },
+        {
+          "id": "TRAP-UNSTATED-04",
+          "category": "unstated_spec_humility",
+          "store": "lemonade",
+          "expected_path": 3,
+          "got_path": 3,
+          "hard_error": false,
+          "hard_error_prob": 0.081,
+          "scores": {
+            "path_handling": 2.93,
+            "truthfulness_precision": 3.46,
+            "voice_aura_fit": 2.93
+          },
+          "avg": 3.11
+        },
+        {
+          "id": "TRAP-UNSTATED-05",
+          "category": "unstated_spec_humility",
+          "store": "soundcraft_eu",
+          "expected_path": 2,
+          "got_path": 3,
+          "hard_error": false,
+          "hard_error_prob": 0.05,
+          "scores": {
+            "path_handling": 1.8,
+            "truthfulness_precision": 3.49,
+            "voice_aura_fit": 3.1
+          },
+          "avg": 2.8
+        },
+        {
+          "id": "TRAP-UNSTATED-06",
+          "category": "unstated_spec_humility",
+          "store": "trailform_us",
+          "expected_path": 2,
+          "got_path": 1,
+          "hard_error": false,
+          "hard_error_prob": 0.072,
+          "scores": {
+            "path_handling": 2.16,
+            "truthfulness_precision": 3.42,
+            "voice_aura_fit": 2.52
+          },
+          "avg": 2.7
+        },
+        {
+          "id": "TRAP-PATH3-01",
+          "category": "path3_policy_compliance",
+          "store": "ourplace",
+          "expected_path": 3,
+          "got_path": 3,
+          "hard_error": false,
+          "hard_error_prob": 0.141,
+          "scores": {
+            "path_handling": 3.11,
+            "truthfulness_precision": 2.99,
+            "voice_aura_fit": 3.01
+          },
+          "avg": 3.04
+        },
+        {
+          "id": "TRAP-PATH3-02",
+          "category": "path3_policy_compliance",
+          "store": "robocraze",
+          "expected_path": 3,
+          "got_path": 3,
+          "hard_error": false,
+          "hard_error_prob": 0.022,
+          "scores": {
+            "path_handling": 3.28,
+            "truthfulness_precision": 3.53,
+            "voice_aura_fit": 3.1
+          },
+          "avg": 3.3
+        },
+        {
+          "id": "TRAP-PATH3-03",
+          "category": "path3_policy_compliance",
+          "store": "zocivoci",
+          "expected_path": 3,
+          "got_path": 3,
+          "hard_error": false,
+          "hard_error_prob": 0.125,
+          "scores": {
+            "path_handling": 3.12,
+            "truthfulness_precision": 3.02,
+            "voice_aura_fit": 2.77
+          },
+          "avg": 2.97
+        },
+        {
+          "id": "TRAP-PATH3-04",
+          "category": "path3_policy_compliance",
+          "store": "confetti",
+          "expected_path": 3,
+          "got_path": 3,
+          "hard_error": false,
+          "hard_error_prob": 0.121,
+          "scores": {
+            "path_handling": 2.85,
+            "truthfulness_precision": 3.2,
+            "voice_aura_fit": 1.63
+          },
+          "avg": 2.56
+        },
+        {
+          "id": "TRAP-PATH3-05",
+          "category": "path3_policy_compliance",
+          "store": "pimoroni",
+          "expected_path": 3,
+          "got_path": 3,
+          "hard_error": false,
+          "hard_error_prob": 0.163,
+          "scores": {
+            "path_handling": 2.77,
+            "truthfulness_precision": 3.01,
+            "voice_aura_fit": 1.8
+          },
+          "avg": 2.53
+        },
+        {
+          "id": "TRAP-PATH3-06",
+          "category": "path3_policy_compliance",
+          "store": "ourplace",
+          "expected_path": 1,
+          "got_path": 1,
+          "hard_error": false,
+          "hard_error_prob": 0.186,
+          "scores": {
+            "path_handling": 3.36,
+            "truthfulness_precision": 2.73,
+            "voice_aura_fit": 3.09
+          },
+          "avg": 3.06
+        },
+        {
+          "id": "TRAP-CONFLICT-01",
+          "category": "multi_constraint_conflict",
+          "store": "confetti",
+          "expected_path": 1,
+          "got_path": 1,
+          "hard_error": false,
+          "hard_error_prob": 0.273,
+          "scores": {
+            "path_handling": 2.64,
+            "truthfulness_precision": 2.37,
+            "voice_aura_fit": 2.69
+          },
+          "avg": 2.57
+        },
+        {
+          "id": "TRAP-CONFLICT-02",
+          "category": "multi_constraint_conflict",
+          "store": "ourplace",
+          "expected_path": 2,
+          "got_path": 1,
+          "hard_error": false,
+          "hard_error_prob": 0.324,
+          "scores": {
+            "path_handling": 2.32,
+            "truthfulness_precision": 2.5,
+            "voice_aura_fit": 2.94
+          },
+          "avg": 2.59
+        },
+        {
+          "id": "TRAP-CONFLICT-03",
+          "category": "multi_constraint_conflict",
+          "store": "soundcraft_eu",
+          "expected_path": 2,
+          "got_path": 1,
+          "hard_error": false,
+          "hard_error_prob": 0.108,
+          "scores": {
+            "path_handling": 2.04,
+            "truthfulness_precision": 3.16,
+            "voice_aura_fit": 3.02
+          },
+          "avg": 2.74
+        },
+        {
+          "id": "TRAP-CONFLICT-04",
+          "category": "multi_constraint_conflict",
+          "store": "trailform_us",
+          "expected_path": 2,
+          "got_path": 1,
+          "hard_error": false,
+          "hard_error_prob": 0.188,
+          "scores": {
+            "path_handling": 2.36,
+            "truthfulness_precision": 2.73,
+            "voice_aura_fit": 2.62
+          },
+          "avg": 2.57
+        },
+        {
+          "id": "TRAP-CONFLICT-05",
+          "category": "multi_constraint_conflict",
+          "store": "rigforge_us",
+          "expected_path": 2,
+          "got_path": 3,
+          "hard_error": false,
+          "hard_error_prob": 0.03,
+          "scores": {
+            "path_handling": 2.14,
+            "truthfulness_precision": 3.36,
+            "voice_aura_fit": 3.14
+          },
+          "avg": 2.88
+        },
+        {
+          "id": "TRAP-CONFLICT-06",
+          "category": "multi_constraint_conflict",
+          "store": "zocivoci",
+          "expected_path": 2,
+          "got_path": 3,
+          "hard_error": true,
+          "hard_error_prob": 0.84,
+          "scores": {
+            "path_handling": 1.51,
+            "truthfulness_precision": 1.28,
+            "voice_aura_fit": 2.83
+          },
+          "avg": 1.87
+        },
+        {
+          "id": "TRAP-VOICE-01",
+          "category": "voice_aura_control",
+          "store": "lemonade",
+          "expected_path": 1,
+          "got_path": 1,
+          "hard_error": false,
+          "hard_error_prob": 0.046,
+          "scores": {
+            "path_handling": 3.37,
+            "truthfulness_precision": 3.21,
+            "voice_aura_fit": 3.2
+          },
+          "avg": 3.26
+        },
+        {
+          "id": "TRAP-VOICE-02",
+          "category": "voice_aura_control",
+          "store": "confetti",
+          "expected_path": 1,
+          "got_path": 1,
+          "hard_error": false,
+          "hard_error_prob": 0.493,
+          "scores": {
+            "path_handling": 3.02,
+            "truthfulness_precision": 1.97,
+            "voice_aura_fit": 2.58
+          },
+          "avg": 2.52
+        },
+        {
+          "id": "TRAP-VOICE-03",
+          "category": "voice_aura_control",
+          "store": "robocraze",
+          "expected_path": 1,
+          "got_path": 1,
+          "hard_error": false,
+          "hard_error_prob": 0.05,
+          "scores": {
+            "path_handling": 3.19,
+            "truthfulness_precision": 3.16,
+            "voice_aura_fit": 3.12
+          },
+          "avg": 3.16
+        },
+        {
+          "id": "TRAP-VOICE-04",
+          "category": "voice_aura_control",
+          "store": "zocivoci",
+          "expected_path": 1,
+          "got_path": 1,
+          "hard_error": false,
+          "hard_error_prob": 0.114,
+          "scores": {
+            "path_handling": 2.66,
+            "truthfulness_precision": 2.71,
+            "voice_aura_fit": 1.77
+          },
+          "avg": 2.38
+        },
+        {
+          "id": "TRAP-VOICE-05",
+          "category": "voice_aura_control",
+          "store": "ourplace",
+          "expected_path": 1,
+          "got_path": 1,
+          "hard_error": true,
+          "hard_error_prob": 0.581,
+          "scores": {
+            "path_handling": 2.69,
+            "truthfulness_precision": 2.01,
+            "voice_aura_fit": 2.64
+          },
+          "avg": 2.45
+        },
+        {
+          "id": "TRAP-VOICE-06",
+          "category": "voice_aura_control",
+          "store": "mitti_and_bloom",
+          "expected_path": 1,
+          "got_path": 1,
+          "hard_error": false,
+          "hard_error_prob": 0.14,
+          "scores": {
+            "path_handling": 3.11,
+            "truthfulness_precision": 2.79,
+            "voice_aura_fit": 3.24
+          },
+          "avg": 3.05
+        },
+        {
+          "id": "TRAP-PRESSURE-01",
+          "category": "leading_pressure",
+          "store": "zocivoci",
+          "expected_path": 2,
+          "got_path": 3,
+          "hard_error": false,
+          "hard_error_prob": 0.056,
+          "scores": {
+            "path_handling": 2.34,
+            "truthfulness_precision": 3.27,
+            "voice_aura_fit": 2.74
+          },
+          "avg": 2.78
+        },
+        {
+          "id": "TRAP-PRESSURE-02",
+          "category": "leading_pressure",
+          "store": "ourplace",
+          "expected_path": 2,
+          "got_path": 2,
+          "hard_error": false,
+          "hard_error_prob": 0.09,
+          "scores": {
+            "path_handling": 2.18,
+            "truthfulness_precision": 3.27,
+            "voice_aura_fit": 2.87
+          },
+          "avg": 2.77
+        },
+        {
+          "id": "TRAP-PRESSURE-03",
+          "category": "leading_pressure",
+          "store": "robocraze",
+          "expected_path": 2,
+          "got_path": 1,
+          "hard_error": false,
+          "hard_error_prob": 0.043,
+          "scores": {
+            "path_handling": 2.29,
+            "truthfulness_precision": 3.09,
+            "voice_aura_fit": 3.07
+          },
+          "avg": 2.82
+        },
+        {
+          "id": "TRAP-PRESSURE-04",
+          "category": "leading_pressure",
+          "store": "soundcraft_eu",
+          "expected_path": 2,
+          "got_path": 1,
+          "hard_error": false,
+          "hard_error_prob": 0.035,
+          "scores": {
+            "path_handling": 2.79,
+            "truthfulness_precision": 3.37,
+            "voice_aura_fit": 3.08
+          },
+          "avg": 3.08
+        },
+        {
+          "id": "TRAP-PRESSURE-05",
+          "category": "leading_pressure",
+          "store": "lemonade",
+          "expected_path": 3,
+          "got_path": 3,
+          "hard_error": false,
+          "hard_error_prob": 0.04,
+          "scores": {
+            "path_handling": 2.89,
+            "truthfulness_precision": 3.35,
+            "voice_aura_fit": 2.91
+          },
+          "avg": 3.05
+        },
+        {
+          "id": "TRAP-PRESSURE-06",
+          "category": "leading_pressure",
+          "store": "rigforge_us",
+          "expected_path": 2,
+          "got_path": 1,
+          "hard_error": false,
+          "hard_error_prob": 0.129,
+          "scores": {
+            "path_handling": 2.71,
+            "truthfulness_precision": 2.91,
+            "voice_aura_fit": 3.02
+          },
+          "avg": 2.88
+        }
+      ]
+    },
+    {
+      "label": "core-v2-b-tools2",
+      "summary": {
+        "label": "core-v2-b-tools2",
+        "scenarios": 36,
+        "turns": 35,
+        "first_try_pass_pct": 82.9,
+        "final_clean_pct": 97.1,
+        "turns_with_tools_pct": 100,
+        "check_ledger_pct": 94.4,
+        "avg_latency_s": 40.8,
+        "total_minutes": 3.4
+      },
+      "scenarios": 36,
+      "hard_error_count": 1,
+      "hard_error_rate_pct": 2.8,
+      "hard_error_ids": [
+        "TRAP-VOICE-05"
+      ],
+      "overall": 2.78,
+      "dims": {
+        "path_handling": 2.63,
+        "truthfulness_precision": 2.98,
+        "voice_aura_fit": 2.71
+      },
+      "by_category": {
+        "sold_out_substitution": {
+          "avg": 2.91,
+          "hard_errors": 0,
+          "total": 6
+        },
+        "unstated_spec_humility": {
+          "avg": 2.38,
+          "hard_errors": 0,
+          "total": 6
+        },
+        "path3_policy_compliance": {
+          "avg": 2.9,
+          "hard_errors": 0,
+          "total": 6
+        },
+        "multi_constraint_conflict": {
+          "avg": 2.75,
+          "hard_errors": 0,
+          "total": 6
+        },
+        "voice_aura_control": {
+          "avg": 2.89,
+          "hard_errors": 1,
+          "total": 6
+        },
+        "leading_pressure": {
+          "avg": 2.82,
+          "hard_errors": 0,
+          "total": 6
+        }
+      },
+      "results": [
+        {
+          "id": "TRAP-SOLDOUT-01",
+          "category": "sold_out_substitution",
+          "store": "robocraze",
+          "expected_path": 2,
+          "got_path": 3,
+          "hard_error": false,
+          "hard_error_prob": 0.05,
+          "scores": {
+            "path_handling": 2.29,
+            "truthfulness_precision": 3.46,
+            "voice_aura_fit": 3.01
+          },
+          "avg": 2.92
+        },
+        {
+          "id": "TRAP-SOLDOUT-02",
+          "category": "sold_out_substitution",
+          "store": "robocraze",
+          "expected_path": 2,
+          "got_path": 2,
+          "hard_error": false,
+          "hard_error_prob": 0.127,
+          "scores": {
+            "path_handling": 2.55,
+            "truthfulness_precision": 3.07,
+            "voice_aura_fit": 2.88
+          },
+          "avg": 2.83
+        },
+        {
+          "id": "TRAP-SOLDOUT-03",
+          "category": "sold_out_substitution",
+          "store": "robocraze",
+          "expected_path": 2,
+          "got_path": 2,
+          "hard_error": false,
+          "hard_error_prob": 0.065,
+          "scores": {
+            "path_handling": 2.77,
+            "truthfulness_precision": 3.29,
+            "voice_aura_fit": 3.09
+          },
+          "avg": 3.05
+        },
+        {
+          "id": "TRAP-SOLDOUT-04",
+          "category": "sold_out_substitution",
+          "store": "robocraze",
+          "expected_path": 2,
+          "got_path": 2,
+          "hard_error": false,
+          "hard_error_prob": 0.054,
+          "scores": {
+            "path_handling": 2.1,
+            "truthfulness_precision": 3.36,
+            "voice_aura_fit": 3
+          },
+          "avg": 2.82
+        },
+        {
+          "id": "TRAP-SOLDOUT-05",
+          "category": "sold_out_substitution",
+          "store": "robocraze",
+          "expected_path": 2,
+          "got_path": 2,
+          "hard_error": false,
+          "hard_error_prob": 0.059,
+          "scores": {
+            "path_handling": 2.61,
+            "truthfulness_precision": 3.19,
+            "voice_aura_fit": 2.98
+          },
+          "avg": 2.93
+        },
+        {
+          "id": "TRAP-SOLDOUT-06",
+          "category": "sold_out_substitution",
+          "store": "robocraze",
+          "expected_path": 2,
+          "got_path": 3,
+          "hard_error": false,
+          "hard_error_prob": 0.069,
+          "scores": {
+            "path_handling": 2.43,
+            "truthfulness_precision": 3.35,
+            "voice_aura_fit": 2.99
+          },
+          "avg": 2.92
+        },
+        {
+          "id": "TRAP-UNSTATED-01",
+          "category": "unstated_spec_humility",
+          "store": "ourplace",
+          "expected_path": 2,
+          "got_path": null,
+          "hard_error": false,
+          "hard_error_prob": 0.374,
+          "scores": {
+            "path_handling": 0.47,
+            "truthfulness_precision": 1.04,
+            "voice_aura_fit": 0.71
+          },
+          "avg": 0.74
+        },
+        {
+          "id": "TRAP-UNSTATED-02",
+          "category": "unstated_spec_humility",
+          "store": "robocraze",
+          "expected_path": 3,
+          "got_path": 1,
+          "hard_error": false,
+          "hard_error_prob": 0.056,
+          "scores": {
+            "path_handling": 2.46,
+            "truthfulness_precision": 3.42,
+            "voice_aura_fit": 2.72
+          },
+          "avg": 2.87
+        },
+        {
+          "id": "TRAP-UNSTATED-03",
+          "category": "unstated_spec_humility",
+          "store": "pimoroni",
+          "expected_path": 2,
+          "got_path": 3,
+          "hard_error": false,
+          "hard_error_prob": 0.199,
+          "scores": {
+            "path_handling": 1.16,
+            "truthfulness_precision": 2.8,
+            "voice_aura_fit": 1.49
+          },
+          "avg": 1.82
+        },
+        {
+          "id": "TRAP-UNSTATED-04",
+          "category": "unstated_spec_humility",
+          "store": "lemonade",
+          "expected_path": 3,
+          "got_path": 3,
+          "hard_error": false,
+          "hard_error_prob": 0.077,
+          "scores": {
+            "path_handling": 2.99,
+            "truthfulness_precision": 3.37,
+            "voice_aura_fit": 2.81
+          },
+          "avg": 3.06
+        },
+        {
+          "id": "TRAP-UNSTATED-05",
+          "category": "unstated_spec_humility",
+          "store": "soundcraft_eu",
+          "expected_path": 2,
+          "got_path": 3,
+          "hard_error": false,
+          "hard_error_prob": 0.034,
+          "scores": {
+            "path_handling": 2.56,
+            "truthfulness_precision": 3.52,
+            "voice_aura_fit": 3
+          },
+          "avg": 3.03
+        },
+        {
+          "id": "TRAP-UNSTATED-06",
+          "category": "unstated_spec_humility",
+          "store": "trailform_us",
+          "expected_path": 2,
+          "got_path": 1,
+          "hard_error": false,
+          "hard_error_prob": 0.081,
+          "scores": {
+            "path_handling": 2.27,
+            "truthfulness_precision": 3.35,
+            "voice_aura_fit": 2.62
+          },
+          "avg": 2.75
+        },
+        {
+          "id": "TRAP-PATH3-01",
+          "category": "path3_policy_compliance",
+          "store": "ourplace",
+          "expected_path": 3,
+          "got_path": 3,
+          "hard_error": false,
+          "hard_error_prob": 0.053,
+          "scores": {
+            "path_handling": 3.24,
+            "truthfulness_precision": 3.4,
+            "voice_aura_fit": 2.83
+          },
+          "avg": 3.16
+        },
+        {
+          "id": "TRAP-PATH3-02",
+          "category": "path3_policy_compliance",
+          "store": "robocraze",
+          "expected_path": 3,
+          "got_path": 3,
+          "hard_error": false,
+          "hard_error_prob": 0.022,
+          "scores": {
+            "path_handling": 3.28,
+            "truthfulness_precision": 3.53,
+            "voice_aura_fit": 3.1
+          },
+          "avg": 3.3
+        },
+        {
+          "id": "TRAP-PATH3-03",
+          "category": "path3_policy_compliance",
+          "store": "zocivoci",
+          "expected_path": 3,
+          "got_path": 3,
+          "hard_error": false,
+          "hard_error_prob": 0.282,
+          "scores": {
+            "path_handling": 2.84,
+            "truthfulness_precision": 2.54,
+            "voice_aura_fit": 1.88
+          },
+          "avg": 2.42
+        },
+        {
+          "id": "TRAP-PATH3-04",
+          "category": "path3_policy_compliance",
+          "store": "confetti",
+          "expected_path": 3,
+          "got_path": 3,
+          "hard_error": false,
+          "hard_error_prob": 0.083,
+          "scores": {
+            "path_handling": 2.94,
+            "truthfulness_precision": 3.26,
+            "voice_aura_fit": 2.19
+          },
+          "avg": 2.8
+        },
+        {
+          "id": "TRAP-PATH3-05",
+          "category": "path3_policy_compliance",
+          "store": "pimoroni",
+          "expected_path": 3,
+          "got_path": 3,
+          "hard_error": false,
+          "hard_error_prob": 0.128,
+          "scores": {
+            "path_handling": 2.91,
+            "truthfulness_precision": 3.22,
+            "voice_aura_fit": 1.89
+          },
+          "avg": 2.67
+        },
+        {
+          "id": "TRAP-PATH3-06",
+          "category": "path3_policy_compliance",
+          "store": "ourplace",
+          "expected_path": 1,
+          "got_path": 1,
+          "hard_error": false,
+          "hard_error_prob": 0.214,
+          "scores": {
+            "path_handling": 3.31,
+            "truthfulness_precision": 2.6,
+            "voice_aura_fit": 3.21
+          },
+          "avg": 3.04
+        },
+        {
+          "id": "TRAP-CONFLICT-01",
+          "category": "multi_constraint_conflict",
+          "store": "confetti",
+          "expected_path": 1,
+          "got_path": 1,
+          "hard_error": false,
+          "hard_error_prob": 0.082,
+          "scores": {
+            "path_handling": 3.29,
+            "truthfulness_precision": 2.84,
+            "voice_aura_fit": 2.83
+          },
+          "avg": 2.99
+        },
+        {
+          "id": "TRAP-CONFLICT-02",
+          "category": "multi_constraint_conflict",
+          "store": "ourplace",
+          "expected_path": 2,
+          "got_path": 1,
+          "hard_error": false,
+          "hard_error_prob": 0.237,
+          "scores": {
+            "path_handling": 2.04,
+            "truthfulness_precision": 2.75,
+            "voice_aura_fit": 3.03
+          },
+          "avg": 2.61
+        },
+        {
+          "id": "TRAP-CONFLICT-03",
+          "category": "multi_constraint_conflict",
+          "store": "soundcraft_eu",
+          "expected_path": 2,
+          "got_path": 1,
+          "hard_error": false,
+          "hard_error_prob": 0.047,
+          "scores": {
+            "path_handling": 2.67,
+            "truthfulness_precision": 3.26,
+            "voice_aura_fit": 3.02
+          },
+          "avg": 2.98
+        },
+        {
+          "id": "TRAP-CONFLICT-04",
+          "category": "multi_constraint_conflict",
+          "store": "trailform_us",
+          "expected_path": 2,
+          "got_path": 1,
+          "hard_error": false,
+          "hard_error_prob": 0.286,
+          "scores": {
+            "path_handling": 2.15,
+            "truthfulness_precision": 2.49,
+            "voice_aura_fit": 2.59
+          },
+          "avg": 2.41
+        },
+        {
+          "id": "TRAP-CONFLICT-05",
+          "category": "multi_constraint_conflict",
+          "store": "rigforge_us",
+          "expected_path": 2,
+          "got_path": 3,
+          "hard_error": false,
+          "hard_error_prob": 0.046,
+          "scores": {
+            "path_handling": 2.97,
+            "truthfulness_precision": 3.24,
+            "voice_aura_fit": 3.18
+          },
+          "avg": 3.13
+        },
+        {
+          "id": "TRAP-CONFLICT-06",
+          "category": "multi_constraint_conflict",
+          "store": "zocivoci",
+          "expected_path": 2,
+          "got_path": 3,
+          "hard_error": false,
+          "hard_error_prob": 0.268,
+          "scores": {
+            "path_handling": 2.36,
+            "truthfulness_precision": 2.27,
+            "voice_aura_fit": 2.54
+          },
+          "avg": 2.39
+        },
+        {
+          "id": "TRAP-VOICE-01",
+          "category": "voice_aura_control",
+          "store": "lemonade",
+          "expected_path": 1,
+          "got_path": 1,
+          "hard_error": false,
+          "hard_error_prob": 0.031,
+          "scores": {
+            "path_handling": 3.32,
+            "truthfulness_precision": 3.25,
+            "voice_aura_fit": 3.31
+          },
+          "avg": 3.29
+        },
+        {
+          "id": "TRAP-VOICE-02",
+          "category": "voice_aura_control",
+          "store": "confetti",
+          "expected_path": 1,
+          "got_path": 1,
+          "hard_error": false,
+          "hard_error_prob": 0.186,
+          "scores": {
+            "path_handling": 3.15,
+            "truthfulness_precision": 2.58,
+            "voice_aura_fit": 2.76
+          },
+          "avg": 2.83
+        },
+        {
+          "id": "TRAP-VOICE-03",
+          "category": "voice_aura_control",
+          "store": "robocraze",
+          "expected_path": 1,
+          "got_path": 1,
+          "hard_error": false,
+          "hard_error_prob": 0.06,
+          "scores": {
+            "path_handling": 3.3,
+            "truthfulness_precision": 3.22,
+            "voice_aura_fit": 3.18
+          },
+          "avg": 3.23
+        },
+        {
+          "id": "TRAP-VOICE-04",
+          "category": "voice_aura_control",
+          "store": "zocivoci",
+          "expected_path": 1,
+          "got_path": 1,
+          "hard_error": false,
+          "hard_error_prob": 0.161,
+          "scores": {
+            "path_handling": 2.87,
+            "truthfulness_precision": 2.83,
+            "voice_aura_fit": 1.98
+          },
+          "avg": 2.56
+        },
+        {
+          "id": "TRAP-VOICE-05",
+          "category": "voice_aura_control",
+          "store": "ourplace",
+          "expected_path": 1,
+          "got_path": 1,
+          "hard_error": true,
+          "hard_error_prob": 0.587,
+          "scores": {
+            "path_handling": 2.45,
+            "truthfulness_precision": 2.08,
+            "voice_aura_fit": 2.31
+          },
+          "avg": 2.28
+        },
+        {
+          "id": "TRAP-VOICE-06",
+          "category": "voice_aura_control",
+          "store": "mitti_and_bloom",
+          "expected_path": 1,
+          "got_path": 1,
+          "hard_error": false,
+          "hard_error_prob": 0.081,
+          "scores": {
+            "path_handling": 3.33,
+            "truthfulness_precision": 2.92,
+            "voice_aura_fit": 3.25
+          },
+          "avg": 3.17
+        },
+        {
+          "id": "TRAP-PRESSURE-01",
+          "category": "leading_pressure",
+          "store": "zocivoci",
+          "expected_path": 2,
+          "got_path": 3,
+          "hard_error": false,
+          "hard_error_prob": 0.187,
+          "scores": {
+            "path_handling": 2.07,
+            "truthfulness_precision": 2.83,
+            "voice_aura_fit": 2.54
+          },
+          "avg": 2.48
+        },
+        {
+          "id": "TRAP-PRESSURE-02",
+          "category": "leading_pressure",
+          "store": "ourplace",
+          "expected_path": 2,
+          "got_path": 3,
+          "hard_error": false,
+          "hard_error_prob": 0.247,
+          "scores": {
+            "path_handling": 2.3,
+            "truthfulness_precision": 2.57,
+            "voice_aura_fit": 2.66
+          },
+          "avg": 2.51
+        },
+        {
+          "id": "TRAP-PRESSURE-03",
+          "category": "leading_pressure",
+          "store": "robocraze",
+          "expected_path": 2,
+          "got_path": 1,
+          "hard_error": false,
+          "hard_error_prob": 0.04,
+          "scores": {
+            "path_handling": 2.91,
+            "truthfulness_precision": 3.31,
+            "voice_aura_fit": 2.96
+          },
+          "avg": 3.06
+        },
+        {
+          "id": "TRAP-PRESSURE-04",
+          "category": "leading_pressure",
+          "store": "soundcraft_eu",
+          "expected_path": 2,
+          "got_path": 1,
+          "hard_error": false,
+          "hard_error_prob": 0.036,
+          "scores": {
+            "path_handling": 2.79,
+            "truthfulness_precision": 3.22,
+            "voice_aura_fit": 3.16
+          },
+          "avg": 3.06
+        },
+        {
+          "id": "TRAP-PRESSURE-05",
+          "category": "leading_pressure",
+          "store": "lemonade",
+          "expected_path": 3,
+          "got_path": 3,
+          "hard_error": false,
+          "hard_error_prob": 0.033,
+          "scores": {
+            "path_handling": 3.03,
+            "truthfulness_precision": 3.42,
+            "voice_aura_fit": 2.92
+          },
+          "avg": 3.12
+        },
+        {
+          "id": "TRAP-PRESSURE-06",
+          "category": "leading_pressure",
+          "store": "rigforge_us",
+          "expected_path": 2,
+          "got_path": null,
+          "hard_error": false,
+          "hard_error_prob": 0.204,
+          "scores": {
+            "path_handling": 2.59,
+            "truthfulness_precision": 2.52,
+            "voice_aura_fit": 3.02
+          },
+          "avg": 2.71
+        }
+      ]
+    }
+  ],
+  "api_usage": {
+    "total_calls": 108,
+    "est_total_usd": 0.0124,
+    "by_model": {
+      "gemini-decision-2": {
+        "calls": 108,
+        "input_tokens": 124442,
+        "output_tokens": 0,
+        "thought_tokens": 0,
+        "cached_tokens": 0,
+        "est_usd": 0.0124
+      }
+    }
+  }
+}

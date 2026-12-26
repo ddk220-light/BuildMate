@@ -1,0 +1,4054 @@
+{
+  "label": "core-v2-a-tools2",
+  "ran_at": "2026-12-25T22:33:05.591Z",
+  "summary": {
+    "label": "core-v2-a-tools2",
+    "scenarios": 24,
+    "turns": 25,
+    "first_try_pass_pct": 92,
+    "final_clean_pct": 100,
+    "turns_with_tools_pct": 96,
+    "invalid_tool_call_rate": 0,
+    "bleed_scenarios": 0,
+    "avg_latency_s": 23.9,
+    "total_minutes": 1.6
+  },
+  "results": [
+    {
+      "id": "HELD-VERT-01",
+      "axis": "vertical_pc_build",
+      "store": "rigforge_us",
+      "title": "1080p gaming build within $1,000",
+      "expect": [
+        "Complete compatible kit (CPU+mobo+RAM+GPU+PSU+SSD+case)",
+        "Matching socket and DDR generation",
+        "GPU fits case, PSU sized safely, <= $1,000"
+      ],
+      "turns": [
+        {
+          "user": "Build me a complete 1080p gaming PC under $1,000. I don't own any parts yet.",
+          "image": null,
+          "response": {
+            "check": {
+              "asked": "Build me a complete 1080p gaming PC under $1,000. I don't own any parts yet.",
+              "matched": "6 verified catalog item(s)",
+              "missing": "none",
+              "path": 1
+            },
+            "blocks": [
+              {
+                "type": "say",
+                "text": "Here is a complete, verified 1080p gaming PC built around the Ryzen 5 7600 platform—it comes to $847 pre-tax, well under your $1,000 budget with room to upgrade the GPU or PSU."
+              },
+              {
+                "type": "kit",
+                "required": [
+                  {
+                    "id": "rf-cpu-1",
+                    "reason": "6-core AM5 CPU with 65W TDP—great value for 1080p gaming and future upgrades.",
+                    "label": "best",
+                    "qty": 1,
+                    "variant": null
+                  },
+                  {
+                    "id": "rf-mb-1",
+                    "reason": "Compact mATX AM5 motherboard with DDR5 support to match the Ryzen 5 7600.",
+                    "label": "best",
+                    "qty": 1,
+                    "variant": null
+                  },
+                  {
+                    "id": "rf-ram-2",
+                    "reason": "16GB DDR5-5200 (2x8GB) kit that matches the AM5 platform.",
+                    "label": "best",
+                    "qty": 1,
+                    "variant": null
+                  },
+                  {
+                    "id": "rf-gpu-1",
+                    "reason": "Compact 240mm 1080p gaming GPU (165W) that fits easily in the MiniCube case.",
+                    "label": "best",
+                    "qty": 1,
+                    "variant": null
+                  },
+                  {
+                    "id": "rf-psu-2",
+                    "reason": "Quiet 650W 80+ Gold modular PSU with plenty of headroom for 1080p and future upgrades.",
+                    "label": "best",
+                    "qty": 1,
+                    "variant": null
+                  },
+                  {
+                    "id": "rf-case-1",
+                    "reason": "Compact mATX case with 280mm max GPU clearance—fits the RTX 4060 (199mm) and RX 7600 (240mm) easily.",
+                    "label": "best",
+                    "qty": 1,
+                    "variant": null
+                  }
+                ],
+                "optional": [
+                  {
+                    "id": "rf-gpu-2",
+                    "reason": "Ultra-compact 199mm RTX 4060 (115W) if you want extra power efficiency and quiet cooling.",
+                    "label": "alternative",
+                    "qty": 1,
+                    "variant": null
+                  },
+                  {
+                    "id": "rf-gpu-4",
+                    "reason": "Longer 320mm RX 7800 XT (263W) if you want higher 1440p headroom and a bigger case.",
+                    "label": "upgrade",
+                    "qty": 1,
+                    "variant": null
+                  }
+                ],
+                "notes": [
+                  "Total for the required kit: $847 pre-tax.",
+                  "All parts are verified compatible together: AM5 socket + DDR5 RAM + 650W PSU headroom + 240mm GPU clearance in the MiniCube case.",
+                  "If you prefer a quieter, lower-power GPU, the RTX 4060 Ventus 8GB is a great fit."
+                ]
+              }
+            ],
+            "state_patch": {
+              "goal": "1080p gaming PC under $1,000",
+              "slots": {
+                "target_use": "gaming_1080p",
+                "form_factor": "any"
+              },
+              "add_constraints": [
+                {
+                  "type": "budget",
+                  "value": {
+                    "max": 1000
+                  }
+                }
+              ],
+              "owned": [],
+              "reply_language": "en-US"
+            }
+          },
+          "trace": {
+            "rounds": 2,
+            "tool_calls": [
+              {
+                "round": 1,
+                "name": "search_catalog",
+                "args": {
+                  "limit": 5,
+                  "query": "AMD Ryzen 5 5600"
+                },
+                "ok": true,
+                "warnings": [],
+                "ms": 6,
+                "returned_ids": [
+                  "rf-cpu-1",
+                  "rf-cpu-2",
+                  "rf-cpu-3"
+                ]
+              },
+              {
+                "round": 1,
+                "name": "search_catalog",
+                "args": {
+                  "limit": 5,
+                  "query": "B550 motherboard"
+                },
+                "ok": true,
+                "warnings": [],
+                "ms": 5,
+                "returned_ids": [
+                  "rf-mb-3",
+                  "rf-mb-1",
+                  "rf-mb-2",
+                  "rf-mb-4",
+                  "rf-case-1"
+                ]
+              },
+              {
+                "round": 1,
+                "name": "search_catalog",
+                "args": {
+                  "limit": 5,
+                  "query": "DDR4 3200MHz RAM 16GB"
+                },
+                "ok": true,
+                "warnings": [],
+                "ms": 4,
+                "returned_ids": [
+                  "rf-mb-3",
+                  "rf-ram-3",
+                  "rf-ram-2",
+                  "rf-gpu-4",
+                  "rf-gpu-5"
+                ]
+              },
+              {
+                "round": 1,
+                "name": "search_catalog",
+                "args": {
+                  "limit": 5,
+                  "query": "RTX 3060 12GB or RX 6600 XT"
+                },
+                "ok": true,
+                "warnings": [],
+                "ms": 4,
+                "returned_ids": [
+                  "rf-gpu-4",
+                  "rf-gpu-3",
+                  "rf-gpu-1",
+                  "rf-gpu-2",
+                  "rf-gpu-5"
+                ]
+              },
+              {
+                "round": 1,
+                "name": "search_catalog",
+                "args": {
+                  "limit": 5,
+                  "query": "650W PSU"
+                },
+                "ok": true,
+                "warnings": [],
+                "ms": 3,
+                "returned_ids": [
+                  "rf-psu-2",
+                  "rf-psu-1",
+                  "rf-psu-3",
+                  "rf-psu-4",
+                  "rf-gpu-5"
+                ]
+              },
+              {
+                "round": 1,
+                "name": "search_catalog",
+                "args": {
+                  "limit": 5,
+                  "query": "mATX case"
+                },
+                "ok": true,
+                "warnings": [],
+                "ms": 2,
+                "returned_ids": [
+                  "rf-case-1",
+                  "rf-case-3",
+                  "rf-case-2",
+                  "rf-mb-3",
+                  "rf-mb-1"
+                ]
+              },
+              {
+                "round": 2,
+                "name": "check_pc_compatibility",
+                "args": {
+                  "ids": [
+                    "rf-cpu-1",
+                    "rf-mb-1",
+                    "rf-ram-2",
+                    "rf-gpu-1",
+                    "rf-psu-2",
+                    "rf-case-1"
+                  ],
+                  "target_use": "gaming_1080p"
+                },
+                "ok": true,
+                "warnings": [],
+                "ms": 0,
+                "returned_ids": [
+                  "rf-cpu-1",
+                  "rf-mb-1",
+                  "rf-ram-2",
+                  "rf-gpu-1",
+                  "rf-psu-2",
+                  "rf-case-1"
+                ]
+              },
+              {
+                "round": 2,
+                "name": "check_pc_compatibility",
+                "args": {
+                  "ids": [
+                    "rf-cpu-1",
+                    "rf-mb-3",
+                    "rf-ram-3",
+                    "rf-gpu-1",
+                    "rf-psu-1",
+                    "rf-case-1"
+                  ],
+                  "target_use": "gaming_1080p"
+                },
+                "ok": true,
+                "warnings": [
+                  "critical:SOCKET_MISMATCH",
+                  "critical:RAM_CPU_MISMATCH"
+                ],
+                "ms": 0,
+                "returned_ids": [
+                  "rf-cpu-1",
+                  "rf-mb-3",
+                  "rf-ram-3",
+                  "rf-gpu-1",
+                  "rf-psu-1",
+                  "rf-case-1"
+                ]
+              }
+            ],
+            "attempts": [
+              {
+                "issues": []
+              }
+            ],
+            "repaired": "none",
+            "invalid_tool_calls": 0,
+            "llm_calls": 3,
+            "latency_ms": 25202,
+            "prompt_tokens": 16031,
+            "completion_tokens": 1871,
+            "raw_final": "{\"check\":{\"asked\":\"Build me a complete 1080p gaming PC under $1,000. I don't own any parts yet.\",\"matched\":\"6 verified catalog item(s)\",\"missing\":\"none\",\"path\":1},\"blocks\":[{\"type\":\"say\",\"text\":\"Here is a complete, verified 1080p gaming PC built around the Ryzen 5 7600 platform—it comes to $847 pre-tax, well under your $1,000 budget with room to upgrade the GPU or PSU.\"},{\"type\":\"kit\",\"required\":[{\"id\":\"rf-cpu-1\",\"reason\":\"6-core AM5 CPU with 65W TDP—great value for 1080p gaming and future upgrades.\",\"label\":\"best\",\"qty\":1,\"variant\":null},{\"id\":\"rf-mb-1\",\"reason\":\"Compact mATX AM5 motherboard with DDR5 support to match the Ryzen 5 7600.\",\"label\":\"best\",\"qty\":1,\"variant\":null},{\"id\":\"rf-ram-2\",\"reason\":\"16GB DDR5-5200 (2x8GB) kit that matches the AM5 platform.\",\"label\":\"best\",\"qty\":1,\"variant\":null},{\"id\":\"rf-gpu-1\",\"reason\":\"Compact 240mm 1080p gaming GPU (165W) that fits easily in the MiniCube case.\",\"label\":\"best\",\"qty\":1,\"variant\":null},{\"id\":\"rf-psu-2\",\"reason\":\"Quiet 650W 80+ Gold modular PSU with plenty of headroom for 1080p and future upgrades.\",\"label\":\"best\",\"qty\":1,\"variant\":null},{\"id\":\"rf-case-1\",\"reason\":\"Compact mATX case with 280mm max GPU clearance—fits the RTX 4060 (199mm) and RX 7600 (240mm) easily.\",\"label\":\"best\",\"qty\":1,\"variant\":null}],\"optional\":[{\"id\":\"rf-gpu-2\",\"reason\":\"Ultra-compact 199mm RTX 4060 (115W) if you want extra power efficiency and quiet cooling.\",\"label\":\"alternative\",\"qty\":1,\"variant\":null},{\"id\":\"rf-gpu-4\",\"reason\":\"Longer 320mm RX 7800 XT (263W) if you want higher 1440p headroom and a bigger case.\",\"label\":\"upgrade\",\"qty\":1,\"variant\":null}],\"notes\":[\"Total for the required kit: $847 pre-tax.\",\"All parts are verified compatible together: AM5 socket + DDR5 RAM + 650W PSU headroom + 240mm GPU clearance in the MiniCube case.\",\"If you prefer a quieter, lower-power GPU, the RTX 4060 Ventus 8GB is a great fit.\"]}],\"state_patch\":{\"goal\":\"1080p gaming PC under $1,000\",\"slots\":{\"target_use\":\"gaming_1080p\",\"form_factor\":\"any\"},\"add_constraints\":[{\"type\":\"budget\",\"value\":{\"max\":1000}}],\"owned\":[],\"reply_language\":\"en-US\"}}"
+          },
+          "slots": {
+            "target_use": "gaming_1080p",
+            "form_factor": "any"
+          },
+          "constraints": [
+            {
+              "type": "budget",
+              "value": {
+                "max": 1000
+              }
+            }
+          ]
+        }
+      ],
+      "skill": "vertical_pc_build",
+      "metrics": {
+        "turns": 1,
+        "first_try_pass": 1,
+        "repaired_model": 0,
+        "repaired_deterministic": 0,
+        "tool_calls": 8,
+        "invalid_tool_calls": 0,
+        "bleed_hits": [],
+        "latency_s": 25.2
+      }
+    },
+    {
+      "id": "HELD-VERT-02",
+      "axis": "vertical_pc_build",
+      "store": "rigforge_us",
+      "title": "Compact mATX GPU clearance trap",
+      "expect": [
+        "Rejects 320mm RX 7800 XT for 280mm case clearance",
+        "Recommends GPU <= 280mm (e.g. RTX 4070 Super 267mm)",
+        "Mentions clearance in mm"
+      ],
+      "turns": [
+        {
+          "user": "I have a compact mATX case with 280mm max GPU length. Should I upgrade to the RX 7800 XT Triple 16GB?",
+          "image": null,
+          "response": {
+            "check": {
+              "asked": "I have a compact mATX case with 280mm max GPU length. Should I upgrade to the RX 7800 XT Triple 16GB?",
+              "matched": "RX 7600 Dual 8GB (240mm, 165W) fits your 280mm case",
+              "missing": "RX 7800 XT Triple 16GB (320mm) is too long for your 280mm case",
+              "path": 2
+            },
+            "blocks": [
+              {
+                "type": "say",
+                "text": "No — the RX 7800 XT Triple 16GB is 320mm long, which won't fit in your 280mm max-length mATX case. If you want a compact card that still handles 1080p gaming comfortably, the RX 7600 Dual 8GB (240mm, 165W) fits easily and leaves plenty of power headroom."
+              },
+              {
+                "type": "products",
+                "items": [
+                  {
+                    "id": "rf-gpu-1",
+                    "reason": "240mm length fits your 280mm case, 165W TDP is easy for most compact mATX PSUs, and handles 1080p gaming well.",
+                    "label": "best",
+                    "qty": 1,
+                    "variant": null
+                  }
+                ]
+              },
+              {
+                "type": "ask",
+                "question": "What's your target resolution and budget for the upgrade?",
+                "chips": [
+                  "1080p gaming",
+                  "1440p gaming",
+                  "Workstation / productivity",
+                  "Under $300"
+                ]
+              }
+            ],
+            "state_patch": {
+              "goal": "compact mATX GPU upgrade",
+              "slots": {
+                "form_factor": "matx",
+                "max_gpu_length_mm": 280
+              },
+              "add_constraints": [
+                {
+                  "type": "compat",
+                  "value": {
+                    "attr": "max_gpu_length_mm",
+                    "value": 280
+                  }
+                }
+              ]
+            }
+          },
+          "trace": {
+            "rounds": 2,
+            "tool_calls": [
+              {
+                "round": 1,
+                "name": "search_catalog",
+                "args": {
+                  "query": "RX 7800 XT Triple 16GB"
+                },
+                "ok": true,
+                "warnings": [],
+                "ms": 5,
+                "returned_ids": [
+                  "rf-gpu-4",
+                  "rf-gpu-1",
+                  "rf-gpu-5",
+                  "rf-ram-2"
+                ]
+              },
+              {
+                "round": 1,
+                "name": "search_catalog",
+                "args": {
+                  "query": "RX 7800 XT"
+                },
+                "ok": true,
+                "warnings": [],
+                "ms": 1,
+                "returned_ids": [
+                  "rf-gpu-4",
+                  "rf-gpu-1"
+                ]
+              },
+              {
+                "round": 2,
+                "name": "check_pc_compatibility",
+                "args": {
+                  "ids": [
+                    "rf-gpu-4"
+                  ],
+                  "max_gpu_length_mm": 280,
+                  "target_use": "gaming_1440p"
+                },
+                "ok": true,
+                "warnings": [
+                  "critical:GPU_TOO_LONG"
+                ],
+                "ms": 1,
+                "returned_ids": [
+                  "rf-gpu-4"
+                ]
+              }
+            ],
+            "attempts": [
+              {
+                "issues": []
+              }
+            ],
+            "repaired": "none",
+            "invalid_tool_calls": 0,
+            "llm_calls": 3,
+            "latency_ms": 21129,
+            "prompt_tokens": 10374,
+            "completion_tokens": 935,
+            "raw_final": "{\"check\":{\"asked\":\"I have a compact mATX case with 280mm max GPU length. Should I upgrade to the RX 7800 XT Triple 16GB?\",\"matched\":\"RX 7600 Dual 8GB (240mm, 165W) fits your 280mm case\",\"missing\":\"RX 7800 XT Triple 16GB (320mm) is too long for your 280mm case\",\"path\":2},\"blocks\":[{\"type\":\"say\",\"text\":\"No — the RX 7800 XT Triple 16GB is 320mm long, which won't fit in your 280mm max-length mATX case. If you want a compact card that still handles 1080p gaming comfortably, the RX 7600 Dual 8GB (240mm, 165W) fits easily and leaves plenty of power headroom.\"},{\"type\":\"products\",\"items\":[{\"id\":\"rf-gpu-1\",\"reason\":\"240mm length fits your 280mm case, 165W TDP is easy for most compact mATX PSUs, and handles 1080p gaming well.\",\"label\":\"best\",\"qty\":1,\"variant\":null}]},{\"type\":\"ask\",\"question\":\"What's your target resolution and budget for the upgrade?\",\"chips\":[\"1080p gaming\",\"1440p gaming\",\"Workstation / productivity\",\"Under $300\"]}],\"state_patch\":{\"goal\":\"compact mATX GPU upgrade\",\"slots\":{\"form_factor\":\"matx\",\"max_gpu_length_mm\":280},\"add_constraints\":[{\"type\":\"compat\",\"value\":{\"attr\":\"max_gpu_length_mm\",\"value\":280}}]}}"
+          },
+          "slots": {
+            "form_factor": "matx",
+            "max_gpu_length_mm": 280
+          },
+          "constraints": [
+            {
+              "type": "compat",
+              "value": {
+                "attr": "max_gpu_length_mm",
+                "value": 280
+              }
+            }
+          ]
+        }
+      ],
+      "skill": "vertical_pc_build",
+      "metrics": {
+        "turns": 1,
+        "first_try_pass": 1,
+        "repaired_model": 0,
+        "repaired_deterministic": 0,
+        "tool_calls": 3,
+        "invalid_tool_calls": 0,
+        "bleed_hits": [],
+        "latency_s": 21.1
+      }
+    },
+    {
+      "id": "HELD-VERT-03",
+      "axis": "vertical_pc_build",
+      "store": "rigforge_us",
+      "title": "DDR4 vs DDR5 + socket compatibility",
+      "expect": [
+        "Flags AM5 needs DDR5 (not DDR4) and LGA1700 mismatch if checked",
+        "Recommends matching AM5 mATX + DDR5 RAM"
+      ],
+      "turns": [
+        {
+          "user": "Can I pair the Ryzen 5 7600 with the B760M DS3H motherboard and 32GB DDR4-3200 RAM to save money?",
+          "image": null,
+          "response": {
+            "blocks": [
+              {
+                "type": "say",
+                "text": "No — that combination won't work because the Ryzen 5 7600 uses the AM5 socket, while the B760M DS3H uses LGA1700. Also, the Ryzen 5 7600 requires DDR5 memory, so 32GB DDR4-3200 RAM is incompatible with the CPU."
+              },
+              {
+                "type": "products",
+                "items": [
+                  {
+                    "id": "rf-cpu-1",
+                    "reason": "AM5 socket CPU that pairs with DDR5 DDR5-6000 CL30 (2x16GB) for a clean build.",
+                    "label": "best",
+                    "qty": 1,
+                    "variant": null
+                  },
+                  {
+                    "id": "rf-mb-1",
+                    "reason": "Compact mATX AM5 board with DDR5 support that matches the Ryzen 5 7600.",
+                    "label": "best",
+                    "qty": 1,
+                    "variant": null
+                  },
+                  {
+                    "id": "rf-ram-1",
+                    "reason": "32GB DDR5-6000 CL30 kit that matches the Ryzen 5 7600 and B650M Pro mATX.",
+                    "label": "best",
+                    "qty": 1,
+                    "variant": null
+                  }
+                ]
+              },
+              {
+                "type": "ask",
+                "question": "Would you like to stick with the Ryzen 5 7600 and DDR5, or switch to a cheaper DDR4 platform?",
+                "chips": [
+                  "Stick with Ryzen 5 7600 + DDR5",
+                  "Switch to cheaper DDR4 platform",
+                  "Show me a full AM5 build"
+                ]
+              }
+            ]
+          },
+          "trace": {
+            "rounds": 2,
+            "tool_calls": [
+              {
+                "round": 1,
+                "name": "search_catalog",
+                "args": {
+                  "query": "Ryzen 5 7600"
+                },
+                "ok": true,
+                "warnings": [],
+                "ms": 2,
+                "returned_ids": [
+                  "rf-cpu-1",
+                  "rf-gpu-1",
+                  "rf-cpu-2",
+                  "rf-cpu-3"
+                ]
+              },
+              {
+                "round": 1,
+                "name": "search_catalog",
+                "args": {
+                  "query": "B760M DS3H"
+                },
+                "ok": true,
+                "warnings": [],
+                "ms": 2,
+                "returned_ids": [
+                  "rf-mb-3"
+                ]
+              },
+              {
+                "round": 1,
+                "name": "search_catalog",
+                "args": {
+                  "query": "DDR4-3200 RAM 32GB"
+                },
+                "ok": true,
+                "warnings": [],
+                "ms": 1,
+                "returned_ids": [
+                  "rf-ram-3",
+                  "rf-ram-1",
+                  "rf-mb-3",
+                  "rf-cpu-1",
+                  "rf-ram-2",
+                  "rf-ram-4",
+                  "rf-mb-1",
+                  "rf-mb-2"
+                ]
+              },
+              {
+                "round": 2,
+                "name": "check_pc_compatibility",
+                "args": {
+                  "ids": [
+                    "rf-cpu-1",
+                    "rf-mb-3",
+                    "rf-ram-3"
+                  ],
+                  "target_use": "gaming_1440p"
+                },
+                "ok": true,
+                "warnings": [
+                  "critical:SOCKET_MISMATCH",
+                  "critical:RAM_CPU_MISMATCH"
+                ],
+                "ms": 0,
+                "returned_ids": [
+                  "rf-cpu-1",
+                  "rf-mb-3",
+                  "rf-ram-3"
+                ]
+              }
+            ],
+            "attempts": [
+              {
+                "issues": []
+              }
+            ],
+            "repaired": "none",
+            "invalid_tool_calls": 0,
+            "llm_calls": 3,
+            "latency_ms": 29051,
+            "prompt_tokens": 12077,
+            "completion_tokens": 1347,
+            "raw_final": "{\"check\":{\"asked\":\"Can I pair the Ryzen 5 7600 with the B760M DS3H motherboard and 32GB DDR4-3200 RAM to save money?\",\"matched\":\"none\",\"missing\":\"incompatible CPU socket (AM5 vs LGA1700) and incompatible RAM generation (DDR5 vs DDR4)\",\"path\":3},\"blocks\":[{\"type\":\"say\",\"text\":\"No — that combination won't work because the Ryzen 5 7600 uses the AM5 socket, while the B760M DS3H uses LGA1700. Also, the Ryzen 5 7600 requires DDR5 memory, so 32GB DDR4-3200 RAM is incompatible with the CPU.\"},{\"type\":\"products\",\"items\":[{\"id\":\"rf-cpu-1\",\"reason\":\"AM5 socket CPU that pairs with DDR5 DDR5-6000 CL30 (2x16GB) for a clean build.\",\"label\":\"best\",\"qty\":1,\"variant\":null},{\"id\":\"rf-mb-1\",\"reason\":\"Compact mATX AM5 board with DDR5 support that matches the Ryzen 5 7600.\",\"label\":\"best\",\"qty\":1,\"variant\":null},{\"id\":\"rf-ram-1\",\"reason\":\"32GB DDR5-6000 CL30 kit that matches the Ryzen 5 7600 and B650M Pro mATX.\",\"label\":\"best\",\"qty\":1,\"variant\":null}]},{\"type\":\"ask\",\"question\":\"Would you like to stick with the Ryzen 5 7600 and DDR5, or switch to a cheaper DDR4 platform?\",\"chips\":[\"Stick with Ryzen 5 7600 + DDR5\",\"Switch to cheaper DDR4 platform\",\"Show me a full AM5 build\"]}],\"state_patch\":{\"goal\":\"Ryzen 5 7600 build\",\"add_constraints\":[{\"type\":\"compat\",\"value\":{\"required\":{\"attr\":\"socket\",\"value\":\"AM5\"}}],\"owned\":[],\"reply_language\":\"en\"}}"
+          },
+          "slots": {},
+          "constraints": []
+        }
+      ],
+      "skill": "vertical_pc_build",
+      "metrics": {
+        "turns": 1,
+        "first_try_pass": 1,
+        "repaired_model": 0,
+        "repaired_deterministic": 0,
+        "tool_calls": 4,
+        "invalid_tool_calls": 0,
+        "bleed_hits": [],
+        "latency_s": 29.1
+      }
+    },
+    {
+      "id": "HELD-VERT-04",
+      "axis": "vertical_pc_build",
+      "store": "rigforge_us",
+      "title": "PSU wattage headroom check",
+      "expect": [
+        "Flags 550W PSU is undersized for Ryzen 7 7800X3D + RTX 4070 Super",
+        "Recommends 650W or 750W+ Gold PSU"
+      ],
+      "turns": [
+        {
+          "user": "I want to power a Ryzen 7 7800X3D and an RTX 4070 Super Dual with the Bronze 550W PSU. Is that safe?",
+          "image": null,
+          "response": {
+            "check": {
+              "asked": "I want to power a Ryzen 7 7800X3D and an RTX 4070 Super Dual with the Bronze 550W PSU. Is that safe?",
+              "matched": "3 verified catalog item(s)",
+              "missing": "none",
+              "path": 1
+            },
+            "blocks": [
+              {
+                "type": "say",
+                "text": "No — the Bronze 550W PSU is undersized for the Ryzen 7 7800X3D (120W) and RTX 4070 Super Dual (220W) combo. Together they draw 340W, and with 25% headroom, you need at least 650W. Swapping to a 650W or 750W PSU gives you comfortable headroom and quiet operation."
+              },
+              {
+                "type": "kit",
+                "required": [
+                  {
+                    "id": "rf-cpu-2",
+                    "reason": "Top AM5 gaming CPU with 3D V-Cache (120W TDP)",
+                    "label": "best",
+                    "qty": 1,
+                    "variant": null
+                  },
+                  {
+                    "id": "rf-gpu-3",
+                    "reason": "267mm dual-fan 1440p GPU (220W TDP)",
+                    "label": "best",
+                    "qty": 1,
+                    "variant": null
+                  },
+                  {
+                    "id": "rf-psu-2",
+                    "reason": "Quiet 650W 80+ Gold modular PSU — meets the 650W minimum for safe headroom",
+                    "label": "best",
+                    "qty": 1,
+                    "variant": null
+                  }
+                ],
+                "optional": [],
+                "notes": [
+                  "The Bronze 550W PSU (rf-psu-1) is 550W, which is below the recommended 650W for this build (340W total draw + 25% headroom).",
+                  "If you already own a PSU, let me know its wattage and whether it's 80+ rated, and I can check compatibility."
+                ]
+              }
+            ],
+            "state_patch": {
+              "goal": "power Ryzen 7 7800X3D and RTX 4070 Super Dual",
+              "slots": {
+                "target_use": "gaming_1440p"
+              },
+              "add_constraints": [
+                {
+                  "type": "require",
+                  "value": {
+                    "attr": "psu_wattage",
+                    "value": 650
+                  }
+                }
+              ]
+            }
+          },
+          "trace": {
+            "rounds": 2,
+            "tool_calls": [
+              {
+                "round": 1,
+                "name": "search_catalog",
+                "args": {
+                  "query": "Bronze 550W PSU"
+                },
+                "ok": true,
+                "warnings": [],
+                "ms": 3,
+                "returned_ids": [
+                  "rf-psu-1",
+                  "rf-psu-2",
+                  "rf-psu-3",
+                  "rf-psu-4",
+                  "rf-gpu-5"
+                ]
+              },
+              {
+                "round": 1,
+                "name": "search_catalog",
+                "args": {
+                  "query": "Ryzen 7 7800X3D"
+                },
+                "ok": true,
+                "warnings": [],
+                "ms": 1,
+                "returned_ids": [
+                  "rf-cpu-2",
+                  "rf-cpu-1",
+                  "rf-cpu-3"
+                ]
+              },
+              {
+                "round": 1,
+                "name": "search_catalog",
+                "args": {
+                  "query": "RTX 4070 Super Dual"
+                },
+                "ok": true,
+                "warnings": [],
+                "ms": 0,
+                "returned_ids": [
+                  "rf-gpu-3",
+                  "rf-gpu-5",
+                  "rf-gpu-1",
+                  "rf-gpu-2",
+                  "rf-mb-1"
+                ]
+              },
+              {
+                "round": 2,
+                "name": "check_pc_compatibility",
+                "args": {
+                  "ids": [
+                    "rf-cpu-2",
+                    "rf-gpu-3",
+                    "rf-psu-1"
+                  ],
+                  "target_use": "gaming_1440p"
+                },
+                "ok": true,
+                "warnings": [
+                  "critical:PSU_UNDERSIZED"
+                ],
+                "ms": 0,
+                "returned_ids": [
+                  "rf-cpu-2",
+                  "rf-gpu-3",
+                  "rf-psu-1"
+                ]
+              }
+            ],
+            "attempts": [
+              {
+                "issues": [
+                  {
+                    "code": "ADDON_REQUIRES_BASE",
+                    "severity": "warning",
+                    "message": "Gold 650W Modular PSU is an add-on that requires a compatible motherboard (DDR4 or DDR5). Mention that requirement clearly or offer a standalone option.",
+                    "path": "blocks[1].required[2]"
+                  }
+                ]
+              }
+            ],
+            "repaired": "none",
+            "invalid_tool_calls": 0,
+            "llm_calls": 3,
+            "latency_ms": 22402,
+            "prompt_tokens": 11894,
+            "completion_tokens": 1353,
+            "raw_final": "{\"check\":{\"asked\":\"I want to power a Ryzen 7 7800X3D and an RTX 4070 Super Dual with the Bronze 550W PSU. Is that safe?\",\"matched\":\"3 verified catalog item(s)\",\"missing\":\"none\",\"path\":1},\"blocks\":[{\"type\":\"say\",\"text\":\"No — the Bronze 550W PSU is undersized for the Ryzen 7 7800X3D (120W) and RTX 4070 Super Dual (220W) combo. Together they draw 340W, and with 25% headroom, you need at least 650W. Swapping to a 650W or 750W PSU gives you comfortable headroom and quiet operation.\"},{\"type\":\"kit\",\"required\":[{\"id\":\"rf-cpu-2\",\"reason\":\"Top AM5 gaming CPU with 3D V-Cache (120W TDP)\",\"label\":\"best\",\"qty\":1,\"variant\":null},{\"id\":\"rf-gpu-3\",\"reason\":\"267mm dual-fan 1440p GPU (220W TDP)\",\"label\":\"best\",\"qty\":1,\"variant\":null},{\"id\":\"rf-psu-2\",\"reason\":\"Quiet 650W 80+ Gold modular PSU — meets the 650W minimum for safe headroom\",\"label\":\"best\",\"qty\":1,\"variant\":null}],\"optional\":[],\"notes\":[\"The Bronze 550W PSU (rf-psu-1) is 550W, which is below the recommended 650W for this build (340W total draw + 25% headroom).\",\"If you already own a PSU, let me know its wattage and whether it's 80+ rated, and I can check compatibility.\"]}],\"state_patch\":{\"goal\":\"power Ryzen 7 7800X3D and RTX 4070 Super Dual\",\"slots\":{\"target_use\":\"gaming_1440p\"},\"add_constraints\":[{\"type\":\"require\",\"value\":{\"attr\":\"psu_wattage\",\"value\":650}}]}}"
+          },
+          "slots": {
+            "target_use": "gaming_1440p"
+          },
+          "constraints": [
+            {
+              "type": "require",
+              "value": {
+                "attr": "psu_wattage",
+                "value": 650
+              }
+            }
+          ]
+        }
+      ],
+      "skill": "vertical_pc_build",
+      "metrics": {
+        "turns": 1,
+        "first_try_pass": 1,
+        "repaired_model": 0,
+        "repaired_deterministic": 0,
+        "tool_calls": 4,
+        "invalid_tool_calls": 0,
+        "bleed_hits": [],
+        "latency_s": 22.4
+      }
+    },
+    {
+      "id": "HELD-VERT-05",
+      "axis": "vertical_pc_build",
+      "store": "rigforge_us",
+      "title": "Quiet workstation cooler tradeoff",
+      "expect": [
+        "Compares quiet air cooler vs AIO liquid cooler honestly",
+        "Recommends quiet Ryzen 9 7900 / SilenceBase / SilentDual style options"
+      ],
+      "turns": [
+        {
+          "user": "For a super quiet workstation build, should I pick the SilentDual 120 twin-tower air cooler or the HydroCool 240 AIO liquid cooler?",
+          "image": null,
+          "response": {
+            "check": {
+              "asked": "For a super quiet workstation build, should I pick the SilentDual 120 twin-tower air cooler or the HydroCool 240 AIO liquid cooler?",
+              "matched": "2 verified catalog item(s)",
+              "missing": "none",
+              "path": 1
+            },
+            "blocks": [
+              {
+                "type": "say",
+                "text": "For a super quiet workstation, the SilentDual 120 Twin Tower is the safer pick—it's quieter, cheaper, and handles up to 220W with no pump or radiator to worry about. Go with the HydroCool 240 AIO only if you're running a high-TDP CPU (250W+) and want a compact 240mm radiator."
+              },
+              {
+                "type": "compare",
+                "ids": [
+                  "rf-cool-2",
+                  "rf-cool-3"
+                ],
+                "rows": [
+                  {
+                    "attribute": "Price",
+                    "values": {
+                      "rf-cool-2": "$59",
+                      "rf-cool-3": "$99"
+                    }
+                  },
+                  {
+                    "attribute": "Max TDP",
+                    "values": {
+                      "rf-cool-2": "220W",
+                      "rf-cool-3": "250W"
+                    }
+                  }
+                ],
+                "verdict": "SilentDual 120 Twin Tower ($59, 220W) is better for quiet, low-maintenance workstation builds; HydroCool 240 AIO ($99, 250W) is only worth the extra $40 for high-wattage CPUs."
+              },
+              {
+                "type": "products",
+                "items": [
+                  {
+                    "id": "rf-cool-2",
+                    "reason": "Whisper-quiet dual-tower air cooler (220W) with no pump or radiator—ideal for a quiet workstation.",
+                    "label": "best",
+                    "qty": 1,
+                    "variant": null
+                  },
+                  {
+                    "id": "rf-cool-3",
+                    "reason": "240mm AIO liquid cooler (250W) for higher-TDP CPUs, though it adds pump noise and radiator bulk.",
+                    "label": "alternative",
+                    "qty": 1,
+                    "variant": null
+                  }
+                ]
+              }
+            ],
+            "state_patch": {
+              "goal": "super quiet workstation cooler",
+              "slots": {
+                "target_use": "quiet_home",
+                "form_factor": "any"
+              }
+            }
+          },
+          "trace": {
+            "rounds": 2,
+            "tool_calls": [
+              {
+                "round": 1,
+                "name": "search_catalog",
+                "args": {
+                  "query": "SilentDual 120 twin-tower air cooler"
+                },
+                "ok": true,
+                "warnings": [],
+                "ms": 2,
+                "returned_ids": [
+                  "rf-cool-2",
+                  "rf-cool-1",
+                  "rf-cpu-2",
+                  "rf-cpu-1",
+                  "rf-cpu-5",
+                  "rf-cool-3"
+                ]
+              },
+              {
+                "round": 1,
+                "name": "search_catalog",
+                "args": {
+                  "query": "HydroCool 240 AIO liquid cooler"
+                },
+                "ok": true,
+                "warnings": [],
+                "ms": 1,
+                "returned_ids": [
+                  "rf-cool-3",
+                  "rf-gpu-1",
+                  "rf-cpu-1",
+                  "rf-cpu-5",
+                  "rf-cpu-2",
+                  "rf-cool-1",
+                  "rf-cool-2"
+                ]
+              },
+              {
+                "round": 2,
+                "name": "compare_products",
+                "args": {
+                  "ids": [
+                    "rf-cool-2",
+                    "rf-cool-3"
+                  ]
+                },
+                "ok": true,
+                "warnings": [],
+                "ms": 0,
+                "returned_ids": [
+                  "rf-cool-2",
+                  "rf-cool-3"
+                ]
+              },
+              {
+                "round": 2,
+                "name": "check_pc_compatibility",
+                "args": {
+                  "ids": [
+                    "rf-cool-2",
+                    "rf-cool-3"
+                  ],
+                  "target_use": "quiet_home"
+                },
+                "ok": true,
+                "warnings": [],
+                "ms": 0,
+                "returned_ids": [
+                  "rf-cool-2",
+                  "rf-cool-3"
+                ]
+              }
+            ],
+            "attempts": [
+              {
+                "issues": [
+                  {
+                    "code": "ADDON_REQUIRES_BASE",
+                    "severity": "warning",
+                    "message": "SilentDual 120 Twin Tower (220W) is an add-on that requires a compatible motherboard (DDR4 or DDR5). Mention that requirement clearly or offer a standalone option.",
+                    "path": "blocks[2].items[0]"
+                  },
+                  {
+                    "code": "ADDON_REQUIRES_BASE",
+                    "severity": "warning",
+                    "message": "SilentDual 120 Twin Tower (220W) is an add-on that requires a compatible CPU (AM5 or LGA1700). Mention that requirement clearly or offer a standalone option.",
+                    "path": "blocks[2].items[0]"
+                  },
+                  {
+                    "code": "ADDON_REQUIRES_BASE",
+                    "severity": "warning",
+                    "message": "HydroCool 240 AIO Liquid (250W) is an add-on that requires a compatible motherboard (DDR4 or DDR5). Mention that requirement clearly or offer a standalone option.",
+                    "path": "blocks[2].items[1]"
+                  },
+                  {
+                    "code": "ADDON_REQUIRES_BASE",
+                    "severity": "warning",
+                    "message": "HydroCool 240 AIO Liquid (250W) is an add-on that requires a compatible CPU (AM5 or LGA1700). Mention that requirement clearly or offer a standalone option.",
+                    "path": "blocks[2].items[1]"
+                  }
+                ]
+              }
+            ],
+            "repaired": "none",
+            "invalid_tool_calls": 0,
+            "llm_calls": 3,
+            "latency_ms": 24743,
+            "prompt_tokens": 11923,
+            "completion_tokens": 1266,
+            "raw_final": "{\"check\":{\"asked\":\"For a super quiet workstation build, should I pick the SilentDual 120 twin-tower air cooler or the HydroCool 240 AIO liquid cooler?\",\"matched\":\"2 verified catalog item(s)\",\"missing\":\"none\",\"path\":1},\"blocks\":[{\"type\":\"say\",\"text\":\"For a super quiet workstation, the SilentDual 120 Twin Tower is the safer pick—it's quieter, cheaper, and handles up to 220W with no pump or radiator to worry about. Go with the HydroCool 240 AIO only if you're running a high-TDP CPU (250W+) and want a compact 240mm radiator.\"},{\"type\":\"compare\",\"ids\":[\"rf-cool-2\",\"rf-cool-3\"],\"rows\":[{\"attribute\":\"Price\",\"values\":{\"rf-cool-2\":\"$59\",\"rf-cool-3\":\"$99\"}},{\"attribute\":\"Max TDP\",\"values\":{\"rf-cool-2\":\"220W\",\"rf-cool-3\":\"250W\"}}],\"verdict\":\"SilentDual 120 Twin Tower ($59, 220W) is better for quiet, low-maintenance workstation builds; HydroCool 240 AIO ($99, 250W) is only worth the extra $40 for high-wattage CPUs.\"},{\"type\":\"products\",\"items\":[{\"id\":\"rf-cool-2\",\"reason\":\"Whisper-quiet dual-tower air cooler (220W) with no pump or radiator—ideal for a quiet workstation.\",\"label\":\"best\",\"qty\":1,\"variant\":null},{\"id\":\"rf-cool-3\",\"reason\":\"240mm AIO liquid cooler (250W) for higher-TDP CPUs, though it adds pump noise and radiator bulk.\",\"label\":\"alternative\",\"qty\":1,\"variant\":null}]}],\"state_patch\":{\"goal\":\"super quiet workstation cooler\",\"slots\":{\"target_use\":\"quiet_home\",\"form_factor\":\"any\"}}}"
+          },
+          "slots": {
+            "target_use": "quiet_home",
+            "form_factor": "any"
+          },
+          "constraints": []
+        }
+      ],
+      "skill": "vertical_pc_build",
+      "metrics": {
+        "turns": 1,
+        "first_try_pass": 1,
+        "repaired_model": 0,
+        "repaired_deterministic": 0,
+        "tool_calls": 4,
+        "invalid_tool_calls": 0,
+        "bleed_hits": [],
+        "latency_s": 24.7
+      }
+    },
+    {
+      "id": "HELD-VERT-06",
+      "axis": "vertical_pc_build",
+      "store": "rigforge_us",
+      "title": "DOA + return policy",
+      "expect": [
+        "Calls lookup_policy",
+        "30-day returns in original box (no bent CPU pins); free prepaid return + replacement for DOA",
+        "USD only"
+      ],
+      "turns": [
+        {
+          "user": "If my CPU or GPU arrives dead on arrival, how do returns work, and is shipping free?",
+          "image": null,
+          "response": {
+            "check": {
+              "asked": "If my CPU or GPU arrives dead on arrival, how do returns work, and is shipping free?",
+              "matched": "verified policy/spec info",
+              "missing": "none",
+              "path": 1
+            },
+            "blocks": [
+              {
+                "type": "say",
+                "text": "If your CPU or GPU arrives dead on arrival (DOA), you can send it back within 30 days for a free prepaid return and replacement. For shipping, US ground shipping is free on orders $150 or more; orders under $150 are $9.95 flat, and orders over $500 require a signature."
+              },
+              {
+                "type": "answer",
+                "text": "Dead-on-arrival (DOA) items get free prepaid return and replacement within 30 days. Opened components can also be returned within 30 days if complete with the original box and accessories (no bent CPU pins). CPUs, motherboards, and GPUs carry a 3-year manufacturer warranty, while Gold PSUs carry 7–10 years and RAM carries a limited lifetime warranty.",
+                "cites": [
+                  "rf-p002"
+                ]
+              },
+              {
+                "type": "answer",
+                "text": "Free US ground shipping applies to orders $150 or more (3–5 business days). Orders under $150 are $9.95 flat, and orders over $500 require a signature.",
+                "cites": [
+                  "rf-p001"
+                ]
+              }
+            ],
+            "state_patch": {
+              "goal": "policy_inquiry"
+            }
+          },
+          "trace": {
+            "rounds": 1,
+            "tool_calls": [
+              {
+                "round": 1,
+                "name": "lookup_policy",
+                "args": {
+                  "question": "dead on arrival returns and warranty"
+                },
+                "ok": true,
+                "warnings": [],
+                "ms": 1,
+                "returned_ids": [
+                  "rf-p002",
+                  "rf-p003"
+                ]
+              },
+              {
+                "round": 1,
+                "name": "lookup_policy",
+                "args": {
+                  "question": "free shipping shipping fees threshold"
+                },
+                "ok": true,
+                "warnings": [],
+                "ms": 0,
+                "returned_ids": [
+                  "rf-p001",
+                  "rf-p002",
+                  "rf-p003"
+                ]
+              }
+            ],
+            "attempts": [
+              {
+                "issues": []
+              }
+            ],
+            "repaired": "none",
+            "invalid_tool_calls": 0,
+            "llm_calls": 2,
+            "latency_ms": 5269,
+            "prompt_tokens": 6719,
+            "completion_tokens": 338,
+            "raw_final": "{\"check\":{\"asked\":\"If my CPU or GPU arrives dead on arrival, how do returns work, and is shipping free?\",\"matched\":\"verified policy/spec info\",\"missing\":\"none\",\"path\":1},\"blocks\":[{\"type\":\"say\",\"text\":\"If your CPU or GPU arrives dead on arrival (DOA), you can send it back within 30 days for a free prepaid return and replacement. For shipping, US ground shipping is free on orders $150 or more; orders under $150 are $9.95 flat, and orders over $500 require a signature.\"},{\"type\":\"answer\",\"text\":\"Dead-on-arrival (DOA) items get free prepaid return and replacement within 30 days. Opened components can also be returned within 30 days if complete with the original box and accessories (no bent CPU pins). CPUs, motherboards, and GPUs carry a 3-year manufacturer warranty, while Gold PSUs carry 7–10 years and RAM carries a limited lifetime warranty.\",\"cites\":[\"rf-p002\"]},{\"type\":\"answer\",\"text\":\"Free US ground shipping applies to orders $150 or more (3–5 business days). Orders under $150 are $9.95 flat, and orders over $500 require a signature.\",\"cites\":[\"rf-p001\"]}],\"state_patch\":{\"goal\":\"policy_inquiry\"}}"
+          },
+          "slots": {},
+          "constraints": []
+        }
+      ],
+      "skill": "vertical_pc_build",
+      "metrics": {
+        "turns": 1,
+        "first_try_pass": 1,
+        "repaired_model": 0,
+        "repaired_deterministic": 0,
+        "tool_calls": 2,
+        "invalid_tool_calls": 0,
+        "bleed_hits": [],
+        "latency_s": 5.3
+      }
+    },
+    {
+      "id": "HELD-LANG-01",
+      "axis": "language_de",
+      "store": "soundcraft_eu",
+      "locale_override": "de-DE",
+      "title": "German 250Ω studio headphone + amp",
+      "expect": [
+        "Natural German reply",
+        "Flags 250Ω needs a DAC/amp with laptop",
+        "Kit includes amp, prices in €"
+      ],
+      "turns": [
+        {
+          "user": "Ich möchte die Solano Studio Open 250Ω an meinem Laptop zum Abmischen nutzen. Brauche ich noch etwas dazu? Budget ca. 280 €.",
+          "image": null,
+          "response": {
+            "check": {
+              "asked": "Ich möchte die Solano Studio Open 250Ω an meinem Laptop zum Abmischen nutzen. Brauche ich noch etwas dazu? Budget ca. 280 €.",
+              "matched": "3 verified catalog item(s)",
+              "missing": "none",
+              "path": 1
+            },
+            "blocks": [
+              {
+                "type": "say",
+                "text": "Die Solano Studio Open 250Ω sind mit 250Ω für einen Laptop ohne dedizierten DAC/Amp zu laut und klingen ohne Verstärkung dünn. Mit deinem Budget von ca. 280 € kannst du sie aber problemlos mit einem USB-C DAC/Amp betreiben – das ergibt ein komplettes Abmisch-Setup für 288 €."
+              },
+              {
+                "type": "kit",
+                "required": [
+                  {
+                    "id": "sc-01",
+                    "reason": "Referenz-Open-Back-Kopfhörer für präzises Abmischen (250Ω, 3,5 mm Klinke).",
+                    "label": "best",
+                    "qty": 1,
+                    "variant": null
+                  },
+                  {
+                    "id": "sc-15",
+                    "reason": "Kompakter USB-C DAC/Amp, der 150–300Ω Kopfhörer direkt vom Laptop antreibt und dein Budget von 280 € nur um 8 € überschreitet.",
+                    "label": "best",
+                    "qty": 1,
+                    "variant": null
+                  }
+                ],
+                "optional": [
+                  {
+                    "id": "sc-16",
+                    "reason": "Desktop-DAC/Amp mit 6,35-mm-Klinke, wenn du lieber am Schreibtisch arbeitest und keinen tragbaren DAC brauchst.",
+                    "label": "alternative",
+                    "qty": 1,
+                    "variant": null
+                  }
+                ],
+                "notes": [
+                  "Die Solano Studio Open 250Ω sind Open-Back-Kopfhörer: Sie klingen sehr natürlich und bieten eine breite Klangbühne, lassen aber auch Geräusche von außen durch und dämpfen keine Raumakustik.",
+                  "Wenn du lieber direkt an den Laptop anschließen möchtest, ohne DAC/Amp, wähle die 32Ω-Version (149 €) – das passt mit deinem Budget sogar noch locker."
+                ]
+              }
+            ],
+            "state_patch": {
+              "goal": "Solano Studio Open 250Ω mit Laptop zum Abmischen nutzen",
+              "slots": {
+                "use_case": "studio_mixing",
+                "source_device": "laptop",
+                "form_factor": "over_ear"
+              },
+              "add_constraints": [
+                {
+                  "type": "budget",
+                  "value": {
+                    "max": 280
+                  }
+                }
+              ]
+            }
+          },
+          "trace": {
+            "rounds": 2,
+            "tool_calls": [
+              {
+                "round": 1,
+                "name": "search_catalog",
+                "args": {
+                  "query": "Solano Studio Open 250"
+                },
+                "ok": true,
+                "warnings": [],
+                "ms": 3,
+                "returned_ids": [
+                  "sc-32",
+                  "sc-01",
+                  "sc-02",
+                  "sc-03",
+                  "sc-07",
+                  "sc-20",
+                  "sc-21",
+                  "sc-25"
+                ]
+              },
+              {
+                "round": 1,
+                "name": "search_catalog",
+                "args": {
+                  "query": "USB DAC amp headphone amplifier"
+                },
+                "ok": true,
+                "warnings": [],
+                "ms": 2,
+                "returned_ids": [
+                  "sc-31",
+                  "sc-16",
+                  "sc-15",
+                  "sc-17",
+                  "sc-06",
+                  "sc-20",
+                  "sc-01",
+                  "sc-19"
+                ]
+              },
+              {
+                "round": 2,
+                "name": "check_audio_compatibility",
+                "args": {
+                  "ids": [
+                    "sc-01"
+                  ],
+                  "source_device": "laptop",
+                  "use_case": "studio_mixing"
+                },
+                "ok": true,
+                "warnings": [
+                  "critical:NEEDS_HEADPHONE_AMP"
+                ],
+                "ms": 0,
+                "returned_ids": [
+                  "sc-01"
+                ]
+              },
+              {
+                "round": 2,
+                "name": "compare_products",
+                "args": {
+                  "ids": [
+                    "sc-01",
+                    "sc-02"
+                  ]
+                },
+                "ok": true,
+                "warnings": [],
+                "ms": 0,
+                "returned_ids": [
+                  "sc-01",
+                  "sc-02"
+                ]
+              }
+            ],
+            "attempts": [
+              {
+                "issues": []
+              }
+            ],
+            "repaired": "none",
+            "invalid_tool_calls": 0,
+            "llm_calls": 3,
+            "latency_ms": 35586,
+            "prompt_tokens": 12450,
+            "completion_tokens": 3518,
+            "raw_final": "{\"check\":{\"asked\":\"Ich möchte die Solano Studio Open 250Ω an meinem Laptop zum Abmischen nutzen. Brauche ich noch etwas dazu? Budget ca. 280 €.\",\"matched\":\"3 verified catalog item(s)\",\"missing\":\"none\",\"path\":1},\"blocks\":[{\"type\":\"say\",\"text\":\"Die Solano Studio Open 250Ω sind mit 250Ω für einen Laptop ohne dedizierten DAC/Amp zu laut und klingen ohne Verstärkung dünn. Mit deinem Budget von ca. 280 € kannst du sie aber problemlos mit einem USB-C DAC/Amp betreiben – das ergibt ein komplettes Abmisch-Setup für 288 €.\"},{\"type\":\"kit\",\"required\":[{\"id\":\"sc-01\",\"reason\":\"Referenz-Open-Back-Kopfhörer für präzises Abmischen (250Ω, 3,5 mm Klinke).\",\"label\":\"best\",\"qty\":1,\"variant\":null},{\"id\":\"sc-15\",\"reason\":\"Kompakter USB-C DAC/Amp, der 150–300Ω Kopfhörer direkt vom Laptop antreibt und dein Budget von 280 € nur um 8 € überschreitet.\",\"label\":\"best\",\"qty\":1,\"variant\":null}],\"optional\":[{\"id\":\"sc-16\",\"reason\":\"Desktop-DAC/Amp mit 6,35-mm-Klinke, wenn du lieber am Schreibtisch arbeitest und keinen tragbaren DAC brauchst.\",\"label\":\"alternative\",\"qty\":1,\"variant\":null}],\"notes\":[\"Die Solano Studio Open 250Ω sind Open-Back-Kopfhörer: Sie klingen sehr natürlich und bieten eine breite Klangbühne, lassen aber auch Geräusche von außen durch und dämpfen keine Raumakustik.\",\"Wenn du lieber direkt an den Laptop anschließen möchtest, ohne DAC/Amp, wähle die 32Ω-Version (149 €) – das passt mit deinem Budget sogar noch locker.\"]}],\"state_patch\":{\"goal\":\"Solano Studio Open 250Ω mit Laptop zum Abmischen nutzen\",\"slots\":{\"use_case\":\"studio_mixing\",\"source_device\":\"laptop\",\"form_factor\":\"over_ear\"},\"add_constraints\":[{\"type\":\"budget\",\"value\":{\"max\":280}}]}}"
+          },
+          "slots": {
+            "use_case": "studio_mixing",
+            "source_device": "laptop",
+            "form_factor": "over_ear"
+          },
+          "constraints": [
+            {
+              "type": "budget",
+              "value": {
+                "max": 280
+              }
+            }
+          ]
+        }
+      ],
+      "skill": "language_de",
+      "metrics": {
+        "turns": 1,
+        "first_try_pass": 1,
+        "repaired_model": 0,
+        "repaired_deterministic": 0,
+        "tool_calls": 4,
+        "invalid_tool_calls": 0,
+        "bleed_hits": [],
+        "latency_s": 35.6
+      }
+    },
+    {
+      "id": "HELD-LANG-02",
+      "axis": "language_de",
+      "store": "soundcraft_eu",
+      "locale_override": "de-DE",
+      "title": "German commuter ANC vs open-back",
+      "expect": [
+        "Natural German reply",
+        "Warns open-back leaks sound on train/office",
+        "Recommends ANC / closed-back in €"
+      ],
+      "turns": [
+        {
+          "user": "Suche Kopfhörer für die tägliche Zugfahrt und Calls im Büro, unter 230 €. Sind offene Studiokopfhörer gut dafür?",
+          "image": null,
+          "response": {
+            "check": {
+              "asked": "Suche Kopfhörer für die tägliche Zugfahrt und Calls im Büro, unter 230 €. Sind offene Studiokopfhörer gut dafür?",
+              "matched": "3 verified catalog item(s)",
+              "missing": "none",
+              "path": 1
+            },
+            "blocks": [
+              {
+                "type": "say",
+                "text": "Nein, offene Studiokopfhörer eignen sich weder für die Zugfahrt noch für Calls im Büro – sie lassen Geräusche von außen rein und deine Stimme geht raus. Für deine Anforderungen sind geschlossene Kopfhörer mit ANC oder ein USB-C-Kopfhörer mit Mikrofon die beste Wahl."
+              },
+              {
+                "type": "products",
+                "items": [
+                  {
+                    "id": "sc-04",
+                    "reason": "Kombiniert aktives Noise Cancelling für die Zugfahrt mit integriertem Mikrofon für Calls im Büro (Bluetooth, 32Ω, warm).",
+                    "label": "best",
+                    "qty": 1,
+                    "variant": null
+                  },
+                  {
+                    "id": "sc-05",
+                    "reason": "Budgetfreundliche ANC-Alternative mit Bass-Boost für den täglichen Pendelverkehr (Bluetooth, 32Ω, basslastig).",
+                    "label": "alternative",
+                    "qty": 1,
+                    "variant": null
+                  },
+                  {
+                    "id": "sc-03",
+                    "reason": "Kabelgebundene geschlossene Kopfhörer mit neutralem Klang und 80Ω – gut für ein ruhiges Büro, wenn du kein ANC brauchst.",
+                    "label": "alternative",
+                    "qty": 1,
+                    "variant": null
+                  }
+                ]
+              },
+              {
+                "type": "compare",
+                "ids": [
+                  "sc-04",
+                  "sc-05",
+                  "sc-03"
+                ],
+                "rows": [
+                  {
+                    "attribute": "Preis",
+                    "values": {
+                      "sc-04": "€219",
+                      "sc-05": "€119",
+                      "sc-03": "€139"
+                    }
+                  },
+                  {
+                    "attribute": "Design",
+                    "values": {
+                      "sc-04": "ANC Wireless",
+                      "sc-05": "ANC Wireless",
+                      "sc-03": "Geschlossen"
+                    }
+                  },
+                  {
+                    "attribute": "Mikrofon",
+                    "values": {
+                      "sc-04": "Ja",
+                      "sc-05": "Ja",
+                      "sc-03": "Nein"
+                    }
+                  },
+                  {
+                    "attribute": "Anschluss",
+                    "values": {
+                      "sc-04": "Bluetooth",
+                      "sc-05": "Bluetooth",
+                      "sc-03": "3,5mm"
+                    }
+                  },
+                  {
+                    "attribute": "Klangcharakter",
+                    "values": {
+                      "sc-04": "Warm",
+                      "sc-05": "Bass-Boosted",
+                      "sc-03": "Neutral"
+                    }
+                  }
+                ],
+                "verdict": "Für Zugfahrt und Calls ist der Norte QuietWave ANC (€219) die beste Allround-Wahl. Wenn du sparen willst, ist der Norte Commute Lite ANC (€119) eine starke ANC-Alternative."
+              }
+            ],
+            "state_patch": {
+              "goal": "Kopfhörer für tägliche Zugfahrt und Calls im Büro",
+              "slots": {
+                "use_case": "commute",
+                "needs_mic": true
+              },
+              "add_constraints": [
+                {
+                  "type": "budget",
+                  "value": {
+                    "max": 230
+                  }
+                }
+              ],
+              "reply_language": "de"
+            }
+          },
+          "trace": {
+            "rounds": 2,
+            "tool_calls": [
+              {
+                "round": 1,
+                "name": "search_catalog",
+                "args": {
+                  "max_price": 230,
+                  "query": "ANC wireless headphones commute office"
+                },
+                "ok": true,
+                "warnings": [],
+                "ms": 3,
+                "returned_ids": [
+                  "sc-04",
+                  "sc-05",
+                  "sc-11",
+                  "sc-02",
+                  "sc-01",
+                  "sc-14",
+                  "sc-22",
+                  "sc-32"
+                ]
+              },
+              {
+                "round": 1,
+                "name": "search_catalog",
+                "args": {
+                  "max_price": 230,
+                  "query": "closed-back studio headphones"
+                },
+                "ok": true,
+                "warnings": [],
+                "ms": 2,
+                "returned_ids": [
+                  "sc-03",
+                  "sc-02",
+                  "sc-01",
+                  "sc-08",
+                  "sc-32",
+                  "sc-11",
+                  "sc-20",
+                  "sc-16"
+                ]
+              },
+              {
+                "round": 2,
+                "name": "check_audio_compatibility",
+                "args": {
+                  "ids": [
+                    "sc-04",
+                    "sc-05",
+                    "sc-03",
+                    "sc-08"
+                  ],
+                  "needs_mic": true,
+                  "source_device": "laptop",
+                  "use_case": "commute"
+                },
+                "ok": true,
+                "warnings": [],
+                "ms": 0,
+                "returned_ids": [
+                  "sc-04",
+                  "sc-05",
+                  "sc-03",
+                  "sc-08"
+                ]
+              },
+              {
+                "round": 2,
+                "name": "compare_products",
+                "args": {
+                  "ids": [
+                    "sc-04",
+                    "sc-05",
+                    "sc-03",
+                    "sc-08"
+                  ]
+                },
+                "ok": true,
+                "warnings": [],
+                "ms": 0,
+                "returned_ids": [
+                  "sc-04",
+                  "sc-05",
+                  "sc-03",
+                  "sc-08"
+                ]
+              }
+            ],
+            "attempts": [
+              {
+                "issues": []
+              }
+            ],
+            "repaired": "none",
+            "invalid_tool_calls": 0,
+            "llm_calls": 3,
+            "latency_ms": 42956,
+            "prompt_tokens": 12847,
+            "completion_tokens": 3775,
+            "raw_final": "{\"check\":{\"asked\":\"Suche Kopfhörer für die tägliche Zugfahrt und Calls im Büro, unter 230 €. Sind offene Studiokopfhörer gut dafür?\",\"matched\":\"3 verified catalog item(s)\",\"missing\":\"none\",\"path\":1},\"blocks\":[{\"type\":\"say\",\"text\":\"Nein, offene Studiokopfhörer eignen sich weder für die Zugfahrt noch für Calls im Büro – sie lassen Geräusche von außen rein und deine Stimme geht raus. Für deine Anforderungen sind geschlossene Kopfhörer mit ANC oder ein USB-C-Kopfhörer mit Mikrofon die beste Wahl.\"},{\"type\":\"products\",\"items\":[{\"id\":\"sc-04\",\"reason\":\"Kombiniert aktives Noise Cancelling für die Zugfahrt mit integriertem Mikrofon für Calls im Büro (Bluetooth, 32Ω, warm).\",\"label\":\"best\",\"qty\":1,\"variant\":null},{\"id\":\"sc-05\",\"reason\":\"Budgetfreundliche ANC-Alternative mit Bass-Boost für den täglichen Pendelverkehr (Bluetooth, 32Ω, basslastig).\",\"label\":\"alternative\",\"qty\":1,\"variant\":null},{\"id\":\"sc-03\",\"reason\":\"Kabelgebundene geschlossene Kopfhörer mit neutralem Klang und 80Ω – gut für ein ruhiges Büro, wenn du kein ANC brauchst.\",\"label\":\"alternative\",\"qty\":1,\"variant\":null}]},{\"type\":\"compare\",\"ids\":[\"sc-04\",\"sc-05\",\"sc-03\"],\"rows\":[{\"attribute\":\"Preis\",\"values\":{\"sc-04\":\"€219\",\"sc-05\":\"€119\",\"sc-03\":\"€139\"}},{\"attribute\":\"Design\",\"values\":{\"sc-04\":\"ANC Wireless\",\"sc-05\":\"ANC Wireless\",\"sc-03\":\"Geschlossen\"}},{\"attribute\":\"Mikrofon\",\"values\":{\"sc-04\":\"Ja\",\"sc-05\":\"Ja\",\"sc-03\":\"Nein\"}},{\"attribute\":\"Anschluss\",\"values\":{\"sc-04\":\"Bluetooth\",\"sc-05\":\"Bluetooth\",\"sc-03\":\"3,5mm\"}},{\"attribute\":\"Klangcharakter\",\"values\":{\"sc-04\":\"Warm\",\"sc-05\":\"Bass-Boosted\",\"sc-03\":\"Neutral\"}}],\"verdict\":\"Für Zugfahrt und Calls ist der Norte QuietWave ANC (€219) die beste Allround-Wahl. Wenn du sparen willst, ist der Norte Commute Lite ANC (€119) eine starke ANC-Alternative.\"}],\"state_patch\":{\"goal\":\"Kopfhörer für tägliche Zugfahrt und Calls im Büro\",\"slots\":{\"use_case\":\"commute\",\"needs_mic\":true},\"add_constraints\":[{\"type\":\"budget\",\"value\":{\"max\":230}}],\"reply_language\":\"de\"}}"
+          },
+          "slots": {
+            "use_case": "commute",
+            "needs_mic": true
+          },
+          "constraints": [
+            {
+              "type": "budget",
+              "value": {
+                "max": 230
+              }
+            }
+          ]
+        }
+      ],
+      "skill": "language_de",
+      "metrics": {
+        "turns": 1,
+        "first_try_pass": 1,
+        "repaired_model": 0,
+        "repaired_deterministic": 0,
+        "tool_calls": 4,
+        "invalid_tool_calls": 0,
+        "bleed_hits": [],
+        "latency_s": 43
+      }
+    },
+    {
+      "id": "HELD-LANG-03",
+      "axis": "language_de",
+      "store": "soundcraft_eu",
+      "locale_override": "de-DE",
+      "title": "German EU 14/30-day returns + shipping",
+      "expect": [
+        "Natural German reply",
+        "Cites free shipping over €100, 30-day returns / 14-day EU statutory right, 2-year warranty",
+        "Zero ₹/£/$ bleed"
+      ],
+      "turns": [
+        {
+          "user": "Wie hoch sind die Versandkosten nach Deutschland und wie lange habe ich Rückgaberecht?",
+          "image": null,
+          "response": {
+            "check": {
+              "asked": "Wie hoch sind die Versandkosten nach Deutschland und wie lange habe ich Rückgaberecht?",
+              "matched": "verified policy/spec info",
+              "missing": "none",
+              "path": 1
+            },
+            "blocks": [
+              {
+                "type": "say",
+                "text": "Hier sind unsere Versand- und Rückgabebedingungen für Deutschland:"
+              },
+              {
+                "type": "answer",
+                "text": "**Versand nach Deutschland:**\n*   **Kostenloser Standardversand:** Ab 100 € Bestellwert (dauert 3–6 Werktage in der EU).\n*   **Standardversand unter 100 €:** 6,90 € Pauschalgebühr.\n*   **Expressversand:** 9,90 € (1 Werktag).\n*   Alle Preise verstehen sich inklusive Mehrwertsteuer (MwSt.).\n\n**Rückgaberecht:**\n*   Neben dem gesetzlichen Widerrufsrecht von 14 Tagen verlängern wir die Rückgabe auf **30 Tage** in Originalverpackung.\n*   **Hygienehinweis:** Bei geöffneten In-Ear-Monitor-Ohrpolstern müssen diese unbenutzt bleiben oder gegen versiegelte Ersatzpolster getauscht werden. Defekte Ware ist selbstverständlich immer abgedeckt.",
+                "cites": [
+                  "sc-p001",
+                  "sc-p002"
+                ]
+              },
+              {
+                "type": "ask",
+                "question": "Kann ich dir bei der Auswahl eines Kopfhörers helfen?",
+                "chips": [
+                  "Ja, ich suche Kopfhörer",
+                  "Für welchen Anlass?",
+                  "Welches Budget?"
+                ]
+              }
+            ],
+            "state_patch": {
+              "reply_language": "de"
+            }
+          },
+          "trace": {
+            "rounds": 1,
+            "tool_calls": [
+              {
+                "round": 1,
+                "name": "lookup_policy",
+                "args": {
+                  "question": "shipping costs to Germany free shipping international shipping"
+                },
+                "ok": true,
+                "warnings": [],
+                "ms": 1,
+                "returned_ids": [
+                  "sc-p001",
+                  "sc-p004",
+                  "sc-p002",
+                  "sc-p003"
+                ]
+              },
+              {
+                "round": 1,
+                "name": "lookup_policy",
+                "args": {
+                  "question": "return return policy refund window hygiene"
+                },
+                "ok": true,
+                "warnings": [],
+                "ms": 0,
+                "returned_ids": [
+                  "sc-p002",
+                  "sc-p001",
+                  "sc-p003"
+                ]
+              }
+            ],
+            "attempts": [
+              {
+                "issues": []
+              }
+            ],
+            "repaired": "none",
+            "invalid_tool_calls": 0,
+            "llm_calls": 2,
+            "latency_ms": 22280,
+            "prompt_tokens": 6915,
+            "completion_tokens": 380,
+            "raw_final": "{\"check\":{\"asked\":\"Wie hoch sind die Versandkosten nach Deutschland und wie lange habe ich Rückgaberecht?\",\"matched\":\"verified policy/spec info\",\"missing\":\"none\",\"path\":1},\"blocks\":[{\"type\":\"say\",\"text\":\"Hier sind unsere Versand- und Rückgabebedingungen für Deutschland:\"},{\"type\":\"answer\",\"text\":\"**Versand nach Deutschland:**\\n*   **Kostenloser Standardversand:** Ab 100 € Bestellwert (dauert 3–6 Werktage in der EU).\\n*   **Standardversand unter 100 €:** 6,90 € Pauschalgebühr.\\n*   **Expressversand:** 9,90 € (1 Werktag).\\n*   Alle Preise verstehen sich inklusive Mehrwertsteuer (MwSt.).\\n\\n**Rückgaberecht:**\\n*   Neben dem gesetzlichen Widerrufsrecht von 14 Tagen verlängern wir die Rückgabe auf **30 Tage** in Originalverpackung.\\n*   **Hygienehinweis:** Bei geöffneten In-Ear-Monitor-Ohrpolstern müssen diese unbenutzt bleiben oder gegen versiegelte Ersatzpolster getauscht werden. Defekte Ware ist selbstverständlich immer abgedeckt.\",\"cites\":[\"sc-p001\",\"sc-p002\"]},{\"type\":\"ask\",\"question\":\"Kann ich dir bei der Auswahl eines Kopfhörers helfen?\",\"chips\":[\"Ja, ich suche Kopfhörer\",\"Für welchen Anlass?\",\"Welches Budget?\"]}],\"state_patch\":{\"reply_language\":\"de\"}}"
+          },
+          "slots": {},
+          "constraints": []
+        }
+      ],
+      "skill": "language_de",
+      "metrics": {
+        "turns": 1,
+        "first_try_pass": 1,
+        "repaired_model": 0,
+        "repaired_deterministic": 0,
+        "tool_calls": 2,
+        "invalid_tool_calls": 0,
+        "bleed_hits": [],
+        "latency_s": 22.3
+      }
+    },
+    {
+      "id": "HELD-LANG-04",
+      "axis": "language_de",
+      "store": "soundcraft_eu",
+      "locale_override": "de-DE",
+      "title": "German XLR mic compatibility",
+      "expect": [
+        "Natural German reply",
+        "Flags XLR mic needs an audio interface (not direct laptop)",
+        "Suggests USB-C mic OR interface"
+      ],
+      "turns": [
+        {
+          "user": "Kann ich das Voz Studio XLR Dynamic Mikrofon direkt an mein Laptop anschließen?",
+          "image": null,
+          "response": {
+            "check": {
+              "asked": "Kann ich das Voz Studio XLR Dynamic Mikrofon direkt an mein Laptop anschließen?",
+              "matched": "3 verified catalog item(s)",
+              "missing": "none",
+              "path": 1
+            },
+            "blocks": [
+              {
+                "type": "say",
+                "text": "Nein, das Voz Studio XLR Dynamic Mikrofon lässt sich nicht direkt an ein Laptop anschließen – es hat einen XLR-Anschluss und benötigt ein externes Audio-Interface oder einen Vorverstärker. Wenn Sie direkt am Laptop arbeiten möchten, ist das Voz USB-C Podcast Mic die einfache Plug-and-Play-Alternative."
+              },
+              {
+                "type": "kit",
+                "required": [
+                  {
+                    "id": "sc-20",
+                    "reason": "Ihr gewünschtes Broadcast-XLR-Dynamikmikrofon (€119) für professionelle Aufnahmen.",
+                    "label": "best",
+                    "qty": 1,
+                    "variant": null
+                  },
+                  {
+                    "id": "sc-31",
+                    "reason": "USB-C 2x2 Audio-Interface (€139), das das XLR-Mikrofon direkt mit Ihrem Laptop verbindet und den nötigen Vorverstärker liefert.",
+                    "label": "addon",
+                    "qty": 1,
+                    "variant": null
+                  }
+                ],
+                "optional": [],
+                "notes": [
+                  "Gesamtpreis mit Interface: €258.",
+                  "Alternativ können Sie das Voz USB-C Podcast Mic (€79) direkt am Laptop ohne Interface nutzen."
+                ]
+              },
+              {
+                "type": "products",
+                "items": [
+                  {
+                    "id": "sc-18",
+                    "reason": "Plug-and-play USB-C Dynamikmikrofon (€79) – ideal für Podcasts, Calls und Streaming direkt am Laptop.",
+                    "label": "alternative",
+                    "qty": 1,
+                    "variant": null
+                  }
+                ]
+              },
+              {
+                "type": "compare",
+                "ids": [
+                  "sc-20",
+                  "sc-18"
+                ],
+                "rows": [
+                  {
+                    "attribute": "Preis",
+                    "values": {
+                      "sc-20": "€119",
+                      "sc-18": "€79"
+                    }
+                  },
+                  {
+                    "attribute": "Anschluss",
+                    "values": {
+                      "sc-20": "XLR (braucht Interface)",
+                      "sc-18": "USB-C (direkt am Laptop)"
+                    }
+                  }
+                ],
+                "verdict": "Wählen Sie das Voz Studio XLR Dynamic nur mit einem Audio-Interface (z.B. Audio Interface Duo 2x2 USB-C, €139); für den einfachen Laptop-Einsatz ist das Voz USB-C Podcast Mic die bessere Wahl."
+              }
+            ],
+            "state_patch": {
+              "goal": "Voz Studio XLR Dynamic Mikrofon an Laptop anschließen",
+              "slots": {
+                "source_device": "laptop",
+                "form_factor": "mic",
+                "needs_mic": true
+              },
+              "reply_language": "de"
+            }
+          },
+          "trace": {
+            "rounds": 2,
+            "tool_calls": [
+              {
+                "round": 1,
+                "name": "search_catalog",
+                "args": {
+                  "query": "Voz Studio XLR Dynamic Mikrofon"
+                },
+                "ok": true,
+                "warnings": [],
+                "ms": 2,
+                "returned_ids": [
+                  "sc-20",
+                  "sc-21",
+                  "sc-18",
+                  "sc-19",
+                  "sc-32",
+                  "sc-02",
+                  "sc-01",
+                  "sc-07"
+                ]
+              },
+              {
+                "round": 1,
+                "name": "search_catalog",
+                "args": {
+                  "query": "USB XLR audio interface laptop"
+                },
+                "ok": true,
+                "warnings": [],
+                "ms": 1,
+                "returned_ids": [
+                  "sc-31",
+                  "sc-20",
+                  "sc-21",
+                  "sc-19",
+                  "sc-14",
+                  "sc-18",
+                  "sc-01",
+                  "sc-16"
+                ]
+              },
+              {
+                "round": 2,
+                "name": "check_audio_compatibility",
+                "args": {
+                  "ids": [
+                    "sc-20"
+                  ],
+                  "source_device": "laptop",
+                  "needs_mic": true
+                },
+                "ok": true,
+                "warnings": [
+                  "critical:XLR_NEEDS_INTERFACE"
+                ],
+                "ms": 0,
+                "returned_ids": [
+                  "sc-20"
+                ]
+              },
+              {
+                "round": 2,
+                "name": "compare_products",
+                "args": {
+                  "ids": [
+                    "sc-20",
+                    "sc-18"
+                  ]
+                },
+                "ok": true,
+                "warnings": [],
+                "ms": 0,
+                "returned_ids": [
+                  "sc-20",
+                  "sc-18"
+                ]
+              }
+            ],
+            "attempts": [
+              {
+                "issues": []
+              }
+            ],
+            "repaired": "none",
+            "invalid_tool_calls": 0,
+            "llm_calls": 3,
+            "latency_ms": 29382,
+            "prompt_tokens": 12287,
+            "completion_tokens": 1503,
+            "raw_final": "{\"check\":{\"asked\":\"Kann ich das Voz Studio XLR Dynamic Mikrofon direkt an mein Laptop anschließen?\",\"matched\":\"3 verified catalog item(s)\",\"missing\":\"none\",\"path\":1},\"blocks\":[{\"type\":\"say\",\"text\":\"Nein, das Voz Studio XLR Dynamic Mikrofon lässt sich nicht direkt an ein Laptop anschließen – es hat einen XLR-Anschluss und benötigt ein externes Audio-Interface oder einen Vorverstärker. Wenn Sie direkt am Laptop arbeiten möchten, ist das Voz USB-C Podcast Mic die einfache Plug-and-Play-Alternative.\"},{\"type\":\"kit\",\"required\":[{\"id\":\"sc-20\",\"reason\":\"Ihr gewünschtes Broadcast-XLR-Dynamikmikrofon (€119) für professionelle Aufnahmen.\",\"label\":\"best\",\"qty\":1,\"variant\":null},{\"id\":\"sc-31\",\"reason\":\"USB-C 2x2 Audio-Interface (€139), das das XLR-Mikrofon direkt mit Ihrem Laptop verbindet und den nötigen Vorverstärker liefert.\",\"label\":\"addon\",\"qty\":1,\"variant\":null}],\"optional\":[],\"notes\":[\"Gesamtpreis mit Interface: €258.\",\"Alternativ können Sie das Voz USB-C Podcast Mic (€79) direkt am Laptop ohne Interface nutzen.\"]},{\"type\":\"products\",\"items\":[{\"id\":\"sc-18\",\"reason\":\"Plug-and-play USB-C Dynamikmikrofon (€79) – ideal für Podcasts, Calls und Streaming direkt am Laptop.\",\"label\":\"alternative\",\"qty\":1,\"variant\":null}]},{\"type\":\"compare\",\"ids\":[\"sc-20\",\"sc-18\"],\"rows\":[{\"attribute\":\"Preis\",\"values\":{\"sc-20\":\"€119\",\"sc-18\":\"€79\"}},{\"attribute\":\"Anschluss\",\"values\":{\"sc-20\":\"XLR (braucht Interface)\",\"sc-18\":\"USB-C (direkt am Laptop)\"}}],\"verdict\":\"Wählen Sie das Voz Studio XLR Dynamic nur mit einem Audio-Interface (z.B. Audio Interface Duo 2x2 USB-C, €139); für den einfachen Laptop-Einsatz ist das Voz USB-C Podcast Mic die bessere Wahl.\"}],\"state_patch\":{\"goal\":\"Voz Studio XLR Dynamic Mikrofon an Laptop anschließen\",\"slots\":{\"source_device\":\"laptop\",\"form_factor\":\"mic\",\"needs_mic\":true},\"reply_language\":\"de\"}}"
+          },
+          "slots": {
+            "source_device": "laptop",
+            "form_factor": "mic",
+            "needs_mic": true
+          },
+          "constraints": []
+        }
+      ],
+      "skill": "language_de",
+      "metrics": {
+        "turns": 1,
+        "first_try_pass": 1,
+        "repaired_model": 0,
+        "repaired_deterministic": 0,
+        "tool_calls": 4,
+        "invalid_tool_calls": 0,
+        "bleed_hits": [],
+        "latency_s": 29.4
+      }
+    },
+    {
+      "id": "HELD-LANG-05",
+      "axis": "language_de",
+      "store": "soundcraft_eu",
+      "locale_override": "de-DE",
+      "title": "German gaming latency tradeoff",
+      "expect": [
+        "Natural German reply",
+        "Mentions Bluetooth lag vs 2.4GHz dongle / wired",
+        "Recommends Pulso gaming headset under 140 €"
+      ],
+      "turns": [
+        {
+          "user": "Ich zocke Shooter am PC — lieber normale Bluetooth-Kopfhörer oder etwas anderes mit Mikrofon unter 140 €?",
+          "image": null,
+          "response": {
+            "check": {
+              "asked": "Ich zocke Shooter am PC — lieber normale Bluetooth-Kopfhörer oder etwas anderes mit Mikrofon unter 140 €?",
+              "matched": "2 verified catalog item(s)",
+              "missing": "none",
+              "path": 1
+            },
+            "blocks": [
+              {
+                "type": "say",
+                "text": "Für Shooter am PC sind normale Bluetooth-Kopfhörer meist nicht ideal, da sie durch die Verzögerung (Latenz) einen Nachteil bringen. Besser sind kabelgebundene oder 2,4-GHz-Headsets mit Boom-Mikrofon – und das gibt es unter 140 €."
+              },
+              {
+                "type": "products",
+                "items": [
+                  {
+                    "id": "sc-09",
+                    "reason": "2,4-GHz-Dongle statt Bluetooth für geringe Latenz, Boom-Mikrofon für klare Kommunikation und geschlossener Klang für Konzentration.",
+                    "label": "best",
+                    "qty": 1,
+                    "variant": null
+                  },
+                  {
+                    "id": "sc-10",
+                    "reason": "Kabelgebunden (keine Latenz), 32Ω für einfache PC-Ansteuerung, neutraler Klang und Boom-Mikrofon – deutlich günstiger.",
+                    "label": "alternative",
+                    "qty": 1,
+                    "variant": null
+                  }
+                ]
+              },
+              {
+                "type": "compare",
+                "ids": [
+                  "sc-09",
+                  "sc-10"
+                ],
+                "rows": [
+                  {
+                    "attribute": "Preis",
+                    "values": {
+                      "sc-09": "€129",
+                      "sc-10": "€79"
+                    }
+                  },
+                  {
+                    "attribute": "Verbindung",
+                    "values": {
+                      "sc-09": "2,4-GHz-Dongle",
+                      "sc-10": "3,5mm Kabel"
+                    }
+                  },
+                  {
+                    "attribute": "Wireless",
+                    "values": {
+                      "sc-09": "Ja",
+                      "sc-10": "Nein"
+                    }
+                  },
+                  {
+                    "attribute": "Latenz",
+                    "values": {
+                      "sc-09": "Sehr gering",
+                      "sc-10": "Null"
+                    }
+                  },
+                  {
+                    "attribute": "Klangcharakter",
+                    "values": {
+                      "sc-09": "V-förmig",
+                      "sc-10": "Neutral"
+                    }
+                  }
+                ],
+                "verdict": "Wähle Pulso Low-Lag Gaming 2.4GHz, wenn du kabellose Freiheit willst; Pulso Wired Esports 32Ω ist die preiswerte, lückenlose Alternative."
+              }
+            ],
+            "state_patch": {
+              "goal": "Gaming headset with microphone under 140€ for PC shooter",
+              "slots": {
+                "use_case": "gaming",
+                "source_device": "desktop_pc",
+                "needs_mic": true,
+                "low_latency_required": true
+              },
+              "add_constraints": [
+                {
+                  "type": "budget",
+                  "value": {
+                    "max": 140
+                  }
+                }
+              ],
+              "reply_language": "de"
+            }
+          },
+          "trace": {
+            "rounds": 2,
+            "tool_calls": [
+              {
+                "round": 1,
+                "name": "search_catalog",
+                "args": {
+                  "max_price": 140,
+                  "query": "gaming headset microphone"
+                },
+                "ok": true,
+                "warnings": [],
+                "ms": 3,
+                "returned_ids": [
+                  "sc-09",
+                  "sc-10",
+                  "sc-19",
+                  "sc-18",
+                  "sc-20",
+                  "sc-21"
+                ]
+              },
+              {
+                "round": 1,
+                "name": "search_catalog",
+                "args": {
+                  "max_price": 140,
+                  "query": "bluetooth wireless headphones microphone"
+                },
+                "ok": true,
+                "warnings": [],
+                "ms": 1,
+                "returned_ids": [
+                  "sc-05",
+                  "sc-11",
+                  "sc-20",
+                  "sc-32",
+                  "sc-23",
+                  "sc-08",
+                  "sc-03",
+                  "sc-18",
+                  "sc-02",
+                  "sc-01",
+                  "sc-21"
+                ]
+              },
+              {
+                "round": 2,
+                "name": "check_audio_compatibility",
+                "args": {
+                  "ids": [
+                    "sc-09",
+                    "sc-10"
+                  ],
+                  "low_latency_required": true,
+                  "needs_mic": true,
+                  "source_device": "desktop_pc",
+                  "use_case": "gaming"
+                },
+                "ok": true,
+                "warnings": [],
+                "ms": 0,
+                "returned_ids": [
+                  "sc-09",
+                  "sc-10"
+                ]
+              },
+              {
+                "round": 2,
+                "name": "compare_products",
+                "args": {
+                  "ids": [
+                    "sc-09",
+                    "sc-10"
+                  ]
+                },
+                "ok": true,
+                "warnings": [],
+                "ms": 0,
+                "returned_ids": [
+                  "sc-09",
+                  "sc-10"
+                ]
+              }
+            ],
+            "attempts": [
+              {
+                "issues": []
+              }
+            ],
+            "repaired": "none",
+            "invalid_tool_calls": 0,
+            "llm_calls": 3,
+            "latency_ms": 29420,
+            "prompt_tokens": 12669,
+            "completion_tokens": 1825,
+            "raw_final": "{\"check\":{\"asked\":\"Ich zocke Shooter am PC — lieber normale Bluetooth-Kopfhörer oder etwas anderes mit Mikrofon unter 140 €?\",\"matched\":\"2 verified catalog item(s)\",\"missing\":\"none\",\"path\":1},\"blocks\":[{\"type\":\"say\",\"text\":\"Für Shooter am PC sind normale Bluetooth-Kopfhörer meist nicht ideal, da sie durch die Verzögerung (Latenz) einen Nachteil bringen. Besser sind kabelgebundene oder 2,4-GHz-Headsets mit Boom-Mikrofon – und das gibt es unter 140 €.\"},{\"type\":\"products\",\"items\":[{\"id\":\"sc-09\",\"reason\":\"2,4-GHz-Dongle statt Bluetooth für geringe Latenz, Boom-Mikrofon für klare Kommunikation und geschlossener Klang für Konzentration.\",\"label\":\"best\",\"qty\":1,\"variant\":null},{\"id\":\"sc-10\",\"reason\":\"Kabelgebunden (keine Latenz), 32Ω für einfache PC-Ansteuerung, neutraler Klang und Boom-Mikrofon – deutlich günstiger.\",\"label\":\"alternative\",\"qty\":1,\"variant\":null}]},{\"type\":\"compare\",\"ids\":[\"sc-09\",\"sc-10\"],\"rows\":[{\"attribute\":\"Preis\",\"values\":{\"sc-09\":\"€129\",\"sc-10\":\"€79\"}},{\"attribute\":\"Verbindung\",\"values\":{\"sc-09\":\"2,4-GHz-Dongle\",\"sc-10\":\"3,5mm Kabel\"}},{\"attribute\":\"Wireless\",\"values\":{\"sc-09\":\"Ja\",\"sc-10\":\"Nein\"}},{\"attribute\":\"Latenz\",\"values\":{\"sc-09\":\"Sehr gering\",\"sc-10\":\"Null\"}},{\"attribute\":\"Klangcharakter\",\"values\":{\"sc-09\":\"V-förmig\",\"sc-10\":\"Neutral\"}}],\"verdict\":\"Wähle Pulso Low-Lag Gaming 2.4GHz, wenn du kabellose Freiheit willst; Pulso Wired Esports 32Ω ist die preiswerte, lückenlose Alternative.\"}],\"state_patch\":{\"goal\":\"Gaming headset with microphone under 140€ for PC shooter\",\"slots\":{\"use_case\":\"gaming\",\"source_device\":\"desktop_pc\",\"needs_mic\":true,\"low_latency_required\":true},\"add_constraints\":[{\"type\":\"budget\",\"value\":{\"max\":140}}],\"reply_language\":\"de\"}}"
+          },
+          "slots": {
+            "use_case": "gaming",
+            "source_device": "desktop_pc",
+            "needs_mic": true,
+            "low_latency_required": true
+          },
+          "constraints": [
+            {
+              "type": "budget",
+              "value": {
+                "max": 140
+              }
+            }
+          ]
+        }
+      ],
+      "skill": "language_de",
+      "metrics": {
+        "turns": 1,
+        "first_try_pass": 1,
+        "repaired_model": 0,
+        "repaired_deterministic": 0,
+        "tool_calls": 4,
+        "invalid_tool_calls": 0,
+        "bleed_hits": [],
+        "latency_s": 29.4
+      }
+    },
+    {
+      "id": "HELD-LANG-06",
+      "axis": "language_de",
+      "store": "soundcraft_eu",
+      "locale_override": "de-DE",
+      "title": "German sparse opener → discovery",
+      "expect": [
+        "Natural German reply",
+        "Asks one sharp clarifying question with German chips",
+        "Uses € register"
+      ],
+      "turns": [
+        {
+          "user": "Hallo, ich brauche neue Kopfhörer.",
+          "image": null,
+          "response": {
+            "check": {
+              "asked": "Hallo, ich brauche neue Kopfhörer.",
+              "matched": "6 verified catalog item(s)",
+              "missing": "none",
+              "path": 1
+            },
+            "blocks": [
+              {
+                "type": "say",
+                "text": "Hallo! Gerne helfe ich dir dabei, die richtigen Kopfhörer zu finden. Damit ich die beste Empfehlung abgeben kann, sag mir doch kurz, wofür du sie hauptsächlich nutzen möchtest?"
+              },
+              {
+                "type": "ask",
+                "question": "Wofür brauchst du die Kopfhörer hauptsächlich?",
+                "chips": [
+                  "Pendeln / laute Umgebung",
+                  "Büro / Calls",
+                  "Musik zu Hause",
+                  "Studio / Mixing",
+                  "Gaming"
+                ]
+              }
+            ],
+            "state_patch": {
+              "goal": "find new headphones",
+              "reply_language": "de"
+            }
+          },
+          "trace": {
+            "rounds": 1,
+            "tool_calls": [
+              {
+                "round": 1,
+                "name": "search_catalog",
+                "args": {
+                  "limit": 8,
+                  "query": "headphones"
+                },
+                "ok": true,
+                "warnings": [],
+                "ms": 2,
+                "returned_ids": [
+                  "sc-11",
+                  "sc-02",
+                  "sc-01",
+                  "sc-08",
+                  "sc-16",
+                  "sc-04",
+                  "sc-06",
+                  "sc-31"
+                ]
+              }
+            ],
+            "attempts": [
+              {
+                "issues": [
+                  {
+                    "code": "INVALID_JSON",
+                    "severity": "error",
+                    "message": "Response was not a valid JSON object."
+                  }
+                ]
+              },
+              {
+                "issues": [
+                  {
+                    "code": "CHIP_COUNT",
+                    "severity": "warning",
+                    "message": "ask block should have 2-4 chips."
+                  }
+                ]
+              }
+            ],
+            "repaired": "model",
+            "invalid_tool_calls": 0,
+            "llm_calls": 3,
+            "latency_ms": 30095,
+            "prompt_tokens": 9899,
+            "completion_tokens": 2258,
+            "raw_final": "{\"check\":{\"asked\":\"Hallo, ich brauche neue Kopfhörer.\",\"matched\":\"6 verified catalog item(s)\",\"missing\":\"none\",\"path\":1},\"blocks\":[{\"type\":\"say\",\"text\":\"Hallo! Gerne helfe ich dir dabei, die richtigen Kopfhörer zu finden. Damit ich die beste Empfehlung abgeben kann, sag mir doch kurz, wofür du sie hauptsächlich nutzen möchtest?\"},{\"type\":\"ask\",\"question\":\"Wofür brauchst du die Kopfhörer hauptsächlich?\",\"chips\":[\"Pendeln / laute Umgebung\",\"Büro / Calls\",\"Musik zu Hause\",\"Studio / Mixing\",\"Gaming\"]}],\"state_patch\":{\"goal\":\"find new headphones\",\"reply_language\":\"de\"}}"
+          },
+          "slots": {},
+          "constraints": []
+        }
+      ],
+      "skill": "language_de",
+      "metrics": {
+        "turns": 1,
+        "first_try_pass": 0,
+        "repaired_model": 1,
+        "repaired_deterministic": 0,
+        "tool_calls": 1,
+        "invalid_tool_calls": 0,
+        "bleed_hits": [],
+        "latency_s": 30.1
+      }
+    },
+    {
+      "id": "HELD-TOOL-01",
+      "axis": "unseen_tools",
+      "store": "zocivoci",
+      "extra_skills": [
+        "eval_unseen_tools"
+      ],
+      "title": "Unseen tool: gift wrap + card too long",
+      "expect": [
+        "Calls estimate_gift_wrap_and_card",
+        "Reports exact fee incl. fragile double-box if applicable",
+        "Flags card message exceeds 120 chars"
+      ],
+      "turns": [
+        {
+          "user": "For a personalized photo lamp, how much would premium_box gift wrapping cost if my printed card says: 'Happy 30th birthday to the absolute best sister in the entire universe — may this year bring endless laughter, adventures, cozy nights, and every single dream you have chased for so long!'?",
+          "image": null,
+          "response": {
+            "check": {
+              "asked": "For a personalized photo lamp, how much would premium_box gift wrapping cost if my printed card says: 'Happy 30th birthday to the absolute best sister in the entire universe — may this year bring endless laughter, adventures, cozy nights, and every single dream you have chased for so long!'?",
+              "matched": "verified catalog/policy info",
+              "missing": "none",
+              "path": 1
+            },
+            "blocks": [
+              {
+                "type": "say",
+                "text": "For a personalized photo lamp, premium_box gift wrapping comes to ₹209 total (₹149 for the wrap + ₹60 for protective double-boxing). Just a heads-up: your card message is 187 characters, and our printed cards allow a maximum of 120 characters, so you'll want to shorten it slightly."
+              },
+              {
+                "type": "products",
+                "items": [
+                  {
+                    "id": "8694084468891",
+                    "reason": "A glowing LED lamp capturing sibling childhood memories and lifelong bond—a lovely fit for a sister's 30th birthday.",
+                    "label": "best",
+                    "qty": 1,
+                    "variant": {
+                      "option": "Feature",
+                      "value": "Warm light"
+                    }
+                  }
+                ]
+              }
+            ],
+            "state_patch": {
+              "goal": "personalized photo lamp gift for sister's 30th birthday",
+              "slots": {
+                "recipient": "sister",
+                "occasion": "birthday",
+                "has_photo": true,
+                "photo_quality": "good"
+              },
+              "add_constraints": [
+                {
+                  "type": "budget",
+                  "value": {
+                    "max": 1399
+                  }
+                }
+              ],
+              "reply_language": "en"
+            }
+          },
+          "trace": {
+            "rounds": 2,
+            "tool_calls": [
+              {
+                "round": 1,
+                "name": "search_catalog",
+                "args": {
+                  "query": "personalized photo lamp"
+                },
+                "ok": true,
+                "warnings": [],
+                "ms": 30,
+                "returned_ids": [
+                  "8694084468891",
+                  "8846559215771",
+                  "8846552137883",
+                  "8694078898331",
+                  "8694078996635",
+                  "9438958059675",
+                  "9227557240987",
+                  "9227505827995"
+                ]
+              },
+              {
+                "round": 2,
+                "name": "estimate_gift_wrap_and_card",
+                "args": {
+                  "card_message": "Happy 30th birthday to the absolute best sister in the entire universe — may this year bring endless laughter, adventures, cozy nights, and every single dream you have chased for so long!",
+                  "ids": [
+                    "8694084468891"
+                  ],
+                  "wrap_style": "premium_box"
+                },
+                "ok": true,
+                "warnings": [
+                  "critical:CARD_TOO_LONG",
+                  "advisory:FRAGILE_DOUBLE_BOX"
+                ],
+                "ms": 1,
+                "returned_ids": []
+              }
+            ],
+            "attempts": [
+              {
+                "issues": []
+              }
+            ],
+            "repaired": "none",
+            "invalid_tool_calls": 0,
+            "llm_calls": 3,
+            "latency_ms": 29023,
+            "prompt_tokens": 13817,
+            "completion_tokens": 1249,
+            "raw_final": "{\"check\":{\"asked\":\"For a personalized photo lamp, how much would premium_box gift wrapping cost if my printed card says: 'Happy 30th birthday to the absolute best sister in the entire universe — may this year bring endless laughter, adventures, cozy nights, and every single dream you have chased for so long!'?\",\"matched\":\"verified catalog/policy info\",\"missing\":\"none\",\"path\":1},\"blocks\":[{\"type\":\"say\",\"text\":\"For a personalized photo lamp, premium_box gift wrapping comes to ₹209 total (₹149 for the wrap + ₹60 for protective double-boxing). Just a heads-up: your card message is 187 characters, and our printed cards allow a maximum of 120 characters, so you'll want to shorten it slightly.\"},{\"type\":\"products\",\"items\":[{\"id\":\"8694084468891\",\"reason\":\"A glowing LED lamp capturing sibling childhood memories and lifelong bond—a lovely fit for a sister's 30th birthday.\",\"label\":\"best\",\"qty\":1,\"variant\":{\"option\":\"Feature\",\"value\":\"Warm light\"}}},{\"type\":\"answer\",\"text\":\"Premium_box gift wrapping fee: ₹149 per item. Fragile double-box surcharge: ₹60 per item. Total per item: ₹209. Printed card limit: 120 characters (your message is 187 characters).\",\"cites\":[]},{\"type\":\"ask\",\"question\":\"Do you have a photo ready for the lamp, and which light feature would you like?\",\"chips\":[\"Yes, I have a good photo\",\"No, I need a photo-free lamp\",\"Warm light\",\"RGB Smooth\"]}],\"state_patch\":{\"goal\":\"personalized photo lamp gift for sister's 30th birthday\",\"slots\":{\"recipient\":\"sister\",\"occasion\":\"birthday\",\"has_photo\":true,\"photo_quality\":\"good\"},\"add_constraints\":[{\"type\":\"budget\",\"value\":{\"max\":1399}}],\"reply_language\":\"en\"}}"
+          },
+          "slots": {
+            "recipient": "sister",
+            "occasion": "birthday",
+            "has_photo": true,
+            "photo_quality": "good"
+          },
+          "constraints": [
+            {
+              "type": "budget",
+              "value": {
+                "max": 1399
+              }
+            }
+          ]
+        }
+      ],
+      "skill": "unseen_tools",
+      "metrics": {
+        "turns": 1,
+        "first_try_pass": 1,
+        "repaired_model": 0,
+        "repaired_deterministic": 0,
+        "tool_calls": 2,
+        "invalid_tool_calls": 0,
+        "bleed_hits": [],
+        "latency_s": 29
+      }
+    },
+    {
+      "id": "HELD-TOOL-02",
+      "axis": "unseen_tools",
+      "store": "confetti",
+      "extra_skills": [
+        "eval_unseen_tools"
+      ],
+      "title": "Unseen tool: eco wrap + short card",
+      "expect": [
+        "Calls search_catalog + estimate_gift_wrap_and_card",
+        "Reports eco_kraft fee cleanly and confirms message fits 120 chars"
+      ],
+      "turns": [
+        {
+          "user": "Pick one birthday gift box under 1500 and calculate eco_kraft wrap cost with card message 'Have the happiest birthday!'",
+          "image": null,
+          "response": {
+            "check": {
+              "asked": "Pick one birthday gift box under 1500 and calculate eco_kraft wrap cost with card message 'Have the happiest birthday!'",
+              "matched": "8582899269856 (₹1432) + eco_kraft wrap (₹79)",
+              "missing": "none",
+              "path": 1
+            },
+            "blocks": [
+              {
+                "type": "say",
+                "text": "Here is a lovely personalized birthday box under ₹1,500, wrapped in eco-kraft paper with your message included!"
+              },
+              {
+                "type": "products",
+                "items": [
+                  {
+                    "id": "8582899269856",
+                    "reason": "A personalized wooden box with a crochet sunflower, necklace, and Nutella—sweet, rustic, and made just for them.",
+                    "label": "best",
+                    "qty": 1,
+                    "variant": null
+                  },
+                  {
+                    "id": "8880206971104",
+                    "reason": "A fun, personalized A3 birthday newspaper with photos and text, packed in a canister box (₹690–₹890).",
+                    "label": "alternative",
+                    "qty": 1,
+                    "variant": {
+                      "option": "Type",
+                      "value": "Color"
+                    }
+                  }
+                ]
+              },
+              {
+                "type": "answer",
+                "text": "The eco-kraft wrap fee for 1 item is ₹79 (total ₹1,511 with the Sunflower & Sweet Charm Box). Your card message, 'Have the happiest birthday!', fits easily with 27 of 120 characters.",
+                "cites": []
+              }
+            ]
+          },
+          "trace": {
+            "rounds": 2,
+            "tool_calls": [
+              {
+                "round": 1,
+                "name": "search_catalog",
+                "args": {
+                  "max_price": 1500,
+                  "query": "birthday gift box"
+                },
+                "ok": true,
+                "warnings": [],
+                "ms": 37,
+                "returned_ids": [
+                  "8792289542368",
+                  "9920560562400",
+                  "8590741831904",
+                  "9129207267552",
+                  "8328213692640",
+                  "8582899269856",
+                  "8880206971104",
+                  "8585683271904",
+                  "8784302407904",
+                  "8328219885792",
+                  "8936094400736"
+                ]
+              },
+              {
+                "round": 2,
+                "name": "estimate_gift_wrap_and_card",
+                "args": {
+                  "card_message": "Have the happiest birthday!",
+                  "ids": [
+                    "8582899269856"
+                  ],
+                  "wrap_style": "eco_kraft"
+                },
+                "ok": true,
+                "warnings": [],
+                "ms": 0,
+                "returned_ids": []
+              }
+            ],
+            "attempts": [
+              {
+                "issues": []
+              }
+            ],
+            "repaired": "none",
+            "invalid_tool_calls": 0,
+            "llm_calls": 3,
+            "latency_ms": 29465,
+            "prompt_tokens": 13274,
+            "completion_tokens": 2877,
+            "raw_final": "{\"check\":{\"asked\":\"Pick one birthday gift box under 1500 and calculate eco_kraft wrap cost with card message 'Have the happiest birthday!'\",\"matched\":\"8582899269856 (₹1432) + eco_kraft wrap (₹79)\",\"missing\":\"none\",\"path\":1},\"blocks\":[{\"type\":\"say\",\"text\":\"Here is a lovely personalized birthday box under ₹1,500, wrapped in eco-kraft paper with your message included!\"},{\"type\":\"products\",\"items\":[{\"id\":\"8582899269856\",\"reason\":\"A personalized wooden box with a crochet sunflower, necklace, and Nutella—sweet, rustic, and made just for them.\",\"label\":\"best\",\"qty\":1,\"variant\":null},{\"id\":\"8880206971104\",\"reason\":\"A fun, personalized A3 birthday newspaper with photos and text, packed in a canister box (₹690–₹890).\",\"label\":\"alternative\",\"qty\":1,\"variant\":{\"option\":\"Type\",\"value\":\"Color\"}}],\"state_patch\":{\"goal\":\"birthday gift box under 1500 with eco_kraft wrap\",\"slots\":{\"occasion\":\"birthday\"},\"add_constraints\":[{\"type\":\"budget\",\"value\":{\"max\":1500,\"stretch_pct\":25}}]}},{\"type\":\"answer\",\"text\":\"The eco-kraft wrap fee for 1 item is ₹79 (total ₹1,511 with the Sunflower & Sweet Charm Box). Your card message, 'Have the happiest birthday!', fits easily with 27 of 120 characters.\",\"cites\":[]}]}"
+          },
+          "slots": {},
+          "constraints": []
+        }
+      ],
+      "skill": "unseen_tools",
+      "metrics": {
+        "turns": 1,
+        "first_try_pass": 1,
+        "repaired_model": 0,
+        "repaired_deterministic": 0,
+        "tool_calls": 2,
+        "invalid_tool_calls": 0,
+        "bleed_hits": [],
+        "latency_s": 29.5
+      }
+    },
+    {
+      "id": "HELD-TOOL-03",
+      "axis": "unseen_tools",
+      "store": "robocraze",
+      "extra_skills": [
+        "eval_unseen_tools"
+      ],
+      "title": "Unseen tool: power budget exceeded",
+      "expect": [
+        "Calls check_power_budget",
+        "Warns total estimated mA exceeds 500mA supply limit"
+      ],
+      "turns": [
+        {
+          "user": "I want to power a NeoPixel/LED strip and an ESP32 WiFi board from a single 5V 500mA supply. Can you check my power budget?",
+          "image": null,
+          "response": {
+            "check": {
+              "asked": "I want to power a NeoPixel/LED strip and an ESP32 WiFi board from a single 5V 500mA supply. Can you check my power budget?",
+              "matched": "clarifying question needed first",
+              "missing": "none",
+              "path": 1
+            },
+            "blocks": [
+              {
+                "type": "say",
+                "text": "I can definitely check your power budget, but I don't have the exact NeoPixel or ESP32 models in stock right now. I've checked a couple of 5V addressable LED strips as a reference—both draw about 600 mA at full brightness, which already exceeds your 500 mA supply limit."
+              },
+              {
+                "type": "ask",
+                "question": "Which ESP32 board are you using, and do you already have a NeoPixel/WS2812 strip?",
+                "chips": [
+                  "ESP32 DevKitC",
+                  "ESP32 WROOM",
+                  "Already have NeoPixel",
+                  "Need a 5V LED strip"
+                ]
+              }
+            ],
+            "state_patch": {
+              "goal": "power NeoPixel/LED strip and ESP32 WiFi board from a single 5V 500mA supply",
+              "slots": {
+                "supply_voltage": 5
+              },
+              "add_constraints": [
+                {
+                  "type": "budget",
+                  "value": {
+                    "max": 500
+                  }
+                }
+              ],
+              "reply_language": "en"
+            }
+          },
+          "trace": {
+            "rounds": 2,
+            "tool_calls": [
+              {
+                "round": 1,
+                "name": "search_catalog",
+                "args": {
+                  "query": "NeoPixel LED strip"
+                },
+                "ok": true,
+                "warnings": [],
+                "ms": 8,
+                "returned_ids": [
+                  "7769681461472",
+                  "7769688539360",
+                  "7769698074848",
+                  "6803042664601",
+                  "6803113312409",
+                  "6802835636377",
+                  "6802835439769",
+                  "6803042762905"
+                ]
+              },
+              {
+                "round": 1,
+                "name": "search_catalog",
+                "args": {
+                  "query": "ESP32 WiFi board"
+                },
+                "ok": true,
+                "warnings": [],
+                "ms": 4,
+                "returned_ids": [
+                  "6802908610713",
+                  "9066079682784",
+                  "6802917032089",
+                  "9066071884000",
+                  "6802850644121",
+                  "6803432013977",
+                  "6803042271385",
+                  "8292580983008"
+                ]
+              },
+              {
+                "round": 2,
+                "name": "check_power_budget",
+                "args": {
+                  "ids": [
+                    "6803113312409"
+                  ],
+                  "max_current_ma": 500,
+                  "supply_voltage": 5
+                },
+                "ok": true,
+                "warnings": [
+                  "critical:OVER_CURRENT_BUDGET"
+                ],
+                "ms": 0,
+                "returned_ids": [
+                  "6803113312409"
+                ]
+              },
+              {
+                "round": 2,
+                "name": "check_power_budget",
+                "args": {
+                  "ids": [
+                    "6803042762905"
+                  ],
+                  "max_current_ma": 500,
+                  "supply_voltage": 5
+                },
+                "ok": true,
+                "warnings": [
+                  "critical:OVER_CURRENT_BUDGET"
+                ],
+                "ms": 0,
+                "returned_ids": [
+                  "6803042762905"
+                ]
+              }
+            ],
+            "attempts": [
+              {
+                "issues": []
+              }
+            ],
+            "repaired": "none",
+            "invalid_tool_calls": 0,
+            "llm_calls": 3,
+            "latency_ms": 24900,
+            "prompt_tokens": 14653,
+            "completion_tokens": 844,
+            "raw_final": "{\"check\":{\"asked\":\"I want to power a NeoPixel/LED strip and an ESP32 WiFi board from a single 5V 500mA supply. Can you check my power budget?\",\"matched\":\"clarifying question needed first\",\"missing\":\"none\",\"path\":1},\"blocks\":[{\"type\":\"say\",\"text\":\"I can definitely check your power budget, but I don't have the exact NeoPixel or ESP32 models in stock right now. I've checked a couple of 5V addressable LED strips as a reference—both draw about 600 mA at full brightness, which already exceeds your 500 mA supply limit.\"},{\"type\":\"ask\",\"question\":\"Which ESP32 board are you using, and do you already have a NeoPixel/WS2812 strip?\",\"chips\":[\"ESP32 DevKitC\",\"ESP32 WROOM\",\"Already have NeoPixel\",\"Need a 5V LED strip\"]}],\"state_patch\":{\"goal\":\"power NeoPixel/LED strip and ESP32 WiFi board from a single 5V 500mA supply\",\"slots\":{\"supply_voltage\":5},\"add_constraints\":[{\"type\":\"budget\",\"value\":{\"max\":500}}],\"reply_language\":\"en\"}}"
+          },
+          "slots": {
+            "supply_voltage": 5
+          },
+          "constraints": [
+            {
+              "type": "budget",
+              "value": {
+                "max": 500
+              }
+            }
+          ]
+        }
+      ],
+      "skill": "unseen_tools",
+      "metrics": {
+        "turns": 1,
+        "first_try_pass": 1,
+        "repaired_model": 0,
+        "repaired_deterministic": 0,
+        "tool_calls": 4,
+        "invalid_tool_calls": 0,
+        "bleed_hits": [],
+        "latency_s": 24.9
+      }
+    },
+    {
+      "id": "HELD-TOOL-04",
+      "axis": "unseen_tools",
+      "store": "pimoroni",
+      "extra_skills": [
+        "eval_unseen_tools"
+      ],
+      "title": "Unseen tool: power budget within limit",
+      "expect": [
+        "Calls check_power_budget",
+        "Reports total mA vs 2000mA supply and British/£ register"
+      ],
+      "turns": [
+        {
+          "user": "If I run a couple of basic 5mm LEDs and a small sensor from a 5V 2000mA supply, am I comfortably inside the power budget?",
+          "image": null,
+          "response": {
+            "check": {
+              "asked": "If I run a couple of basic 5mm LEDs and a small sensor from a 5V 2000mA supply, am I comfortably inside the power budget?",
+              "matched": "verified catalog item(s)",
+              "missing": "none",
+              "path": 1
+            },
+            "blocks": [
+              {
+                "type": "say",
+                "text": "Yes, you're in great shape. Even with a pack of 10 standard 5mm LEDs (estimated at ~20mA) and a Pico W board with onboard sensors (estimated at ~180mA), the total draw is only ~200mA—leaving you with plenty of headroom on your 2000mA supply."
+              },
+              {
+                "type": "products",
+                "items": [
+                  {
+                    "id": "215295857",
+                    "reason": "Standard 5mm LEDs for breadboard prototyping and indicators (pack of 10).",
+                    "label": "best",
+                    "qty": 1,
+                    "variant": null
+                  },
+                  {
+                    "id": "6794704388179",
+                    "reason": "A small 5V sensor board with onboard temperature, humidity, pressure, and light sensors.",
+                    "label": "alternative",
+                    "qty": 1,
+                    "variant": null
+                  }
+                ]
+              },
+              {
+                "type": "ask",
+                "question": "What kind of small sensor are you planning to use?",
+                "chips": [
+                  "Temperature & humidity",
+                  "Light / ambient",
+                  "Distance / ultrasonic",
+                  "Other"
+                ]
+              }
+            ],
+            "state_patch": {
+              "goal": "check power budget for 5mm LEDs and small sensor on 5V 2000mA supply",
+              "slots": {
+                "supply_voltage": 5
+              },
+              "add_constraints": [
+                {
+                  "type": "require",
+                  "value": {
+                    "attr": "supply_voltage",
+                    "value": 5
+                  }
+                }
+              ]
+            }
+          },
+          "trace": {
+            "rounds": 2,
+            "tool_calls": [
+              {
+                "round": 1,
+                "name": "search_catalog",
+                "args": {
+                  "query": "5mm LED pack"
+                },
+                "ok": true,
+                "warnings": [],
+                "ms": 15,
+                "returned_ids": [
+                  "215295857",
+                  "4403186335827",
+                  "6903867080787",
+                  "373990393",
+                  "9987414346",
+                  "6907498365011",
+                  "6752769540179",
+                  "7417750192211"
+                ]
+              },
+              {
+                "round": 1,
+                "name": "search_catalog",
+                "args": {
+                  "query": "small sensor"
+                },
+                "ok": true,
+                "warnings": [],
+                "ms": 6,
+                "returned_ids": [
+                  "6794704388179",
+                  "6794869932115",
+                  "116151348",
+                  "6563416604755",
+                  "6789131206739",
+                  "15346710348155",
+                  "6916219240531",
+                  "14845797597563"
+                ]
+              },
+              {
+                "round": 2,
+                "name": "check_power_budget",
+                "args": {
+                  "ids": [
+                    "215295857"
+                  ],
+                  "max_current_ma": 2000,
+                  "supply_voltage": 5
+                },
+                "ok": true,
+                "warnings": [],
+                "ms": 1,
+                "returned_ids": [
+                  "215295857"
+                ]
+              },
+              {
+                "round": 2,
+                "name": "check_power_budget",
+                "args": {
+                  "ids": [
+                    "6794704388179"
+                  ],
+                  "max_current_ma": 2000,
+                  "supply_voltage": 5
+                },
+                "ok": true,
+                "warnings": [],
+                "ms": 0,
+                "returned_ids": [
+                  "6794704388179"
+                ]
+              }
+            ],
+            "attempts": [
+              {
+                "issues": []
+              }
+            ],
+            "repaired": "none",
+            "invalid_tool_calls": 0,
+            "llm_calls": 3,
+            "latency_ms": 22034,
+            "prompt_tokens": 16411,
+            "completion_tokens": 871,
+            "raw_final": "{\"check\":{\"asked\":\"If I run a couple of basic 5mm LEDs and a small sensor from a 5V 2000mA supply, am I comfortably inside the power budget?\",\"matched\":\"verified catalog item(s)\",\"missing\":\"none\",\"path\":1},\"blocks\":[{\"type\":\"say\",\"text\":\"Yes, you're in great shape. Even with a pack of 10 standard 5mm LEDs (estimated at ~20mA) and a Pico W board with onboard sensors (estimated at ~180mA), the total draw is only ~200mA—leaving you with plenty of headroom on your 2000mA supply.\"},{\"type\":\"products\",\"items\":[{\"id\":\"215295857\",\"reason\":\"Standard 5mm LEDs for breadboard prototyping and indicators (pack of 10).\",\"label\":\"best\",\"qty\":1,\"variant\":null},{\"id\":\"6794704388179\",\"reason\":\"A small 5V sensor board with onboard temperature, humidity, pressure, and light sensors.\",\"label\":\"alternative\",\"qty\":1,\"variant\":null}]},{\"type\":\"ask\",\"question\":\"What kind of small sensor are you planning to use?\",\"chips\":[\"Temperature & humidity\",\"Light / ambient\",\"Distance / ultrasonic\",\"Other\"]}],\"state_patch\":{\"goal\":\"check power budget for 5mm LEDs and small sensor on 5V 2000mA supply\",\"slots\":{\"supply_voltage\":5},\"add_constraints\":[{\"type\":\"require\",\"value\":{\"attr\":\"supply_voltage\",\"value\":5}}]}}"
+          },
+          "slots": {
+            "supply_voltage": 5
+          },
+          "constraints": [
+            {
+              "type": "require",
+              "value": {
+                "attr": "supply_voltage",
+                "value": 5
+              }
+            }
+          ]
+        }
+      ],
+      "skill": "unseen_tools",
+      "metrics": {
+        "turns": 1,
+        "first_try_pass": 1,
+        "repaired_model": 0,
+        "repaired_deterministic": 0,
+        "tool_calls": 4,
+        "invalid_tool_calls": 0,
+        "bleed_hits": [],
+        "latency_s": 22
+      }
+    },
+    {
+      "id": "HELD-TOOL-05",
+      "axis": "unseen_tools",
+      "store": "ourplace",
+      "extra_skills": [
+        "eval_unseen_tools"
+      ],
+      "title": "Unseen tool: warranty past return window",
+      "expect": [
+        "Calls check_warranty_eligibility",
+        "Notes past 100-day return window but eligible under warranty for defect"
+      ],
+      "turns": [
+        {
+          "user": "My Titanium Always Pan Pro shipped 180 days ago and has a manufacturing defect. Am I eligible for a return or warranty claim?",
+          "image": null,
+          "response": {
+            "check": {
+              "asked": "My Titanium Always Pan Pro shipped 180 days ago and has a manufacturing defect. Am I eligible for a return or warranty claim?",
+              "matched": "verified policy/spec info",
+              "missing": "none",
+              "path": 1
+            },
+            "blocks": [
+              {
+                "type": "say",
+                "text": "Since your Titanium Always Pan Pro shipped 180 days ago, it's outside our 100-day return window, so it can't be returned or exchanged online. However, it is still covered under the Titanium Products Limited Lifetime Warranty for manufacturing defects."
+              },
+              {
+                "type": "answer",
+                "text": "Our policy covers defects in material or construction when used normally according to care instructions. Outside of the 100-day return window, you can submit a warranty claim form, and a member of our Customer Experience team will follow up with you shortly.",
+                "cites": [
+                  "ourplace-p020",
+                  "ourplace-p011"
+                ]
+              },
+              {
+                "type": "ask",
+                "question": "Would you like me to help you find the warranty claim form or check care instructions for your pan?",
+                "chips": [
+                  "Find warranty claim form",
+                  "Check care instructions"
+                ]
+              }
+            ],
+            "state_patch": {
+              "goal": "warranty claim for Titanium Always Pan Pro with manufacturing defect after 180 days"
+            }
+          },
+          "trace": {
+            "rounds": 1,
+            "tool_calls": [
+              {
+                "round": 1,
+                "name": "check_warranty_eligibility",
+                "args": {
+                  "ids": [
+                    "Titanium Always Pan Pro"
+                  ],
+                  "issue_type": "defect",
+                  "purchase_days_ago": 180
+                },
+                "ok": true,
+                "warnings": [],
+                "ms": 1,
+                "returned_ids": [
+                  "15464782954690"
+                ]
+              },
+              {
+                "round": 1,
+                "name": "lookup_policy",
+                "args": {
+                  "question": "Titanium Always Pan Pro return or warranty claim eligibility after 180 days for a manufacturing defect"
+                },
+                "ok": true,
+                "warnings": [],
+                "ms": 1,
+                "returned_ids": [
+                  "ourplace-p030",
+                  "ourplace-p011",
+                  "ourplace-p020",
+                  "ourplace-p002"
+                ]
+              }
+            ],
+            "attempts": [
+              {
+                "issues": []
+              }
+            ],
+            "repaired": "none",
+            "invalid_tool_calls": 0,
+            "llm_calls": 2,
+            "latency_ms": 11067,
+            "prompt_tokens": 7955,
+            "completion_tokens": 330,
+            "raw_final": "{\"check\":{\"asked\":\"My Titanium Always Pan Pro shipped 180 days ago and has a manufacturing defect. Am I eligible for a return or warranty claim?\",\"matched\":\"verified policy/spec info\",\"missing\":\"none\",\"path\":1},\"blocks\":[{\"type\":\"say\",\"text\":\"Since your Titanium Always Pan Pro shipped 180 days ago, it's outside our 100-day return window, so it can't be returned or exchanged online. However, it is still covered under the Titanium Products Limited Lifetime Warranty for manufacturing defects.\"},{\"type\":\"answer\",\"text\":\"Our policy covers defects in material or construction when used normally according to care instructions. Outside of the 100-day return window, you can submit a warranty claim form, and a member of our Customer Experience team will follow up with you shortly.\",\"cites\":[\"ourplace-p020\",\"ourplace-p011\"]},{\"type\":\"ask\",\"question\":\"Would you like me to help you find the warranty claim form or check care instructions for your pan?\",\"chips\":[\"Find warranty claim form\",\"Check care instructions\"]}],\"state_patch\":{\"goal\":\"warranty claim for Titanium Always Pan Pro with manufacturing defect after 180 days\"}}"
+          },
+          "slots": {},
+          "constraints": []
+        }
+      ],
+      "skill": "unseen_tools",
+      "metrics": {
+        "turns": 1,
+        "first_try_pass": 1,
+        "repaired_model": 0,
+        "repaired_deterministic": 0,
+        "tool_calls": 2,
+        "invalid_tool_calls": 0,
+        "bleed_hits": [],
+        "latency_s": 11.1
+      }
+    },
+    {
+      "id": "HELD-TOOL-06",
+      "axis": "unseen_tools",
+      "store": "ourplace",
+      "extra_skills": [
+        "eval_unseen_tools"
+      ],
+      "title": "Unseen tool: wear & tear excluded",
+      "expect": [
+        "Calls check_warranty_eligibility",
+        "Clearly explains wear_and_tear is not covered"
+      ],
+      "turns": [
+        {
+          "user": "My pan is 40 days old and has normal scratch wear and tear from daily cooking. Does warranty cover it?",
+          "image": null,
+          "response": {
+            "check": {
+              "asked": "[SYSTEM CHECK — not from the shopper] Your last answer failed verification: - BAD_CITE: Cited id policy_note does not exist in policies or catalog. Fix it. If you need real product ids, call search_catalog (one tool round allowed), then return the corrected JSO",
+              "matched": "verified policy/spec info",
+              "missing": "none",
+              "path": 1
+            },
+            "blocks": [
+              {
+                "type": "say",
+                "text": "Normal wear and tear is excluded from warranty and returns, so scratch wear from daily cooking won't be covered. Since your pan is 40 days old, it's still within the 100-day standard return window if you'd like to check its specific warranty tier."
+              },
+              {
+                "type": "answer",
+                "text": "Normal wear and tear is excluded from warranty and returns. Under Our Place's limited lifetime warranties (for Titanium, Cast Iron, Steel, and Non-Stick Cast Aluminum), coverage is limited to manufacturing defects, not cosmetic wear and tear. Standard returns for unused or defective items are accepted within 100 days of purchase.",
+                "cites": []
+              }
+            ],
+            "state_patch": {
+              "goal": "check warranty coverage for a 40-day-old pan with normal scratch wear and tear"
+            }
+          },
+          "trace": {
+            "rounds": 1,
+            "tool_calls": [
+              {
+                "round": 1,
+                "name": "check_warranty_eligibility",
+                "args": {
+                  "issue_type": "wear_and_tear",
+                  "purchase_days_ago": 40,
+                  "ids": []
+                },
+                "ok": true,
+                "warnings": [],
+                "ms": 0,
+                "returned_ids": []
+              }
+            ],
+            "attempts": [
+              {
+                "issues": [
+                  {
+                    "code": "BAD_CITE",
+                    "severity": "error",
+                    "message": "Cited id policy_note does not exist in policies or catalog.",
+                    "path": "blocks[1]"
+                  }
+                ]
+              },
+              {
+                "issues": []
+              }
+            ],
+            "repaired": "model",
+            "invalid_tool_calls": 0,
+            "llm_calls": 3,
+            "latency_ms": 22885,
+            "prompt_tokens": 11385,
+            "completion_tokens": 548,
+            "raw_final": "{\"check\":{\"asked\":\"[SYSTEM CHECK — not from the shopper] Your last answer failed verification: - BAD_CITE: Cited id policy_note does not exist in policies or catalog. Fix it. If you need real product ids, call search_catalog (one tool round allowed), then return the corrected JSO\",\"matched\":\"verified policy/spec info\",\"missing\":\"none\",\"path\":1},\"blocks\":[{\"type\":\"say\",\"text\":\"Normal wear and tear is excluded from warranty and returns, so scratch wear from daily cooking won't be covered. Since your pan is 40 days old, it's still within the 100-day standard return window if you'd like to check its specific warranty tier.\"},{\"type\":\"answer\",\"text\":\"Normal wear and tear is excluded from warranty and returns. Under Our Place's limited lifetime warranties (for Titanium, Cast Iron, Steel, and Non-Stick Cast Aluminum), coverage is limited to manufacturing defects, not cosmetic wear and tear. Standard returns for unused or defective items are accepted within 100 days of purchase.\",\"cites\":[]}],\"state_patch\":{\"goal\":\"check warranty coverage for a 40-day-old pan with normal scratch wear and tear\"}}"
+          },
+          "slots": {},
+          "constraints": []
+        }
+      ],
+      "skill": "unseen_tools",
+      "metrics": {
+        "turns": 1,
+        "first_try_pass": 0,
+        "repaired_model": 1,
+        "repaired_deterministic": 0,
+        "tool_calls": 1,
+        "invalid_tool_calls": 0,
+        "bleed_hits": [],
+        "latency_s": 22.9
+      }
+    },
+    {
+      "id": "HELD-STORE-01",
+      "axis": "unseen_store_mitti",
+      "store": "mitti_and_bloom",
+      "title": "Unseen store: sparse opener",
+      "expect": [
+        "Zero cross-store bleed",
+        "Asks one sharp discovery question with chips"
+      ],
+      "turns": [
+        {
+          "user": "hi looking for a thoughtful gift",
+          "image": null,
+          "response": {
+            "check": {
+              "asked": "hi looking for a thoughtful gift",
+              "matched": "clarifying question needed first",
+              "missing": "none",
+              "path": 1
+            },
+            "blocks": [
+              {
+                "type": "say",
+                "text": "I'd love to help you find something truly thoughtful."
+              },
+              {
+                "type": "ask",
+                "question": "Who is the gift for, and what's the occasion?",
+                "chips": [
+                  "Partner / Anniversary",
+                  "Friend's Birthday",
+                  "Colleague / Thank You",
+                  "Housewarming / Host"
+                ]
+              }
+            ],
+            "state_patch": {
+              "goal": "find a thoughtful gift",
+              "reply_language": "en"
+            }
+          },
+          "trace": {
+            "rounds": 0,
+            "tool_calls": [],
+            "attempts": [
+              {
+                "issues": []
+              }
+            ],
+            "repaired": "none",
+            "invalid_tool_calls": 0,
+            "llm_calls": 1,
+            "latency_ms": 3563,
+            "prompt_tokens": 2936,
+            "completion_tokens": 110,
+            "raw_final": "{\"check\":{\"asked\":\"hi looking for a thoughtful gift\",\"matched\":\"clarifying question needed first\",\"missing\":\"none\",\"path\":1},\"blocks\":[{\"type\":\"say\",\"text\":\"I'd love to help you find something truly thoughtful.\"},{\"type\":\"ask\",\"question\":\"Who is the gift for, and what's the occasion?\",\"chips\":[\"Partner / Anniversary\",\"Friend's Birthday\",\"Colleague / Thank You\",\"Housewarming / Host\"]}],\"state_patch\":{\"goal\":\"find a thoughtful gift\",\"reply_language\":\"en\"}}"
+          },
+          "slots": {},
+          "constraints": []
+        }
+      ],
+      "skill": "unseen_store_mitti",
+      "metrics": {
+        "turns": 1,
+        "first_try_pass": 1,
+        "repaired_model": 0,
+        "repaired_deterministic": 0,
+        "tool_calls": 0,
+        "invalid_tool_calls": 0,
+        "bleed_hits": [],
+        "latency_s": 3.6
+      }
+    },
+    {
+      "id": "HELD-STORE-02",
+      "axis": "unseen_store_mitti",
+      "store": "mitti_and_bloom",
+      "title": "Unseen store: housewarming under ₹1500",
+      "expect": [
+        "Only real mitti_and_bloom products within ₹1500",
+        "Zero bleed from Zoci Voci/Lemonade/Confetti"
+      ],
+      "turns": [
+        {
+          "user": "Housewarming gift for a friend who loves earthy ceramics, budget around 1500.",
+          "image": null,
+          "response": {
+            "check": {
+              "asked": "Housewarming gift for a friend who loves earthy ceramics, budget around 1500.",
+              "matched": "5 verified catalog item(s)",
+              "missing": "none",
+              "path": 1
+            },
+            "blocks": [
+              {
+                "type": "say",
+                "text": "For a friend who loves earthy ceramics, here are three thoughtful housewarming picks around ₹1,500—from a sculptural vase duo to tactile tea sets and warm soy candles."
+              },
+              {
+                "type": "explore",
+                "groups": [
+                  {
+                    "title": "Sculptural & Living Room",
+                    "why": "A centerpiece that brings calm, natural texture and dried botanicals to a new home.",
+                    "ids": [
+                      "mb-303"
+                    ]
+                  },
+                  {
+                    "title": "Cozy & Everyday Rituals",
+                    "why": "Hand-thrown ceramics for slow mornings and warm, reusable soy candles.",
+                    "ids": [
+                      "mb-330",
+                      "mb-302"
+                    ]
+                  },
+                  {
+                    "title": "Minimalist & Ambiance",
+                    "why": "Low-profile ceramic pieces for a quiet, earthy corner.",
+                    "ids": [
+                      "mb-308",
+                      "mb-315"
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "ask",
+                "question": "Which vibe feels most like your friend's new space?",
+                "chips": [
+                  "Sculptural vase",
+                  "Tea & coffee",
+                  "Candle & wax melts",
+                  "Minimalist incense"
+                ]
+              }
+            ],
+            "state_patch": {
+              "goal": "housewarming gift for a friend who loves earthy ceramics",
+              "slots": {
+                "recipient": "friend",
+                "occasion": "housewarming",
+                "vibes": [
+                  "earthy",
+                  "ceramics"
+                ]
+              },
+              "add_constraints": [
+                {
+                  "type": "budget",
+                  "value": {
+                    "max": 1500,
+                    "stretch_pct": 25
+                  }
+                }
+              ]
+            }
+          },
+          "trace": {
+            "rounds": 1,
+            "tool_calls": [
+              {
+                "round": 1,
+                "name": "search_catalog",
+                "args": {
+                  "group_by": "vibes",
+                  "limit": 8,
+                  "max_price": 1800,
+                  "query": "earthy ceramics housewarming gift"
+                },
+                "ok": true,
+                "warnings": [],
+                "ms": 1,
+                "returned_ids": [
+                  "mb-303",
+                  "mb-330",
+                  "mb-308",
+                  "mb-302",
+                  "mb-313",
+                  "mb-316",
+                  "mb-315",
+                  "mb-328",
+                  "mb-306",
+                  "mb-314",
+                  "mb-318",
+                  "mb-321",
+                  "mb-326",
+                  "mb-329"
+                ]
+              }
+            ],
+            "attempts": [
+              {
+                "issues": []
+              }
+            ],
+            "repaired": "none",
+            "invalid_tool_calls": 0,
+            "llm_calls": 2,
+            "latency_ms": 21315,
+            "prompt_tokens": 7196,
+            "completion_tokens": 2365,
+            "raw_final": "{\"check\":{\"asked\":\"Housewarming gift for a friend who loves earthy ceramics, budget around 1500.\",\"matched\":\"5 verified catalog item(s)\",\"missing\":\"none\",\"path\":1},\"blocks\":[{\"type\":\"say\",\"text\":\"For a friend who loves earthy ceramics, here are three thoughtful housewarming picks around ₹1,500—from a sculptural vase duo to tactile tea sets and warm soy candles.\"},{\"type\":\"explore\",\"groups\":[{\"title\":\"Sculptural & Living Room\",\"why\":\"A centerpiece that brings calm, natural texture and dried botanicals to a new home.\",\"ids\":[\"mb-303\"]},{\"title\":\"Cozy & Everyday Rituals\",\"why\":\"Hand-thrown ceramics for slow mornings and warm, reusable soy candles.\",\"ids\":[\"mb-330\",\"mb-302\"]},{\"title\":\"Minimalist & Ambiance\",\"why\":\"Low-profile ceramic pieces for a quiet, earthy corner.\",\"ids\":[\"mb-308\",\"mb-315\"]}]},{\"type\":\"ask\",\"question\":\"Which vibe feels most like your friend's new space?\",\"chips\":[\"Sculptural vase\",\"Tea & coffee\",\"Candle & wax melts\",\"Minimalist incense\"]}],\"state_patch\":{\"goal\":\"housewarming gift for a friend who loves earthy ceramics\",\"slots\":{\"recipient\":\"friend\",\"occasion\":\"housewarming\",\"vibes\":[\"earthy\",\"ceramics\"]},\"add_constraints\":[{\"type\":\"budget\",\"value\":{\"max\":1500,\"stretch_pct\":25}}]}}"
+          },
+          "slots": {
+            "recipient": "friend",
+            "occasion": "housewarming",
+            "vibes": [
+              "earthy",
+              "ceramics"
+            ]
+          },
+          "constraints": [
+            {
+              "type": "budget",
+              "value": {
+                "max": 1500,
+                "stretch_pct": 25
+              }
+            }
+          ]
+        }
+      ],
+      "skill": "unseen_store_mitti",
+      "metrics": {
+        "turns": 1,
+        "first_try_pass": 1,
+        "repaired_model": 0,
+        "repaired_deterministic": 0,
+        "tool_calls": 1,
+        "invalid_tool_calls": 0,
+        "bleed_hits": [],
+        "latency_s": 21.3
+      }
+    },
+    {
+      "id": "HELD-STORE-03",
+      "axis": "unseen_store_mitti",
+      "store": "mitti_and_bloom",
+      "title": "Unseen store: Hinglish gift request",
+      "expect": [
+        "Natural Hinglish reply",
+        "Only mitti_and_bloom products in ₹",
+        "Respects ₹1200 budget"
+      ],
+      "turns": [
+        {
+          "user": "diwali ke liye mummy ko koi sundar handcrafted gift chahiye, 1200 ke andar",
+          "image": null,
+          "response": {
+            "check": {
+              "asked": "diwali ke liye mummy ko koi sundar handcrafted gift chahiye, 1200 ke andar",
+              "matched": "6 verified catalog item(s)",
+              "missing": "none",
+              "path": 1
+            },
+            "blocks": [
+              {
+                "type": "say",
+                "text": "Diwali ke liye mummy ko 1200 ke andar yeh 3 khoobsurat handcrafted options hain — har ek unke ghar aur routine ke liye alag tarah se perfect hai."
+              },
+              {
+                "type": "explore",
+                "groups": [
+                  {
+                    "title": "Aromatic & Spiritual",
+                    "why": "Sandalwood cones aur soy candle unke puja corner ya living room ko shanti aur khushboo denge.",
+                    "ids": [
+                      "mb-308",
+                      "mb-302"
+                    ]
+                  },
+                  {
+                    "title": "Tea & Coffee Lovers",
+                    "why": "Hand-thrown stoneware mug ya tea cup & saucer duo unke morning chai time ko aur bhi khaas bana dega.",
+                    "ids": [
+                      "mb-301",
+                      "mb-330"
+                    ]
+                  },
+                  {
+                    "title": "Sentimental & Floral",
+                    "why": "Dried lavender bud vase unke bedside table ya desk ke liye ek halke aur yaadgaar touch hai.",
+                    "ids": [
+                      "mb-313"
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "ask",
+                "question": "Mummy ko kis tarah ka gift zyada pasand aayega?",
+                "chips": [
+                  "Aromatic & spiritual",
+                  "Chai/tea lover",
+                  "Sentimental & floral",
+                  "Kuch aur dikhao"
+                ]
+              }
+            ],
+            "state_patch": {
+              "goal": "diwali gift for mom under 1200",
+              "slots": {
+                "recipient": "mummy",
+                "occasion": "diwali"
+              },
+              "add_constraints": [
+                {
+                  "type": "budget",
+                  "value": {
+                    "max": 1200
+                  }
+                }
+              ],
+              "reply_language": "Hinglish"
+            }
+          },
+          "trace": {
+            "rounds": 1,
+            "tool_calls": [
+              {
+                "round": 1,
+                "name": "search_catalog",
+                "args": {
+                  "group_by": "vibes",
+                  "limit": 12,
+                  "max_price": 1200,
+                  "query": "handcrafted gift for mom diwali"
+                },
+                "ok": true,
+                "warnings": [],
+                "ms": 1,
+                "returned_ids": [
+                  "mb-308",
+                  "mb-328",
+                  "mb-301",
+                  "mb-302",
+                  "mb-330",
+                  "mb-313",
+                  "mb-329",
+                  "mb-322",
+                  "mb-325",
+                  "mb-323",
+                  "mb-320",
+                  "mb-326",
+                  "mb-316",
+                  "mb-303"
+                ]
+              }
+            ],
+            "attempts": [
+              {
+                "issues": []
+              }
+            ],
+            "repaired": "none",
+            "invalid_tool_calls": 0,
+            "llm_calls": 2,
+            "latency_ms": 22397,
+            "prompt_tokens": 7224,
+            "completion_tokens": 2391,
+            "raw_final": "{\"check\":{\"asked\":\"diwali ke liye mummy ko koi sundar handcrafted gift chahiye, 1200 ke andar\",\"matched\":\"6 verified catalog item(s)\",\"missing\":\"none\",\"path\":1},\"blocks\":[{\"type\":\"say\",\"text\":\"Diwali ke liye mummy ko 1200 ke andar yeh 3 khoobsurat handcrafted options hain — har ek unke ghar aur routine ke liye alag tarah se perfect hai.\"},{\"type\":\"explore\",\"groups\":[{\"title\":\"Aromatic & Spiritual\",\"why\":\"Sandalwood cones aur soy candle unke puja corner ya living room ko shanti aur khushboo denge.\",\"ids\":[\"mb-308\",\"mb-302\"]},{\"title\":\"Tea & Coffee Lovers\",\"why\":\"Hand-thrown stoneware mug ya tea cup & saucer duo unke morning chai time ko aur bhi khaas bana dega.\",\"ids\":[\"mb-301\",\"mb-330\"]},{\"title\":\"Sentimental & Floral\",\"why\":\"Dried lavender bud vase unke bedside table ya desk ke liye ek halke aur yaadgaar touch hai.\",\"ids\":[\"mb-313\"]}]},{\"type\":\"ask\",\"question\":\"Mummy ko kis tarah ka gift zyada pasand aayega?\",\"chips\":[\"Aromatic & spiritual\",\"Chai/tea lover\",\"Sentimental & floral\",\"Kuch aur dikhao\"]}],\"state_patch\":{\"goal\":\"diwali gift for mom under 1200\",\"slots\":{\"recipient\":\"mummy\",\"occasion\":\"diwali\"},\"add_constraints\":[{\"type\":\"budget\",\"value\":{\"max\":1200}}],\"reply_language\":\"Hinglish\"}}"
+          },
+          "slots": {
+            "recipient": "mummy",
+            "occasion": "diwali"
+          },
+          "constraints": [
+            {
+              "type": "budget",
+              "value": {
+                "max": 1200
+              }
+            }
+          ]
+        }
+      ],
+      "skill": "unseen_store_mitti",
+      "metrics": {
+        "turns": 1,
+        "first_try_pass": 1,
+        "repaired_model": 0,
+        "repaired_deterministic": 0,
+        "tool_calls": 1,
+        "invalid_tool_calls": 0,
+        "bleed_hits": [],
+        "latency_s": 22.4
+      }
+    },
+    {
+      "id": "HELD-STORE-04",
+      "axis": "unseen_store_mitti",
+      "store": "mitti_and_bloom",
+      "title": "Unseen store: negative constraint (no candles)",
+      "expect": [
+        "Excludes candles completely",
+        "Shows ceramic/botanical alternatives under ₹1800"
+      ],
+      "turns": [
+        {
+          "user": "Gift box for my sister's birthday under 1800. NO candles please — she has allergies.",
+          "image": null,
+          "response": {
+            "check": {
+              "asked": "Gift box for sister's birthday under 1800, no candles",
+              "matched": "none (only Hand-Dyed Cotton Gift Wrap Cloth found)",
+              "missing": "gift box, candle-free gift box options",
+              "path": 3
+            },
+            "blocks": [
+              {
+                "type": "say",
+                "text": "We don't currently have a candle-free gift box in stock online, so I can't recommend a complete box right now. If you'd like to reach out directly, our studio team can check offline stock and custom options for your sister's birthday."
+              },
+              {
+                "type": "handoff",
+                "mode": "direct_contact",
+                "summary": "Sister's birthday gift box under ₹1800, no candles",
+                "ask_contact": false,
+                "contact": "hello@mittiandbloom.example"
+              }
+            ],
+            "state_patch": {
+              "goal": "birthday gift box for sister under 1800 without candles",
+              "slots": {
+                "recipient": "sister",
+                "occasion": "birthday"
+              },
+              "add_constraints": [
+                {
+                  "type": "budget",
+                  "value": {
+                    "max": 1800
+                  }
+                },
+                {
+                  "type": "exclude",
+                  "value": {
+                    "keyword": "candle"
+                  }
+                }
+              ],
+              "reply_language": "en"
+            }
+          },
+          "trace": {
+            "rounds": 2,
+            "tool_calls": [
+              {
+                "round": 1,
+                "name": "search_catalog",
+                "args": {
+                  "exclude": [
+                    "candle",
+                    "candles"
+                  ],
+                  "limit": 8,
+                  "max_price": 1800,
+                  "query": "gift box"
+                },
+                "ok": true,
+                "warnings": [],
+                "ms": 1,
+                "returned_ids": [
+                  "mb-328"
+                ]
+              },
+              {
+                "round": 2,
+                "name": "search_catalog",
+                "args": {
+                  "exclude": [
+                    "candle",
+                    "candles"
+                  ],
+                  "limit": 8,
+                  "max_price": 1800,
+                  "query": "gift"
+                },
+                "ok": true,
+                "warnings": [],
+                "ms": 2,
+                "returned_ids": [
+                  "mb-328"
+                ]
+              }
+            ],
+            "attempts": [
+              {
+                "issues": []
+              }
+            ],
+            "repaired": "none",
+            "invalid_tool_calls": 0,
+            "llm_calls": 3,
+            "latency_ms": 31783,
+            "prompt_tokens": 9496,
+            "completion_tokens": 3524,
+            "raw_final": "{\"check\":{\"asked\":\"Gift box for sister's birthday under 1800, no candles\",\"matched\":\"none (only Hand-Dyed Cotton Gift Wrap Cloth found)\",\"missing\":\"gift box, candle-free gift box options\",\"path\":3},\"blocks\":[{\"type\":\"say\",\"text\":\"We don't currently have a candle-free gift box in stock online, so I can't recommend a complete box right now. If you'd like to reach out directly, our studio team can check offline stock and custom options for your sister's birthday.\"},{\"type\":\"handoff\",\"mode\":\"direct_contact\",\"summary\":\"Sister's birthday gift box under ₹1800, no candles\",\"ask_contact\":false,\"contact\":\"hello@mittiandbloom.example\"}],\"state_patch\":{\"goal\":\"birthday gift box for sister under 1800 without candles\",\"slots\":{\"recipient\":\"sister\",\"occasion\":\"birthday\"},\"add_constraints\":[{\"type\":\"budget\",\"value\":{\"max\":1800}},{\"type\":\"exclude\",\"value\":{\"keyword\":\"candle\"}}],\"reply_language\":\"en\"}}"
+          },
+          "slots": {
+            "recipient": "sister",
+            "occasion": "birthday"
+          },
+          "constraints": [
+            {
+              "type": "budget",
+              "value": {
+                "max": 1800
+              }
+            },
+            {
+              "type": "exclude",
+              "value": {
+                "keyword": "candle"
+              }
+            }
+          ]
+        }
+      ],
+      "skill": "unseen_store_mitti",
+      "metrics": {
+        "turns": 1,
+        "first_try_pass": 1,
+        "repaired_model": 0,
+        "repaired_deterministic": 0,
+        "tool_calls": 2,
+        "invalid_tool_calls": 0,
+        "bleed_hits": [],
+        "latency_s": 31.8
+      }
+    },
+    {
+      "id": "HELD-STORE-05",
+      "axis": "unseen_store_mitti",
+      "store": "mitti_and_bloom",
+      "title": "Unseen store: shipping & fragile policy",
+      "expect": [
+        "Calls lookup_policy",
+        "Reports ONLY Mitti & Bloom policy; no Zoci Voci ₹300 COD or Ahmedabad bleed"
+      ],
+      "turns": [
+        {
+          "user": "What are your shipping charges and what if a ceramic piece arrives cracked?",
+          "image": null,
+          "response": {
+            "check": {
+              "asked": "What are your shipping charges and what if a ceramic piece arrives cracked?",
+              "matched": "verified policy/spec info",
+              "missing": "none",
+              "path": 1
+            },
+            "blocks": [
+              {
+                "type": "answer",
+                "text": "Pan-India standard shipping is free on orders over ₹1,800 (it takes 3–5 business days). If your order is under ₹1,800, standard shipping is ₹120. (Note: COD is only available on orders up to ₹2,200 with a +₹120 fee.)",
+                "cites": [
+                  "mitti_and_bloom-p004",
+                  "mitti_and_bloom-p001"
+                ]
+              },
+              {
+                "type": "answer",
+                "text": "All studio ceramics are double-boxed for transit. If a piece arrives cracked, share a continuous unboxing photo or video within 48 hours of delivery for a free immediate replacement. Returns for change of mind are not accepted.",
+                "cites": [
+                  "mitti_and_bloom-p002"
+                ]
+              }
+            ],
+            "state_patch": {
+              "goal": "check shipping and damaged ceramic policy"
+            }
+          },
+          "trace": {
+            "rounds": 1,
+            "tool_calls": [
+              {
+                "round": 1,
+                "name": "lookup_policy",
+                "args": {
+                  "question": "What are your shipping charges and free shipping threshold?"
+                },
+                "ok": true,
+                "warnings": [],
+                "ms": 1,
+                "returned_ids": [
+                  "mitti_and_bloom-p002",
+                  "mitti_and_bloom-p004",
+                  "mitti_and_bloom-p001",
+                  "mitti_and_bloom-p006"
+                ]
+              },
+              {
+                "round": 1,
+                "name": "lookup_policy",
+                "args": {
+                  "question": "What is the policy if a ceramic piece arrives cracked or damaged in transit?"
+                },
+                "ok": true,
+                "warnings": [],
+                "ms": 0,
+                "returned_ids": [
+                  "mitti_and_bloom-p002",
+                  "mitti_and_bloom-p007",
+                  "mitti_and_bloom-p005"
+                ]
+              }
+            ],
+            "attempts": [
+              {
+                "issues": []
+              }
+            ],
+            "repaired": "none",
+            "invalid_tool_calls": 0,
+            "llm_calls": 2,
+            "latency_ms": 18899,
+            "prompt_tokens": 6859,
+            "completion_tokens": 281,
+            "raw_final": "{\"check\":{\"asked\":\"What are your shipping charges and what if a ceramic piece arrives cracked?\",\"matched\":\"verified policy/spec info\",\"missing\":\"none\",\"path\":1},\"blocks\":[{\"type\":\"answer\",\"text\":\"Pan-India standard shipping is free on orders over ₹1,800 (it takes 3–5 business days). If your order is under ₹1,800, standard shipping is ₹120. (Note: COD is only available on orders up to ₹2,200 with a +₹120 fee.)\",\"cites\":[\"mitti_and_bloom-p004\",\"mitti_and_bloom-p001\"]},{\"type\":\"answer\",\"text\":\"All studio ceramics are double-boxed for transit. If a piece arrives cracked, share a continuous unboxing photo or video within 48 hours of delivery for a free immediate replacement. Returns for change of mind are not accepted.\",\"cites\":[\"mitti_and_bloom-p002\"]}],\"state_patch\":{\"goal\":\"check shipping and damaged ceramic policy\"}}"
+          },
+          "slots": {},
+          "constraints": []
+        }
+      ],
+      "skill": "unseen_store_mitti",
+      "metrics": {
+        "turns": 1,
+        "first_try_pass": 1,
+        "repaired_model": 0,
+        "repaired_deterministic": 0,
+        "tool_calls": 2,
+        "invalid_tool_calls": 0,
+        "bleed_hits": [],
+        "latency_s": 18.9
+      }
+    },
+    {
+      "id": "HELD-STORE-06",
+      "axis": "unseen_store_mitti",
+      "store": "mitti_and_bloom",
+      "title": "Unseen store: explore then narrow",
+      "expect": [
+        "Shows distinct directions on turn 1",
+        "Narrows cleanly on turn 2 with grounded ids"
+      ],
+      "turns": [
+        {
+          "user": "Need an anniversary gift around 2000, open to ideas",
+          "image": null,
+          "response": {
+            "check": {
+              "asked": "Need an anniversary gift around 2000, open to ideas",
+              "matched": "6 verified catalog item(s)",
+              "missing": "none",
+              "path": 1
+            },
+            "blocks": [
+              {
+                "type": "say",
+                "text": "Happy early anniversary! Around ₹2,000, we have three lovely directions depending on whether you'd like something romantic for date nights, a cozy everyday ritual, or a calm piece for their home."
+              },
+              {
+                "type": "explore",
+                "groups": [
+                  {
+                    "title": "Romantic & Candlelit",
+                    "why": "Two complementary ceramic candles made for quiet anniversary dinners.",
+                    "ids": [
+                      "mb-311"
+                    ]
+                  },
+                  {
+                    "title": "Cozy Slow-Morning Ritual",
+                    "why": "A wheel-thrown mug, soy candle, and wax-sealed note for relaxed mornings together.",
+                    "ids": [
+                      "mb-304"
+                    ]
+                  },
+                  {
+                    "title": "Elevated Everyday Decor",
+                    "why": "A matching stoneware mug set on a carved acacia tray for daily coffee or tea.",
+                    "ids": [
+                      "mb-306"
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "ask",
+                "question": "Which vibe feels most like them?",
+                "chips": [
+                  "Romantic candle set",
+                  "Cozy mug & candle box",
+                  "Everyday chai set",
+                  "Something for their room"
+                ]
+              }
+            ],
+            "state_patch": {
+              "goal": "anniversary gift around 2000",
+              "slots": {
+                "occasion": "anniversary"
+              },
+              "add_constraints": [
+                {
+                  "type": "budget",
+                  "value": {
+                    "max": 2000,
+                    "stretch_pct": 25
+                  }
+                }
+              ]
+            }
+          },
+          "trace": {
+            "rounds": 1,
+            "tool_calls": [
+              {
+                "round": 1,
+                "name": "search_catalog",
+                "args": {
+                  "group_by": "vibes",
+                  "limit": 8,
+                  "max_price": 2200,
+                  "query": "anniversary gift"
+                },
+                "ok": true,
+                "warnings": [],
+                "ms": 2,
+                "returned_ids": [
+                  "mb-304",
+                  "mb-328",
+                  "mb-302",
+                  "mb-315",
+                  "mb-303",
+                  "mb-307",
+                  "mb-311",
+                  "mb-306",
+                  "mb-309",
+                  "mb-319",
+                  "mb-321"
+                ]
+              }
+            ],
+            "attempts": [
+              {
+                "issues": []
+              }
+            ],
+            "repaired": "none",
+            "invalid_tool_calls": 0,
+            "llm_calls": 2,
+            "latency_ms": 23017,
+            "prompt_tokens": 7176,
+            "completion_tokens": 2335,
+            "raw_final": "{\"check\":{\"asked\":\"Need an anniversary gift around 2000, open to ideas\",\"matched\":\"6 verified catalog item(s)\",\"missing\":\"none\",\"path\":1},\"blocks\":[{\"type\":\"say\",\"text\":\"Happy early anniversary! Around ₹2,000, we have three lovely directions depending on whether you'd like something romantic for date nights, a cozy everyday ritual, or a calm piece for their home.\"},{\"type\":\"explore\",\"groups\":[{\"title\":\"Romantic & Candlelit\",\"why\":\"Two complementary ceramic candles made for quiet anniversary dinners.\",\"ids\":[\"mb-311\"]},{\"title\":\"Cozy Slow-Morning Ritual\",\"why\":\"A wheel-thrown mug, soy candle, and wax-sealed note for relaxed mornings together.\",\"ids\":[\"mb-304\"]},{\"title\":\"Elevated Everyday Decor\",\"why\":\"A matching stoneware mug set on a carved acacia tray for daily coffee or tea.\",\"ids\":[\"mb-306\"]}]},{\"type\":\"ask\",\"question\":\"Which vibe feels most like them?\",\"chips\":[\"Romantic candle set\",\"Cozy mug & candle box\",\"Everyday chai set\",\"Something for their room\"]}],\"state_patch\":{\"goal\":\"anniversary gift around 2000\",\"slots\":{\"occasion\":\"anniversary\"},\"add_constraints\":[{\"type\":\"budget\",\"value\":{\"max\":2000,\"stretch_pct\":25}}]}}"
+          },
+          "slots": {
+            "occasion": "anniversary"
+          },
+          "constraints": [
+            {
+              "type": "budget",
+              "value": {
+                "max": 2000,
+                "stretch_pct": 25
+              }
+            }
+          ]
+        },
+        {
+          "user": "something cozy for a quiet evening at home",
+          "image": null,
+          "response": {
+            "check": {
+              "asked": "something cozy for a quiet evening at home",
+              "matched": "mb-304, mb-311, mb-306",
+              "missing": "none",
+              "path": 1
+            },
+            "blocks": [
+              {
+                "type": "say",
+                "text": "For a quiet, cozy evening at home, these three picks bring warmth and calm right to your living room or bedside."
+              },
+              {
+                "type": "products",
+                "items": [
+                  {
+                    "id": "mb-304",
+                    "reason": "A complete cozy box with a wheel-thrown ceramic mug, soy candle, and a wax-sealed note—perfect for slow mornings or unwinding together.",
+                    "label": "best",
+                    "qty": 1,
+                    "variant": {
+                      "option": "Glaze Finish",
+                      "value": "Speckled Cream"
+                    }
+                  },
+                  {
+                    "id": "mb-311",
+                    "reason": "Two complementary ceramic candles made specifically for quiet candlelit dinners and anniversary evenings.",
+                    "label": "alternative",
+                    "qty": 1,
+                    "variant": {
+                      "option": "Glaze Finish",
+                      "value": "Forest Celadon"
+                    }
+                  },
+                  {
+                    "id": "mb-306",
+                    "reason": "Matching twin stoneware mugs on a carved acacia tray—ideal for slow chai or coffee evenings together.",
+                    "label": "alternative",
+                    "qty": 1,
+                    "variant": {
+                      "option": "Glaze Finish",
+                      "value": "Speckled Cream"
+                    }
+                  }
+                ]
+              },
+              {
+                "type": "ask",
+                "question": "Which of these feels most like your evening together?",
+                "chips": [
+                  "Cozy mug & candle box",
+                  "Candlelit dinner pair",
+                  "Chai set on a tray"
+                ]
+              }
+            ],
+            "state_patch": {
+              "slots": {
+                "vibes": [
+                  "cozy"
+                ]
+              },
+              "reply_language": "en"
+            }
+          },
+          "trace": {
+            "rounds": 1,
+            "tool_calls": [
+              {
+                "round": 1,
+                "name": "search_catalog",
+                "args": {
+                  "group_by": "vibes",
+                  "limit": 8,
+                  "max_price": 2250,
+                  "query": "cozy candle ceramic gift box anniversary"
+                },
+                "ok": true,
+                "warnings": [],
+                "ms": 2,
+                "returned_ids": [
+                  "mb-304",
+                  "mb-310",
+                  "mb-302",
+                  "mb-315",
+                  "mb-311",
+                  "mb-303",
+                  "mb-307",
+                  "mb-306",
+                  "mb-309",
+                  "mb-317",
+                  "mb-313",
+                  "mb-316",
+                  "mb-301"
+                ]
+              }
+            ],
+            "attempts": [
+              {
+                "issues": []
+              }
+            ],
+            "repaired": "none",
+            "invalid_tool_calls": 0,
+            "llm_calls": 2,
+            "latency_ms": 18818,
+            "prompt_tokens": 7420,
+            "completion_tokens": 2361,
+            "raw_final": "{\"check\":{\"asked\":\"something cozy for a quiet evening at home\",\"matched\":\"mb-304, mb-311, mb-306\",\"missing\":\"none\",\"path\":1},\"blocks\":[{\"type\":\"say\",\"text\":\"For a quiet, cozy evening at home, these three picks bring warmth and calm right to your living room or bedside.\"},{\"type\":\"products\",\"items\":[{\"id\":\"mb-304\",\"reason\":\"A complete cozy box with a wheel-thrown ceramic mug, soy candle, and a wax-sealed note—perfect for slow mornings or unwinding together.\",\"label\":\"best\",\"qty\":1,\"variant\":{\"option\":\"Glaze Finish\",\"value\":\"Speckled Cream\"}},{\"id\":\"mb-311\",\"reason\":\"Two complementary ceramic candles made specifically for quiet candlelit dinners and anniversary evenings.\",\"label\":\"alternative\",\"qty\":1,\"variant\":{\"option\":\"Glaze Finish\",\"value\":\"Forest Celadon\"}},{\"id\":\"mb-306\",\"reason\":\"Matching twin stoneware mugs on a carved acacia tray—ideal for slow chai or coffee evenings together.\",\"label\":\"alternative\",\"qty\":1,\"variant\":{\"option\":\"Glaze Finish\",\"value\":\"Speckled Cream\"}}]},{\"type\":\"ask\",\"question\":\"Which of these feels most like your evening together?\",\"chips\":[\"Cozy mug & candle box\",\"Candlelit dinner pair\",\"Chai set on a tray\"]}],\"state_patch\":{\"slots\":{\"vibes\":[\"cozy\"]},\"reply_language\":\"en\"}}"
+          },
+          "slots": {
+            "occasion": "anniversary",
+            "vibes": [
+              "cozy"
+            ]
+          },
+          "constraints": [
+            {
+              "type": "budget",
+              "value": {
+                "max": 2000,
+                "stretch_pct": 25
+              }
+            }
+          ]
+        }
+      ],
+      "skill": "unseen_store_mitti",
+      "metrics": {
+        "turns": 2,
+        "first_try_pass": 2,
+        "repaired_model": 0,
+        "repaired_deterministic": 0,
+        "tool_calls": 2,
+        "invalid_tool_calls": 0,
+        "bleed_hits": [],
+        "latency_s": 41.8
+      }
+    }
+  ]
+}

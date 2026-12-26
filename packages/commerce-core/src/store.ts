@@ -2,7 +2,7 @@
 import { existsSync, readFileSync } from "node:fs";
 import { dirname, isAbsolute, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
-import type { LoadedStore, LocalePack, Offer, PolicyChunk, StoreManifest } from "./contracts.ts";
+import type { LoadedStore, LocalePack, Offer, PolicyChunk, StoreManifest, StoreRules } from "./contracts.ts";
 
 export const PKG_ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 export const REPO_ROOT = resolve(PKG_ROOT, "..", "..");
@@ -50,6 +50,8 @@ export function loadStore(slug: string): LoadedStore {
     const pp = resolveData(manifest.fulfillment.postal_table, dir);
     if (existsSync(pp)) postalTable = readJson(pp);
   }
+  const rulesPath = manifest.data.rules ? resolveData(manifest.data.rules, dir) : join(dir, "rules.json");
+  const rules = existsSync(rulesPath) ? readJson<StoreRules>(rulesPath) : null;
   const store: LoadedStore = {
     manifest,
     offers,
@@ -57,6 +59,7 @@ export function loadStore(slug: string): LoadedStore {
     specs,
     policies,
     postalTable,
+    rules,
   };
   storeCache.set(slug, store);
   return store;

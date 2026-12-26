@@ -1,6 +1,8 @@
 // Gifting skill pack tools + verifiers.
 import type { Json, Tool, ToolResult, ToolWarning, Verifier, VerifierIssue } from "../../src/contracts.ts";
 import { referencedIds } from "../../src/protocol.ts";
+import { resolveOffer } from "../../src/tools/universal.ts";
+import { describeFixes } from "../../src/verifiers/universal.ts";
 
 function requiresPhoto(spec: Record<string, unknown>): boolean {
   return spec.requires_photo === true || spec.personalization === "photo" || spec.personalization === "photo_text";
@@ -25,9 +27,10 @@ const checkPersonalization: Tool = {
     },
   },
   run(args: Json, ctx): ToolResult {
-    const id = String(args.product_id || "");
-    const o = ctx.store.offersById.get(id);
-    if (!o) return { ok: false, data: {}, warnings: [], error: `unknown product ${id}` };
+    const rawId = String(args.product_id || "");
+    const o = resolveOffer(ctx.store, rawId);
+    if (!o) return { ok: false, data: {}, warnings: [], error: `unknown product ${rawId}` };
+    const id = o.product_id;
     const spec = (ctx.store.specs[id] || {}) as Record<string, any>;
     const needsPhoto = requiresPhoto(spec);
     const needsText = spec.personalization === "text" || spec.personalization === "photo_text";
@@ -69,7 +72,8 @@ const photoRequirement: Verifier = {
     for (const r of referencedIds(resp)) {
       const spec = (ctx.store.specs[r.id] || {}) as Record<string, unknown>;
       if (requiresPhoto(spec)) {
-        issues.push({ code: "PHOTO_ITEM_WITHOUT_PHOTO", severity: "error", message: `${ctx.store.offersById.get(r.id)?.title} needs a clear photo but the shopper doesn't have a usable one.`, path: r.path });
+        const alts = ctx.store.offers.filter((x) => x.available && !requiresPhoto((ctx.store.specs[x.product_id] || {}) as Record<string, unknown>)).slice(0, 3).map((x) => x.product_id);
+        issues.push({ code: "PHOTO_ITEM_WITHOUT_PHOTO", severity: "error", message: `${ctx.store.offersById.get(r.id)?.title} needs a clear photo but the shopper doesn't have a usable one.${alts.length ? ` Photo-free options: ${describeFixes(ctx.store, alts, 3)}.` : ""}`, path: r.path, fix_ids: alts });
       }
     }
     return issues;

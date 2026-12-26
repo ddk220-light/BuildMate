@@ -1,0 +1,16 @@
+{
+  "out_model": "core-v2-c2",
+  "base_model": "unsloth/gemma-4-E4B-it",
+  "use_4bit": false,
+  "lora_r": 32,
+  "epochs": 1.5,
+  "lr": 0.00012,
+  "train_rows": 1425,
+  "val_rows": 74,
+  "train_loss": 0.448,
+  "train_secs": 981.0,
+  "merge_secs": 57.3,
+  "peak_vram_gb": 54.49,
+  "est_usd_h100": 1.285,
+  "trained_at": "2026-12-25T23:37:25Z"
+}

@@ -36,5 +36,15 @@
     "specs": "research/commerce-data/stores/rigforge_us/specs.json",
     "policies": "research/commerce-data/stores/rigforge_us/policy_chunks.json"
   },
-  "adapter": null
+  "adapter": null,
+  "voice_profile": {
+    "persona": "crisp_technical",
+    "warmth": "minimal",
+    "conciseness": "brief",
+    "upsell_posture": "none"
+  },
+  "unmet_request_policy": {
+    "mode": "polite_online_only",
+    "contact": null
+  }
 }

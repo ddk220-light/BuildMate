@@ -1,0 +1,52 @@
+{
+  "total_rows": 1503,
+  "phase2_upgraded": 1045,
+  "phase2_prompts_upgraded": 1045,
+  "phase2_checks_added": 1045,
+  "replay_untouched": 170,
+  "core_v2_new": 288,
+  "leak_errors": 0,
+  "by_source": {
+    "phase2_upgraded": 1045,
+    "core_v2_new": 288,
+    "replay": 170
+  },
+  "by_category": {
+    "outdoor_apparel": 121,
+    "audio_gear": 158,
+    "gifting": 226,
+    "tool_zoo": 63,
+    "maker_electronics": 188,
+    "cookware": 146,
+    "path2_soldout_pivot": 49,
+    "replay_tool": 75,
+    "edge_timeout": 17,
+    "unstated_humility": 48,
+    "replay": 95,
+    "voice_swap_path1": 48,
+    "path3_fallback": 60,
+    "multimodal": 66,
+    "edge_injection": 17,
+    "multi_constraint": 36,
+    "counterfactual": 43,
+    "leading_pressure": 47
+  },
+  "by_check_path": {
+    "path_1": 1087,
+    "path_2": 116,
+    "path_3": 130
+  },
+  "v2_by_unmet_policy": {
+    "polite_online_only": 71,
+    "capture_followup_log": 84,
+    "escalate_human": 64,
+    "direct_contact_exception": 69
+  },
+  "v2_by_voice_persona": {
+    "warm_consultant": 45,
+    "quiet_luxury": 90,
+    "crisp_technical": 114,
+    "playful_witty": 39
+  },
+  "assembled_at": "2026-12-25T07:37:23.907Z"
+}

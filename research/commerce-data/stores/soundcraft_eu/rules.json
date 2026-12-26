@@ -1,0 +1,93 @@
+{
+  "return_window_days": 30,
+  "return_notes": "EU statutory withdrawal gives 14 days and SoundCraft extends returns to 30 days in original packaging; opened IEM ear tips must be unused or swapped for sealed spares for hygiene reasons.",
+  "faulty_item_instructions": "Contact support@soundcraft.example with your order number and issue details; defective items are always covered.",
+  "warranty_tiers": [
+    {
+      "id": "eu_legal_2y",
+      "label": "2-Year EU Legal Warranty",
+      "match_keywords": [
+        "headphone",
+        "studio",
+        "anc",
+        "iem",
+        "earbud",
+        "tws",
+        "mic",
+        "dac",
+        "amp",
+        "interface",
+        "b-stock"
+      ],
+      "duration_days": 730,
+      "coverage_label": "2-year EU legal warranty",
+      "covers_defects": true,
+      "covers_wear_and_tear": false
+    }
+  ],
+  "dependency_rules": [
+    {
+      "id": "xlr_mic_requires_interface",
+      "when_title_keywords": [
+        "xlr"
+      ],
+      "requires_any_keywords": [
+        "audio interface"
+      ],
+      "requires_label": "an audio interface (with 48V phantom power for condenser XLR mics)"
+    },
+    {
+      "id": "high_impedance_requires_amp",
+      "when_title_keywords": [
+        "150ω",
+        "250ω",
+        "300ω"
+      ],
+      "requires_any_keywords": [
+        "dac",
+        "amp",
+        "audio interface"
+      ],
+      "requires_label": "a USB DAC/amp or audio interface"
+    }
+  ],
+  "search_synonyms": {
+    "headphones": [
+      "headphone",
+      "over-ear",
+      "on-ear",
+      "studio"
+    ],
+    "earbuds": [
+      "iem",
+      "in-ear",
+      "tws"
+    ],
+    "mic": [
+      "microphone",
+      "podcast",
+      "condenser",
+      "dynamic"
+    ],
+    "amp": [
+      "dac",
+      "dac/amp",
+      "audio interface"
+    ],
+    "noise cancelling": [
+      "anc",
+      "quietwave"
+    ]
+  },
+  "accessory_title_keywords": [
+    "adapter",
+    "earpads",
+    "earpad",
+    "cable",
+    "case",
+    "pop filter",
+    "boom arm",
+    "splitter",
+    "desk pad"
+  ]
+}

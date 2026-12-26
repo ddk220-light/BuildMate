@@ -52,5 +52,18 @@
     "specs": "research/commerce-data/stores/soundcraft_eu/specs.json",
     "policies": "research/commerce-data/stores/soundcraft_eu/policy_chunks.json"
   },
-  "adapter": null
+  "adapter": null,
+  "voice_profile": {
+    "persona": "crisp_technical",
+    "warmth": "balanced",
+    "conciseness": "brief",
+    "upsell_posture": "helpful_only"
+  },
+  "unmet_request_policy": {
+    "mode": "escalate_human",
+    "contact": {
+      "channel": "audio specialist chat",
+      "note": "EU studio team can assist live"
+    }
+  }
 }

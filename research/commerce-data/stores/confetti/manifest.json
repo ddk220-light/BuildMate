@@ -44,5 +44,15 @@
     "specs": "research/commerce-data/stores/confetti/specs.json",
     "policies": "research/commerce-data/stores/confetti/policy_chunks.json"
   },
-  "adapter": null
+  "adapter": null,
+  "voice_profile": {
+    "persona": "playful_witty",
+    "warmth": "high",
+    "conciseness": "balanced",
+    "upsell_posture": "proactive"
+  },
+  "unmet_request_policy": {
+    "mode": "polite_online_only",
+    "contact": null
+  }
 }

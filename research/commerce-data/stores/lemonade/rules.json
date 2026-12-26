@@ -1,0 +1,49 @@
+{
+  "return_window_days": null,
+  "return_notes": "Personalised and monogrammed orders cannot be returned or exchanged once production has begun, and sale products cannot be returned; personalised orders may be cancelled within 24 hours of placing the order.",
+  "faulty_item_instructions": "Contact customer support within 24 hours of delivery with clear photographs for a replacement or refund if replacement is not possible.",
+  "warranty_tiers": [],
+  "dependency_rules": [
+    {
+      "id": "wax_seal_sticks_require_stamp",
+      "when_title_keywords": [
+        "wax seal sticks",
+        "wax seal beads"
+      ],
+      "requires_any_keywords": [
+        "wax seal stamp",
+        "stamp"
+      ],
+      "requires_label": "a wax seal stamp"
+    }
+  ],
+  "search_synonyms": {
+    "gift wrap": [
+      "wrapping paper",
+      "ribbon"
+    ],
+    "card": [
+      "notecards",
+      "greeting card"
+    ],
+    "wax": [
+      "wax seal sticks",
+      "wax seal beads",
+      "wax seal buttons"
+    ],
+    "pen": [
+      "ball pen",
+      "roller ball pen"
+    ]
+  },
+  "accessory_title_keywords": [
+    "gift note",
+    "wrapping paper",
+    "gift wrap",
+    "ribbon",
+    "wax seal sticks",
+    "wax seal beads",
+    "stamp pad",
+    "box packaging"
+  ]
+}

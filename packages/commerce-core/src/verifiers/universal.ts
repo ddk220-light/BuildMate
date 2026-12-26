@@ -1,10 +1,21 @@
 // Universal verifiers + deterministic repair. Vertical-agnostic.
-import type { AgentResponse, ProductItem, UiBlock, Verifier, VerifierContext, VerifierIssue } from "../contracts.ts";
+import type { AgentResponse, LoadedStore, ProductItem, UiBlock, Verifier, VerifierContext, VerifierIssue } from "../contracts.ts";
 import { referencedIds } from "../protocol.ts";
 import { budgetOf, excludesOf } from "../session.ts";
-import { stem, stemSet } from "../text.ts";
+import { stem, stemSet, trimText } from "../text.ts";
 
 const CURRENCY_SYMBOLS = ["₹", "£", "€", "$", "¥"];
+
+export function describeFixes(store: LoadedStore, ids: string[], max = 4): string {
+  const sym = store.manifest.currency_symbol;
+  return ids
+    .slice(0, max)
+    .map((id) => {
+      const o = store.offersById.get(id);
+      return o ? `${id} (${trimText(o.title, 48)}, ${sym}${o.price_min})` : id;
+    })
+    .join("; ");
+}
 
 const groundingVerifier: Verifier = {
   id: "grounding",
@@ -45,9 +56,14 @@ const constraintsVerifier: Verifier = {
       if (max !== null && r.item) {
         const cost = o.price_min * (r.item.qty || 1);
         const isAccessory = r.item.label === "addon" || r.item.label === "optional" || r.item.label === "required";
+        const cap = max * (1 + stretch / 100);
         if (!isAccessory && cost > max) {
-          if (r.item.label === "upgrade" && cost <= max * (1 + stretch / 100)) upgrades++;
-          else issues.push({ code: "OVER_BUDGET", severity: "error", message: `${o.title} costs ${cost}, above the budget of ${max}${r.item.label === "upgrade" ? ` (+${stretch}% stretch allowed for one upgrade)` : ""}. Label at most one slightly-over item as "upgrade".`, path: r.path });
+          if (r.item.label === "upgrade" && cost <= cap) upgrades++;
+          else if (cost > cap) {
+            issues.push({ code: "OVER_BUDGET", severity: "error", message: `${o.title} costs ${cost}, which exceeds both the ${max} budget and the +${stretch}% stretch cap (${Math.round(cap)}). Remove or replace it with an in-budget item.`, path: r.path });
+          } else {
+            issues.push({ code: "OVER_BUDGET", severity: "error", message: `${o.title} costs ${cost}, above the budget of ${max}. Remove/replace it or label at most one item up to ${Math.round(cap)} as "upgrade".`, path: r.path });
+          }
         }
       }
     }
@@ -80,7 +96,7 @@ const toolWarningsVerifier: Verifier = {
         const fixes = w.fix_candidates || [];
         if (fixes.length > 0) {
           if (!fixes.some((id) => rec.has(id))) {
-            issues.push({ code: `UNRESOLVED_${w.code}`, severity: "error", message: `Critical tool warning not resolved: ${w.message} Include one of: ${fixes.slice(0, 4).join(", ")} — or swap the affected item.`, fix_ids: fixes });
+            issues.push({ code: `UNRESOLVED_${w.code}`, severity: "error", message: `Critical tool warning not resolved: ${w.message} Swap or add one of: ${describeFixes(ctx.store, fixes, 4)}.`, fix_ids: fixes });
           }
         } else if (about.length > 0 && about.some((id) => rec.has(id)) && ["EXPORT_BLOCKED", "OUT_OF_STOCK", "UNKNOWN_ID"].includes(w.code)) {
           issues.push({ code: `UNRESOLVED_${w.code}`, severity: "error", message: `Do not recommend ${about.join(", ")}: ${w.message}` });
@@ -101,10 +117,10 @@ const formatVerifier: Verifier = {
       if (!a.question) issues.push({ code: "EMPTY_QUESTION", severity: "error", message: "ask block needs a question." });
       if (a.chips.length < 2 || a.chips.length > 4) issues.push({ code: "CHIP_COUNT", severity: "warning", message: "ask block should have 2-4 chips." });
     }
-    if (!resp.blocks.some((b) => b.type === "say" || b.type === "answer")) issues.push({ code: "NO_MESSAGE", severity: "error", message: "Include a say or answer block." });
+    if (!resp.blocks.some((b) => b.type === "say" || b.type === "answer" || b.type === "handoff")) issues.push({ code: "NO_MESSAGE", severity: "error", message: "Include a say or answer block." });
     const policyIds = new Set(ctx.store.policies.map((p) => p.id));
     resp.blocks.forEach((b, i) => {
-      if (b.type === "answer") for (const c of b.cites) if (!policyIds.has(c)) issues.push({ code: "BAD_CITE", severity: "error", message: `Cited policy id ${c} does not exist.`, path: `blocks[${i}]` });
+      if (b.type === "answer") for (const c of b.cites) if (!policyIds.has(c) && !ctx.store.offersById.has(c)) issues.push({ code: "BAD_CITE", severity: "error", message: `Cited id ${c} does not exist in policies or catalog.`, path: `blocks[${i}]` });
       if (b.type === "products" && b.items.length === 0) issues.push({ code: "EMPTY_PRODUCTS", severity: "warning", message: "Empty products block.", path: `blocks[${i}]` });
     });
     // Currency hygiene: no foreign currency symbols in prose
@@ -117,7 +133,146 @@ const formatVerifier: Verifier = {
   },
 };
 
-export const UNIVERSAL_VERIFIERS: Verifier[] = [groundingVerifier, constraintsVerifier, toolWarningsVerifier, formatVerifier];
+const handoffPolicyVerifier: Verifier = {
+  id: "handoff_policy",
+  check(resp, ctx) {
+    const issues: VerifierIssue[] = [];
+    const policy = ctx.store.manifest.unmet_request_policy?.mode || "polite_online_only";
+    const expectedBlockMode =
+      policy === "escalate_human"
+        ? "human_chat"
+        : policy === "capture_followup_log"
+          ? "followup_log"
+          : policy === "direct_contact_exception"
+            ? "direct_contact"
+            : null;
+    resp.blocks.forEach((b, i) => {
+      if (b.type !== "handoff") return;
+      if (expectedBlockMode === null) {
+        issues.push({
+          code: "UNAUTHORIZED_HANDOFF",
+          severity: "error",
+          message: `Store unmet_request_policy is "polite_online_only" — do not emit a handoff block or promise offline follow-up.`,
+          path: `blocks[${i}]`,
+        });
+      } else if (b.mode !== expectedBlockMode) {
+        const contactHint = ctx.store.manifest.unmet_request_policy?.contact?.address
+          ? ` with contact="${ctx.store.manifest.unmet_request_policy.contact.address}"`
+          : "";
+        issues.push({
+          code: "WRONG_HANDOFF_MODE",
+          severity: "error",
+          message: `Store policy "${policy}" requires handoff mode="${expectedBlockMode}"${contactHint}, not "${b.mode}".`,
+          path: `blocks[${i}]`,
+        });
+      }
+    });
+    return issues;
+  },
+};
+
+const MULTI_VALUE_TOKENS = new Set(["multi", "multicolor", "multicolour", "assorted", "mixed", "rgb", "rainbow", "other", "none", "various", "all"]);
+
+const specContradictionVerifier: Verifier = {
+  id: "spec_contradiction",
+  check(resp, ctx) {
+    const issues: VerifierIssue[] = [];
+    // Build domain-agnostic catalog vocabulary per single-valued string attribute
+    const attrValues = new Map<string, Set<string>>();
+    for (const sp of Object.values(ctx.store.specs)) {
+      for (const [k, v] of Object.entries(sp || {})) {
+        if (k === "summary" || k === "role" || k === "product_type" || k === "component_type" || k === "care") continue;
+        if (typeof v !== "string") continue;
+        const val = v.trim().toLowerCase();
+        if (val.length < 3 || val.length > 20 || val.includes("_") || MULTI_VALUE_TOKENS.has(val)) continue;
+        if (!attrValues.has(k)) attrValues.set(k, new Set());
+        attrValues.get(k)!.add(val);
+      }
+    }
+    for (const [k, set] of attrValues.entries()) {
+      if (set.size < 2 || set.size > 20) attrValues.delete(k);
+    }
+
+    for (const r of referencedIds(resp)) {
+      if (!r.item || !r.item.reason) continue;
+      const reason = r.item.reason.toLowerCase();
+      const o = ctx.store.offersById.get(r.id);
+      const sp = ctx.store.specs[r.id] || {};
+      const titleLower = (o?.title || "").toLowerCase();
+      for (const [attr, values] of attrValues.entries()) {
+        const rawActual = sp[attr];
+        if (typeof rawActual !== "string") continue;
+        const actual = rawActual.trim().toLowerCase();
+        if (MULTI_VALUE_TOKENS.has(actual) || !values.has(actual)) continue;
+        // Honest pivot requires stating the item's REAL attribute value
+        if (reason.includes(actual)) continue;
+        for (const other of values) {
+          if (other === actual) continue;
+          if (titleLower.includes(other)) continue;
+          const esc = other.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+          // Guard against negation phrases like "not <other>", "no <other>", "without <other>", "instead of <other>"
+          const negRe = new RegExp(`\\b(?:not|no|without|instead of|replaces?)\\s+(?:a\\s+|an\\s+)?${esc}\\b`, "i");
+          if (negRe.test(reason)) continue;
+          const re = new RegExp(`\\b${esc}\\b`, "i");
+          if (re.test(reason)) {
+            issues.push({
+              code: "SPEC_CONTRADICTION",
+              severity: "error",
+              message: `${o?.title} has ${attr}="${actual}", not "${other}" — state clearly that it is "${actual}" when offering it as an alternative, or swap items.`,
+              path: r.path,
+            });
+            break;
+          }
+        }
+      }
+    }
+    return issues;
+  },
+};
+
+const storeDependencyVerifier: Verifier = {
+  id: "store_dependency",
+  check(resp, ctx) {
+    const rules = ctx.store.rules?.dependency_rules || [];
+    if (!rules.length) return [];
+    const issues: VerifierIssue[] = [];
+    const allItems = referencedIds(resp);
+    const contextText = [
+      ...ctx.session.owned,
+      ...allItems.map((x) => ctx.store.offersById.get(x.id)?.title || ""),
+    ]
+      .join(" ")
+      .toLowerCase();
+
+    for (const r of allItems) {
+      if (!r.item || (r.item.label !== "best" && r.item.label !== "alternative")) continue;
+      const o = ctx.store.offersById.get(r.id);
+      if (!o) continue;
+      const sp = ctx.store.specs[r.id] || {};
+      const titleLow = o.title.toLowerCase();
+      for (const rule of rules) {
+        const hit =
+          rule.when_spec && Object.keys(rule.when_spec).length > 0
+            ? Object.entries(rule.when_spec).every(([k, v]) => sp[k] === v)
+            : (rule.when_title_keywords || []).some((kw) => titleLow.includes(kw.toLowerCase()));
+        if (!hit) continue;
+        const satisfied = rule.requires_any_keywords.some((kw) => contextText.includes(kw.toLowerCase()));
+        const mentioned = /\b(requires?|needs?|separately|add-?on|host|base|if .*already|already own|already have|pair with)\b/i.test(r.item.reason || "");
+        if (!satisfied && !mentioned) {
+          issues.push({
+            code: "ADDON_REQUIRES_BASE",
+            severity: "warning",
+            message: `${o.title} is an add-on that requires ${rule.requires_label}. Mention that requirement clearly or offer a standalone option.`,
+            path: r.path,
+          });
+        }
+      }
+    }
+    return issues;
+  },
+};
+
+export const UNIVERSAL_VERIFIERS: Verifier[] = [groundingVerifier, constraintsVerifier, toolWarningsVerifier, formatVerifier, handoffPolicyVerifier, specContradictionVerifier, storeDependencyVerifier];
 
 /** Last-resort deterministic repair: drop invalid items/variants/blocks so the shopper never sees a broken answer. */
 export function deterministicRepair(resp: AgentResponse, issues: VerifierIssue[], ctx: VerifierContext): AgentResponse {
@@ -154,7 +309,9 @@ export function deterministicRepair(resp: AgentResponse, issues: VerifierIssue[]
       askSeen = true;
     } else if (b.type === "answer") {
       const pol = new Set(ctx.store.policies.map((p) => p.id));
-      blocks.push({ ...b, cites: b.cites.filter((c) => pol.has(c)) });
+      blocks.push({ ...b, cites: b.cites.filter((c) => pol.has(c) || ctx.store.offersById.has(c)) });
+    } else if (b.type === "handoff") {
+      if (!badPaths.has(`blocks[${i}]`)) blocks.push(b);
     } else blocks.push(b);
   });
   if (!blocks.some((b) => b.type === "say" || b.type === "answer")) {

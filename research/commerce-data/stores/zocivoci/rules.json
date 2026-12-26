@@ -1,0 +1,49 @@
+{
+  "return_window_days": null,
+  "return_notes": "Returns are not accepted, as personalized orders are custom-made and cannot be cancelled once production starts.",
+  "faulty_item_instructions": "Damaged, defective, design, craftsmanship, or light-related issues qualify for a free replacement within 7 days of delivery; contact support via online chat, joy@zocivoci.com, or +91 9624622160.",
+  "warranty_tiers": [
+    {
+      "id": "standard_1_year",
+      "label": "1-year warranty",
+      "match_keywords": [
+        "lamp",
+        "led",
+        "nameplate",
+        "name plate",
+        "clock",
+        "light"
+      ],
+      "duration_days": 365,
+      "coverage_label": "1-year warranty",
+      "covers_defects": true,
+      "covers_wear_and_tear": false
+    }
+  ],
+  "dependency_rules": [],
+  "search_synonyms": {
+    "mug": [
+      "cup",
+      "coffee mug"
+    ],
+    "nameplate": [
+      "name plate"
+    ],
+    "photo lamp": [
+      "engraved lamp",
+      "led lamp"
+    ],
+    "magnet": [
+      "fridge magnet"
+    ],
+    "clock": [
+      "wall clock"
+    ]
+  },
+  "accessory_title_keywords": [
+    "message card",
+    "chocolates",
+    "fridge magnet",
+    "car accessory"
+  ]
+}

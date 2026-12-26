@@ -1,6 +1,8 @@
 // Outdoor apparel skill pack: weather/layering/waterproof checks and sizing notes.
 import type { Json, Tool, ToolResult, ToolWarning, Verifier, VerifierIssue } from "../../src/contracts.ts";
 import { referencedIds } from "../../src/protocol.ts";
+import { resolveOffer } from "../../src/tools/universal.ts";
+import { describeFixes } from "../../src/verifiers/universal.ts";
 
 type Spec = Record<string, any>;
 
@@ -30,7 +32,11 @@ const checkApparel: Tool = {
 
     const warnings: ToolWarning[] = [];
     const results: Json[] = [];
-    const byId = ids.map((id) => ({ id, o: ctx.store.offersById.get(id), s: (ctx.store.specs[id] || {}) as Spec }));
+    const byId = ids.map((raw) => {
+      const o = resolveOffer(ctx.store, raw) ?? undefined;
+      const id = o ? o.product_id : raw;
+      return { id, o, s: (ctx.store.specs[id] || {}) as Spec };
+    });
     const hasShell = byId.some((x) => (Number(x.s.waterproof_mm) || 0) >= 10000);
     const hasInsulOrMid = byId.some((x) => x.s.layer === "mid" || x.s.product_type === "insulated_jacket" || x.s.product_type === "base_layer");
 
@@ -95,7 +101,7 @@ const apparelWeatherFit: Verifier = {
         issues.push({
           code: "NOT_WATERPROOF_ENOUGH",
           severity: "error",
-          message: `${ctx.store.offersById.get(r.id)?.title} isn't waterproof enough for sustained heavy rain — include a >=10,000mm rain shell.`,
+          message: `${ctx.store.offersById.get(r.id)?.title} isn't waterproof enough for sustained heavy rain — include a >=10,000mm rain shell (${describeFixes(ctx.store, fixes, 2)}).`,
           path: r.path,
           fix_ids: fixes,
         });

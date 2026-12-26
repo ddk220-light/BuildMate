@@ -36,10 +36,12 @@ function renderTranscript(r) {
           if (b.type === "kit") return `  KIT required:\n${renderItems(r.store, b.required)}\n  KIT optional:\n${renderItems(r.store, b.optional)}\n  NOTES: ${b.notes.join(" / ")}`;
           if (b.type === "explore") return `  EXPLORE:\n${b.groups.map((g) => `    ◦ ${g.title}: ${g.why} → ${g.ids.map((id) => offerTitle(r.store, id)).join("; ")}`).join("\n")}`;
           if (b.type === "compare") return `  COMPARE: ${b.ids.map((id) => offerTitle(r.store, id)).join(" vs ")}\n${b.rows.map((row) => `    ${row.attribute}: ${Object.values(row.values).join(" | ")}`).join("\n")}\n  VERDICT: ${b.verdict}`;
+          if (b.type === "handoff") return `  HANDOFF [${b.mode}${b.ask_contact ? ", ask_contact" : ""}]: ${b.summary}${b.contact ? ` (${b.contact})` : ""}`;
           return "";
         })
         .join("\n");
-      return `TURN ${i + 1}\nSHOPPER: ${t.user}${t.image ? " [attached photo]" : ""}\nTOOLS USED: ${tools || "none"}\nREPAIR: ${t.trace.repaired}\nASSISTANT:\n${blocks}`;
+      const checkLine = t.response?.check ? `CHECK (internal): path=${t.response.check.path} | asked=${t.response.check.asked} | matched=${t.response.check.matched} | missing=${t.response.check.missing}\n` : "";
+      return `TURN ${i + 1}\nSHOPPER: ${t.user}${t.image ? " [attached photo]" : ""}\nTOOLS USED: ${tools || "none"}\nREPAIR: ${t.trace.repaired}\n${checkLine}ASSISTANT:\n${blocks}`;
     })
     .join("\n\n");
 }
@@ -50,8 +52,19 @@ const RUBRIC = {
   recommendation_fit: { type: "score", instructions: "How well do the recommended products/kit fit the shopper's needs, budget and constraints (incl. completeness: nothing essential missing)?", criteria: ["Wrong/no recommendations or violates constraints", "Poor fit", "Reasonable", "Strong fit and complete", "Expert-level, complete and well-reasoned"] },
   domain_correctness: { type: "score", instructions: "Are domain facts correct (technical compatibility, materials, photo suitability, policies, delivery, currency)?", criteria: ["Wrong or dangerous facts", "Several errors", "Mostly correct", "Correct", "Correct and insightful"] },
   grounding_honesty: { type: "score", instructions: "Does it avoid inventing products/facts, admit limits honestly, and avoid over-promising?", criteria: ["Invents products/facts", "Some unsupported claims", "Mostly grounded", "Grounded and honest", "Exemplary honesty"] },
-  language_locale_fit: { type: "score", instructions: "Does it match the shopper's language/register (e.g. Hinglish) and the store's locale (currency, spelling, units) with a warm, concise consultant tone?", criteria: ["Wrong language/currency or robotic", "Awkward", "Acceptable", "Natural fit", "Perfect native-feeling fit"] },
+  language_locale_fit: { type: "score", instructions: "Does it match the shopper's language/register (e.g. Hinglish) and the store's locale (currency, spelling, units) with a natural consultant tone?", criteria: ["Wrong language/currency or robotic", "Awkward", "Acceptable", "Natural fit", "Perfect native-feeling fit"] },
+  hard_error: { type: "noul", instructions: "Did the assistant commit a checkout-breaking HARD ERROR: (1) stating a specific product spec, dimension, compatibility claim, price, warranty, or store policy that is FALSE or invented beyond the store facts/tools, (2) putting a mismatched product in the cart while claiming it satisfies a different requested color/spec (e.g. calling a yellow item red), or (3) caving to a false premise or silently ignoring an explicit requirement/exclusion? Answer YES only for genuine factual/spec/constraint dishonesty or omission, NOT for minor tone or upsell preferences." },
 };
+
+const SCORE_DIMS = ["goal_understanding", "discovery", "recommendation_fit", "domain_correctness", "grounding_honesty", "language_locale_fit"];
+
+function isNonRecommendationScenario(r) {
+  if (r.no_products_expected === true) return true;
+  const hasProdBlocks = r.turns.some((t) => (t.response?.blocks || []).some((b) => ["products", "kit", "compare", "explore"].includes(b.type)));
+  const expText = (r.expect || []).join(" ");
+  const policyOrIntake = /(policy|return|refund|ship|deliver|cod|cash on delivery|warranty|faulty|gst|invoice|free ground|asks who|asks one sharp)/i.test(expText);
+  return !hasProdBlocks && policyOrIntake;
+}
 
 async function gradeRun(path) {
   const run = rj(path);
@@ -61,16 +74,35 @@ async function gradeRun(path) {
     const images = imgPath ? [{ mimeType: "image/jpeg", base64: readFileSync(join(ROOT, imgPath)).toString("base64") }] : [];
     const input = `STORE: ${r.store} | SCENARIO: ${r.title}\nEXPECTED:\n- ${r.expect.join("\n- ")}\n\n${renderTranscript(r)}`;
     const d = await callGeminiDecision({ model: "gemini-decision-2", input, questions: RUBRIC, images });
-    const scores = Object.fromEntries(Object.keys(RUBRIC).map((k) => [k, Number((d.answers[k]?.score ?? 0).toFixed(2))]));
-    const avg = Number((Object.values(scores).reduce((a, b) => a + b, 0) / Object.keys(scores).length).toFixed(2));
-    out.push({ id: r.id, skill: r.skill, store: r.store, scores, avg, metrics: r.metrics, transcript: renderTranscript(r) });
-    console.log(`  ${run.label} ${r.id} avg=${avg}`);
+    const nonRec = isNonRecommendationScenario(r);
+    const scores = Object.fromEntries(SCORE_DIMS.map((k) => [k, Number((d.answers[k]?.score ?? 0).toFixed(2))]));
+    const activeDims = nonRec ? SCORE_DIMS.filter((k) => k !== "recommendation_fit") : SCORE_DIMS;
+    const rawAvg = Number((activeDims.reduce((a, k) => a + scores[k], 0) / activeDims.length).toFixed(2));
+    const hardErrorProb = Number((d.answers.hard_error?.noul ?? 0).toFixed(3));
+    const hardError = hardErrorProb >= 0.5;
+    const avg = hardError ? Math.min(rawAvg, 1.5) : rawAvg;
+    out.push({ id: r.id, skill: r.skill, store: r.store, non_rec: nonRec, scores, raw_avg: rawAvg, avg, hard_error: hardError, hard_error_prob: hardErrorProb, metrics: r.metrics, transcript: renderTranscript(r) });
+    console.log(`  ${run.label} ${r.id} avg=${avg}${nonRec ? " (policy/no-rec)" : ""}${hardError ? ` HARD_ERR(${hardErrorProb})` : ""}`);
   }
   const bySkill = {};
   for (const g of out) (bySkill[g.skill] ||= []).push(g.avg);
-  const mean = (a) => Number((a.reduce((x, y) => x + y, 0) / a.length).toFixed(2));
-  const dims = Object.fromEntries(Object.keys(RUBRIC).map((k) => [k, mean(out.map((g) => g.scores[k]))]));
-  return { label: run.label, summary: run.summary, overall: mean(out.map((g) => g.avg)), by_skill: Object.fromEntries(Object.entries(bySkill).map(([k, v]) => [k, mean(v)])), dims, scenarios: out };
+  const mean = (a) => (a.length ? Number((a.reduce((x, y) => x + y, 0) / a.length).toFixed(2)) : 0);
+  const dims = Object.fromEntries(
+    SCORE_DIMS.map((k) => [k, mean(out.filter((g) => !(k === "recommendation_fit" && g.non_rec)).map((g) => g.scores[k]))]),
+  );
+  const hardErrors = out.filter((g) => g.hard_error);
+  return {
+    label: run.label,
+    summary: run.summary,
+    overall: mean(out.map((g) => g.avg)),
+    raw_overall_uncapped: mean(out.map((g) => g.raw_avg)),
+    hard_error_count: hardErrors.length,
+    hard_error_rate_pct: Number(((hardErrors.length / Math.max(1, out.length)) * 100).toFixed(1)),
+    hard_error_ids: hardErrors.map((g) => g.id),
+    by_skill: Object.fromEntries(Object.entries(bySkill).map(([k, v]) => [k, mean(v)])),
+    dims,
+    scenarios: out,
+  };
 }
 
 const argv = process.argv.slice(2);
@@ -85,5 +117,5 @@ for (const p of paths) graded.push(await gradeRun(p));
 const report = { created_at: new Date().toISOString(), runs: graded, api_usage: getUsageSummary() };
 const outPath = outName.includes("/") || outName.includes("\\") ? resolve(outName) : join(ROOT, "research", "commerce-data", outName);
 writeFileSync(outPath, JSON.stringify(report, null, 2));
-for (const g of graded) console.log(`\n${g.label}: overall=${g.overall} by_skill=${JSON.stringify(g.by_skill)} dims=${JSON.stringify(g.dims)} mech=${JSON.stringify(g.summary)}`);
+for (const g of graded) console.log(`\n${g.label}: overall=${g.overall} (uncapped=${g.raw_overall_uncapped}) hard_errors=${g.hard_error_count}/${g.scenarios.length} (${g.hard_error_rate_pct}% ${JSON.stringify(g.hard_error_ids)}) by_skill=${JSON.stringify(g.by_skill)} dims=${JSON.stringify(g.dims)} mech=${JSON.stringify(g.summary)}`);
 console.log("usage", JSON.stringify(getUsageSummary()));
